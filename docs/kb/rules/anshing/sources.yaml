@@ -1,0 +1,6 @@
+version: 1
+sources:
+  TRAD-ANSING:
+    work: Traditional Zi Wei Dou Shu public-domain/traditional algorithm
+    section: clean-room functional ruleset
+    notes: Structured traditional calculation rules; no third-party source text included.

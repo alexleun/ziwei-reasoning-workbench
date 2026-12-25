@@ -1,0 +1,25 @@
+schema_version: 1
+corpus: modern-ordinary
+cases:
+- case_id: ORD-WEB-001
+  source:
+    source_kind: public_web_case
+    source_url: https://example.com/clean-room-demo-case
+    source_title: Clean-room synthetic demo case (not a real person)
+    retrieved_at: '2026-12-25'
+    anonymized: true
+  birth_data:
+    calendar: solar
+    date: '1990-01-01'
+    time: '12:00'
+    time_branch: 午
+    gender: male
+    location: 洛陽
+    location_assumption: synthetic demo input
+  birth_time_confidence: documented_time
+  time_basis: reported_time
+  presenting_topics:
+  - work_career
+  life_facts: []
+  notes: Synthetic clean-room demo case; not a real person and not ground truth.
+  corpus_tier: calibration

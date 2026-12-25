@@ -1,0 +1,402 @@
+version: 1
+parameters:
+  foundation.ming_shen:
+    description: Traditional Zi Wei Dou Shu ruleset entry foundation.ming_shen (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    method: an_ming_shen
+    month_start_branch: 寅
+    hour_start_branch: 子
+    ming_direction: -1
+    shen_direction: 1
+  foundation.wuhu_dun:
+    description: Traditional Zi Wei Dou Shu ruleset entry foundation.wuhu_dun (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    method: wuhu_dun
+    year_stem_to_yin_stem:
+      甲: 丙
+      己: 丙
+      乙: 戊
+      庚: 戊
+      丙: 庚
+      辛: 庚
+      丁: 壬
+      壬: 壬
+      戊: 甲
+      癸: 甲
+tables:
+  foundation.stems:
+    description: Traditional Zi Wei Dou Shu ruleset entry foundation.stems (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    rows:
+    - stem: 甲
+      index: 0
+      yin_yang: 陽
+      element: 木
+    - stem: 乙
+      index: 1
+      yin_yang: 陰
+      element: 木
+    - stem: 丙
+      index: 2
+      yin_yang: 陽
+      element: 火
+    - stem: 丁
+      index: 3
+      yin_yang: 陰
+      element: 火
+    - stem: 戊
+      index: 4
+      yin_yang: 陽
+      element: 土
+    - stem: 己
+      index: 5
+      yin_yang: 陰
+      element: 土
+    - stem: 庚
+      index: 6
+      yin_yang: 陽
+      element: 金
+    - stem: 辛
+      index: 7
+      yin_yang: 陰
+      element: 金
+    - stem: 壬
+      index: 8
+      yin_yang: 陽
+      element: 水
+    - stem: 癸
+      index: 9
+      yin_yang: 陰
+      element: 水
+  foundation.branches:
+    description: Traditional Zi Wei Dou Shu ruleset entry foundation.branches (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    rows:
+    - branch: 子
+      index: 0
+      yin_yang: 陽
+      element: 水
+      zodiac: 鼠
+    - branch: 丑
+      index: 1
+      yin_yang: 陰
+      element: 土
+      zodiac: 牛
+    - branch: 寅
+      index: 2
+      yin_yang: 陽
+      element: 木
+      zodiac: 虎
+    - branch: 卯
+      index: 3
+      yin_yang: 陰
+      element: 木
+      zodiac: 兔
+    - branch: 辰
+      index: 4
+      yin_yang: 陽
+      element: 土
+      zodiac: 龍
+    - branch: 巳
+      index: 5
+      yin_yang: 陰
+      element: 火
+      zodiac: 蛇
+    - branch: 午
+      index: 6
+      yin_yang: 陽
+      element: 火
+      zodiac: 馬
+    - branch: 未
+      index: 7
+      yin_yang: 陰
+      element: 土
+      zodiac: 羊
+    - branch: 申
+      index: 8
+      yin_yang: 陽
+      element: 金
+      zodiac: 猴
+    - branch: 酉
+      index: 9
+      yin_yang: 陰
+      element: 金
+      zodiac: 雞
+    - branch: 戌
+      index: 10
+      yin_yang: 陽
+      element: 土
+      zodiac: 狗
+    - branch: 亥
+      index: 11
+      yin_yang: 陰
+      element: 水
+      zodiac: 豬
+  foundation.liuhe:
+    description: Traditional Zi Wei Dou Shu ruleset entry foundation.liuhe (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    rows:
+    - a: 子
+      b: 丑
+      element: 土
+    - a: 寅
+      b: 亥
+      element: 木
+    - a: 卯
+      b: 戌
+      element: 火
+    - a: 辰
+      b: 酉
+      element: 金
+    - a: 巳
+      b: 申
+      element: 水
+    - a: 午
+      b: 未
+      element: 日月
+  foundation.liuchong:
+    description: Traditional Zi Wei Dou Shu ruleset entry foundation.liuchong (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    rows:
+    - a: 子
+      b: 午
+    - a: 丑
+      b: 未
+    - a: 寅
+      b: 申
+    - a: 卯
+      b: 酉
+    - a: 辰
+      b: 戌
+    - a: 巳
+      b: 亥
+  foundation.sanhe:
+    description: Traditional Zi Wei Dou Shu ruleset entry foundation.sanhe (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    rows:
+    - element: 水
+      sheng: 申
+      wang: 子
+      mu: 辰
+      branches:
+      - 申
+      - 子
+      - 辰
+    - element: 木
+      sheng: 亥
+      wang: 卯
+      mu: 未
+      branches:
+      - 亥
+      - 卯
+      - 未
+    - element: 火
+      sheng: 寅
+      wang: 午
+      mu: 戌
+      branches:
+      - 寅
+      - 午
+      - 戌
+    - element: 金
+      sheng: 巳
+      wang: 酉
+      mu: 丑
+      branches:
+      - 巳
+      - 酉
+      - 丑
+  foundation.palace_order:
+    description: Traditional Zi Wei Dou Shu ruleset entry foundation.palace_order
+      (clean-room structured parameters).
+    source:
+    - TRAD-ANSING
+    rows:
+    - index: 0
+      palace: 命宮
+    - index: 1
+      palace: 兄弟宮
+    - index: 2
+      palace: 夫妻宮
+    - index: 3
+      palace: 子女宮
+    - index: 4
+      palace: 財帛宮
+    - index: 5
+      palace: 疾厄宮
+    - index: 6
+      palace: 遷移宮
+    - index: 7
+      palace: 交友宮
+    - index: 8
+      palace: 事業宮
+    - index: 9
+      palace: 田宅宮
+    - index: 10
+      palace: 福德宮
+    - index: 11
+      palace: 父母宮
+  foundation.wuxing_ju:
+    description: Traditional Zi Wei Dou Shu ruleset entry foundation.wuxing_ju (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    columns:
+    - stem
+    - 子
+    - 丑
+    - 寅
+    - 卯
+    - 辰
+    - 巳
+    - 午
+    - 未
+    - 申
+    - 酉
+    - 戌
+    - 亥
+    rows:
+    - stem: 甲
+      子: 金四局
+      丑: 金四局
+      寅: 水二局
+      卯: 水二局
+      辰: 火六局
+      巳: 火六局
+      午: 金四局
+      未: 金四局
+      申: 水二局
+      酉: 水二局
+      戌: 火六局
+      亥: 火六局
+    - stem: 乙
+      子: 金四局
+      丑: 金四局
+      寅: 水二局
+      卯: 水二局
+      辰: 火六局
+      巳: 火六局
+      午: 金四局
+      未: 金四局
+      申: 水二局
+      酉: 水二局
+      戌: 火六局
+      亥: 火六局
+    - stem: 丙
+      子: 水二局
+      丑: 水二局
+      寅: 火六局
+      卯: 火六局
+      辰: 土五局
+      巳: 土五局
+      午: 水二局
+      未: 水二局
+      申: 火六局
+      酉: 火六局
+      戌: 土五局
+      亥: 土五局
+    - stem: 丁
+      子: 水二局
+      丑: 水二局
+      寅: 火六局
+      卯: 火六局
+      辰: 土五局
+      巳: 土五局
+      午: 水二局
+      未: 水二局
+      申: 火六局
+      酉: 火六局
+      戌: 土五局
+      亥: 土五局
+    - stem: 戊
+      子: 火六局
+      丑: 火六局
+      寅: 土五局
+      卯: 土五局
+      辰: 木三局
+      巳: 木三局
+      午: 火六局
+      未: 火六局
+      申: 土五局
+      酉: 土五局
+      戌: 木三局
+      亥: 木三局
+    - stem: 己
+      子: 火六局
+      丑: 火六局
+      寅: 土五局
+      卯: 土五局
+      辰: 木三局
+      巳: 木三局
+      午: 火六局
+      未: 火六局
+      申: 土五局
+      酉: 土五局
+      戌: 木三局
+      亥: 木三局
+    - stem: 庚
+      子: 土五局
+      丑: 土五局
+      寅: 木三局
+      卯: 木三局
+      辰: 金四局
+      巳: 金四局
+      午: 土五局
+      未: 土五局
+      申: 木三局
+      酉: 木三局
+      戌: 金四局
+      亥: 金四局
+    - stem: 辛
+      子: 土五局
+      丑: 土五局
+      寅: 木三局
+      卯: 木三局
+      辰: 金四局
+      巳: 金四局
+      午: 土五局
+      未: 土五局
+      申: 木三局
+      酉: 木三局
+      戌: 金四局
+      亥: 金四局
+    - stem: 壬
+      子: 木三局
+      丑: 木三局
+      寅: 金四局
+      卯: 金四局
+      辰: 水二局
+      巳: 水二局
+      午: 木三局
+      未: 木三局
+      申: 金四局
+      酉: 金四局
+      戌: 水二局
+      亥: 水二局
+    - stem: 癸
+      子: 木三局
+      丑: 木三局
+      寅: 金四局
+      卯: 金四局
+      辰: 水二局
+      巳: 水二局
+      午: 木三局
+      未: 木三局
+      申: 金四局
+      酉: 金四局
+      戌: 水二局
+      亥: 水二局

@@ -1,0 +1,1900 @@
+version: 1
+parameters:
+  stars.day_stars:
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.day_stars (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    method: day_stars
+    santai:
+      base: 左輔
+      direction: 1
+      offset: -1
+    bazuo:
+      base: 右弼
+      direction: -1
+      offset: -1
+    enguang:
+      base: 文昌
+      direction: 1
+      offset: -2
+    tiangui:
+      base: 文曲
+      direction: 1
+      offset: -2
+  stars.mingshen_stars:
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.mingshen_stars (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    method: mingshen_year_stars
+    talent_base: 命宮
+    longevity_base: 身宮
+    direction: 1
+  stars.changsheng_order:
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.changsheng_order (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    order:
+    - 長生
+    - 沐浴
+    - 冠帶
+    - 臨官
+    - 帝旺
+    - 衰
+    - 病
+    - 死
+    - 墓
+    - 絕
+    - 胎
+    - 養
+    direction:
+      陽男陰女: 1
+      陰男陽女: -1
+  stars.boshi_order:
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.boshi_order (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    order:
+    - 博士
+    - 力士
+    - 青龍
+    - 小耗
+    - 將軍
+    - 奏書
+    - 飛廉
+    - 喜神
+    - 病符
+    - 大耗
+    - 伏兵
+    - 官符
+    start: 祿存
+    direction:
+      陽男陰女: 1
+      陰男陽女: -1
+  stars.jiangqian_order:
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.jiangqian_order (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    order:
+    - 將星
+    - 攀鞍
+    - 歲驛
+    - 息神
+    - 華蓋
+    - 劫煞
+    - 災煞
+    - 天煞
+    - 指背
+    - 咸池
+    - 月煞
+    - 亡神
+    start: 將星
+    direction: 1
+  stars.suiqian_order:
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.suiqian_order (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    order:
+    - 歲建
+    - 晦氣
+    - 喪門
+    - 貫索
+    - 官符
+    - 小耗
+    - 歲破
+    - 龍德
+    - 白虎
+    - 天德
+    - 吊客
+    - 病符
+    start: 歲建
+    direction: 1
+  stars.xiaoxian_rule:
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.xiaoxian_rule (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    start_field: 小限起宮
+    direction:
+      男: 1
+      女: -1
+  stars.doujun_rule:
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.doujun_rule (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    method: doujun
+    month_direction: -1
+    hour_direction: 1
+  stars.tianpan_dipan_renpan:
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.tianpan_dipan_renpan
+      (clean-room structured parameters).
+    source:
+    - TRAD-ANSING
+    method: pan_variants
+    earth_base: 身宮
+    human_base: 福德宮
+  foundation.ju_numbers:
+    description: Traditional Zi Wei Dou Shu ruleset entry foundation.ju_numbers (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    values:
+      水二局: 2
+      木三局: 3
+      金四局: 4
+      土五局: 5
+      火六局: 6
+tables:
+  stars.jiazi:
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.jiazi (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    rows:
+    - index: 0
+      ganzhi: 甲子
+    - index: 1
+      ganzhi: 乙丑
+    - index: 2
+      ganzhi: 丙寅
+    - index: 3
+      ganzhi: 丁卯
+    - index: 4
+      ganzhi: 戊辰
+    - index: 5
+      ganzhi: 己巳
+    - index: 6
+      ganzhi: 庚午
+    - index: 7
+      ganzhi: 辛未
+    - index: 8
+      ganzhi: 壬申
+    - index: 9
+      ganzhi: 癸酉
+    - index: 10
+      ganzhi: 甲戌
+    - index: 11
+      ganzhi: 乙亥
+    - index: 12
+      ganzhi: 丙子
+    - index: 13
+      ganzhi: 丁丑
+    - index: 14
+      ganzhi: 戊寅
+    - index: 15
+      ganzhi: 己卯
+    - index: 16
+      ganzhi: 庚辰
+    - index: 17
+      ganzhi: 辛巳
+    - index: 18
+      ganzhi: 壬午
+    - index: 19
+      ganzhi: 癸未
+    - index: 20
+      ganzhi: 甲申
+    - index: 21
+      ganzhi: 乙酉
+    - index: 22
+      ganzhi: 丙戌
+    - index: 23
+      ganzhi: 丁亥
+    - index: 24
+      ganzhi: 戊子
+    - index: 25
+      ganzhi: 己丑
+    - index: 26
+      ganzhi: 庚寅
+    - index: 27
+      ganzhi: 辛卯
+    - index: 28
+      ganzhi: 壬辰
+    - index: 29
+      ganzhi: 癸巳
+    - index: 30
+      ganzhi: 甲午
+    - index: 31
+      ganzhi: 乙未
+    - index: 32
+      ganzhi: 丙申
+    - index: 33
+      ganzhi: 丁酉
+    - index: 34
+      ganzhi: 戊戌
+    - index: 35
+      ganzhi: 己亥
+    - index: 36
+      ganzhi: 庚子
+    - index: 37
+      ganzhi: 辛丑
+    - index: 38
+      ganzhi: 壬寅
+    - index: 39
+      ganzhi: 癸卯
+    - index: 40
+      ganzhi: 甲辰
+    - index: 41
+      ganzhi: 乙巳
+    - index: 42
+      ganzhi: 丙午
+    - index: 43
+      ganzhi: 丁未
+    - index: 44
+      ganzhi: 戊申
+    - index: 45
+      ganzhi: 己酉
+    - index: 46
+      ganzhi: 庚戌
+    - index: 47
+      ganzhi: 辛亥
+    - index: 48
+      ganzhi: 壬子
+    - index: 49
+      ganzhi: 癸丑
+    - index: 50
+      ganzhi: 甲寅
+    - index: 51
+      ganzhi: 乙卯
+    - index: 52
+      ganzhi: 丙辰
+    - index: 53
+      ganzhi: 丁巳
+    - index: 54
+      ganzhi: 戊午
+    - index: 55
+      ganzhi: 己未
+    - index: 56
+      ganzhi: 庚申
+    - index: 57
+      ganzhi: 辛酉
+    - index: 58
+      ganzhi: 壬戌
+    - index: 59
+      ganzhi: 癸亥
+  stars.ziwei:
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.ziwei (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    columns:
+    - day
+    - 水二局
+    - 木三局
+    - 金四局
+    - 土五局
+    - 火六局
+    rows:
+    - day: 1
+      水二局: 丑
+      木三局: 辰
+      金四局: 亥
+      土五局: 午
+      火六局: 酉
+    - day: 2
+      水二局: 寅
+      木三局: 丑
+      金四局: 辰
+      土五局: 亥
+      火六局: 午
+    - day: 3
+      水二局: 寅
+      木三局: 寅
+      金四局: 丑
+      土五局: 辰
+      火六局: 亥
+    - day: 4
+      水二局: 卯
+      木三局: 巳
+      金四局: 寅
+      土五局: 丑
+      火六局: 辰
+    - day: 5
+      水二局: 卯
+      木三局: 寅
+      金四局: 子
+      土五局: 寅
+      火六局: 丑
+    - day: 6
+      水二局: 辰
+      木三局: 卯
+      金四局: 巳
+      土五局: 未
+      火六局: 寅
+    - day: 7
+      水二局: 辰
+      木三局: 午
+      金四局: 寅
+      土五局: 子
+      火六局: 戌
+    - day: 8
+      水二局: 巳
+      木三局: 卯
+      金四局: 卯
+      土五局: 巳
+      火六局: 未
+    - day: 9
+      水二局: 巳
+      木三局: 辰
+      金四局: 丑
+      土五局: 寅
+      火六局: 子
+    - day: 10
+      水二局: 午
+      木三局: 未
+      金四局: 午
+      土五局: 卯
+      火六局: 巳
+    - day: 11
+      水二局: 午
+      木三局: 辰
+      金四局: 卯
+      土五局: 申
+      火六局: 寅
+    - day: 12
+      水二局: 未
+      木三局: 巳
+      金四局: 辰
+      土五局: 丑
+      火六局: 卯
+    - day: 13
+      水二局: 未
+      木三局: 申
+      金四局: 寅
+      土五局: 午
+      火六局: 亥
+    - day: 14
+      水二局: 申
+      木三局: 巳
+      金四局: 未
+      土五局: 卯
+      火六局: 申
+    - day: 15
+      水二局: 申
+      木三局: 午
+      金四局: 辰
+      土五局: 辰
+      火六局: 丑
+    - day: 16
+      水二局: 酉
+      木三局: 酉
+      金四局: 巳
+      土五局: 酉
+      火六局: 午
+    - day: 17
+      水二局: 酉
+      木三局: 午
+      金四局: 卯
+      土五局: 寅
+      火六局: 卯
+    - day: 18
+      水二局: 戌
+      木三局: 未
+      金四局: 申
+      土五局: 未
+      火六局: 辰
+    - day: 19
+      水二局: 戌
+      木三局: 戌
+      金四局: 巳
+      土五局: 辰
+      火六局: 子
+    - day: 20
+      水二局: 亥
+      木三局: 未
+      金四局: 午
+      土五局: 巳
+      火六局: 酉
+    - day: 21
+      水二局: 亥
+      木三局: 申
+      金四局: 辰
+      土五局: 戌
+      火六局: 寅
+    - day: 22
+      水二局: 子
+      木三局: 亥
+      金四局: 酉
+      土五局: 卯
+      火六局: 未
+    - day: 23
+      水二局: 子
+      木三局: 申
+      金四局: 午
+      土五局: 申
+      火六局: 辰
+    - day: 24
+      水二局: 丑
+      木三局: 酉
+      金四局: 未
+      土五局: 巳
+      火六局: 巳
+    - day: 25
+      水二局: 丑
+      木三局: 子
+      金四局: 巳
+      土五局: 午
+      火六局: 丑
+    - day: 26
+      水二局: 寅
+      木三局: 酉
+      金四局: 戌
+      土五局: 亥
+      火六局: 戌
+    - day: 27
+      水二局: 寅
+      木三局: 戌
+      金四局: 未
+      土五局: 辰
+      火六局: 卯
+    - day: 28
+      水二局: 卯
+      木三局: 丑
+      金四局: 申
+      土五局: 酉
+      火六局: 申
+    - day: 29
+      水二局: 卯
+      木三局: 戌
+      金四局: 午
+      土五局: 午
+      火六局: 巳
+    - day: 30
+      水二局: 辰
+      木三局: 亥
+      金四局: 亥
+      土五局: 未
+      火六局: 午
+  stars.tianfu:
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.tianfu (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    rows:
+    - ziwei: 子
+      tianfu: 辰
+    - ziwei: 丑
+      tianfu: 卯
+    - ziwei: 寅
+      tianfu: 寅
+    - ziwei: 卯
+      tianfu: 丑
+    - ziwei: 辰
+      tianfu: 子
+    - ziwei: 巳
+      tianfu: 亥
+    - ziwei: 午
+      tianfu: 戌
+    - ziwei: 未
+      tianfu: 酉
+    - ziwei: 申
+      tianfu: 申
+    - ziwei: 酉
+      tianfu: 未
+    - ziwei: 戌
+      tianfu: 午
+    - ziwei: 亥
+      tianfu: 巳
+  stars.fourteen:
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.fourteen (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    columns:
+    - ziwei
+    - 紫微
+    - 天機
+    - 太陽
+    - 武曲
+    - 天同
+    - 廉貞
+    - 天府
+    - 太陰
+    - 貪狼
+    - 巨門
+    - 天相
+    - 天梁
+    - 七殺
+    - 破軍
+    rows:
+    - ziwei: 子
+      紫微: 子
+      天機: 亥
+      太陽: 酉
+      武曲: 申
+      天同: 未
+      廉貞: 辰
+      天府: 辰
+      太陰: 巳
+      貪狼: 午
+      巨門: 未
+      天相: 申
+      天梁: 酉
+      七殺: 戌
+      破軍: 寅
+    - ziwei: 丑
+      紫微: 丑
+      天機: 子
+      太陽: 戌
+      武曲: 酉
+      天同: 申
+      廉貞: 巳
+      天府: 卯
+      太陰: 辰
+      貪狼: 巳
+      巨門: 午
+      天相: 未
+      天梁: 申
+      七殺: 酉
+      破軍: 丑
+    - ziwei: 寅
+      紫微: 寅
+      天機: 丑
+      太陽: 亥
+      武曲: 戌
+      天同: 酉
+      廉貞: 午
+      天府: 寅
+      太陰: 卯
+      貪狼: 辰
+      巨門: 巳
+      天相: 午
+      天梁: 未
+      七殺: 申
+      破軍: 子
+    - ziwei: 卯
+      紫微: 卯
+      天機: 寅
+      太陽: 子
+      武曲: 亥
+      天同: 戌
+      廉貞: 未
+      天府: 丑
+      太陰: 寅
+      貪狼: 卯
+      巨門: 辰
+      天相: 巳
+      天梁: 午
+      七殺: 未
+      破軍: 亥
+    - ziwei: 辰
+      紫微: 辰
+      天機: 卯
+      太陽: 丑
+      武曲: 子
+      天同: 亥
+      廉貞: 申
+      天府: 子
+      太陰: 丑
+      貪狼: 寅
+      巨門: 卯
+      天相: 辰
+      天梁: 巳
+      七殺: 午
+      破軍: 戌
+    - ziwei: 巳
+      紫微: 巳
+      天機: 辰
+      太陽: 寅
+      武曲: 丑
+      天同: 子
+      廉貞: 酉
+      天府: 亥
+      太陰: 子
+      貪狼: 丑
+      巨門: 寅
+      天相: 卯
+      天梁: 辰
+      七殺: 巳
+      破軍: 酉
+    - ziwei: 午
+      紫微: 午
+      天機: 巳
+      太陽: 卯
+      武曲: 寅
+      天同: 丑
+      廉貞: 戌
+      天府: 戌
+      太陰: 亥
+      貪狼: 子
+      巨門: 丑
+      天相: 寅
+      天梁: 卯
+      七殺: 辰
+      破軍: 申
+    - ziwei: 未
+      紫微: 未
+      天機: 午
+      太陽: 辰
+      武曲: 卯
+      天同: 寅
+      廉貞: 亥
+      天府: 酉
+      太陰: 戌
+      貪狼: 亥
+      巨門: 子
+      天相: 丑
+      天梁: 寅
+      七殺: 卯
+      破軍: 未
+    - ziwei: 申
+      紫微: 申
+      天機: 未
+      太陽: 巳
+      武曲: 辰
+      天同: 卯
+      廉貞: 子
+      天府: 申
+      太陰: 酉
+      貪狼: 戌
+      巨門: 亥
+      天相: 子
+      天梁: 丑
+      七殺: 寅
+      破軍: 午
+    - ziwei: 酉
+      紫微: 酉
+      天機: 申
+      太陽: 午
+      武曲: 巳
+      天同: 辰
+      廉貞: 丑
+      天府: 未
+      太陰: 申
+      貪狼: 酉
+      巨門: 戌
+      天相: 亥
+      天梁: 子
+      七殺: 丑
+      破軍: 巳
+    - ziwei: 戌
+      紫微: 戌
+      天機: 酉
+      太陽: 未
+      武曲: 午
+      天同: 巳
+      廉貞: 寅
+      天府: 午
+      太陰: 未
+      貪狼: 申
+      巨門: 酉
+      天相: 戌
+      天梁: 亥
+      七殺: 子
+      破軍: 辰
+    - ziwei: 亥
+      紫微: 亥
+      天機: 戌
+      太陽: 申
+      武曲: 未
+      天同: 午
+      廉貞: 卯
+      天府: 巳
+      太陰: 午
+      貪狼: 未
+      巨門: 申
+      天相: 酉
+      天梁: 戌
+      七殺: 亥
+      破軍: 卯
+  stars.by_month:
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.by_month (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    columns:
+    - month
+    - 左輔
+    - 右弼
+    - 天刑
+    - 天姚
+    - 解神
+    - 天巫
+    - 天月
+    - 陰煞
+    rows:
+    - month: 1
+      左輔: 辰
+      右弼: 戌
+      天刑: 酉
+      天姚: 丑
+      解神: 申
+      天巫: 巳
+      天月: 戌
+      陰煞: 寅
+    - month: 2
+      左輔: 巳
+      右弼: 酉
+      天刑: 戌
+      天姚: 寅
+      解神: 申
+      天巫: 申
+      天月: 巳
+      陰煞: 子
+    - month: 3
+      左輔: 午
+      右弼: 申
+      天刑: 亥
+      天姚: 卯
+      解神: 酉
+      天巫: 寅
+      天月: 辰
+      陰煞: 戌
+    - month: 4
+      左輔: 未
+      右弼: 未
+      天刑: 子
+      天姚: 辰
+      解神: 酉
+      天巫: 亥
+      天月: 寅
+      陰煞: 申
+    - month: 5
+      左輔: 申
+      右弼: 午
+      天刑: 丑
+      天姚: 巳
+      解神: 戌
+      天巫: 巳
+      天月: 未
+      陰煞: 午
+    - month: 6
+      左輔: 酉
+      右弼: 巳
+      天刑: 寅
+      天姚: 午
+      解神: 戌
+      天巫: 申
+      天月: 卯
+      陰煞: 辰
+    - month: 7
+      左輔: 戌
+      右弼: 辰
+      天刑: 卯
+      天姚: 未
+      解神: 亥
+      天巫: 寅
+      天月: 亥
+      陰煞: 寅
+    - month: 8
+      左輔: 亥
+      右弼: 卯
+      天刑: 辰
+      天姚: 申
+      解神: 亥
+      天巫: 亥
+      天月: 未
+      陰煞: 子
+    - month: 9
+      左輔: 子
+      右弼: 寅
+      天刑: 巳
+      天姚: 酉
+      解神: 子
+      天巫: 巳
+      天月: 寅
+      陰煞: 戌
+    - month: 10
+      左輔: 丑
+      右弼: 丑
+      天刑: 午
+      天姚: 戌
+      解神: 子
+      天巫: 申
+      天月: 午
+      陰煞: 申
+    - month: 11
+      左輔: 寅
+      右弼: 子
+      天刑: 未
+      天姚: 亥
+      解神: 丑
+      天巫: 寅
+      天月: 戌
+      陰煞: 午
+    - month: 12
+      左輔: 卯
+      右弼: 亥
+      天刑: 申
+      天姚: 子
+      解神: 丑
+      天巫: 亥
+      天月: 寅
+      陰煞: 辰
+  stars.by_hour:
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.by_hour (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    columns:
+    - hour
+    - 文昌
+    - 文曲
+    - 地劫
+    - 地空
+    - 台輔
+    - 封誥
+    rows:
+    - hour: 子
+      文昌: 戌
+      文曲: 辰
+      地劫: 亥
+      地空: 亥
+      台輔: 午
+      封誥: 寅
+    - hour: 丑
+      文昌: 酉
+      文曲: 巳
+      地劫: 子
+      地空: 戌
+      台輔: 未
+      封誥: 卯
+    - hour: 寅
+      文昌: 申
+      文曲: 午
+      地劫: 丑
+      地空: 酉
+      台輔: 申
+      封誥: 辰
+    - hour: 卯
+      文昌: 未
+      文曲: 未
+      地劫: 寅
+      地空: 申
+      台輔: 酉
+      封誥: 巳
+    - hour: 辰
+      文昌: 午
+      文曲: 申
+      地劫: 卯
+      地空: 未
+      台輔: 戌
+      封誥: 午
+    - hour: 巳
+      文昌: 巳
+      文曲: 酉
+      地劫: 辰
+      地空: 午
+      台輔: 亥
+      封誥: 未
+    - hour: 午
+      文昌: 辰
+      文曲: 戌
+      地劫: 巳
+      地空: 巳
+      台輔: 子
+      封誥: 申
+    - hour: 未
+      文昌: 卯
+      文曲: 亥
+      地劫: 午
+      地空: 辰
+      台輔: 丑
+      封誥: 酉
+    - hour: 申
+      文昌: 寅
+      文曲: 子
+      地劫: 未
+      地空: 卯
+      台輔: 寅
+      封誥: 戌
+    - hour: 酉
+      文昌: 丑
+      文曲: 丑
+      地劫: 申
+      地空: 寅
+      台輔: 卯
+      封誥: 亥
+    - hour: 戌
+      文昌: 子
+      文曲: 寅
+      地劫: 酉
+      地空: 丑
+      台輔: 辰
+      封誥: 子
+    - hour: 亥
+      文昌: 亥
+      文曲: 卯
+      地劫: 戌
+      地空: 子
+      台輔: 巳
+      封誥: 丑
+  stars.by_year_stem:
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.by_year_stem (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    columns:
+    - stem
+    - 祿存
+    - 擎羊
+    - 陀羅
+    - 天魁
+    - 天鉞
+    - 天官
+    - 天福
+    - 天廚
+    - 截空
+    - 流昌
+    - 流曲
+    rows:
+    - stem: 甲
+      祿存: 寅
+      擎羊: 卯
+      陀羅: 丑
+      天魁: 丑
+      天鉞: 未
+      天官: 未
+      天福: 酉
+      天廚: 巳
+      截空:
+      - 申
+      - 酉
+      流昌: 巳
+      流曲: 酉
+    - stem: 乙
+      祿存: 卯
+      擎羊: 辰
+      陀羅: 寅
+      天魁: 子
+      天鉞: 申
+      天官: 辰
+      天福: 申
+      天廚: 午
+      截空:
+      - 午
+      - 未
+      流昌: 午
+      流曲: 申
+    - stem: 丙
+      祿存: 巳
+      擎羊: 午
+      陀羅: 辰
+      天魁: 亥
+      天鉞: 酉
+      天官: 巳
+      天福: 子
+      天廚: 子
+      截空:
+      - 辰
+      - 巳
+      流昌: 申
+      流曲: 午
+    - stem: 丁
+      祿存: 午
+      擎羊: 未
+      陀羅: 巳
+      天魁: 亥
+      天鉞: 酉
+      天官: 寅
+      天福: 亥
+      天廚: 巳
+      截空:
+      - 寅
+      - 卯
+      流昌: 酉
+      流曲: 巳
+    - stem: 戊
+      祿存: 巳
+      擎羊: 午
+      陀羅: 辰
+      天魁: 丑
+      天鉞: 未
+      天官: 卯
+      天福: 卯
+      天廚: 午
+      截空:
+      - 子
+      - 丑
+      流昌: 申
+      流曲: 午
+    - stem: 己
+      祿存: 午
+      擎羊: 未
+      陀羅: 巳
+      天魁: 子
+      天鉞: 申
+      天官: 酉
+      天福: 寅
+      天廚: 申
+      截空:
+      - 申
+      - 酉
+      流昌: 酉
+      流曲: 巳
+    - stem: 庚
+      祿存: 申
+      擎羊: 酉
+      陀羅: 未
+      天魁: 丑
+      天鉞: 未
+      天官: 亥
+      天福: 午
+      天廚: 寅
+      截空:
+      - 午
+      - 未
+      流昌: 亥
+      流曲: 卯
+    - stem: 辛
+      祿存: 酉
+      擎羊: 戌
+      陀羅: 申
+      天魁: 午
+      天鉞: 寅
+      天官: 酉
+      天福: 巳
+      天廚: 午
+      截空:
+      - 辰
+      - 巳
+      流昌: 子
+      流曲: 寅
+    - stem: 壬
+      祿存: 亥
+      擎羊: 子
+      陀羅: 戌
+      天魁: 卯
+      天鉞: 巳
+      天官: 戌
+      天福: 午
+      天廚: 酉
+      截空:
+      - 寅
+      - 卯
+      流昌: 寅
+      流曲: 子
+    - stem: 癸
+      祿存: 子
+      擎羊: 丑
+      陀羅: 亥
+      天魁: 卯
+      天鉞: 巳
+      天官: 午
+      天福: 巳
+      天廚: 亥
+      截空:
+      - 子
+      - 丑
+      流昌: 卯
+      流曲: 亥
+  stars.sihua:
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.sihua (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    columns:
+    - stem
+    - 化祿
+    - 化權
+    - 化科
+    - 化忌
+    rows:
+    - stem: 甲
+      化祿: 廉貞
+      化權: 破軍
+      化科: 武曲
+      化忌: 太陽
+    - stem: 乙
+      化祿: 天機
+      化權: 天梁
+      化科: 紫微
+      化忌: 太陰
+    - stem: 丙
+      化祿: 天同
+      化權: 天機
+      化科: 文昌
+      化忌: 廉貞
+    - stem: 丁
+      化祿: 太陰
+      化權: 天同
+      化科: 天機
+      化忌: 巨門
+    - stem: 戊
+      化祿: 貪狼
+      化權: 太陰
+      化科: 右弼
+      化忌: 天機
+    - stem: 己
+      化祿: 武曲
+      化權: 貪狼
+      化科: 天梁
+      化忌: 文曲
+    - stem: 庚
+      化祿: 太陽
+      化權: 武曲
+      化科: 天府
+      化忌: 天同
+    - stem: 辛
+      化祿: 巨門
+      化權: 太陽
+      化科: 文曲
+      化忌: 文昌
+    - stem: 壬
+      化祿: 天梁
+      化權: 紫微
+      化科: 天府
+      化忌: 武曲
+    - stem: 癸
+      化祿: 破軍
+      化權: 巨門
+      化科: 太陰
+      化忌: 貪狼
+  stars.by_year_branch:
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.by_year_branch (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    rows:
+    - branch: 子
+      天馬: 寅
+      天空: 丑
+      天哭: 午
+      天虛: 午
+      紅鸞: 卯
+      天喜: 酉
+      孤辰: 寅
+      寡宿: 戌
+      劫殺: 巳
+      大耗: 未
+      蜚廉: 申
+      破碎: 巳
+      華蓋: 辰
+      咸池: 酉
+      龍德: 未
+      月德: 巳
+      天德: 酉
+      年解: 戌
+      命主: 貪狼
+      身主: 火星
+      小限起宮: 戌
+      將星: 子
+    - branch: 丑
+      天馬: 亥
+      天空: 寅
+      天哭: 巳
+      天虛: 未
+      紅鸞: 寅
+      天喜: 申
+      孤辰: 寅
+      寡宿: 戌
+      劫殺: 寅
+      大耗: 午
+      蜚廉: 酉
+      破碎: 丑
+      華蓋: 丑
+      咸池: 午
+      龍德: 申
+      月德: 午
+      天德: 戌
+      年解: 酉
+      命主: 巨門
+      身主: 天相
+      小限起宮: 未
+      將星: 酉
+    - branch: 寅
+      天馬: 申
+      天空: 卯
+      天哭: 辰
+      天虛: 申
+      紅鸞: 丑
+      天喜: 未
+      孤辰: 巳
+      寡宿: 丑
+      劫殺: 亥
+      大耗: 酉
+      蜚廉: 戌
+      破碎: 酉
+      華蓋: 戌
+      咸池: 卯
+      龍德: 酉
+      月德: 未
+      天德: 亥
+      年解: 申
+      命主: 祿存
+      身主: 天梁
+      小限起宮: 辰
+      將星: 午
+    - branch: 卯
+      天馬: 巳
+      天空: 辰
+      天哭: 卯
+      天虛: 酉
+      紅鸞: 子
+      天喜: 午
+      孤辰: 巳
+      寡宿: 丑
+      劫殺: 申
+      大耗: 申
+      蜚廉: 巳
+      破碎: 巳
+      華蓋: 未
+      咸池: 子
+      龍德: 戌
+      月德: 申
+      天德: 子
+      年解: 未
+      命主: 文曲
+      身主: 天同
+      小限起宮: 丑
+      將星: 卯
+    - branch: 辰
+      天馬: 寅
+      天空: 巳
+      天哭: 寅
+      天虛: 戌
+      紅鸞: 亥
+      天喜: 巳
+      孤辰: 巳
+      寡宿: 丑
+      劫殺: 巳
+      大耗: 亥
+      蜚廉: 午
+      破碎: 丑
+      華蓋: 辰
+      咸池: 酉
+      龍德: 亥
+      月德: 酉
+      天德: 丑
+      年解: 午
+      命主: 廉貞
+      身主: 文昌
+      小限起宮: 戌
+      將星: 子
+    - branch: 巳
+      天馬: 亥
+      天空: 午
+      天哭: 丑
+      天虛: 亥
+      紅鸞: 戌
+      天喜: 辰
+      孤辰: 申
+      寡宿: 辰
+      劫殺: 寅
+      大耗: 戌
+      蜚廉: 未
+      破碎: 酉
+      華蓋: 丑
+      咸池: 午
+      龍德: 子
+      月德: 戌
+      天德: 寅
+      年解: 巳
+      命主: 武曲
+      身主: 天機
+      小限起宮: 未
+      將星: 酉
+    - branch: 午
+      天馬: 申
+      天空: 未
+      天哭: 子
+      天虛: 子
+      紅鸞: 酉
+      天喜: 卯
+      孤辰: 申
+      寡宿: 辰
+      劫殺: 亥
+      大耗: 丑
+      蜚廉: 寅
+      破碎: 巳
+      華蓋: 戌
+      咸池: 卯
+      龍德: 丑
+      月德: 亥
+      天德: 卯
+      年解: 辰
+      命主: 破軍
+      身主: 火星
+      小限起宮: 辰
+      將星: 午
+    - branch: 未
+      天馬: 巳
+      天空: 申
+      天哭: 亥
+      天虛: 丑
+      紅鸞: 申
+      天喜: 寅
+      孤辰: 申
+      寡宿: 辰
+      劫殺: 申
+      大耗: 子
+      蜚廉: 卯
+      破碎: 丑
+      華蓋: 未
+      咸池: 子
+      龍德: 寅
+      月德: 子
+      天德: 辰
+      年解: 卯
+      命主: 武曲
+      身主: 天相
+      小限起宮: 丑
+      將星: 卯
+    - branch: 申
+      天馬: 寅
+      天空: 酉
+      天哭: 戌
+      天虛: 寅
+      紅鸞: 未
+      天喜: 丑
+      孤辰: 亥
+      寡宿: 未
+      劫殺: 巳
+      大耗: 卯
+      蜚廉: 辰
+      破碎: 酉
+      華蓋: 辰
+      咸池: 酉
+      龍德: 卯
+      月德: 丑
+      天德: 巳
+      年解: 寅
+      命主: 廉貞
+      身主: 天梁
+      小限起宮: 戌
+      將星: 子
+    - branch: 酉
+      天馬: 亥
+      天空: 戌
+      天哭: 酉
+      天虛: 卯
+      紅鸞: 午
+      天喜: 子
+      孤辰: 亥
+      寡宿: 未
+      劫殺: 寅
+      大耗: 寅
+      蜚廉: 亥
+      破碎: 巳
+      華蓋: 丑
+      咸池: 午
+      龍德: 辰
+      月德: 寅
+      天德: 午
+      年解: 丑
+      命主: 文曲
+      身主: 天同
+      小限起宮: 未
+      將星: 酉
+    - branch: 戌
+      天馬: 申
+      天空: 亥
+      天哭: 申
+      天虛: 辰
+      紅鸞: 巳
+      天喜: 亥
+      孤辰: 亥
+      寡宿: 未
+      劫殺: 亥
+      大耗: 巳
+      蜚廉: 子
+      破碎: 丑
+      華蓋: 戌
+      咸池: 卯
+      龍德: 巳
+      月德: 卯
+      天德: 未
+      年解: 子
+      命主: 祿存
+      身主: 文昌
+      小限起宮: 辰
+      將星: 午
+    - branch: 亥
+      天馬: 巳
+      天空: 子
+      天哭: 未
+      天虛: 巳
+      紅鸞: 辰
+      天喜: 戌
+      孤辰: 寅
+      寡宿: 戌
+      劫殺: 申
+      大耗: 辰
+      蜚廉: 丑
+      破碎: 酉
+      華蓋: 未
+      咸池: 子
+      龍德: 午
+      月德: 辰
+      天德: 申
+      年解: 亥
+      命主: 巨門
+      身主: 天機
+      小限起宮: 丑
+      將星: 卯
+  stars.fire_bells:
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.fire_bells (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    columns:
+    - year_group
+    - hour
+    - 火星
+    - 鈴星
+    rows:
+    - year_group: 申子辰
+      hour: 子
+      火星: 寅
+      鈴星: 戌
+    - year_group: 申子辰
+      hour: 丑
+      火星: 卯
+      鈴星: 亥
+    - year_group: 申子辰
+      hour: 寅
+      火星: 辰
+      鈴星: 子
+    - year_group: 申子辰
+      hour: 卯
+      火星: 巳
+      鈴星: 丑
+    - year_group: 申子辰
+      hour: 辰
+      火星: 午
+      鈴星: 寅
+    - year_group: 申子辰
+      hour: 巳
+      火星: 未
+      鈴星: 卯
+    - year_group: 申子辰
+      hour: 午
+      火星: 申
+      鈴星: 辰
+    - year_group: 申子辰
+      hour: 未
+      火星: 酉
+      鈴星: 巳
+    - year_group: 申子辰
+      hour: 申
+      火星: 戌
+      鈴星: 午
+    - year_group: 申子辰
+      hour: 酉
+      火星: 亥
+      鈴星: 未
+    - year_group: 申子辰
+      hour: 戌
+      火星: 子
+      鈴星: 申
+    - year_group: 申子辰
+      hour: 亥
+      火星: 丑
+      鈴星: 酉
+    - year_group: 寅午戌
+      hour: 子
+      火星: 丑
+      鈴星: 卯
+    - year_group: 寅午戌
+      hour: 丑
+      火星: 寅
+      鈴星: 辰
+    - year_group: 寅午戌
+      hour: 寅
+      火星: 卯
+      鈴星: 巳
+    - year_group: 寅午戌
+      hour: 卯
+      火星: 辰
+      鈴星: 午
+    - year_group: 寅午戌
+      hour: 辰
+      火星: 巳
+      鈴星: 未
+    - year_group: 寅午戌
+      hour: 巳
+      火星: 午
+      鈴星: 申
+    - year_group: 寅午戌
+      hour: 午
+      火星: 未
+      鈴星: 酉
+    - year_group: 寅午戌
+      hour: 未
+      火星: 申
+      鈴星: 戌
+    - year_group: 寅午戌
+      hour: 申
+      火星: 酉
+      鈴星: 亥
+    - year_group: 寅午戌
+      hour: 酉
+      火星: 戌
+      鈴星: 子
+    - year_group: 寅午戌
+      hour: 戌
+      火星: 亥
+      鈴星: 丑
+    - year_group: 寅午戌
+      hour: 亥
+      火星: 子
+      鈴星: 寅
+    - year_group: 巳酉丑
+      hour: 子
+      火星: 卯
+      鈴星: 戌
+    - year_group: 巳酉丑
+      hour: 丑
+      火星: 辰
+      鈴星: 亥
+    - year_group: 巳酉丑
+      hour: 寅
+      火星: 巳
+      鈴星: 子
+    - year_group: 巳酉丑
+      hour: 卯
+      火星: 午
+      鈴星: 丑
+    - year_group: 巳酉丑
+      hour: 辰
+      火星: 未
+      鈴星: 寅
+    - year_group: 巳酉丑
+      hour: 巳
+      火星: 申
+      鈴星: 卯
+    - year_group: 巳酉丑
+      hour: 午
+      火星: 酉
+      鈴星: 辰
+    - year_group: 巳酉丑
+      hour: 未
+      火星: 戌
+      鈴星: 巳
+    - year_group: 巳酉丑
+      hour: 申
+      火星: 亥
+      鈴星: 午
+    - year_group: 巳酉丑
+      hour: 酉
+      火星: 子
+      鈴星: 未
+    - year_group: 巳酉丑
+      hour: 戌
+      火星: 丑
+      鈴星: 申
+    - year_group: 巳酉丑
+      hour: 亥
+      火星: 寅
+      鈴星: 酉
+    - year_group: 亥卯未
+      hour: 子
+      火星: 酉
+      鈴星: 戌
+    - year_group: 亥卯未
+      hour: 丑
+      火星: 戌
+      鈴星: 亥
+    - year_group: 亥卯未
+      hour: 寅
+      火星: 亥
+      鈴星: 子
+    - year_group: 亥卯未
+      hour: 卯
+      火星: 子
+      鈴星: 丑
+    - year_group: 亥卯未
+      hour: 辰
+      火星: 丑
+      鈴星: 寅
+    - year_group: 亥卯未
+      hour: 巳
+      火星: 寅
+      鈴星: 卯
+    - year_group: 亥卯未
+      hour: 午
+      火星: 卯
+      鈴星: 辰
+    - year_group: 亥卯未
+      hour: 未
+      火星: 辰
+      鈴星: 巳
+    - year_group: 亥卯未
+      hour: 申
+      火星: 巳
+      鈴星: 午
+    - year_group: 亥卯未
+      hour: 酉
+      火星: 午
+      鈴星: 未
+    - year_group: 亥卯未
+      hour: 戌
+      火星: 未
+      鈴星: 申
+    - year_group: 亥卯未
+      hour: 亥
+      火星: 申
+      鈴星: 酉
+  stars.xunkong:
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.xunkong (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    columns:
+    - year_ganzhi
+    - 空亡
+    rows:
+    - year_ganzhi: 甲子
+      空亡:
+      - 戌
+      - 亥
+    - year_ganzhi: 乙丑
+      空亡:
+      - 戌
+      - 亥
+    - year_ganzhi: 丙寅
+      空亡:
+      - 戌
+      - 亥
+    - year_ganzhi: 丁卯
+      空亡:
+      - 戌
+      - 亥
+    - year_ganzhi: 戊辰
+      空亡:
+      - 戌
+      - 亥
+    - year_ganzhi: 己巳
+      空亡:
+      - 戌
+      - 亥
+    - year_ganzhi: 庚午
+      空亡:
+      - 戌
+      - 亥
+    - year_ganzhi: 辛未
+      空亡:
+      - 戌
+      - 亥
+    - year_ganzhi: 壬申
+      空亡:
+      - 戌
+      - 亥
+    - year_ganzhi: 癸酉
+      空亡:
+      - 戌
+      - 亥
+    - year_ganzhi: 甲戌
+      空亡:
+      - 申
+      - 酉
+    - year_ganzhi: 乙亥
+      空亡:
+      - 申
+      - 酉
+    - year_ganzhi: 丙子
+      空亡:
+      - 申
+      - 酉
+    - year_ganzhi: 丁丑
+      空亡:
+      - 申
+      - 酉
+    - year_ganzhi: 戊寅
+      空亡:
+      - 申
+      - 酉
+    - year_ganzhi: 己卯
+      空亡:
+      - 申
+      - 酉
+    - year_ganzhi: 庚辰
+      空亡:
+      - 申
+      - 酉
+    - year_ganzhi: 辛巳
+      空亡:
+      - 申
+      - 酉
+    - year_ganzhi: 壬午
+      空亡:
+      - 申
+      - 酉
+    - year_ganzhi: 癸未
+      空亡:
+      - 申
+      - 酉
+    - year_ganzhi: 甲申
+      空亡:
+      - 午
+      - 未
+    - year_ganzhi: 乙酉
+      空亡:
+      - 午
+      - 未
+    - year_ganzhi: 丙戌
+      空亡:
+      - 午
+      - 未
+    - year_ganzhi: 丁亥
+      空亡:
+      - 午
+      - 未
+    - year_ganzhi: 戊子
+      空亡:
+      - 午
+      - 未
+    - year_ganzhi: 己丑
+      空亡:
+      - 午
+      - 未
+    - year_ganzhi: 庚寅
+      空亡:
+      - 午
+      - 未
+    - year_ganzhi: 辛卯
+      空亡:
+      - 午
+      - 未
+    - year_ganzhi: 壬辰
+      空亡:
+      - 午
+      - 未
+    - year_ganzhi: 癸巳
+      空亡:
+      - 午
+      - 未
+    - year_ganzhi: 甲午
+      空亡:
+      - 辰
+      - 巳
+    - year_ganzhi: 乙未
+      空亡:
+      - 辰
+      - 巳
+    - year_ganzhi: 丙申
+      空亡:
+      - 辰
+      - 巳
+    - year_ganzhi: 丁酉
+      空亡:
+      - 辰
+      - 巳
+    - year_ganzhi: 戊戌
+      空亡:
+      - 辰
+      - 巳
+    - year_ganzhi: 己亥
+      空亡:
+      - 辰
+      - 巳
+    - year_ganzhi: 庚子
+      空亡:
+      - 辰
+      - 巳
+    - year_ganzhi: 辛丑
+      空亡:
+      - 辰
+      - 巳
+    - year_ganzhi: 壬寅
+      空亡:
+      - 辰
+      - 巳
+    - year_ganzhi: 癸卯
+      空亡:
+      - 辰
+      - 巳
+    - year_ganzhi: 甲辰
+      空亡:
+      - 寅
+      - 卯
+    - year_ganzhi: 乙巳
+      空亡:
+      - 寅
+      - 卯
+    - year_ganzhi: 丙午
+      空亡:
+      - 寅
+      - 卯
+    - year_ganzhi: 丁未
+      空亡:
+      - 寅
+      - 卯
+    - year_ganzhi: 戊申
+      空亡:
+      - 寅
+      - 卯
+    - year_ganzhi: 己酉
+      空亡:
+      - 寅
+      - 卯
+    - year_ganzhi: 庚戌
+      空亡:
+      - 寅
+      - 卯
+    - year_ganzhi: 辛亥
+      空亡:
+      - 寅
+      - 卯
+    - year_ganzhi: 壬子
+      空亡:
+      - 寅
+      - 卯
+    - year_ganzhi: 癸丑
+      空亡:
+      - 寅
+      - 卯
+    - year_ganzhi: 甲寅
+      空亡:
+      - 子
+      - 丑
+    - year_ganzhi: 乙卯
+      空亡:
+      - 子
+      - 丑
+    - year_ganzhi: 丙辰
+      空亡:
+      - 子
+      - 丑
+    - year_ganzhi: 丁巳
+      空亡:
+      - 子
+      - 丑
+    - year_ganzhi: 戊午
+      空亡:
+      - 子
+      - 丑
+    - year_ganzhi: 己未
+      空亡:
+      - 子
+      - 丑
+    - year_ganzhi: 庚申
+      空亡:
+      - 子
+      - 丑
+    - year_ganzhi: 辛酉
+      空亡:
+      - 子
+      - 丑
+    - year_ganzhi: 壬戌
+      空亡:
+      - 子
+      - 丑
+    - year_ganzhi: 癸亥
+      空亡:
+      - 子
+      - 丑
+  stars.changsheng:
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.changsheng (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    columns:
+    - ju
+    - start
+    rows:
+    - ju: 水二局
+      start: 申
+    - ju: 土五局
+      start: 申
+    - ju: 木三局
+      start: 亥
+    - ju: 金四局
+      start: 巳
+    - ju: 火六局
+      start: 寅

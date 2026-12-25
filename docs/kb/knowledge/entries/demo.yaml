@@ -1,0 +1,27 @@
+version: 1
+entries:
+- entry_id: KN-DEMO-001
+  work: DEMO
+  section_id: DEMO-001
+  domain: star_profile
+  title: Demo structural note
+  subjects:
+    stars:
+    - 紫微
+    palaces: []
+    branches: []
+    galaxy_group: null
+  modality: 主
+  reasoning_moves:
+  - 立極
+  review_status: draft
+  chart_facts:
+  - fact: palace.{palace}.main_stars
+    op: contains
+    value: 紫微
+  related_entries: []
+  line_spans:
+  - line_start: 1
+    line_end: 1
+  quote: 'Demo source statement: a palace containing Zi Wei is a structural reference
+    point, not a prediction.'

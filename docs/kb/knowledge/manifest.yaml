@@ -1,0 +1,8 @@
+version: 1
+name: clean-room-demo-knowledge
+schema_version: 1
+knowledge_version: 0.1.0
+files:
+- entries/demo.yaml
+coverage: coverage.yaml
+summary: summary.json

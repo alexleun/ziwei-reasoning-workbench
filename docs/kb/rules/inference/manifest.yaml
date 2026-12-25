@@ -1,0 +1,7 @@
+version: 1
+name: clean-room-inference-ruleset
+ruleset_version: 0.1.0
+files:
+- sources.yaml
+- rules.yaml
+- compiled_rules.yaml

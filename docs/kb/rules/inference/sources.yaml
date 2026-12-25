@@ -1,0 +1,9 @@
+version: 1
+sources:
+  DEMO:
+    work: Clean-room demo source
+    format: clean_text
+    file: docs/kb/sources/demo_rules.txt
+    line_start: 1
+    line_end: 1
+    notes: Project-authored synthetic source used only for schema/demo tests.

@@ -1,0 +1,12 @@
+schema_version: 1
+works:
+- work_id: DEMO
+  title: Clean-room demo corpus
+  author: Project contributors
+  source_file: null
+  nodes:
+  - section_id: DEMO-001
+    parent_id: null
+    title: Demo structural note
+    line_start: 1
+    line_end: 1

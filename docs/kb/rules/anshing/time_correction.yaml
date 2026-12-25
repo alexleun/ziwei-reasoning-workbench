@@ -1,0 +1,361 @@
+version: 1
+parameters:
+  time.luoyang_basis:
+    description: Traditional Zi Wei Dou Shu ruleset entry time.luoyang_basis (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    value: 以洛陽時間為推算基準；城市時差表為實作依據。
+  time.offset_orientation:
+    description: Traditional Zi Wei Dou Shu ruleset entry time.offset_orientation
+      (clean-room structured parameters).
+    source:
+    - TRAD-ANSING
+    value: corrected = local + offset_minutes
+  time.hk_dst_rule:
+    description: Traditional Zi Wei Dou Shu ruleset entry time.hk_dst_rule (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    value: 夏令期間先減一小時
+  time.taiwan_dst_rule:
+    description: Traditional Zi Wei Dou Shu ruleset entry time.taiwan_dst_rule (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    value: 日光節約／夏令期間先減一小時
+  time.leap_month_rule:
+    description: Traditional Zi Wei Dou Shu ruleset entry time.leap_month_rule (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    value: 閏月十五日前屬上月、十五日後屬下月（原文並註存疑）
+  time.jieqi_rule:
+    description: Traditional Zi Wei Dou Shu ruleset entry time.jieqi_rule (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    value: 紫微斗數以陰曆月直接推算；節氣資訊保留作記錄，閏月依前半月／後半月規則處理。
+tables:
+  time.city_offsets:
+    description: Traditional Zi Wei Dou Shu ruleset entry time.city_offsets (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    columns:
+    - city
+    - aliases
+    - offset_minutes
+    rows:
+    - city: 洛陽
+      aliases:
+      - luoyang
+      offset_minutes: 0
+    - city: 北京
+      aliases:
+      - beijing
+      - peking
+      offset_minutes: -17
+    - city: 上海
+      aliases:
+      - shanghai
+      offset_minutes: -37
+    - city: 重慶
+      aliases:
+      - chongqing
+      offset_minutes: -22
+    - city: 廣州
+      aliases:
+      - guangzhou
+      - kwangchow
+      offset_minutes: -5
+    - city: 香港
+      aliases:
+      - hong kong
+      - hongkong
+      - hk
+      offset_minutes: -7.5
+    - city: 台北
+      aliases:
+      - taipei
+      offset_minutes: -37
+    - city: 汕頭
+      aliases:
+      - swatow
+      offset_minutes: -17
+    - city: 廈門
+      aliases:
+      - amoy
+      offset_minutes: -24
+    - city: 越南西貢
+      aliases:
+      - saigon
+      - ho chi minh
+      offset_minutes: 24
+    - city: 馬尼拉
+      aliases:
+      - manila
+      offset_minutes: -36
+    - city: 新加坡
+      aliases:
+      - singapore
+      offset_minutes: 32
+    - city: 沙巴
+      aliases:
+      - sabah
+      offset_minutes: -20
+    - city: 倫敦
+      aliases:
+      - london
+      offset_minutes: 450
+    - city: 三藩市
+      aliases:
+      - san francisco
+      offset_minutes: 960
+    - city: 溫哥華
+      aliases:
+      - vancouver
+      offset_minutes: 960
+    - city: 埃德蒙頓
+      aliases:
+      - edmonton
+      offset_minutes: 900
+    - city: 渥太華
+      aliases:
+      - ottawa
+      offset_minutes: 720
+    - city: 紐約
+      aliases:
+      - new york
+      offset_minutes: 750
+    - city: 侯斯頓
+      aliases:
+      - houston
+      offset_minutes: 840
+    - city: 檳城
+      aliases:
+      - penang
+      offset_minutes: 47
+    - city: 泰國曼谷
+      aliases:
+      - bangkok
+      offset_minutes: 47
+    - city: 汶萊
+      aliases:
+      - brunei
+      offset_minutes: -10
+  time.hk_dst:
+    description: Traditional Zi Wei Dou Shu ruleset entry time.hk_dst (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    columns:
+    - start
+    - end
+    rows:
+    - start: '1941-04-01'
+      end: '1941-09-30'
+    - start: '1942-01-01'
+      end: '1945-12-31'
+    - start: '1946-04-20'
+      end: '1946-12-01'
+    - start: '1947-04-13'
+      end: '1947-12-30'
+    - start: '1948-05-02'
+      end: '1948-10-31'
+    - start: '1949-04-03'
+      end: '1949-10-30'
+    - start: '1950-04-02'
+      end: '1950-10-29'
+    - start: '1951-04-01'
+      end: '1951-10-28'
+    - start: '1952-04-06'
+      end: '1952-10-25'
+    - start: '1953-04-05'
+      end: '1953-11-01'
+    - start: '1954-03-21'
+      end: '1954-10-31'
+    - start: '1955-03-20'
+      end: '1955-11-06'
+    - start: '1956-03-18'
+      end: '1956-11-04'
+    - start: '1957-03-24'
+      end: '1957-11-03'
+    - start: '1958-03-23'
+      end: '1958-11-02'
+    - start: '1959-03-22'
+      end: '1959-11-01'
+    - start: '1960-03-20'
+      end: '1960-11-06'
+    - start: '1961-03-19'
+      end: '1961-11-05'
+    - start: '1962-03-18'
+      end: '1962-11-04'
+    - start: '1963-03-24'
+      end: '1963-11-03'
+    - start: '1964-03-22'
+      end: '1964-11-01'
+    - start: '1965-04-18'
+      end: '1965-10-17'
+    - start: '1966-04-17'
+      end: '1966-10-16'
+    - start: '1967-04-16'
+      end: '1967-10-22'
+    - start: '1968-04-21'
+      end: '1968-10-20'
+    - start: '1969-04-20'
+      end: '1969-10-19'
+    - start: '1970-04-19'
+      end: '1970-10-18'
+    - start: '1971-04-18'
+      end: '1971-10-17'
+    - start: '1972-04-16'
+      end: '1972-10-22'
+    - start: '1973-04-22'
+      end: '1973-10-21'
+    - start: '1973-12-30'
+      end: '1974-10-20'
+    - start: '1975-04-20'
+      end: '1975-10-19'
+    - start: '1976-04-18'
+      end: '1976-10-17'
+    - start: '1979-05-13'
+      end: '1979-10-21'
+  time.taiwan_dst:
+    description: Traditional Zi Wei Dou Shu ruleset entry time.taiwan_dst (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    columns:
+    - ro_years
+    - start_year
+    - end_year
+    - name
+    - start_md
+    - end_md
+    rows:
+    - ro_years: 34-40
+      start_year: 1945
+      end_year: 1951
+      name: 夏令時間
+      start_md: 05-01
+      end_md: 09-30
+    - ro_years: '41'
+      start_year: 1952
+      end_year: 1952
+      name: 日光節約時間
+      start_md: 03-01
+      end_md: 10-31
+    - ro_years: 42-43
+      start_year: 1953
+      end_year: 1954
+      name: 日光節約時間
+      start_md: 04-01
+      end_md: 10-31
+    - ro_years: 44-46
+      start_year: 1955
+      end_year: 1957
+      name: 日光節約時間
+      start_md: 04-01
+      end_md: 09-30
+    - ro_years: 47-49
+      start_year: 1958
+      end_year: 1960
+      name: 夏令時間
+      start_md: 04-01
+      end_md: 09-30
+    - ro_years: 50-52
+      start_year: 1961
+      end_year: 1963
+      name: 夏令時間
+      start_md: 06-01
+      end_md: 09-30
+    - ro_years: 63-64
+      start_year: 1974
+      end_year: 1975
+      name: 日光節約時間
+      start_md: 04-01
+      end_md: 09-30
+    - ro_years: '68'
+      start_year: 1979
+      end_year: 1979
+      name: 日光節約時間
+      start_md: 07-01
+      end_md: 09-30
+  time.shichen:
+    description: Traditional Zi Wei Dou Shu ruleset entry time.shichen (clean-room
+      structured parameters).
+    source:
+    - TRAD-ANSING
+    columns:
+    - name
+    - start
+    - end
+    - branch
+    - day_part
+    rows:
+    - name: 早子
+      start: 00:00
+      end: 01:00
+      branch: 子
+      day_part: 早子
+    - name: 丑
+      start: 01:00
+      end: 03:00
+      branch: 丑
+      day_part: ''
+    - name: 寅
+      start: 03:00
+      end: 05:00
+      branch: 寅
+      day_part: ''
+    - name: 卯
+      start: 05:00
+      end: 07:00
+      branch: 卯
+      day_part: ''
+    - name: 辰
+      start: 07:00
+      end: 09:00
+      branch: 辰
+      day_part: ''
+    - name: 巳
+      start: 09:00
+      end: '11:00'
+      branch: 巳
+      day_part: ''
+    - name: 午
+      start: '11:00'
+      end: '13:00'
+      branch: 午
+      day_part: ''
+    - name: 未
+      start: '13:00'
+      end: '15:00'
+      branch: 未
+      day_part: ''
+    - name: 申
+      start: '15:00'
+      end: '17:00'
+      branch: 申
+      day_part: ''
+    - name: 酉
+      start: '17:00'
+      end: '19:00'
+      branch: 酉
+      day_part: ''
+    - name: 戌
+      start: '19:00'
+      end: '21:00'
+      branch: 戌
+      day_part: ''
+    - name: 亥
+      start: '21:00'
+      end: '23:00'
+      branch: 亥
+      day_part: ''
+    - name: 夜子
+      start: '23:00'
+      end: '24:00'
+      branch: 子
+      day_part: 夜子

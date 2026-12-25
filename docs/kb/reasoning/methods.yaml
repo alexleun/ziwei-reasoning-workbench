@@ -1,0 +1,11 @@
+schema_version: 1
+title: Whole-chart Zi Wei Dou Shu reasoning methods (clean-room demo)
+description: Project-authored generic reasoning checklist for the clean-room scaffold; not copied from any third-party source.
+methods:
+- id: WM-DEMO-01
+  name: Whole-chart observation order
+  stage: chart-review
+  reasoning_moves: [立極, 三方四正]
+  instruction: Observe background/parents/property first, then life palace, mental palace, topic palace, star combinations, brightness, transformations, borrowed stars and temporal layers; state uncertainty and competing directions.
+  entry_id: KN-DEMO-001
+  claim_ids: [DEMO-CLAIM-001]

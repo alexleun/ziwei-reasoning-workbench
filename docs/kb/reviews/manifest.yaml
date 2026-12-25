@@ -1,0 +1,4 @@
+version: 1
+name: clean-room-demo-reviews
+records_dir: records
+notes: 'Demo scaffold: add reviewed records only after human review.'

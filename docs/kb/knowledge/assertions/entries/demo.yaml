@@ -1,0 +1,21 @@
+version: 1
+assertions:
+- assertion_id: DEMO-AS-001
+  entry_id: KN-DEMO-001
+  claim_ids:
+  - DEMO-CLAIM-001
+  quote: 'Demo source statement: a palace containing Zi Wei is a structural reference
+    point, not a prediction.'
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 紫微
+  outcome:
+    summary: Demo structural reference point only; not a prediction.
+    tags:
+    - star_profile
+  modality: 原則
+  review_status: draft

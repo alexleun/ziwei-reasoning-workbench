@@ -1,0 +1,9 @@
+version: 1
+name: clean-room-anshing-ruleset
+ruleset_version: 1.0.0
+files:
+- sources.yaml
+- time_correction.yaml
+- foundation.yaml
+- stars.yaml
+- brightness.yaml
