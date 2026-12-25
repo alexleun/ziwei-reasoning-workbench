@@ -15,6 +15,10 @@
   `section_tree.yaml` (with `DEMO` fallback); claims load from
   `<work.lower()>_claims.jsonl`; index hashing and agent tool work filters support
   imported works.
+- **Public onboarding clarity:** `docs/AGENT_ONBOARDING.md` and prominent README/KB
+  notices state that no full corpus is bundled, cloning does not include old Project
+  2.2 KB, and the user's own Agent should guide lawful BYO import; skill/prompt/workbench
+  updated to surface this when only baseline/demo exists.
 - **Private preview readiness docs:** `docs/SAFETY.md`, `docs/PRIVACY.md`,
   `docs/PUBLIC_PREVIEW_CHECKLIST.md`, `docs/kb/import.example.json`, updated README
   status and workbench/skill/prompt disclaimers.

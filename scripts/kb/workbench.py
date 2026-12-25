@@ -483,7 +483,7 @@ ul.clean{margin:4px 0 0;padding-left:20px;font-size:13px}.entry{border-top:1px s
     <button class="btn primary" id="submitBtn" type="submit">開始分析</button>
     <button class="btn ghost" id="resetBtn" type="button">重設</button>
   </div>
-  <div class="hint">紫微斗數推理工作台 local read-only research/debug console（只綁定 127.0.0.1）。流年／大限／流月／流日／流時請填對應查詢欄位。</div>
+  <div class="hint">紫微斗數推理工作台 local read-only research/debug console（只綁定 127.0.0.1）。流年／大限／流月／流日／流時請填對應查詢欄位。此 repo 唔自帶完整語料；只含 baseline/demo，請按 docs/AGENT_ONBOARDING.md 用自己 Agent BYO import 合法來源。</div>
 </form>
 
 <div class="results">

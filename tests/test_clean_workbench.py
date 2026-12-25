@@ -416,6 +416,12 @@ class CleanWorkbenchTests(unittest.TestCase):
         self.assertFalse((ROOT / "docs/kb/pages").exists())
         self.assertFalse((ROOT / "docs/kb/claims/sz_claims.jsonl").exists())
         self.assertFalse((ROOT / "docs/kb/claims/jy_claims.jsonl").exists())
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertIn("No full corpus is bundled", readme)
+        self.assertTrue((ROOT / "docs/AGENT_ONBOARDING.md").exists())
+        onboarding = (ROOT / "docs/AGENT_ONBOARDING.md").read_text(encoding="utf-8")
+        self.assertIn("does NOT ship a complete", onboarding)
+        self.assertIn("scripts.kb.import_source", onboarding)
 
 
 if __name__ == "__main__":

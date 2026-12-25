@@ -1,8 +1,11 @@
 # Knowledge Base — Clean Schema and BYO Source Import
 
-This folder contains the **clean-room knowledge-base schema** and a small synthetic
-demo corpus. No third-party copyrighted source texts or verbatim/derived passages are
-included.
+This folder contains the **clean-room knowledge-base schema**, a small project-authored
+draft baseline and synthetic demo corpus. **No full corpus is bundled.** Cloning this
+repo does not include the old private Project 2.2 KB; users must bring their own
+lawful sources and import them with `scripts.kb.import_source` (see
+`docs/AGENT_ONBOARDING.md`). No third-party copyrighted source texts or verbatim/
+derived passages are included.
 
 ## Layout
 

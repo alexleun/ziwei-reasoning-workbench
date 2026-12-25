@@ -20,6 +20,15 @@ Workbench and reasoning guidance SHALL identify the tool as research/learning/se
 - **WHEN** the local workbench page or reasoning skill is loaded
 - **THEN** it includes the research-preview/non-professional-advice scope language
 
+### Requirement: Public onboarding states no bundled full corpus
+
+The README and onboarding docs SHALL state that no full corpus is bundled, cloning does not include the old private Project 2.2 KB, and users/their Agents must supply lawful sources and use the BYO importer.
+
+#### Scenario: Cloner reads onboarding
+
+- **WHEN** a reader opens README or `docs/AGENT_ONBOARDING.md`
+- **THEN** they see that only baseline/demo is included and that their Agent should guide BYO import of their own licensed/public-domain sources
+
 ### Requirement: No public deployment in this change
 
 This change SHALL NOT create a public remote, public website, hosted service, accounts, telemetry or public announcement.

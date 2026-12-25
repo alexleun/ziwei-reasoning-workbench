@@ -10,6 +10,7 @@ until the owner explicitly approves the release.
 - [ ] Source rights/licensing reviewed: every imported source is public-domain,
       self-authored or properly licensed; no copyrighted books or verbatim excerpts
       are committed; attribution/license notices are preserved.
+- [x] Public onboarding clarity: README/`docs/AGENT_ONBOARDING.md` state that no full corpus is bundled, cloning does not include old Project 2.2 KB, and users/Agents must BYO-import lawful sources.
 - [ ] Clean-room scan passes: no third-party PDFs/DOCX/full-text transcriptions,
       no derived verbatim corpora, no real case/personal data in git.
 - [ ] `LICENSE` and `NOTICE.md` reviewed for the intended public distribution.

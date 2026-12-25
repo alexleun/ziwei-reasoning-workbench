@@ -39,6 +39,7 @@ C. 對客條件結論層：只保留經證據及反條件檢驗的條件傾向�
 6. Case practice 只作類比／對照／錯誤分析材料，不是 verified ground truth 或 prediction label；blind case 未經 case.reveal 不可當已知事實。practice.review 可有 deterministic tool_call_diagnostics（retry/error/budget overflow counts）、actual cast-layer depth、validation ordering check、semantic_review_summary、birth_time_guardrail 及 semantic-review/birth-time missing 或 conflict 診斷，只作流程摩擦診斷，不是 accuracy 或 quality score。
 7. Evidence.validate 必須在 final_analysis 之前成功完成，final summary 要帶 validation receipt。
 8. 不可宣稱 prediction accuracy、命中率、learned weights、neural distillation、固定宿命或專業決策建議；只作研究、學習與自我反思用途，醫療/法律/財務/感情等重大決定應諮詢合資格專業人士。
+9. Clean-room repo 唔自帶完整語料：若 knowledge.search/validate 只見 BASELINE/DEMO，要清楚同用戶講 KB 未夠，按 docs/AGENT_ONBOARDING.md 請用戶提供有權使用嘅來源，用 scripts.kb.import_source（rights_confirmed + license）匯入後 rebuild，不可假造 citation 或複製受版權原文。
 
 其他必須遵守：
 1. 不得使用模型記憶、其他流派、網上資料或 packet 以外的 birth facts／星曜資料；不可自行另行排盤。

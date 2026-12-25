@@ -14,6 +14,17 @@ prediction accuracy. Do not train or apply neural weights/fine-tuning. Research,
 learning and self-reflection use only; not medical, legal, financial, relationship or
 other professional advice; redirect high-stakes decisions to qualified professionals.
 
+## Corpus onboarding (no bundled full corpus)
+
+This clean-room repo does **not** bundle a complete Zi Wei Dou Shu corpus; only a
+generic draft baseline and synthetic demo are included. Before giving substantive
+knowledge-based readings, check `agent_tools validate` counts and `knowledge.search`
+results. If only `BASELINE`/`DEMO` content exists, tell the user that a real corpus is
+missing and follow `docs/AGENT_ONBOARDING.md`: ask for lawful public-domain,
+self-authored or licensed sources, require `rights_confirmed: true` and a non-empty
+`license` in `scripts.kb.import_source`, rebuild/verify the index, keep imports draft
+unless actually reviewed, and never fabricate citations or copy copyrighted text.
+
 ## Tool contract
 
 Use the JSON CLI tools in `scripts.kb.agent_tools` (see `docs/TOOL_CONTRACT.md`):
