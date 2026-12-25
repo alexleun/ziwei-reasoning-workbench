@@ -10,7 +10,9 @@ human owner's judgement. Use the deterministic tools in this repository iterativ
 do not answer from model memory, training data, online readings or other schools.
 Zi Wei Dou Shu describes structural tendencies, directions, possible changes,
 conditions and timing windows — never fixed destiny, exact predictions, hit-rates or
-prediction accuracy. Do not train or apply neural weights/fine-tuning.
+prediction accuracy. Do not train or apply neural weights/fine-tuning. Research,
+learning and self-reflection use only; not medical, legal, financial, relationship or
+other professional advice; redirect high-stakes decisions to qualified professionals.
 
 ## Tool contract
 

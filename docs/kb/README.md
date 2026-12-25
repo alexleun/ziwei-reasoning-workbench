@@ -19,17 +19,22 @@ included.
 
 ## BYO source import
 
-Bring your own public-domain, self-authored or properly licensed material:
+Bring your own public-domain, self-authored or properly licensed material with the
+BYO importer:
 
-1. Add source files under `docs/kb/sources/` (keep license/attribution with them).
-2. Add a work/section node in `section_tree.yaml`.
-3. Add a `docs/kb/claims/<work>_claims.jsonl` file with `claim_id`, `work`,
-   `section_id`, `line_start`, `line_end`, `raw_text`, `source_lines`, `status` fields.
-4. Add curated entries/assertions in `knowledge/entries/` and
-   `knowledge/assertions/entries/` following the demo files.
-5. Add rules under `rules/inference/` (or use the demo rule) and review records under
-   `reviews/records/` only when a reviewer has checked the content.
-6. Rebuild: `python3 -m scripts.kb.index build`.
+```bash
+python3 -m scripts.kb.import_source --input-file docs/kb/import.example.json
+```
+
+The importer requires `rights_confirmed: true` and a non-empty `license` string. It
+writes the source lines, metadata, claims, section tree, entries and optional
+assertions, then rebuilds the index (use `--no-build` to skip). See
+`docs/kb/import.example.json` for the request shape.
+
+Manual additions should follow the same schema: source files under `docs/kb/sources/`,
+claims under `docs/kb/claims/`, entries under `docs/kb/knowledge/entries/`, assertions
+under `docs/kb/knowledge/assertions/entries/`, and review records under
+`docs/kb/reviews/records/` only after review.
 
 Do not commit copyrighted books, full-text transcriptions, verbatim passages or
 derived corpora without permission. Do not remove copyright notices/attribution from

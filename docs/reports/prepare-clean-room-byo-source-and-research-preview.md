@@ -1,0 +1,49 @@
+# Completion Report — prepare-clean-room-byo-source-and-research-preview
+
+- Date: 2026-12-25
+- Change: `prepare-clean-room-byo-source-and-research-preview`
+- Status: **Private clean-room review — NOT public yet**
+- Repository: `/home/alex/opencode-project/ziwei-reasoning-workbench`
+
+## Scope delivered
+
+- **BYO source import:** `scripts/kb/import_source.py` imports user-owned/licensed source
+  lines into clean `docs/kb/` files, requiring explicit `rights_confirmed: true` and a
+  non-empty `license`; writes source/metadata/claims/section tree/entries/optional
+  assertions, updates manifests and rebuilds the index unless `--no-build`.
+- **Dynamic clean-room works:** `entries.allowed_works()` derives works from
+  `section_tree.yaml` (with `DEMO` fallback); claims load from
+  `<work.lower()>_claims.jsonl`; index hashing and agent tool work filters support
+  imported works.
+- **Private preview readiness docs:** `docs/SAFETY.md`, `docs/PRIVACY.md`,
+  `docs/PUBLIC_PREVIEW_CHECKLIST.md`, `docs/kb/import.example.json`, updated README
+  status and workbench/skill/prompt disclaimers.
+- **OpenSpec change artifacts:** proposal, design, tasks, and delta specs for
+  `knowledge-byo-import` and `research-preview-readiness`.
+- **Tests:** synthetic BYO import tests (rights rejection, file generation) plus the
+  existing clean-room chart/tool/session/practice tests.
+
+## Verification
+
+| Command | Result |
+|---|---|
+| `python3 -m scripts.check full` | PASS (all validators + 6 tests, 2.3s) |
+| `openspec validate prepare-clean-room-byo-source-and-research-preview --strict` | PASS |
+| `openspec validate --specs --changes` | PASS (1 item) |
+| Temp-clone BYO import + index rebuild + search | PASS (imported `KN-MYSRC-001` searchable) |
+
+## Clean-room boundary
+
+No third-party copyrighted books, PDFs/DOCX, page transcriptions, verbatim claims,
+derived corpora, real case data or session logs are included. Demo content is
+synthetic. No public remote/deployment/telemetry/announcement was created.
+
+## Open items / review focus
+
+- Owner review of the private clean-room preview and `docs/PUBLIC_PREVIEW_CHECKLIST.md`.
+- No public release until rights/licensing review, safety/privacy review, human sample
+  review and explicit owner sign-off.
+- BYO importer is schema-simple and relies on caller's `rights_confirmed` declaration;
+  it does not verify copyright ownership.
+- Hosted deployment, accounts, telemetry, expert validation or accuracy claims are out
+  of scope for this change.

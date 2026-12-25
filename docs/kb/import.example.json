@@ -1,0 +1,35 @@
+{
+  "rights_confirmed": true,
+  "license": "own work / project-authored synthetic example",
+  "work_id": "MYSRC",
+  "title": "My Licensed Source",
+  "author": "Source Author (replace with your attribution)",
+  "sections": [
+    {
+      "section_id": "MYSRC-001",
+      "title": "Example section",
+      "lines": [
+        "Example line one from a source you have the right to use.",
+        "Example line two from a source you have the right to use."
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "entry_id": "KN-MYSRC-001",
+      "section_id": "MYSRC-001",
+      "domain": "star_profile",
+      "title": "Example entry",
+      "subjects": {"stars": ["紫微"], "palaces": [], "branches": [], "galaxy_group": null},
+      "modality": "主",
+      "reasoning_moves": ["立極"],
+      "review_status": "draft",
+      "chart_facts": [
+        {"fact": "palace.{palace}.main_stars", "op": "contains", "value": "紫微"}
+      ],
+      "line_spans": [{"line_start": 1, "line_end": 2}],
+      "quote": "Example line one from a source you have the right to use."
+    }
+  ],
+  "assertions": []
+}

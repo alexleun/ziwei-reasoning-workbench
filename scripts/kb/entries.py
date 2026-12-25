@@ -84,7 +84,7 @@ CORE_SZ_ROOTS = (
     "SZ-U1-FZZL",
     "SZ-U2",
 )
-ALLOWED_WORKS = {"DEMO"}
+ALLOWED_WORKS = {"DEMO"}  # fallback; use allowed_works() for dynamic BYO works
 ALLOWED_COVERAGE_CLASSES = {"non_entry", "reserved"}
 
 REQUIRED_ENTRY_KEYS = {
@@ -129,16 +129,25 @@ def canonical_star_names() -> frozenset[str]:
     return frozenset(names)
 
 
-@lru_cache(maxsize=2)
+@lru_cache(maxsize=16)
 def load_work_claims(work: str) -> list[dict[str, Any]]:
-    filename = {"DEMO": "demo_claims.jsonl"}[work]
-    return read_jsonl(ROOT / "docs/kb/claims" / filename)
+    filename = "demo_claims.jsonl" if work == "DEMO" else f"{work.lower()}_claims.jsonl"
+    path = ROOT / "docs/kb/claims" / filename
+    return read_jsonl(path) if path.exists() else []
 
 
 @lru_cache(maxsize=1)
 def load_section_works() -> dict[str, dict[str, Any]]:
     tree = yaml.safe_load(SECTION_TREE_PATH.read_text(encoding="utf-8")) or {}
     return {w["work_id"]: w for w in tree.get("works", [])}
+
+
+def allowed_works() -> set[str]:
+    try:
+        works = set(load_section_works())
+    except Exception:  # noqa: BLE001
+        works = set()
+    return works or set(ALLOWED_WORKS)
 
 
 def _work_nodes(work: str) -> list[dict[str, Any]]:
@@ -292,13 +301,13 @@ def validate_entries_shape(
                 errors.append(f"{entry_id}: duplicate entry_id")
             seen_ids.add(entry_id)
         work = entry.get("work")
-        if work not in ALLOWED_WORKS:
+        if work not in allowed_works():
             errors.append(f"{label}: invalid work {work!r}")
         section_id = entry.get("section_id")
         node = None
         if not isinstance(section_id, str) or not section_id.strip():
             errors.append(f"{label}: section_id must be a non-empty string")
-        elif work in ALLOWED_WORKS:
+        elif work in allowed_works():
             node = _node_by_id(work, section_id)
             if node is None:
                 errors.append(f"{label}: section_id not found in {work} section tree: {section_id}")
@@ -855,9 +864,9 @@ def _build_entry_records(
 ) -> tuple[list[dict[str, Any]], list[str]]:
     errors: list[str] = []
     if claims_by_work is None:
-        claims_by_work = {"DEMO": load_work_claims("DEMO")}
+        claims_by_work = {work: load_work_claims(work) for work in allowed_works()}
     works = load_section_works()
-    nodes_cache = {work: _work_nodes(work) for work in ALLOWED_WORKS}
+    nodes_cache = {work: _work_nodes(work) for work in allowed_works()}
     catalogs: list[dict[str, Any]] = []
     for entry in entries:
         if not isinstance(entry, dict):
@@ -949,13 +958,12 @@ def _build_entry_records(
             ],
             "related_entries": list(entry.get("related_entries") or []),
         }
-        if work in {"JY", "DEMO"}:
-            record["line_spans"] = [
-                {"line_start": s.get("line_start"), "line_end": s.get("line_end")}
-                for s in (entry.get("line_spans") or [])
-                if isinstance(s, dict)
-            ]
-            record["quote"] = entry.get("quote")
+        record["line_spans"] = [
+            {"line_start": s.get("line_start"), "line_end": s.get("line_end")}
+            for s in (entry.get("line_spans") or [])
+            if isinstance(s, dict)
+        ]
+        record["quote"] = entry.get("quote")
         if "observation_descriptors" in entry:
             record["observation_descriptors"] = [
                 {"field": d.get("field"), "value": d.get("value")}
@@ -1341,7 +1349,7 @@ def query_entries(
     chart: dict[str, Any] | None = None,
     chart_palace: str | None = None,
 ) -> dict[str, Any]:
-    if work is not None and work not in ALLOWED_WORKS:
+    if work is not None and work not in allowed_works():
         raise KnowledgeEntryError(f"Invalid --work filter: {work!r}")
     if domain is not None and domain not in ALLOWED_DOMAINS:
         raise KnowledgeEntryError(f"Invalid --domain filter: {domain!r}")

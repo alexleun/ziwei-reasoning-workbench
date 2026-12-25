@@ -2,6 +2,8 @@
 
 A **clean-room, local-first, deterministic reasoning workbench** for Zi Wei Dou Shu.
 
+**Status: private clean-room review — NOT public yet.** Public release requires the gates in [`docs/PUBLIC_PREVIEW_CHECKLIST.md`](docs/PUBLIC_PREVIEW_CHECKLIST.md).
+
 > 研究、學習與自我反思用途；非專業建議，不是命理專家系統，不聲稱預測準確率或固定宿命。
 
 ## What this repository is
@@ -30,8 +32,8 @@ synthetic demo corpus is included only to keep the schema and tests runnable.
 - `.opencode/skills/ziwei-reasoning-workbench/SKILL.md` — reasoning skill contract.
 - `scripts/kb/llm_consult.py` — LLM prompt mirroring the skill contract.
 - `docs/SPEC.md`, `docs/TOOL_CONTRACT.md` — clean-room specification and contract.
-- `docs/kb/` — clean schema + synthetic demo data; **BYO source import** for your own
-  public-domain, own-authored or properly licensed material.
+- `docs/kb/` — clean schema + synthetic demo data; **BYO source import** (`python3 -m scripts.kb.import_source --input-file docs/kb/import.example.json`) for your own public-domain, own-authored or properly licensed material.
+- `docs/SAFETY.md`, `docs/PRIVACY.md`, `docs/PUBLIC_PREVIEW_CHECKLIST.md` — private review readiness docs (not a public deployment).
 - `tests/test_clean_workbench.py` — synthetic regression tests (no third-party corpus).
 
 ## Quick start
@@ -61,9 +63,10 @@ python3 -m scripts.kb.agent_tools chart.cast --input-json '{
 - The included demo entry/assertion/rule is synthetic and project-authored.
 - The traditional calculation ruleset is a structured functional ruleset with
   generic descriptions and no third-party source text.
-- To use your own source material, add content you have the right to use under
-  `docs/kb/` and rebuild the index. Do not commit copyrighted books or verbatim
-  excerpts without permission. See `docs/kb/README.md`.
+- To use your own source material, run the BYO importer with a source you have the
+  right to use (`python3 -m scripts.kb.import_source --input-file ...`) and rebuild
+  the index. Do not commit copyrighted books or verbatim excerpts without permission.
+  See `docs/kb/README.md`.
 
 ## Safety and scope
 

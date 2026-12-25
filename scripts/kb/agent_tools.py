@@ -1718,7 +1718,7 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
         domain = None
     if req.get("work") is not None:
         work = _require_str(req, "work")
-        if work not in entries_mod.ALLOWED_WORKS:
+        if work not in entries_mod.allowed_works():
             raise ToolError("invalid_input", f"invalid work filter: {work!r}")
     else:
         work = None

@@ -207,7 +207,7 @@ def analyze_query(payload: dict[str, Any]) -> dict[str, Any]:
         "limitations": [
             "此工作台只執行 deterministic 排盤、原文檢索及易象推理 trace；不輸出模型自由生成文字。",
             "所有 original entries／assertions 仍為 curated draft；不是經獨立核實的命理證明或宿命式預測。",
-            "Project 2.0 local workbench — read-only deterministic research/debug console; 只綁定 127.0.0.1，不作對外服務、不取代 Agent tool interface。",
+            "紫微斗數推理工作台 — 本地唯讀 deterministic research/debug console；只綁定 127.0.0.1，不作對外服務、不取代 Agent tool interface；研究/學習用途，非專業建議。",
             "No neural weights / no accuracy or hit-rate claims / no fixed destiny; cases are analogy/practice material only.",
         ],
     }
@@ -441,8 +441,8 @@ ul.clean{margin:4px 0 0;padding-left:20px;font-size:13px}.entry{border-top:1px s
 <body>
 <div class="wrap">
 <header>
-  <div><h1>紫微斗數推理工作台 · 本地命盤與推理工作台</h1><div class="sub">真排盤 → 易象推理 → 原文檢索 → 變化分析 → 案例練習 → Session 檢視（Project 2.0 read-only local workbench；全部 deterministic、本地執行）</div></div>
-  <div class="badges"><span class="badge">deterministic engine</span><span class="badge">Project 2.0 read-only</span><span class="badge">no learned weights</span><span class="badge">no network</span></div>
+  <div><h1>紫微斗數推理工作台 · 本地命盤與推理工作台</h1><div class="sub">真排盤 → 易象推理 → 原文檢索 → 變化分析 → 案例練習 → Session 檢視（紫微斗數推理工作台 read-only local research preview；全部 deterministic、本地執行；非專業建議）</div></div>
+  <div class="badges"><span class="badge">deterministic engine</span><span class="badge">research preview</span><span class="badge">no learned weights</span><span class="badge">no network</span></div>
 </header>
 <div class="layout">
 <form class="card" id="form" autocomplete="off">
@@ -483,7 +483,7 @@ ul.clean{margin:4px 0 0;padding-left:20px;font-size:13px}.entry{border-top:1px s
     <button class="btn primary" id="submitBtn" type="submit">開始分析</button>
     <button class="btn ghost" id="resetBtn" type="button">重設</button>
   </div>
-  <div class="hint">Project 2.0 local read-only research/debug console（只綁定 127.0.0.1）。流年／大限／流月／流日／流時請填對應查詢欄位。</div>
+  <div class="hint">紫微斗數推理工作台 local read-only research/debug console（只綁定 127.0.0.1）。流年／大限／流月／流日／流時請填對應查詢欄位。</div>
 </form>
 
 <div class="results">

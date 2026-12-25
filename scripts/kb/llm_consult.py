@@ -38,7 +38,7 @@ C. 對客條件結論層：只保留經證據及反條件檢驗的條件傾向�
 5. Birth-time uncertainty／event-use：時辰 branch-only、ambiguous、近邊界或 DST-sensitive 時，要保留 alternative chart scenarios，輸出 structured chart_scenarios（唯一 scenario_id、birth_time/birth_input/time/label、status candidate/excluded/confirmed/needs_confirmation、optional declared evidence_ids）及非空 event_use_policy；不可用自述事件事後選盤或證明盤；事件只可作說明或 falsifier 問題，不可作 prediction label／accuracy evidence；evidence.validate 會回 birth_time_guardrail。
 6. Case practice 只作類比／對照／錯誤分析材料，不是 verified ground truth 或 prediction label；blind case 未經 case.reveal 不可當已知事實。practice.review 可有 deterministic tool_call_diagnostics（retry/error/budget overflow counts）、actual cast-layer depth、validation ordering check、semantic_review_summary、birth_time_guardrail 及 semantic-review/birth-time missing 或 conflict 診斷，只作流程摩擦診斷，不是 accuracy 或 quality score。
 7. Evidence.validate 必須在 final_analysis 之前成功完成，final summary 要帶 validation receipt。
-8. 不可宣稱 prediction accuracy、命中率、learned weights、neural distillation、固定宿命或專業決策建議。
+8. 不可宣稱 prediction accuracy、命中率、learned weights、neural distillation、固定宿命或專業決策建議；只作研究、學習與自我反思用途，醫療/法律/財務/感情等重大決定應諮詢合資格專業人士。
 
 其他必須遵守：
 1. 不得使用模型記憶、其他流派、網上資料或 packet 以外的 birth facts／星曜資料；不可自行另行排盤。

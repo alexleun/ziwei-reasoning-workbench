@@ -256,7 +256,7 @@ def _source_file_groups(
     adir = Path(assertions_dir) if assertions_dir is not None else ROOT / "docs/kb/knowledge/assertions"
     rdir = Path(ruleset_dir) if ruleset_dir is not None else ROOT / "docs/kb/rules/inference"
     vdir = Path(reviews_dir) if reviews_dir is not None else ROOT / "docs/kb/reviews"
-    claims_paths = [ROOT / "docs/kb/claims/demo_claims.jsonl"]
+    claims_paths = sorted((ROOT / "docs/kb/claims").glob("*.jsonl"))
     section_paths = [ROOT / "docs/kb/section_tree.yaml"]
     entry_paths = _manifest_files(kdir, "manifest.yaml", "files")
     assertion_paths = _manifest_files(adir, "manifest.yaml", "files")
@@ -318,7 +318,7 @@ def _collect_data(
     entries_by_id = {str(e["entry_id"]): e for e in entries_catalog}
 
     claims_by_id: dict[str, dict[str, Any]] = {}
-    for work in ("DEMO",):
+    for work in entries_mod.allowed_works():
         for claim in entries_mod.load_work_claims(work):
             if isinstance(claim, dict) and claim.get("claim_id"):
                 claims_by_id[str(claim["claim_id"])] = claim
@@ -854,9 +854,8 @@ def _load_entries(db: Path) -> list[dict[str, Any]]:
                 "chart_facts": json.loads(chart_facts_json),
                 "related_entries": relations.get(str(eid), []),
             }
-            if work == "JY":
-                record["line_spans"] = json.loads(line_spans_json) if line_spans_json is not None else []
-                record["quote"] = quote
+            record["line_spans"] = json.loads(line_spans_json) if line_spans_json is not None else []
+            record["quote"] = quote
             if observation_descriptors_json is not None:
                 record["observation_descriptors"] = json.loads(observation_descriptors_json)
             record["provenance"] = provenance
@@ -1067,9 +1066,9 @@ def query_index(
     rule_id: str | None = None,
     db_path: Path | str | None = None,
 ) -> dict[str, Any]:
-    from scripts.kb.entries import ALLOWED_DOMAINS, ALLOWED_WORKS, CANONICAL_PALACES, canonical_star_names, load_section_works
+    from scripts.kb.entries import ALLOWED_DOMAINS, CANONICAL_PALACES, allowed_works, canonical_star_names, load_section_works
 
-    if work is not None and work not in ALLOWED_WORKS:
+    if work is not None and work not in allowed_works():
         raise KnowledgeIndexError(f"Invalid --work filter: {work!r}")
     if domain is not None and domain not in ALLOWED_DOMAINS:
         raise KnowledgeIndexError(f"Invalid --domain filter: {domain!r}")

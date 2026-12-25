@@ -3,11 +3,13 @@ from __future__ import annotations
 import copy
 import json
 import os
+import shutil
 import tempfile
 import unittest
 from pathlib import Path
 
 from scripts.kb import agent_tools as at
+from scripts.kb import import_source as imp
 from scripts.kb import practice as pr
 from scripts.kb import provenance as prov
 from scripts.kb.provenance import ToolError
@@ -316,6 +318,71 @@ class CleanWorkbenchTests(unittest.TestCase):
             self.assertEqual(vt["validation_failed_call_count"], 1)
             self.assertGreaterEqual(vt["schema_hints_seen_count"], 1)
             self.assertTrue(vt["complete"])
+
+    def test_byo_source_import_requires_rights_and_writes_clean_files(self):
+        request = {
+            "rights_confirmed": True,
+            "license": "own work / synthetic test",
+            "work_id": "MYSRC",
+            "title": "My Test Source",
+            "author": "Test Author",
+            "sections": [
+                {
+                    "section_id": "MYSRC-001",
+                    "title": "Demo section",
+                    "lines": ["First imported line.", "Second imported line."],
+                }
+            ],
+            "entries": [
+                {
+                    "entry_id": "KN-MYSRC-001",
+                    "section_id": "MYSRC-001",
+                    "domain": "star_profile",
+                    "title": "Imported entry",
+                    "subjects": {"stars": ["紫微"], "palaces": [], "branches": [], "galaxy_group": None},
+                    "modality": "主",
+                    "reasoning_moves": ["立極"],
+                    "review_status": "draft",
+                    "chart_facts": [{"fact": "palace.{palace}.main_stars", "op": "contains", "value": "紫微"}],
+                    "line_spans": [{"line_start": 1, "line_end": 2}],
+                    "quote": "First imported line.",
+                }
+            ],
+            "assertions": [
+                {
+                    "assertion_id": "MYSRC-AS-001",
+                    "entry_id": "KN-MYSRC-001",
+                    "claim_ids": ["MYSRC-MYSRC-001-0001"],
+                    "quote": "First imported line.",
+                    "layer_scope": ["natal"],
+                    "conditions": {"all": [{"fact": "palace.{palace}.main_stars", "op": "contains", "value": "紫微"}]},
+                    "outcome": {"summary": "Synthetic imported outcome."},
+                    "modality": "原則",
+                    "review_status": "draft",
+                }
+            ],
+        }
+        bad = copy.deepcopy(request)
+        bad["rights_confirmed"] = False
+        self.assertTrue(imp.validate_import_request(bad))
+        self.assertTrue(imp.validate_import_request({**request, "license": ""}))
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            shutil.copytree(ROOT / "docs/kb", root / "docs/kb")
+            result = imp.import_source(request, root=root, build=False)
+            self.assertEqual(result["work_id"], "MYSRC")
+            self.assertEqual(result["claims"], 2)
+            self.assertEqual(result["entries"], 1)
+            self.assertEqual(result["assertions"], 1)
+            self.assertTrue((root / "docs/kb/sources/MYSRC.txt").exists())
+            self.assertTrue((root / "docs/kb/sources/MYSRC.meta.yaml").exists())
+            self.assertTrue((root / "docs/kb/claims/mysrc_claims.jsonl").exists())
+            self.assertTrue((root / "docs/kb/knowledge/entries/imported_mysrc.yaml").exists())
+            self.assertTrue((root / "docs/kb/knowledge/assertions/entries/imported_mysrc.yaml").exists())
+            tree = json.loads(json.dumps(
+                __import__("yaml").safe_load((root / "docs/kb/section_tree.yaml").read_text(encoding="utf-8"))
+            ))
+            self.assertIn("MYSRC", {w["work_id"] for w in tree["works"]})
 
     def test_skill_prompt_and_clean_room_boundaries(self):
         self.assertEqual(pr.validate_practice(), [])
