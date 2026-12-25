@@ -1,0 +1,326 @@
+version: 1
+assertions:
+- assertion_id: STUDY-AS-AUX-01
+  entry_id: KN-STUDY-AUX-01
+  claim_ids:
+  - STUDYNOTES-AUXILIARY-0001
+  quote: 左輔常作協助、支援、協調與同儕力量；宜看所在宮位與三方四正，不作必然貴人保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.stars
+      op: contains
+      value: 左輔
+  outcome:
+    summary: 左輔作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。
+    tags:
+    - auxiliary_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: STUDY-AS-AUX-02
+  entry_id: KN-STUDY-AUX-02
+  claim_ids:
+  - STUDYNOTES-AUXILIARY-0002
+  quote: 右弼常作輔助、人際潤滑與資源連接；宜配合左輔及主星，不作單星吉凶判斷。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.stars
+      op: contains
+      value: 右弼
+  outcome:
+    summary: 右弼作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。
+    tags:
+    - auxiliary_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: STUDY-AS-AUX-03
+  entry_id: KN-STUDY-AUX-03
+  claim_ids:
+  - STUDYNOTES-AUXILIARY-0003
+  quote: 文昌常與文字、學習、證照、表達和條理有關；需看宮位、亮度與四化，不作考試必然成功保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.stars
+      op: contains
+      value: 文昌
+  outcome:
+    summary: 文昌作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。
+    tags:
+    - auxiliary_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: STUDY-AS-AUX-04
+  entry_id: KN-STUDY-AUX-04
+  claim_ids:
+  - STUDYNOTES-AUXILIARY-0004
+  quote: 文曲常與語感、才藝、表達、資訊與審美有關；需看宮位、亮度與四化，避免才華等於成就的推論。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.stars
+      op: contains
+      value: 文曲
+  outcome:
+    summary: 文曲作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。
+    tags:
+    - auxiliary_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: STUDY-AS-AUX-05
+  entry_id: KN-STUDY-AUX-05
+  claim_ids:
+  - STUDYNOTES-AUXILIARY-0005
+  quote: 天魁常作長輩、制度或外部支持象徵；需看宮位與時間層，不作必然提攜保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.stars
+      op: contains
+      value: 天魁
+  outcome:
+    summary: 天魁作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。
+    tags:
+    - auxiliary_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: STUDY-AS-AUX-06
+  entry_id: KN-STUDY-AUX-06
+  claim_ids:
+  - STUDYNOTES-AUXILIARY-0006
+  quote: 天鉞常作貴人、協助與關係資源象徵；需配合三方四正與四化，不作單一事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.stars
+      op: contains
+      value: 天鉞
+  outcome:
+    summary: 天鉞作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。
+    tags:
+    - auxiliary_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: STUDY-AS-AUX-07
+  entry_id: KN-STUDY-AUX-07
+  claim_ids:
+  - STUDYNOTES-AUXILIARY-0007
+  quote: 祿存常作資源、儲備與穩定感象徵；需看所在宮位與四化，不作必然財富或收入保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.stars
+      op: contains
+      value: 祿存
+  outcome:
+    summary: 祿存作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。
+    tags:
+    - auxiliary_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: STUDY-AS-AUX-08
+  entry_id: KN-STUDY-AUX-08
+  claim_ids:
+  - STUDYNOTES-AUXILIARY-0008
+  quote: 天馬常作移動、變動、外出與奔波象徵；需配合宮位與時間層，不作必然搬遷或出行事件。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.stars
+      op: contains
+      value: 天馬
+  outcome:
+    summary: 天馬作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。
+    tags:
+    - auxiliary_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: STUDY-AS-AUX-09
+  entry_id: KN-STUDY-AUX-09
+  claim_ids:
+  - STUDYNOTES-AUXILIARY-0009
+  quote: 擎羊常作壓力、衝突、決斷與尖銳行動象徵；可提示張力與界線，不作傷害或災禍定論。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.stars
+      op: contains
+      value: 擎羊
+  outcome:
+    summary: 擎羊作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。
+    tags:
+    - auxiliary_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: STUDY-AS-AUX-10
+  entry_id: KN-STUDY-AUX-10
+  claim_ids:
+  - STUDYNOTES-AUXILIARY-0010
+  quote: 陀羅常作拖延、反覆、內耗與持續磨合象徵；可提示節奏與耐性，不作必然阻礙或失敗。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.stars
+      op: contains
+      value: 陀羅
+  outcome:
+    summary: 陀羅作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。
+    tags:
+    - auxiliary_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: STUDY-AS-AUX-11
+  entry_id: KN-STUDY-AUX-11
+  claim_ids:
+  - STUDYNOTES-AUXILIARY-0011
+  quote: 火星常作急迫、爆發、衝動與快速反應象徵；可提示節奏與情緒管理，不作意外或衝突保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.stars
+      op: contains
+      value: 火星
+  outcome:
+    summary: 火星作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。
+    tags:
+    - auxiliary_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: STUDY-AS-AUX-12
+  entry_id: KN-STUDY-AUX-12
+  claim_ids:
+  - STUDYNOTES-AUXILIARY-0012
+  quote: 鈴星常作壓力、警覺、持續緊張與內在催促象徵；需配合宮位與四化，不作災厄定論。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.stars
+      op: contains
+      value: 鈴星
+  outcome:
+    summary: 鈴星作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。
+    tags:
+    - auxiliary_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: STUDY-AS-AUX-13
+  entry_id: KN-STUDY-AUX-13
+  claim_ids:
+  - STUDYNOTES-AUXILIARY-0013
+  quote: 地空常作落差、理想化、空想與變動感象徵；可提示期待管理與現實檢查，不作必然落空。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.stars
+      op: contains
+      value: 地空
+  outcome:
+    summary: 地空作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。
+    tags:
+    - auxiliary_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: STUDY-AS-AUX-14
+  entry_id: KN-STUDY-AUX-14
+  claim_ids:
+  - STUDYNOTES-AUXILIARY-0014
+  quote: 地劫常作消耗、變動、突發調整與資源流失感象徵；可提示風險管理，不作必然破財或失敗。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.stars
+      op: contains
+      value: 地劫
+  outcome:
+    summary: 地劫作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。
+    tags:
+    - auxiliary_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: STUDY-AS-TRANSFORM-01
+  entry_id: KN-STUDY-TRANSFORM-01
+  claim_ids:
+  - STUDYNOTES-TRANSFORMS-0001
+  quote: 化祿常與資源、順暢、機會與投入感有關；落在不同宮位時，需看星曜與時間層，不作必然得財或成功。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: sihua.化祿
+      op: exists
+      value: null
+  outcome:
+    summary: 化祿只作資源/壓力標記；需看落宮、星曜與時間層，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: STUDY-AS-TRANSFORM-02
+  entry_id: KN-STUDY-TRANSFORM-02
+  claim_ids:
+  - STUDYNOTES-TRANSFORMS-0002
+  quote: 化權常與動力、主導、承擔與控制感有關；可提示責任與權力張力，需避免把化權直接當成強勢或升職。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: sihua.化權
+      op: exists
+      value: null
+  outcome:
+    summary: 化權只作資源/壓力標記；需看落宮、星曜與時間層，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: STUDY-AS-TRANSFORM-03
+  entry_id: KN-STUDY-TRANSFORM-03
+  claim_ids:
+  - STUDYNOTES-TRANSFORMS-0003
+  quote: 化科常與名聲、表達、學習、證照與可被看見有關；需配合星曜與宮位，不作必然名氣或考試成功。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: sihua.化科
+      op: exists
+      value: null
+  outcome:
+    summary: 化科只作資源/壓力標記；需看落宮、星曜與時間層，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: STUDY-AS-TRANSFORM-04
+  entry_id: KN-STUDY-TRANSFORM-04
+  claim_ids:
+  - STUDYNOTES-TRANSFORMS-0004
+  quote: 化忌常與壓力、牽掛、執著、缺口與反覆調整有關；可提示風險與未完成感，需避免把化忌直接等同災禍或壞事。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: sihua.化忌
+      op: exists
+      value: null
+  outcome:
+    summary: 化忌只作資源/壓力標記；需看落宮、星曜與時間層，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft

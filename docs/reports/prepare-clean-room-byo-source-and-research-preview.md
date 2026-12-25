@@ -28,9 +28,12 @@
   project-authored draft baseline: 12 palace entries, 14 main-star entries, 6 concept
   entries, 26 assertions and 26 baseline rules, all `draft` and not human-expert
   reviewed; no third-party source text.
-- **Tests:** synthetic BYO import tests (rights rejection, file generation), baseline
-  KB population/draft assertions, plus the existing clean-room chart/tool/session/practice
-  tests.
+- **Study-note expansion batch:** `docs/kb/study_notes_import.json` imports
+  `STUDYNOTES` (57 project-authored draft entries + 18 assertions): detailed palace,
+  main-star, auxiliary/affliction, transformation, layer/pan and method notes.
+- **Tests:** synthetic BYO import tests (rights rejection, file generation), baseline/
+  study-note KB population/draft assertions, plus the existing clean-room chart/tool/
+  session/practice tests.
 
 ## Verification
 

@@ -4,4 +4,5 @@
 - [x] 1.2 Import `BASELINE` work via `scripts.kb.import_source`; generate claims/entries/assertions and 26 baseline inference rules with clean source anchors.
 - [x] 1.3 Rebuild clean-room index; verify counts/search/validation and add baseline KB tests.
 - [x] 1.4 Update KB/README/report documentation with baseline scope and draft/not-expert-reviewed limits.
+- [x] 1.5 Expand with project-authored `STUDYNOTES` batch (57 draft entries + 18 assertions covering palaces, main stars, auxiliary/affliction stars, transformations, layers and method); rebuild index and add search tests.
 - [ ] 2.1 Owner review of baseline content; human/expert curation remains future work.

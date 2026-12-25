@@ -1,0 +1,7 @@
+work_id: STUDYNOTES
+title: Project-authored practical study notes (draft)
+author: Project contributors
+license: Project-authored original study notes; released under repository's MIT/CC0-compatible clean-room terms
+rights_confirmed: true
+source_file: docs/kb/sources/STUDYNOTES.txt
+notes: BYO source imported by scripts.kb.import_source; caller confirmed rights/license.

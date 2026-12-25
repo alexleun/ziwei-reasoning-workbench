@@ -395,18 +395,24 @@ class CleanWorkbenchTests(unittest.TestCase):
     def test_clean_room_baseline_kb_is_populated_and_draft(self):
         validation = at._dispatch("validate", {}, self.version)
         counts = validation["counts"]
-        self.assertGreaterEqual(counts["entries_active"], 33)
-        self.assertGreaterEqual(counts["assertions_active"], 27)
+        self.assertGreaterEqual(counts["entries_active"], 90)
+        self.assertGreaterEqual(counts["assertions_active"], 45)
         self.assertGreaterEqual(counts["rules_active"], 27)
         coverage = validation["knowledge_layer_scope_coverage"]
-        self.assertEqual(coverage["assertions"]["by_review_status"].get("draft"), 27)
-        self.assertEqual(coverage["rules"]["by_review_status"].get("draft"), 27)
+        self.assertGreaterEqual(coverage["assertions"]["by_review_status"].get("draft", 0), 45)
+        self.assertGreaterEqual(coverage["rules"]["by_review_status"].get("draft", 0), 27)
         search = at._dispatch(
             "knowledge.search",
             {"kind": "assertion", "query": "紫微", "limit": 5},
             self.version,
         )
         self.assertTrue(any(i["assertion_id"].startswith("BASELINE-AS-") for i in search["items"]))
+        aux = at._dispatch(
+            "knowledge.search",
+            {"kind": "entry", "query": "左輔", "limit": 5},
+            self.version,
+        )
+        self.assertTrue(any(i["entry_id"].startswith("KN-STUDY-AUX-") for i in aux["items"]))
 
     def test_skill_prompt_and_clean_room_boundaries(self):
         self.assertEqual(pr.validate_practice(), [])

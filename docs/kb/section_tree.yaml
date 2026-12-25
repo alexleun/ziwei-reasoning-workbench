@@ -30,3 +30,38 @@ works:
     title: 推理概念與界線
     line_start: 27
     line_end: 32
+- work_id: STUDYNOTES
+  title: Project-authored practical study notes (draft)
+  author: Project contributors
+  source_file: docs/kb/sources/STUDYNOTES.txt
+  nodes:
+  - section_id: PALACE_DETAIL
+    parent_id: null
+    title: 十二宮實用觀察筆記
+    line_start: 1
+    line_end: 12
+  - section_id: STAR_DETAIL
+    parent_id: null
+    title: 十四主星實用觀察筆記
+    line_start: 13
+    line_end: 26
+  - section_id: AUXILIARY
+    parent_id: null
+    title: 輔佐煞曜實用觀察筆記
+    line_start: 27
+    line_end: 40
+  - section_id: TRANSFORMS
+    parent_id: null
+    title: 四化實用觀察筆記
+    line_start: 41
+    line_end: 44
+  - section_id: LAYERS
+    parent_id: null
+    title: 時間層與盤別實用筆記
+    line_start: 45
+    line_end: 51
+  - section_id: METHOD
+    parent_id: null
+    title: 推理方法與界線筆記
+    line_start: 52
+    line_end: 57

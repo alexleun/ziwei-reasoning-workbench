@@ -5,5 +5,6 @@ knowledge_version: 0.1.0
 files:
 - entries/demo.yaml
 - entries/imported_baseline.yaml
+- entries/imported_studynotes.yaml
 coverage: coverage.yaml
 summary: summary.json

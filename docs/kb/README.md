@@ -43,23 +43,22 @@ Do not commit copyrighted books, full-text transcriptions, verbatim passages or
 derived corpora without permission. Do not remove copyright notices/attribution from
 third-party works. Keep source status honest (`draft` vs human-reviewed).
 
-## Included clean-room baseline corpus
+## Included clean-room baseline and study-note corpus
 
-The scaffold includes a small **project-authored** baseline corpus (`BASELINE`,
-32 source lines / 32 entries / 26 assertions + 26 baseline rules; plus demo
-`KN-DEMO-001` / `DEMO-AS-001` / `DEMO-RULE-001`):
+The scaffold includes project-authored **draft** study material:
 
-- 12 palace overview entries and assertions;
-- 14 main-star profile entries and assertions;
-- 6 reasoning-concept/scope entries;
-- all baseline entries/assertions/rules are `review_status: draft` and are
-  **not** human-expert reviewed;
-- all text is original project-authored structural summary, not copied from
-  third-party books.
+- `BASELINE` (`docs/kb/baseline_import.json`): 12 palace overview entries,
+  14 main-star entries, 6 reasoning-concept entries, 26 assertions + 26 baseline rules;
+- `STUDYNOTES` (`docs/kb/study_notes_import.json`): practical original study notes —
+  12 detailed palace notes, 14 detailed main-star notes, 14 auxiliary/affliction star
+  notes, 4 transformation notes, 7 layer/pan notes and 6 method/scope notes
+  (57 entries + 18 auxiliary/transformation assertions);
+- plus synthetic demo `KN-DEMO-001` / `DEMO-AS-001` / `DEMO-RULE-001`.
 
-The baseline is intentionally generic and conditional; it is a starting seed, not a
-complete or expert-verified knowledge system. The reproducible import request is
-`docs/kb/baseline_import.json`.
+All baseline/study-note entries, assertions and rules are `review_status: draft` and
+are **not** human-expert reviewed. All text is original project-authored structural
+summary, not copied from third-party books. The material is intentionally generic and
+conditional; it is a starting seed, not a complete or expert-verified system.
 
 ## Demo corpus
 

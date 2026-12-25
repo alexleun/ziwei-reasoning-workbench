@@ -14,8 +14,11 @@ validation.
   26 assertions and 26 inference rules (plus the existing demo item).
 - All baseline content is `review_status: draft`, generic/conditional, and explicitly
   not human-expert reviewed; no third-party source text is copied.
-- Rebuild the clean-room index and add tests asserting baseline counts/draft status and
-  searchability.
+- Expand with a project-authored `STUDYNOTES` batch (57 detailed draft entries + 18
+  assertions) for palaces, main stars, auxiliary/affliction stars, transformations,
+  layers and method.
+- Rebuild the clean-room index and add tests asserting baseline/study-note counts,
+  draft status and searchability.
 - Update KB/README/report documentation with baseline scope and limits.
 
 ## Out of scope

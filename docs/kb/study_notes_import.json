@@ -1,0 +1,2528 @@
+{
+  "rights_confirmed": true,
+  "license": "Project-authored original study notes; released under repository's MIT/CC0-compatible clean-room terms",
+  "work_id": "STUDYNOTES",
+  "title": "Project-authored practical study notes (draft)",
+  "author": "Project contributors",
+  "sections": [
+    {
+      "section_id": "PALACE_DETAIL",
+      "title": "十二宮實用觀察筆記",
+      "lines": [
+        "命宮用來看個人氣質、行為慣性、面對壓力的方式與人生主題；不可只看命宮一宮，要同時看三方四正、身宮、福德宮與時間層。",
+        "兄弟宮可觀察同輩、合作、資源分配與人際界線；與交友宮、命宮合看，避免把單一星曜當成關係結論。",
+        "夫妻宮可觀察親密關係中的期待、互動節奏與合作模式；需配合命宮、福德宮與對方資料，不作關係結果預測。",
+        "子女宮可觀察子女、創作、作品、照顧與成果管理；宜看其三方四正與時間層，不作生育或事件保證。",
+        "財帛宮可觀察資源使用、收入結構、金錢習慣與風險承受；只作傾向與條件提醒，不構成投資或理財建議。",
+        "疾厄宮可觀察身心負荷、作息、壓力反應與健康習慣；只作自我照顧提示，不構成醫療診斷或治療建議。",
+        "遷移宮可觀察外出、移動、環境轉換、異地適應與外部機會；需配合本命、大限與流年，不作搬遷或出行保證。",
+        "交友宮可觀察朋友、社群、合作網絡、團隊角色與人際支持；宜與兄弟宮及命宮合看，避免單星定論。",
+        "事業宮可觀察工作角色、專業技能、制度關係與職涯節奏；只作條件性方向，不構成職涯或商業建議。",
+        "田宅宮可觀察居住環境、家庭資源、物業觀念與內在安全感；需配合福德宮與時間層，不作置業或投資保證。",
+        "福德宮可觀察精神狀態、價值偏好、休閒方式、內在滿足與壓力消化；宜與命宮、身宮及三方四正合看。",
+        "父母宮可觀察長輩、教育、制度、權威關係與支持來源；只作關係結構提示，不作家庭事件定論。"
+      ]
+    },
+    {
+      "section_id": "STAR_DETAIL",
+      "title": "十四主星實用觀察筆記",
+      "lines": [
+        "紫微常被視為核心與統籌的象徵，重視標準、位置與整體安排；落在不同宮位時，需看亮度、四化與會照，避免把紫微直接等同尊貴或成功。",
+        "天機常與思考、規劃、變動和調整有關，優點是靈活與觀察力，張力是思慮過多或方向多變；需配合宮位、亮度與四化。",
+        "太陽常與外顯、付出、公共面向和責任感有關；亮度與所在宮位會影響表達方式，需避免把付出直接解讀成回報保證。",
+        "武曲常與執行、資源管理、決斷和實務能力有關；可作工作與財務習慣的結構提示，但不構成收入或投資保證。",
+        "天同常與和緩、適應、享受與人際潤滑有關；優點是柔軟，張力是依賴舒適或拖延；需看亮度、四化與會照。",
+        "廉貞常與界線、規範、原則和情緒張力有關；可提示制度感與內在拉扯，需避免直接貼上道德或事件標籤。",
+        "天府常與儲備、管理、穩定和資源整合有關；可觀察安全感與資源安排，但不代表必然富足或守成。",
+        "太陰常與內在感受、照顧、細膩觀察和私領域有關；需看宮位、亮度、四化與會照，避免把細膩等同柔弱。",
+        "貪狼常與欲望、社交、多樣探索和興趣廣度有關；優點是活力與適應，張力是分散或過度追求，需配合其他條件。",
+        "巨門常與言語、辨識、疑問、溝通和爭議有關；可提示資訊與表達議題，需避免把巨門直接等同口舌是非。",
+        "天相常與協調、制度、介面、合作和形象管理有關；可觀察人際中介與規則意識，需配合命宮與三方四正。",
+        "天梁常與保護、原則、長輩或制度資源、照顧責任有關；可提示支持與規範，需避免把天梁當成必然庇蔭。",
+        "七殺常與突破、壓力、決斷和重整有關；可觀察變動與承擔，需配合亮度、四化與會照，不作衝突或成敗定論。",
+        "破軍常與變革、破舊、重建和重新開始有關；可提示調整與消耗，需避免把破軍直接等同破壞或失敗。"
+      ]
+    },
+    {
+      "section_id": "AUXILIARY",
+      "title": "輔佐煞曜實用觀察筆記",
+      "lines": [
+        "左輔常作協助、支援、協調與同儕力量；宜看所在宮位與三方四正，不作必然貴人保證。",
+        "右弼常作輔助、人際潤滑與資源連接；宜配合左輔及主星，不作單星吉凶判斷。",
+        "文昌常與文字、學習、證照、表達和條理有關；需看宮位、亮度與四化，不作考試必然成功保證。",
+        "文曲常與語感、才藝、表達、資訊與審美有關；需看宮位、亮度與四化，避免才華等於成就的推論。",
+        "天魁常作長輩、制度或外部支持象徵；需看宮位與時間層，不作必然提攜保證。",
+        "天鉞常作貴人、協助與關係資源象徵；需配合三方四正與四化，不作單一事件保證。",
+        "祿存常作資源、儲備與穩定感象徵；需看所在宮位與四化，不作必然財富或收入保證。",
+        "天馬常作移動、變動、外出與奔波象徵；需配合宮位與時間層，不作必然搬遷或出行事件。",
+        "擎羊常作壓力、衝突、決斷與尖銳行動象徵；可提示張力與界線，不作傷害或災禍定論。",
+        "陀羅常作拖延、反覆、內耗與持續磨合象徵；可提示節奏與耐性，不作必然阻礙或失敗。",
+        "火星常作急迫、爆發、衝動與快速反應象徵；可提示節奏與情緒管理，不作意外或衝突保證。",
+        "鈴星常作壓力、警覺、持續緊張與內在催促象徵；需配合宮位與四化，不作災厄定論。",
+        "地空常作落差、理想化、空想與變動感象徵；可提示期待管理與現實檢查，不作必然落空。",
+        "地劫常作消耗、變動、突發調整與資源流失感象徵；可提示風險管理，不作必然破財或失敗。"
+      ]
+    },
+    {
+      "section_id": "TRANSFORMS",
+      "title": "四化實用觀察筆記",
+      "lines": [
+        "化祿常與資源、順暢、機會與投入感有關；落在不同宮位時，需看星曜與時間層，不作必然得財或成功。",
+        "化權常與動力、主導、承擔與控制感有關；可提示責任與權力張力，需避免把化權直接當成強勢或升職。",
+        "化科常與名聲、表達、學習、證照與可被看見有關；需配合星曜與宮位，不作必然名氣或考試成功。",
+        "化忌常與壓力、牽掛、執著、缺口與反覆調整有關；可提示風險與未完成感，需避免把化忌直接等同災禍或壞事。"
+      ]
+    },
+    {
+      "section_id": "LAYERS",
+      "title": "時間層與盤別實用筆記",
+      "lines": [
+        "本命層是整盤結構與長期傾向的基礎；解讀時先看十二宮、主星、亮度、四化、借星與三方四正，再談其他時間層。",
+        "大限層以十年為單位重新立極，用來觀察長期主題與資源重心；需用 chart.state/chart.diff 的 deterministic 資料，不可把本命宮位硬套。",
+        "流年層以年度重新立極，用來觀察一年中的主題、觸發與反覆；需配合大限與本命，不作單一年度事件保證。",
+        "流月層以農曆月重新立極，需引用 chart.state 的 solar_date_range 與月份資訊；可作短期觀察窗口，不作必然應期。",
+        "流日層以日為單位重新立極，適合短暫節奏與情緒觀察；需明確查詢日期，不可在缺乏日期時猜測。",
+        "流時層以時辰為單位重新立極，變動快、訊號短暫；只作當下節奏參考，不作重大決策依據。",
+        "天盤、地盤、人盤可能有不同命宮、星曜位置與四化；比較時需用 chart.diff 明示盤別與差異，並保留不確定性。"
+      ]
+    },
+    {
+      "section_id": "METHOD",
+      "title": "推理方法與界線筆記",
+      "lines": [
+        "先看父母田宅與背景，再看命宮、福德與專宮，然後看星系、亮度、四化、借星、三方四正與時間層；不可只憑單星或單句斷事。",
+        "每個方向都應列支持、反證、可觀察 falsifier、競爭可能與下一步查證；避免只寫兩個幾乎重疊或包羅所有結果的 hypothesis。",
+        "出生時間只有時辰、接近交界或有 DST 疑問時，要保留 alternative chart_scenarios，不可用自述事件事後選盤；事件只作說明或 falsifier 問題。",
+        "自述人生事件只作事後說明、對照或問題生成，不作 prediction label、準確率證據或選盤證明。",
+        "citation 與 condition_match 只證明結構與來源，不證明語義支持；結構 matched 要記錄 semantic_review，rejected 前題不可作支持證據。",
+        "若 KB 只有 baseline/demo 或某時間層沒有已 review 條文，要明確講出 source coverage gap；不可把覆蓋不足當成該層無作用。"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "entry_id": "KN-STUDY-PALACE-01",
+      "section_id": "PALACE_DETAIL",
+      "domain": "palace_overview",
+      "title": "命宮",
+      "subjects": {
+        "stars": [],
+        "palaces": [
+          "命宮"
+        ],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.命宮.main_stars",
+          "op": "not_empty",
+          "value": null
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 1,
+          "line_end": 1
+        }
+      ],
+      "quote": "命宮用來看個人氣質、行為慣性、面對壓力的方式與人生主題；不可只看命宮一宮，要同時看三方四正、身宮、福德宮與時間層。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-PALACE-02",
+      "section_id": "PALACE_DETAIL",
+      "domain": "palace_overview",
+      "title": "兄弟宮",
+      "subjects": {
+        "stars": [],
+        "palaces": [
+          "兄弟宮"
+        ],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.兄弟宮.main_stars",
+          "op": "not_empty",
+          "value": null
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 2,
+          "line_end": 2
+        }
+      ],
+      "quote": "兄弟宮可觀察同輩、合作、資源分配與人際界線；與交友宮、命宮合看，避免把單一星曜當成關係結論。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-PALACE-03",
+      "section_id": "PALACE_DETAIL",
+      "domain": "palace_overview",
+      "title": "夫妻宮",
+      "subjects": {
+        "stars": [],
+        "palaces": [
+          "夫妻宮"
+        ],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.夫妻宮.main_stars",
+          "op": "not_empty",
+          "value": null
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 3,
+          "line_end": 3
+        }
+      ],
+      "quote": "夫妻宮可觀察親密關係中的期待、互動節奏與合作模式；需配合命宮、福德宮與對方資料，不作關係結果預測。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-PALACE-04",
+      "section_id": "PALACE_DETAIL",
+      "domain": "palace_overview",
+      "title": "子女宮",
+      "subjects": {
+        "stars": [],
+        "palaces": [
+          "子女宮"
+        ],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.子女宮.main_stars",
+          "op": "not_empty",
+          "value": null
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 4,
+          "line_end": 4
+        }
+      ],
+      "quote": "子女宮可觀察子女、創作、作品、照顧與成果管理；宜看其三方四正與時間層，不作生育或事件保證。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-PALACE-05",
+      "section_id": "PALACE_DETAIL",
+      "domain": "palace_overview",
+      "title": "財帛宮",
+      "subjects": {
+        "stars": [],
+        "palaces": [
+          "財帛宮"
+        ],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.財帛宮.main_stars",
+          "op": "not_empty",
+          "value": null
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 5,
+          "line_end": 5
+        }
+      ],
+      "quote": "財帛宮可觀察資源使用、收入結構、金錢習慣與風險承受；只作傾向與條件提醒，不構成投資或理財建議。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-PALACE-06",
+      "section_id": "PALACE_DETAIL",
+      "domain": "palace_overview",
+      "title": "疾厄宮",
+      "subjects": {
+        "stars": [],
+        "palaces": [
+          "疾厄宮"
+        ],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.疾厄宮.main_stars",
+          "op": "not_empty",
+          "value": null
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 6,
+          "line_end": 6
+        }
+      ],
+      "quote": "疾厄宮可觀察身心負荷、作息、壓力反應與健康習慣；只作自我照顧提示，不構成醫療診斷或治療建議。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-PALACE-07",
+      "section_id": "PALACE_DETAIL",
+      "domain": "palace_overview",
+      "title": "遷移宮",
+      "subjects": {
+        "stars": [],
+        "palaces": [
+          "遷移宮"
+        ],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.遷移宮.main_stars",
+          "op": "not_empty",
+          "value": null
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 7,
+          "line_end": 7
+        }
+      ],
+      "quote": "遷移宮可觀察外出、移動、環境轉換、異地適應與外部機會；需配合本命、大限與流年，不作搬遷或出行保證。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-PALACE-08",
+      "section_id": "PALACE_DETAIL",
+      "domain": "palace_overview",
+      "title": "交友宮",
+      "subjects": {
+        "stars": [],
+        "palaces": [
+          "交友宮"
+        ],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.交友宮.main_stars",
+          "op": "not_empty",
+          "value": null
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 8,
+          "line_end": 8
+        }
+      ],
+      "quote": "交友宮可觀察朋友、社群、合作網絡、團隊角色與人際支持；宜與兄弟宮及命宮合看，避免單星定論。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-PALACE-09",
+      "section_id": "PALACE_DETAIL",
+      "domain": "palace_overview",
+      "title": "事業宮",
+      "subjects": {
+        "stars": [],
+        "palaces": [
+          "事業宮"
+        ],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.事業宮.main_stars",
+          "op": "not_empty",
+          "value": null
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 9,
+          "line_end": 9
+        }
+      ],
+      "quote": "事業宮可觀察工作角色、專業技能、制度關係與職涯節奏；只作條件性方向，不構成職涯或商業建議。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-PALACE-10",
+      "section_id": "PALACE_DETAIL",
+      "domain": "palace_overview",
+      "title": "田宅宮",
+      "subjects": {
+        "stars": [],
+        "palaces": [
+          "田宅宮"
+        ],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.田宅宮.main_stars",
+          "op": "not_empty",
+          "value": null
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 10,
+          "line_end": 10
+        }
+      ],
+      "quote": "田宅宮可觀察居住環境、家庭資源、物業觀念與內在安全感；需配合福德宮與時間層，不作置業或投資保證。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-PALACE-11",
+      "section_id": "PALACE_DETAIL",
+      "domain": "palace_overview",
+      "title": "福德宮",
+      "subjects": {
+        "stars": [],
+        "palaces": [
+          "福德宮"
+        ],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.福德宮.main_stars",
+          "op": "not_empty",
+          "value": null
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 11,
+          "line_end": 11
+        }
+      ],
+      "quote": "福德宮可觀察精神狀態、價值偏好、休閒方式、內在滿足與壓力消化；宜與命宮、身宮及三方四正合看。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-PALACE-12",
+      "section_id": "PALACE_DETAIL",
+      "domain": "palace_overview",
+      "title": "父母宮",
+      "subjects": {
+        "stars": [],
+        "palaces": [
+          "父母宮"
+        ],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.父母宮.main_stars",
+          "op": "not_empty",
+          "value": null
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 12,
+          "line_end": 12
+        }
+      ],
+      "quote": "父母宮可觀察長輩、教育、制度、權威關係與支持來源；只作關係結構提示，不作家庭事件定論。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-STAR-01",
+      "section_id": "STAR_DETAIL",
+      "domain": "star_profile",
+      "title": "紫微",
+      "subjects": {
+        "stars": [
+          "紫微"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "主",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.main_stars",
+          "op": "contains",
+          "value": "紫微"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 1,
+          "line_end": 1
+        }
+      ],
+      "quote": "紫微常被視為核心與統籌的象徵，重視標準、位置與整體安排；落在不同宮位時，需看亮度、四化與會照，避免把紫微直接等同尊貴或成功。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-STAR-02",
+      "section_id": "STAR_DETAIL",
+      "domain": "star_profile",
+      "title": "天機",
+      "subjects": {
+        "stars": [
+          "天機"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "主",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.main_stars",
+          "op": "contains",
+          "value": "天機"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 2,
+          "line_end": 2
+        }
+      ],
+      "quote": "天機常與思考、規劃、變動和調整有關，優點是靈活與觀察力，張力是思慮過多或方向多變；需配合宮位、亮度與四化。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-STAR-03",
+      "section_id": "STAR_DETAIL",
+      "domain": "star_profile",
+      "title": "太陽",
+      "subjects": {
+        "stars": [
+          "太陽"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "主",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.main_stars",
+          "op": "contains",
+          "value": "太陽"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 3,
+          "line_end": 3
+        }
+      ],
+      "quote": "太陽常與外顯、付出、公共面向和責任感有關；亮度與所在宮位會影響表達方式，需避免把付出直接解讀成回報保證。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-STAR-04",
+      "section_id": "STAR_DETAIL",
+      "domain": "star_profile",
+      "title": "武曲",
+      "subjects": {
+        "stars": [
+          "武曲"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "主",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.main_stars",
+          "op": "contains",
+          "value": "武曲"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 4,
+          "line_end": 4
+        }
+      ],
+      "quote": "武曲常與執行、資源管理、決斷和實務能力有關；可作工作與財務習慣的結構提示，但不構成收入或投資保證。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-STAR-05",
+      "section_id": "STAR_DETAIL",
+      "domain": "star_profile",
+      "title": "天同",
+      "subjects": {
+        "stars": [
+          "天同"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "主",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.main_stars",
+          "op": "contains",
+          "value": "天同"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 5,
+          "line_end": 5
+        }
+      ],
+      "quote": "天同常與和緩、適應、享受與人際潤滑有關；優點是柔軟，張力是依賴舒適或拖延；需看亮度、四化與會照。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-STAR-06",
+      "section_id": "STAR_DETAIL",
+      "domain": "star_profile",
+      "title": "廉貞",
+      "subjects": {
+        "stars": [
+          "廉貞"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "主",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.main_stars",
+          "op": "contains",
+          "value": "廉貞"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 6,
+          "line_end": 6
+        }
+      ],
+      "quote": "廉貞常與界線、規範、原則和情緒張力有關；可提示制度感與內在拉扯，需避免直接貼上道德或事件標籤。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-STAR-07",
+      "section_id": "STAR_DETAIL",
+      "domain": "star_profile",
+      "title": "天府",
+      "subjects": {
+        "stars": [
+          "天府"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "主",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.main_stars",
+          "op": "contains",
+          "value": "天府"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 7,
+          "line_end": 7
+        }
+      ],
+      "quote": "天府常與儲備、管理、穩定和資源整合有關；可觀察安全感與資源安排，但不代表必然富足或守成。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-STAR-08",
+      "section_id": "STAR_DETAIL",
+      "domain": "star_profile",
+      "title": "太陰",
+      "subjects": {
+        "stars": [
+          "太陰"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "主",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.main_stars",
+          "op": "contains",
+          "value": "太陰"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 8,
+          "line_end": 8
+        }
+      ],
+      "quote": "太陰常與內在感受、照顧、細膩觀察和私領域有關；需看宮位、亮度、四化與會照，避免把細膩等同柔弱。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-STAR-09",
+      "section_id": "STAR_DETAIL",
+      "domain": "star_profile",
+      "title": "貪狼",
+      "subjects": {
+        "stars": [
+          "貪狼"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "主",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.main_stars",
+          "op": "contains",
+          "value": "貪狼"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 9,
+          "line_end": 9
+        }
+      ],
+      "quote": "貪狼常與欲望、社交、多樣探索和興趣廣度有關；優點是活力與適應，張力是分散或過度追求，需配合其他條件。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-STAR-10",
+      "section_id": "STAR_DETAIL",
+      "domain": "star_profile",
+      "title": "巨門",
+      "subjects": {
+        "stars": [
+          "巨門"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "主",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.main_stars",
+          "op": "contains",
+          "value": "巨門"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 10,
+          "line_end": 10
+        }
+      ],
+      "quote": "巨門常與言語、辨識、疑問、溝通和爭議有關；可提示資訊與表達議題，需避免把巨門直接等同口舌是非。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-STAR-11",
+      "section_id": "STAR_DETAIL",
+      "domain": "star_profile",
+      "title": "天相",
+      "subjects": {
+        "stars": [
+          "天相"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "主",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.main_stars",
+          "op": "contains",
+          "value": "天相"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 11,
+          "line_end": 11
+        }
+      ],
+      "quote": "天相常與協調、制度、介面、合作和形象管理有關；可觀察人際中介與規則意識，需配合命宮與三方四正。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-STAR-12",
+      "section_id": "STAR_DETAIL",
+      "domain": "star_profile",
+      "title": "天梁",
+      "subjects": {
+        "stars": [
+          "天梁"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "主",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.main_stars",
+          "op": "contains",
+          "value": "天梁"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 12,
+          "line_end": 12
+        }
+      ],
+      "quote": "天梁常與保護、原則、長輩或制度資源、照顧責任有關；可提示支持與規範，需避免把天梁當成必然庇蔭。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-STAR-13",
+      "section_id": "STAR_DETAIL",
+      "domain": "star_profile",
+      "title": "七殺",
+      "subjects": {
+        "stars": [
+          "七殺"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "主",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.main_stars",
+          "op": "contains",
+          "value": "七殺"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 13,
+          "line_end": 13
+        }
+      ],
+      "quote": "七殺常與突破、壓力、決斷和重整有關；可觀察變動與承擔，需配合亮度、四化與會照，不作衝突或成敗定論。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-STAR-14",
+      "section_id": "STAR_DETAIL",
+      "domain": "star_profile",
+      "title": "破軍",
+      "subjects": {
+        "stars": [
+          "破軍"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "主",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.main_stars",
+          "op": "contains",
+          "value": "破軍"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 14,
+          "line_end": 14
+        }
+      ],
+      "quote": "破軍常與變革、破舊、重建和重新開始有關；可提示調整與消耗，需避免把破軍直接等同破壞或失敗。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-AUX-01",
+      "section_id": "AUXILIARY",
+      "domain": "auxiliary_profile",
+      "title": "左輔",
+      "subjects": {
+        "stars": [
+          "左輔"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "可能",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.stars",
+          "op": "contains",
+          "value": "左輔"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 1,
+          "line_end": 1
+        }
+      ],
+      "quote": "左輔常作協助、支援、協調與同儕力量；宜看所在宮位與三方四正，不作必然貴人保證。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-AUX-02",
+      "section_id": "AUXILIARY",
+      "domain": "auxiliary_profile",
+      "title": "右弼",
+      "subjects": {
+        "stars": [
+          "右弼"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "可能",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.stars",
+          "op": "contains",
+          "value": "右弼"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 2,
+          "line_end": 2
+        }
+      ],
+      "quote": "右弼常作輔助、人際潤滑與資源連接；宜配合左輔及主星，不作單星吉凶判斷。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-AUX-03",
+      "section_id": "AUXILIARY",
+      "domain": "auxiliary_profile",
+      "title": "文昌",
+      "subjects": {
+        "stars": [
+          "文昌"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "可能",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.stars",
+          "op": "contains",
+          "value": "文昌"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 3,
+          "line_end": 3
+        }
+      ],
+      "quote": "文昌常與文字、學習、證照、表達和條理有關；需看宮位、亮度與四化，不作考試必然成功保證。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-AUX-04",
+      "section_id": "AUXILIARY",
+      "domain": "auxiliary_profile",
+      "title": "文曲",
+      "subjects": {
+        "stars": [
+          "文曲"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "可能",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.stars",
+          "op": "contains",
+          "value": "文曲"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 4,
+          "line_end": 4
+        }
+      ],
+      "quote": "文曲常與語感、才藝、表達、資訊與審美有關；需看宮位、亮度與四化，避免才華等於成就的推論。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-AUX-05",
+      "section_id": "AUXILIARY",
+      "domain": "auxiliary_profile",
+      "title": "天魁",
+      "subjects": {
+        "stars": [
+          "天魁"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "可能",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.stars",
+          "op": "contains",
+          "value": "天魁"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 5,
+          "line_end": 5
+        }
+      ],
+      "quote": "天魁常作長輩、制度或外部支持象徵；需看宮位與時間層，不作必然提攜保證。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-AUX-06",
+      "section_id": "AUXILIARY",
+      "domain": "auxiliary_profile",
+      "title": "天鉞",
+      "subjects": {
+        "stars": [
+          "天鉞"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "可能",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.stars",
+          "op": "contains",
+          "value": "天鉞"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 6,
+          "line_end": 6
+        }
+      ],
+      "quote": "天鉞常作貴人、協助與關係資源象徵；需配合三方四正與四化，不作單一事件保證。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-AUX-07",
+      "section_id": "AUXILIARY",
+      "domain": "auxiliary_profile",
+      "title": "祿存",
+      "subjects": {
+        "stars": [
+          "祿存"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "可能",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.stars",
+          "op": "contains",
+          "value": "祿存"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 7,
+          "line_end": 7
+        }
+      ],
+      "quote": "祿存常作資源、儲備與穩定感象徵；需看所在宮位與四化，不作必然財富或收入保證。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-AUX-08",
+      "section_id": "AUXILIARY",
+      "domain": "auxiliary_profile",
+      "title": "天馬",
+      "subjects": {
+        "stars": [
+          "天馬"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "可能",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.stars",
+          "op": "contains",
+          "value": "天馬"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 8,
+          "line_end": 8
+        }
+      ],
+      "quote": "天馬常作移動、變動、外出與奔波象徵；需配合宮位與時間層，不作必然搬遷或出行事件。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-AUX-09",
+      "section_id": "AUXILIARY",
+      "domain": "auxiliary_profile",
+      "title": "擎羊",
+      "subjects": {
+        "stars": [
+          "擎羊"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "可能",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.stars",
+          "op": "contains",
+          "value": "擎羊"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 9,
+          "line_end": 9
+        }
+      ],
+      "quote": "擎羊常作壓力、衝突、決斷與尖銳行動象徵；可提示張力與界線，不作傷害或災禍定論。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-AUX-10",
+      "section_id": "AUXILIARY",
+      "domain": "auxiliary_profile",
+      "title": "陀羅",
+      "subjects": {
+        "stars": [
+          "陀羅"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "可能",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.stars",
+          "op": "contains",
+          "value": "陀羅"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 10,
+          "line_end": 10
+        }
+      ],
+      "quote": "陀羅常作拖延、反覆、內耗與持續磨合象徵；可提示節奏與耐性，不作必然阻礙或失敗。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-AUX-11",
+      "section_id": "AUXILIARY",
+      "domain": "auxiliary_profile",
+      "title": "火星",
+      "subjects": {
+        "stars": [
+          "火星"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "可能",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.stars",
+          "op": "contains",
+          "value": "火星"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 11,
+          "line_end": 11
+        }
+      ],
+      "quote": "火星常作急迫、爆發、衝動與快速反應象徵；可提示節奏與情緒管理，不作意外或衝突保證。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-AUX-12",
+      "section_id": "AUXILIARY",
+      "domain": "auxiliary_profile",
+      "title": "鈴星",
+      "subjects": {
+        "stars": [
+          "鈴星"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "可能",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.stars",
+          "op": "contains",
+          "value": "鈴星"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 12,
+          "line_end": 12
+        }
+      ],
+      "quote": "鈴星常作壓力、警覺、持續緊張與內在催促象徵；需配合宮位與四化，不作災厄定論。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-AUX-13",
+      "section_id": "AUXILIARY",
+      "domain": "auxiliary_profile",
+      "title": "地空",
+      "subjects": {
+        "stars": [
+          "地空"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "可能",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.stars",
+          "op": "contains",
+          "value": "地空"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 13,
+          "line_end": 13
+        }
+      ],
+      "quote": "地空常作落差、理想化、空想與變動感象徵；可提示期待管理與現實檢查，不作必然落空。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-AUX-14",
+      "section_id": "AUXILIARY",
+      "domain": "auxiliary_profile",
+      "title": "地劫",
+      "subjects": {
+        "stars": [
+          "地劫"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "可能",
+      "reasoning_moves": [
+        "立極"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "palace.{palace}.stars",
+          "op": "contains",
+          "value": "地劫"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 14,
+          "line_end": 14
+        }
+      ],
+      "quote": "地劫常作消耗、變動、突發調整與資源流失感象徵；可提示風險管理，不作必然破財或失敗。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-TRANSFORM-01",
+      "section_id": "TRANSFORMS",
+      "domain": "transformation_profile",
+      "title": "化祿",
+      "subjects": {
+        "stars": [],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "可能",
+      "reasoning_moves": [
+        "四化疊加"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "sihua.化祿",
+          "op": "exists",
+          "value": null
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 1,
+          "line_end": 1
+        }
+      ],
+      "quote": "化祿常與資源、順暢、機會與投入感有關；落在不同宮位時，需看星曜與時間層，不作必然得財或成功。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-TRANSFORM-02",
+      "section_id": "TRANSFORMS",
+      "domain": "transformation_profile",
+      "title": "化權",
+      "subjects": {
+        "stars": [],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "可能",
+      "reasoning_moves": [
+        "四化疊加"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "sihua.化權",
+          "op": "exists",
+          "value": null
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 2,
+          "line_end": 2
+        }
+      ],
+      "quote": "化權常與動力、主導、承擔與控制感有關；可提示責任與權力張力，需避免把化權直接當成強勢或升職。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-TRANSFORM-03",
+      "section_id": "TRANSFORMS",
+      "domain": "transformation_profile",
+      "title": "化科",
+      "subjects": {
+        "stars": [],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "可能",
+      "reasoning_moves": [
+        "四化疊加"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "sihua.化科",
+          "op": "exists",
+          "value": null
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 3,
+          "line_end": 3
+        }
+      ],
+      "quote": "化科常與名聲、表達、學習、證照與可被看見有關；需配合星曜與宮位，不作必然名氣或考試成功。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-TRANSFORM-04",
+      "section_id": "TRANSFORMS",
+      "domain": "transformation_profile",
+      "title": "化忌",
+      "subjects": {
+        "stars": [],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "可能",
+      "reasoning_moves": [
+        "四化疊加"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "sihua.化忌",
+          "op": "exists",
+          "value": null
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 4,
+          "line_end": 4
+        }
+      ],
+      "quote": "化忌常與壓力、牽掛、執著、缺口與反覆調整有關；可提示風險與未完成感，需避免把化忌直接等同災禍或壞事。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-LAYER-01",
+      "section_id": "LAYERS",
+      "domain": "palace_overview",
+      "title": "natal",
+      "subjects": {
+        "stars": [],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "層級交叉"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 1,
+          "line_end": 1
+        }
+      ],
+      "quote": "本命層是整盤結構與長期傾向的基礎；解讀時先看十二宮、主星、亮度、四化、借星與三方四正，再談其他時間層。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-LAYER-02",
+      "section_id": "LAYERS",
+      "domain": "palace_overview",
+      "title": "big_limit",
+      "subjects": {
+        "stars": [],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "層級交叉"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 2,
+          "line_end": 2
+        }
+      ],
+      "quote": "大限層以十年為單位重新立極，用來觀察長期主題與資源重心；需用 chart.state/chart.diff 的 deterministic 資料，不可把本命宮位硬套。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-LAYER-03",
+      "section_id": "LAYERS",
+      "domain": "palace_overview",
+      "title": "annual",
+      "subjects": {
+        "stars": [],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "層級交叉"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 3,
+          "line_end": 3
+        }
+      ],
+      "quote": "流年層以年度重新立極，用來觀察一年中的主題、觸發與反覆；需配合大限與本命，不作單一年度事件保證。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-LAYER-04",
+      "section_id": "LAYERS",
+      "domain": "palace_overview",
+      "title": "monthly",
+      "subjects": {
+        "stars": [],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "層級交叉"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 4,
+          "line_end": 4
+        }
+      ],
+      "quote": "流月層以農曆月重新立極，需引用 chart.state 的 solar_date_range 與月份資訊；可作短期觀察窗口，不作必然應期。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-LAYER-05",
+      "section_id": "LAYERS",
+      "domain": "palace_overview",
+      "title": "daily",
+      "subjects": {
+        "stars": [],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "層級交叉"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 5,
+          "line_end": 5
+        }
+      ],
+      "quote": "流日層以日為單位重新立極，適合短暫節奏與情緒觀察；需明確查詢日期，不可在缺乏日期時猜測。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-LAYER-06",
+      "section_id": "LAYERS",
+      "domain": "palace_overview",
+      "title": "hourly",
+      "subjects": {
+        "stars": [],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "層級交叉"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 6,
+          "line_end": 6
+        }
+      ],
+      "quote": "流時層以時辰為單位重新立極，變動快、訊號短暫；只作當下節奏參考，不作重大決策依據。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-LAYER-07",
+      "section_id": "LAYERS",
+      "domain": "palace_overview",
+      "title": "pan_variant",
+      "subjects": {
+        "stars": [],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "層級交叉"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 7,
+          "line_end": 7
+        }
+      ],
+      "quote": "天盤、地盤、人盤可能有不同命宮、星曜位置與四化；比較時需用 chart.diff 明示盤別與差異，並保留不確定性。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-METHOD-01",
+      "section_id": "METHOD",
+      "domain": "galaxy_profile",
+      "title": "全盤觀察次序",
+      "subjects": {
+        "stars": [],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "對比排除"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 1,
+          "line_end": 1
+        }
+      ],
+      "quote": "先看父母田宅與背景，再看命宮、福德與專宮，然後看星系、亮度、四化、借星、三方四正與時間層；不可只憑單星或單句斷事。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-METHOD-02",
+      "section_id": "METHOD",
+      "domain": "galaxy_profile",
+      "title": "競爭假設與區分",
+      "subjects": {
+        "stars": [],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "對比排除"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 2,
+          "line_end": 2
+        }
+      ],
+      "quote": "每個方向都應列支持、反證、可觀察 falsifier、競爭可能與下一步查證；避免只寫兩個幾乎重疊或包羅所有結果的 hypothesis。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-METHOD-03",
+      "section_id": "METHOD",
+      "domain": "galaxy_profile",
+      "title": "出生時辰不確定",
+      "subjects": {
+        "stars": [],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "對比排除"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 3,
+          "line_end": 3
+        }
+      ],
+      "quote": "出生時間只有時辰、接近交界或有 DST 疑問時，要保留 alternative chart_scenarios，不可用自述事件事後選盤；事件只作說明或 falsifier 問題。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-METHOD-04",
+      "section_id": "METHOD",
+      "domain": "galaxy_profile",
+      "title": "事件使用界線",
+      "subjects": {
+        "stars": [],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "對比排除"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 4,
+          "line_end": 4
+        }
+      ],
+      "quote": "自述人生事件只作事後說明、對照或問題生成，不作 prediction label、準確率證據或選盤證明。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-METHOD-05",
+      "section_id": "METHOD",
+      "domain": "galaxy_profile",
+      "title": "語義覆核",
+      "subjects": {
+        "stars": [],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "對比排除"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 5,
+          "line_end": 5
+        }
+      ],
+      "quote": "citation 與 condition_match 只證明結構與來源，不證明語義支持；結構 matched 要記錄 semantic_review，rejected 前題不可作支持證據。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-STUDY-METHOD-06",
+      "section_id": "METHOD",
+      "domain": "galaxy_profile",
+      "title": "來源覆蓋限制",
+      "subjects": {
+        "stars": [],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "對比排除"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 6,
+          "line_end": 6
+        }
+      ],
+      "quote": "若 KB 只有 baseline/demo 或某時間層沒有已 review 條文，要明確講出 source coverage gap；不可把覆蓋不足當成該層無作用。",
+      "related_entries": []
+    }
+  ],
+  "assertions": [
+    {
+      "assertion_id": "STUDY-AS-AUX-01",
+      "entry_id": "KN-STUDY-AUX-01",
+      "claim_ids": [
+        "STUDYNOTES-AUXILIARY-0001"
+      ],
+      "quote": "左輔常作協助、支援、協調與同儕力量；宜看所在宮位與三方四正，不作必然貴人保證。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "左輔"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "左輔作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。",
+        "tags": [
+          "auxiliary_profile"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "STUDY-AS-AUX-02",
+      "entry_id": "KN-STUDY-AUX-02",
+      "claim_ids": [
+        "STUDYNOTES-AUXILIARY-0002"
+      ],
+      "quote": "右弼常作輔助、人際潤滑與資源連接；宜配合左輔及主星，不作單星吉凶判斷。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "右弼"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "右弼作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。",
+        "tags": [
+          "auxiliary_profile"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "STUDY-AS-AUX-03",
+      "entry_id": "KN-STUDY-AUX-03",
+      "claim_ids": [
+        "STUDYNOTES-AUXILIARY-0003"
+      ],
+      "quote": "文昌常與文字、學習、證照、表達和條理有關；需看宮位、亮度與四化，不作考試必然成功保證。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "文昌"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "文昌作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。",
+        "tags": [
+          "auxiliary_profile"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "STUDY-AS-AUX-04",
+      "entry_id": "KN-STUDY-AUX-04",
+      "claim_ids": [
+        "STUDYNOTES-AUXILIARY-0004"
+      ],
+      "quote": "文曲常與語感、才藝、表達、資訊與審美有關；需看宮位、亮度與四化，避免才華等於成就的推論。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "文曲"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "文曲作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。",
+        "tags": [
+          "auxiliary_profile"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "STUDY-AS-AUX-05",
+      "entry_id": "KN-STUDY-AUX-05",
+      "claim_ids": [
+        "STUDYNOTES-AUXILIARY-0005"
+      ],
+      "quote": "天魁常作長輩、制度或外部支持象徵；需看宮位與時間層，不作必然提攜保證。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "天魁"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "天魁作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。",
+        "tags": [
+          "auxiliary_profile"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "STUDY-AS-AUX-06",
+      "entry_id": "KN-STUDY-AUX-06",
+      "claim_ids": [
+        "STUDYNOTES-AUXILIARY-0006"
+      ],
+      "quote": "天鉞常作貴人、協助與關係資源象徵；需配合三方四正與四化，不作單一事件保證。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "天鉞"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "天鉞作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。",
+        "tags": [
+          "auxiliary_profile"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "STUDY-AS-AUX-07",
+      "entry_id": "KN-STUDY-AUX-07",
+      "claim_ids": [
+        "STUDYNOTES-AUXILIARY-0007"
+      ],
+      "quote": "祿存常作資源、儲備與穩定感象徵；需看所在宮位與四化，不作必然財富或收入保證。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "祿存"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "祿存作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。",
+        "tags": [
+          "auxiliary_profile"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "STUDY-AS-AUX-08",
+      "entry_id": "KN-STUDY-AUX-08",
+      "claim_ids": [
+        "STUDYNOTES-AUXILIARY-0008"
+      ],
+      "quote": "天馬常作移動、變動、外出與奔波象徵；需配合宮位與時間層，不作必然搬遷或出行事件。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "天馬"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "天馬作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。",
+        "tags": [
+          "auxiliary_profile"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "STUDY-AS-AUX-09",
+      "entry_id": "KN-STUDY-AUX-09",
+      "claim_ids": [
+        "STUDYNOTES-AUXILIARY-0009"
+      ],
+      "quote": "擎羊常作壓力、衝突、決斷與尖銳行動象徵；可提示張力與界線，不作傷害或災禍定論。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "擎羊"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "擎羊作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。",
+        "tags": [
+          "auxiliary_profile"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "STUDY-AS-AUX-10",
+      "entry_id": "KN-STUDY-AUX-10",
+      "claim_ids": [
+        "STUDYNOTES-AUXILIARY-0010"
+      ],
+      "quote": "陀羅常作拖延、反覆、內耗與持續磨合象徵；可提示節奏與耐性，不作必然阻礙或失敗。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "陀羅"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "陀羅作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。",
+        "tags": [
+          "auxiliary_profile"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "STUDY-AS-AUX-11",
+      "entry_id": "KN-STUDY-AUX-11",
+      "claim_ids": [
+        "STUDYNOTES-AUXILIARY-0011"
+      ],
+      "quote": "火星常作急迫、爆發、衝動與快速反應象徵；可提示節奏與情緒管理，不作意外或衝突保證。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "火星"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "火星作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。",
+        "tags": [
+          "auxiliary_profile"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "STUDY-AS-AUX-12",
+      "entry_id": "KN-STUDY-AUX-12",
+      "claim_ids": [
+        "STUDYNOTES-AUXILIARY-0012"
+      ],
+      "quote": "鈴星常作壓力、警覺、持續緊張與內在催促象徵；需配合宮位與四化，不作災厄定論。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "鈴星"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "鈴星作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。",
+        "tags": [
+          "auxiliary_profile"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "STUDY-AS-AUX-13",
+      "entry_id": "KN-STUDY-AUX-13",
+      "claim_ids": [
+        "STUDYNOTES-AUXILIARY-0013"
+      ],
+      "quote": "地空常作落差、理想化、空想與變動感象徵；可提示期待管理與現實檢查，不作必然落空。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "地空"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "地空作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。",
+        "tags": [
+          "auxiliary_profile"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "STUDY-AS-AUX-14",
+      "entry_id": "KN-STUDY-AUX-14",
+      "claim_ids": [
+        "STUDYNOTES-AUXILIARY-0014"
+      ],
+      "quote": "地劫常作消耗、變動、突發調整與資源流失感象徵；可提示風險管理，不作必然破財或失敗。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "地劫"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "地劫作條件性輔助提示；需合看宮位、亮度、四化與三方四正，不作單星定論。",
+        "tags": [
+          "auxiliary_profile"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "STUDY-AS-TRANSFORM-01",
+      "entry_id": "KN-STUDY-TRANSFORM-01",
+      "claim_ids": [
+        "STUDYNOTES-TRANSFORMS-0001"
+      ],
+      "quote": "化祿常與資源、順暢、機會與投入感有關；落在不同宮位時，需看星曜與時間層，不作必然得財或成功。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "sihua.化祿",
+            "op": "exists",
+            "value": null
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "化祿只作資源/壓力標記；需看落宮、星曜與時間層，不作固定吉凶或事件判斷。",
+        "tags": [
+          "transformation_profile"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "STUDY-AS-TRANSFORM-02",
+      "entry_id": "KN-STUDY-TRANSFORM-02",
+      "claim_ids": [
+        "STUDYNOTES-TRANSFORMS-0002"
+      ],
+      "quote": "化權常與動力、主導、承擔與控制感有關；可提示責任與權力張力，需避免把化權直接當成強勢或升職。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "sihua.化權",
+            "op": "exists",
+            "value": null
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "化權只作資源/壓力標記；需看落宮、星曜與時間層，不作固定吉凶或事件判斷。",
+        "tags": [
+          "transformation_profile"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "STUDY-AS-TRANSFORM-03",
+      "entry_id": "KN-STUDY-TRANSFORM-03",
+      "claim_ids": [
+        "STUDYNOTES-TRANSFORMS-0003"
+      ],
+      "quote": "化科常與名聲、表達、學習、證照與可被看見有關；需配合星曜與宮位，不作必然名氣或考試成功。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "sihua.化科",
+            "op": "exists",
+            "value": null
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "化科只作資源/壓力標記；需看落宮、星曜與時間層，不作固定吉凶或事件判斷。",
+        "tags": [
+          "transformation_profile"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "STUDY-AS-TRANSFORM-04",
+      "entry_id": "KN-STUDY-TRANSFORM-04",
+      "claim_ids": [
+        "STUDYNOTES-TRANSFORMS-0004"
+      ],
+      "quote": "化忌常與壓力、牽掛、執著、缺口與反覆調整有關；可提示風險與未完成感，需避免把化忌直接等同災禍或壞事。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "sihua.化忌",
+            "op": "exists",
+            "value": null
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "化忌只作資源/壓力標記；需看落宮、星曜與時間層，不作固定吉凶或事件判斷。",
+        "tags": [
+          "transformation_profile"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    }
+  ],
+  "overwrite": false
+}
