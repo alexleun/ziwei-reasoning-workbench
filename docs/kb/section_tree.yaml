@@ -10,3 +10,23 @@ works:
     title: Demo structural note
     line_start: 1
     line_end: 1
+- work_id: BASELINE
+  title: Project-authored clean-room baseline notes
+  author: Project contributors
+  source_file: docs/kb/sources/BASELINE.txt
+  nodes:
+  - section_id: PALACES
+    parent_id: null
+    title: 十二宮基本觀察位
+    line_start: 1
+    line_end: 12
+  - section_id: STARS
+    parent_id: null
+    title: 十四主星基本象徵
+    line_start: 13
+    line_end: 26
+  - section_id: CONCEPTS
+    parent_id: null
+    title: 推理概念與界線
+    line_start: 27
+    line_end: 32

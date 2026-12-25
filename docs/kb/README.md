@@ -40,6 +40,24 @@ Do not commit copyrighted books, full-text transcriptions, verbatim passages or
 derived corpora without permission. Do not remove copyright notices/attribution from
 third-party works. Keep source status honest (`draft` vs human-reviewed).
 
+## Included clean-room baseline corpus
+
+The scaffold includes a small **project-authored** baseline corpus (`BASELINE`,
+32 source lines / 32 entries / 26 assertions + 26 baseline rules; plus demo
+`KN-DEMO-001` / `DEMO-AS-001` / `DEMO-RULE-001`):
+
+- 12 palace overview entries and assertions;
+- 14 main-star profile entries and assertions;
+- 6 reasoning-concept/scope entries;
+- all baseline entries/assertions/rules are `review_status: draft` and are
+  **not** human-expert reviewed;
+- all text is original project-authored structural summary, not copied from
+  third-party books.
+
+The baseline is intentionally generic and conditional; it is a starting seed, not a
+complete or expert-verified knowledge system. The reproducible import request is
+`docs/kb/baseline_import.json`.
+
 ## Demo corpus
 
 `KN-DEMO-001`, `DEMO-CLAIM-001`, `DEMO-AS-001`, `DEMO-RULE-001` and `ORD-WEB-001` are

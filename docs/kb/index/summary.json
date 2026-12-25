@@ -1,20 +1,20 @@
 {
   "assertion_version": "0.1.0",
-  "content_hash": "d724191e4f56614ab9345412e95d89fe60d9ccd53f9f526f2adfbe5c64e57c8e",
+  "content_hash": "2250995a603940d30343b5bf52228180d6dac0130bb8df419ec554aa0e2ca1b1",
   "counts": {
-    "assertion_claims": 1,
-    "assertions": 1,
-    "claims": 1,
-    "entries": 1,
-    "entry_claims": 1,
+    "assertion_claims": 27,
+    "assertions": 27,
+    "claims": 33,
+    "entries": 33,
+    "entry_claims": 33,
     "entry_relations": 0,
-    "entry_subjects": 1,
+    "entry_subjects": 27,
     "review_records": 0,
     "review_targets": 0,
-    "rule_assertions": 0,
-    "rules": 1
+    "rule_assertions": 26,
+    "rules": 27
   },
-  "db_bytes": 114688,
+  "db_bytes": 196608,
   "db_path": "docs/kb/index/knowledge.sqlite",
   "index_version": "2.0.0",
   "knowledge_version": "0.1.0",
@@ -27,24 +27,24 @@
   "schema_version": 2,
   "smaller_than_retired_jsonl": true,
   "source_hashes": {
-    "assertions": "7488bb4f318a149e401d2ea5260f141a70916ba8631134f63485c3a3ba61af4d",
-    "claims": "f4ebe0dc0fd3db8629ea33d492bde800a353fd3ca446cfc75628e7bf2c17ee3e",
-    "entries": "f5764cd8d169e2bb647276d9ae6010f97a3d94e418f6d1b68c2650bdc5469f79",
+    "assertions": "1fb5a307cb8c156a78152837fcf09397ff06487b82355c0ec7c339319f667cf3",
+    "claims": "24b73ae063870bc7d3cb28ccb805affd57eae9cf027327433dfa0f5e919419f7",
+    "entries": "93dd092ffd25e5fdaeed90309589ffaedb1bcc2b5d4ad0651b3283713a646e55",
     "reviews": "f2b106f970c140bde7e42a3d4618638c4faf244077ef606ab5e18d47edc78543",
-    "rules": "1da31ad4d2a3542ed8409512e993375ce9a3ce9654b3516628ffd188a4d6d134",
-    "section_tree": "ad0bde2280aeec6cbec1276ca95db33aa33cc1f2e1de07495d9c8e84fb297dd4"
+    "rules": "b46d45fbdcb5428d50d255e3943b5d3cbba5ee34ff3393f2358a265551250b5a",
+    "section_tree": "7c2286aee54d094fbd2068a09bc8a13f7a3938a3f1f205a471a417159d0f4d88"
   },
   "table_counts": {
-    "assertion_claims": 1,
-    "assertions": 1,
-    "claims": 1,
-    "entries": 1,
-    "entry_claims": 1,
+    "assertion_claims": 27,
+    "assertions": 27,
+    "claims": 33,
+    "entries": 33,
+    "entry_claims": 33,
     "entry_relations": 0,
-    "entry_subjects": 1,
+    "entry_subjects": 27,
     "review_records": 0,
     "review_targets": 0,
-    "rule_assertions": 0,
-    "rules": 1
+    "rule_assertions": 26,
+    "rules": 27
   }
 }

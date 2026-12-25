@@ -1,0 +1,7 @@
+# Tasks
+
+- [x] 1.1 Author `docs/kb/baseline_import.json` with original project-authored palace/star/concept notes, entries, assertions and draft review status.
+- [x] 1.2 Import `BASELINE` work via `scripts.kb.import_source`; generate claims/entries/assertions and 26 baseline inference rules with clean source anchors.
+- [x] 1.3 Rebuild clean-room index; verify counts/search/validation and add baseline KB tests.
+- [x] 1.4 Update KB/README/report documentation with baseline scope and draft/not-expert-reviewed limits.
+- [ ] 2.1 Owner review of baseline content; human/expert curation remains future work.

@@ -32,7 +32,7 @@ synthetic demo corpus is included only to keep the schema and tests runnable.
 - `.opencode/skills/ziwei-reasoning-workbench/SKILL.md` — reasoning skill contract.
 - `scripts/kb/llm_consult.py` — LLM prompt mirroring the skill contract.
 - `docs/SPEC.md`, `docs/TOOL_CONTRACT.md` — clean-room specification and contract.
-- `docs/kb/` — clean schema + synthetic demo data; **BYO source import** (`python3 -m scripts.kb.import_source --input-file docs/kb/import.example.json`) for your own public-domain, own-authored or properly licensed material.
+- `docs/kb/` — clean schema + **project-authored draft baseline** (32 entries/26 assertions/26 rules: 12 palaces, 14 main stars, 6 concepts) + synthetic demo data; **BYO source import** (`python3 -m scripts.kb.import_source --input-file docs/kb/import.example.json`) for your own public-domain, own-authored or properly licensed material.
 - `docs/SAFETY.md`, `docs/PRIVACY.md`, `docs/PUBLIC_PREVIEW_CHECKLIST.md` — private review readiness docs (not a public deployment).
 - `tests/test_clean_workbench.py` — synthetic regression tests (no third-party corpus).
 
@@ -60,7 +60,7 @@ python3 -m scripts.kb.agent_tools chart.cast --input-json '{
 - No third-party book PDFs/DOCX/text are included.
 - No verbatim source passages, claims, entries, assertions or compiled rules derived
   from third-party copyrighted works are included.
-- The included demo entry/assertion/rule is synthetic and project-authored.
+- The included baseline and demo entries/assertions/rules are project-authored draft content and are not human-expert reviewed.
 - The traditional calculation ruleset is a structured functional ruleset with
   generic descriptions and no third-party source text.
 - To use your own source material, run the BYO importer with a source you have the

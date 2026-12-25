@@ -2,8 +2,7 @@ schema_version: 2
 ruleset_version: 0.1.0
 rules:
 - rule_id: DEMO-RULE-001
-  description: 'Demo clean-room rule: a palace containing 紫微 may be reviewed as a
-    structural signal.'
+  description: 'Demo clean-room rule: a palace containing 紫微 may be reviewed as a structural signal.'
   topic: 命格
   rule_kind: seed
   layer_scope:
@@ -22,6 +21,707 @@ rules:
   - work: DEMO
     line_start: 1
     line_end: 1
-    quote: 'Demo rule line: a palace containing Zi Wei is a structural reference point,
-      not a prediction.'
+    quote: 'Demo rule line: a palace containing Zi Wei is a structural reference point, not a prediction.'
+  review_status: draft
+- rule_id: BASE-RULE-PALACE-01
+  description: Clean-room baseline structural rule for 命宮; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.命宮.main_stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 命宮基本觀察位：只作條件性結構提示，需合看三方四正與時間層。
+  source:
+  - work: BASELINE
+    line_start: 1
+    line_end: 1
+    quote: 命宮是整盤的核心觀察位，常用來整理個人氣質、行動傾向與人生主題；判讀時須同時參考三方四正與其他宮位。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-PALACE-01
+    entry_id: KN-BASELINE-PALACE-01
+    claim_ids:
+    - BASELINE-PALACES-0001
+  review_status: draft
+- rule_id: BASE-RULE-PALACE-02
+  description: Clean-room baseline structural rule for 兄弟宮; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.兄弟宮.main_stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 兄弟宮基本觀察位：只作條件性結構提示，需合看三方四正與時間層。
+  source:
+  - work: BASELINE
+    line_start: 2
+    line_end: 2
+    quote: 兄弟宮常作同輩、合作與資源互動的觀察位；宜與交友宮及命宮三方合看，不作單一結論。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-PALACE-02
+    entry_id: KN-BASELINE-PALACE-02
+    claim_ids:
+    - BASELINE-PALACES-0002
+  review_status: draft
+- rule_id: BASE-RULE-PALACE-03
+  description: Clean-room baseline structural rule for 夫妻宮; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.夫妻宮.main_stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 夫妻宮基本觀察位：只作條件性結構提示，需合看三方四正與時間層。
+  source:
+  - work: BASELINE
+    line_start: 3
+    line_end: 3
+    quote: 夫妻宮常作親密關係與合作模式的觀察位；需配合命宮、福德宮及對方資料，不作固定結局判斷。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-PALACE-03
+    entry_id: KN-BASELINE-PALACE-03
+    claim_ids:
+    - BASELINE-PALACES-0003
+  review_status: draft
+- rule_id: BASE-RULE-PALACE-04
+  description: Clean-room baseline structural rule for 子女宮; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.子女宮.main_stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 子女宮基本觀察位：只作條件性結構提示，需合看三方四正與時間層。
+  source:
+  - work: BASELINE
+    line_start: 4
+    line_end: 4
+    quote: 子女宮常作子女、創作、成果與照顧關係的觀察位；可作條件性方向，不作事件保證。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-PALACE-04
+    entry_id: KN-BASELINE-PALACE-04
+    claim_ids:
+    - BASELINE-PALACES-0004
+  review_status: draft
+- rule_id: BASE-RULE-PALACE-05
+  description: Clean-room baseline structural rule for 財帛宮; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.財帛宮.main_stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 財帛宮基本觀察位：只作條件性結構提示，需合看三方四正與時間層。
+  source:
+  - work: BASELINE
+    line_start: 5
+    line_end: 5
+    quote: 財帛宮常作資源運用、收入模式與財務習慣的觀察位；不構成投資或財務建議。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-PALACE-05
+    entry_id: KN-BASELINE-PALACE-05
+    claim_ids:
+    - BASELINE-PALACES-0005
+  review_status: draft
+- rule_id: BASE-RULE-PALACE-06
+  description: Clean-room baseline structural rule for 疾厄宮; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.疾厄宮.main_stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 疾厄宮基本觀察位：只作條件性結構提示，需合看三方四正與時間層。
+  source:
+  - work: BASELINE
+    line_start: 6
+    line_end: 6
+    quote: 疾厄宮常作身心負荷、作息與健康習慣的觀察位；不構成醫療診斷或治療建議。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-PALACE-06
+    entry_id: KN-BASELINE-PALACE-06
+    claim_ids:
+    - BASELINE-PALACES-0006
+  review_status: draft
+- rule_id: BASE-RULE-PALACE-07
+  description: Clean-room baseline structural rule for 遷移宮; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.遷移宮.main_stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 遷移宮基本觀察位：只作條件性結構提示，需合看三方四正與時間層。
+  source:
+  - work: BASELINE
+    line_start: 7
+    line_end: 7
+    quote: 遷移宮常作外出、移動、環境轉換與外部互動的觀察位；需配合本命與時間層。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-PALACE-07
+    entry_id: KN-BASELINE-PALACE-07
+    claim_ids:
+    - BASELINE-PALACES-0007
+  review_status: draft
+- rule_id: BASE-RULE-PALACE-08
+  description: Clean-room baseline structural rule for 交友宮; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.交友宮.main_stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 交友宮基本觀察位：只作條件性結構提示，需合看三方四正與時間層。
+  source:
+  - work: BASELINE
+    line_start: 8
+    line_end: 8
+    quote: 交友宮常作朋友、社群、合作網絡與人際支持的觀察位；宜與兄弟宮合看。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-PALACE-08
+    entry_id: KN-BASELINE-PALACE-08
+    claim_ids:
+    - BASELINE-PALACES-0008
+  review_status: draft
+- rule_id: BASE-RULE-PALACE-09
+  description: Clean-room baseline structural rule for 事業宮; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.事業宮.main_stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 事業宮基本觀察位：只作條件性結構提示，需合看三方四正與時間層。
+  source:
+  - work: BASELINE
+    line_start: 9
+    line_end: 9
+    quote: 事業宮常作工作角色、專業方向與制度關係的觀察位；不構成職涯保證或專業建議。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-PALACE-09
+    entry_id: KN-BASELINE-PALACE-09
+    claim_ids:
+    - BASELINE-PALACES-0009
+  review_status: draft
+- rule_id: BASE-RULE-PALACE-10
+  description: Clean-room baseline structural rule for 田宅宮; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.田宅宮.main_stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 田宅宮基本觀察位：只作條件性結構提示，需合看三方四正與時間層。
+  source:
+  - work: BASELINE
+    line_start: 10
+    line_end: 10
+    quote: 田宅宮常作居住、家庭資源、物業與內在安全感的觀察位；不作置業或投資保證。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-PALACE-10
+    entry_id: KN-BASELINE-PALACE-10
+    claim_ids:
+    - BASELINE-PALACES-0010
+  review_status: draft
+- rule_id: BASE-RULE-PALACE-11
+  description: Clean-room baseline structural rule for 福德宮; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.福德宮.main_stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 福德宮基本觀察位：只作條件性結構提示，需合看三方四正與時間層。
+  source:
+  - work: BASELINE
+    line_start: 11
+    line_end: 11
+    quote: 福德宮常作精神狀態、價值偏好、休閒與內在滿足的觀察位；宜與命宮及身宮合看。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-PALACE-11
+    entry_id: KN-BASELINE-PALACE-11
+    claim_ids:
+    - BASELINE-PALACES-0011
+  review_status: draft
+- rule_id: BASE-RULE-PALACE-12
+  description: Clean-room baseline structural rule for 父母宮; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.父母宮.main_stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 父母宮基本觀察位：只作條件性結構提示，需合看三方四正與時間層。
+  source:
+  - work: BASELINE
+    line_start: 12
+    line_end: 12
+    quote: 父母宮常作長輩、制度、教育與權威關係的觀察位；不作家庭事件定論。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-PALACE-12
+    entry_id: KN-BASELINE-PALACE-12
+    claim_ids:
+    - BASELINE-PALACES-0012
+  review_status: draft
+- rule_id: BASE-RULE-STAR-13
+  description: Clean-room baseline structural rule for 紫微; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 紫微
+  conclusion:
+    summary: 紫微基本象徵：只作條件性結構提示，需合看宮位、亮度、四化與會照，不作固定判斷。
+  source:
+  - work: BASELINE
+    line_start: 13
+    line_end: 13
+    quote: 紫微常象徵核心、統籌與標準；需看所在宮位、亮度、四化與會照，不作尊貴與否的單一斷定。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-STAR-01
+    entry_id: KN-BASELINE-STAR-01
+    claim_ids:
+    - BASELINE-STARS-0001
+  review_status: draft
+- rule_id: BASE-RULE-STAR-14
+  description: Clean-room baseline structural rule for 天機; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 天機
+  conclusion:
+    summary: 天機基本象徵：只作條件性結構提示，需合看宮位、亮度、四化與會照，不作固定判斷。
+  source:
+  - work: BASELINE
+    line_start: 14
+    line_end: 14
+    quote: 天機常象徵思考、變動與規劃；需看所在宮位、亮度與會照，宜保持條件性。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-STAR-02
+    entry_id: KN-BASELINE-STAR-02
+    claim_ids:
+    - BASELINE-STARS-0002
+  review_status: draft
+- rule_id: BASE-RULE-STAR-15
+  description: Clean-room baseline structural rule for 太陽; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 太陽
+  conclusion:
+    summary: 太陽基本象徵：只作條件性結構提示，需合看宮位、亮度、四化與會照，不作固定判斷。
+  source:
+  - work: BASELINE
+    line_start: 15
+    line_end: 15
+    quote: 太陽常象徵外顯、付出與公共面向；需看宮位、亮度、四化與會照。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-STAR-03
+    entry_id: KN-BASELINE-STAR-03
+    claim_ids:
+    - BASELINE-STARS-0003
+  review_status: draft
+- rule_id: BASE-RULE-STAR-16
+  description: Clean-room baseline structural rule for 武曲; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 武曲
+  conclusion:
+    summary: 武曲基本象徵：只作條件性結構提示，需合看宮位、亮度、四化與會照，不作固定判斷。
+  source:
+  - work: BASELINE
+    line_start: 16
+    line_end: 16
+    quote: 武曲常象徵執行、資源與決斷；需看宮位、亮度、四化與會照，不作財務保證。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-STAR-04
+    entry_id: KN-BASELINE-STAR-04
+    claim_ids:
+    - BASELINE-STARS-0004
+  review_status: draft
+- rule_id: BASE-RULE-STAR-17
+  description: Clean-room baseline structural rule for 天同; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 天同
+  conclusion:
+    summary: 天同基本象徵：只作條件性結構提示，需合看宮位、亮度、四化與會照，不作固定判斷。
+  source:
+  - work: BASELINE
+    line_start: 17
+    line_end: 17
+    quote: 天同常象徵和緩、適應與享受；需看宮位、亮度、四化與會照。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-STAR-05
+    entry_id: KN-BASELINE-STAR-05
+    claim_ids:
+    - BASELINE-STARS-0005
+  review_status: draft
+- rule_id: BASE-RULE-STAR-18
+  description: Clean-room baseline structural rule for 廉貞; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 廉貞
+  conclusion:
+    summary: 廉貞基本象徵：只作條件性結構提示，需合看宮位、亮度、四化與會照，不作固定判斷。
+  source:
+  - work: BASELINE
+    line_start: 18
+    line_end: 18
+    quote: 廉貞常象徵界線、規範與情緒張力；需看宮位、亮度、四化與會照。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-STAR-06
+    entry_id: KN-BASELINE-STAR-06
+    claim_ids:
+    - BASELINE-STARS-0006
+  review_status: draft
+- rule_id: BASE-RULE-STAR-19
+  description: Clean-room baseline structural rule for 天府; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 天府
+  conclusion:
+    summary: 天府基本象徵：只作條件性結構提示，需合看宮位、亮度、四化與會照，不作固定判斷。
+  source:
+  - work: BASELINE
+    line_start: 19
+    line_end: 19
+    quote: 天府常象徵儲備、管理與穩定；需看宮位、亮度、四化與會照。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-STAR-07
+    entry_id: KN-BASELINE-STAR-07
+    claim_ids:
+    - BASELINE-STARS-0007
+  review_status: draft
+- rule_id: BASE-RULE-STAR-20
+  description: Clean-room baseline structural rule for 太陰; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 太陰
+  conclusion:
+    summary: 太陰基本象徵：只作條件性結構提示，需合看宮位、亮度、四化與會照，不作固定判斷。
+  source:
+  - work: BASELINE
+    line_start: 20
+    line_end: 20
+    quote: 太陰常象徵內在、照顧與細膩觀察；需看宮位、亮度、四化與會照。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-STAR-08
+    entry_id: KN-BASELINE-STAR-08
+    claim_ids:
+    - BASELINE-STARS-0008
+  review_status: draft
+- rule_id: BASE-RULE-STAR-21
+  description: Clean-room baseline structural rule for 貪狼; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 貪狼
+  conclusion:
+    summary: 貪狼基本象徵：只作條件性結構提示，需合看宮位、亮度、四化與會照，不作固定判斷。
+  source:
+  - work: BASELINE
+    line_start: 21
+    line_end: 21
+    quote: 貪狼常象徵欲望、社交與多樣探索；需看宮位、亮度、四化與會照。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-STAR-09
+    entry_id: KN-BASELINE-STAR-09
+    claim_ids:
+    - BASELINE-STARS-0009
+  review_status: draft
+- rule_id: BASE-RULE-STAR-22
+  description: Clean-room baseline structural rule for 巨門; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 巨門
+  conclusion:
+    summary: 巨門基本象徵：只作條件性結構提示，需合看宮位、亮度、四化與會照，不作固定判斷。
+  source:
+  - work: BASELINE
+    line_start: 22
+    line_end: 22
+    quote: 巨門常象徵言語、辨識與爭議；需看宮位、亮度、四化與會照。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-STAR-10
+    entry_id: KN-BASELINE-STAR-10
+    claim_ids:
+    - BASELINE-STARS-0010
+  review_status: draft
+- rule_id: BASE-RULE-STAR-23
+  description: Clean-room baseline structural rule for 天相; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 天相
+  conclusion:
+    summary: 天相基本象徵：只作條件性結構提示，需合看宮位、亮度、四化與會照，不作固定判斷。
+  source:
+  - work: BASELINE
+    line_start: 23
+    line_end: 23
+    quote: 天相常象徵協調、制度與介面；需看宮位、亮度、四化與會照。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-STAR-11
+    entry_id: KN-BASELINE-STAR-11
+    claim_ids:
+    - BASELINE-STARS-0011
+  review_status: draft
+- rule_id: BASE-RULE-STAR-24
+  description: Clean-room baseline structural rule for 天梁; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 天梁
+  conclusion:
+    summary: 天梁基本象徵：只作條件性結構提示，需合看宮位、亮度、四化與會照，不作固定判斷。
+  source:
+  - work: BASELINE
+    line_start: 24
+    line_end: 24
+    quote: 天梁常象徵保護、原則與長輩或制度資源；需看宮位、亮度、四化與會照。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-STAR-12
+    entry_id: KN-BASELINE-STAR-12
+    claim_ids:
+    - BASELINE-STARS-0012
+  review_status: draft
+- rule_id: BASE-RULE-STAR-25
+  description: Clean-room baseline structural rule for 七殺; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 七殺
+  conclusion:
+    summary: 七殺基本象徵：只作條件性結構提示，需合看宮位、亮度、四化與會照，不作固定判斷。
+  source:
+  - work: BASELINE
+    line_start: 25
+    line_end: 25
+    quote: 七殺常象徵突破、壓力與重整；需看宮位、亮度、四化與會照。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-STAR-13
+    entry_id: KN-BASELINE-STAR-13
+    claim_ids:
+    - BASELINE-STARS-0013
+  review_status: draft
+- rule_id: BASE-RULE-STAR-26
+  description: Clean-room baseline structural rule for 破軍; conditional reference only.
+  topic: core_inference
+  rule_kind: inference
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 破軍
+  conclusion:
+    summary: 破軍基本象徵：只作條件性結構提示，需合看宮位、亮度、四化與會照，不作固定判斷。
+  source:
+  - work: BASELINE
+    line_start: 26
+    line_end: 26
+    quote: 破軍常象徵變革、破舊與重建；需看宮位、亮度、四化與會照。
+  knowledge_refs:
+  - assertion_id: BASELINE-AS-STAR-14
+    entry_id: KN-BASELINE-STAR-14
+    claim_ids:
+    - BASELINE-STARS-0014
   review_status: draft

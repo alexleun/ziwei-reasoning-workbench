@@ -4,4 +4,5 @@ assertion_schema_version: 1
 assertion_version: 0.1.0
 files:
 - entries/demo.yaml
+- entries/imported_baseline.yaml
 summary: summary.json

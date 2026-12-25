@@ -7,3 +7,10 @@ sources:
     line_start: 1
     line_end: 1
     notes: Project-authored synthetic source used only for schema/demo tests.
+  BASELINE:
+    work: Project-authored clean-room baseline notes
+    format: clean_text
+    file: docs/kb/sources/BASELINE.txt
+    line_start: 1
+    line_end: 32
+    notes: Project-authored original structural notes; no third-party source text.

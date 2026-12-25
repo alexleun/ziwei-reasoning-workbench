@@ -234,9 +234,11 @@ def import_source(req: dict[str, Any], *, root: Path = ROOT, build: bool = False
     source_lines: list[str] = []
     section_meta: list[dict[str, Any]] = []
     claims: list[dict[str, Any]] = []
+    section_offsets: dict[str, int] = {}
     for section in sections:
         sid = str(section["section_id"])
         start_line = len(source_lines) + 1
+        section_offsets[sid] = start_line - 1
         lines = list(section["lines"])
         for offset, line in enumerate(lines, 1):
             source_lines.append(line)
@@ -306,7 +308,13 @@ def import_source(req: dict[str, Any], *, root: Path = ROOT, build: bool = False
             "review_status": entry["review_status"],
             "chart_facts": entry["chart_facts"],
             "related_entries": entry.get("related_entries") or [],
-            "line_spans": entry["line_spans"],
+            "line_spans": [
+                {
+                    "line_start": int(s["line_start"]) + section_offsets[str(entry["section_id"])],
+                    "line_end": int(s["line_end"]) + section_offsets[str(entry["section_id"])],
+                }
+                for s in entry["line_spans"]
+            ],
         }
         if entry.get("quote") is not None:
             item["quote"] = entry["quote"]

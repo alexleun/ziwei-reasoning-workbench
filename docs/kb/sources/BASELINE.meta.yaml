@@ -1,0 +1,7 @@
+work_id: BASELINE
+title: Project-authored clean-room baseline notes
+author: Project contributors
+license: Project-authored original content; released under the repository's MIT/CC0-compatible clean-room terms
+rights_confirmed: true
+source_file: docs/kb/sources/BASELINE.txt
+notes: BYO source imported by scripts.kb.import_source; caller confirmed rights/license.

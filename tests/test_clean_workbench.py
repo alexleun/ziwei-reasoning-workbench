@@ -185,12 +185,20 @@ class CleanWorkbenchTests(unittest.TestCase):
             "knowledge.search", {"kind": "entry", "query": "紫微", "limit": 5}, self.version
         )
         self.assertGreater(search["page_info"]["total"], 0)
-        self.assertEqual(search["items"][0]["entry_id"], "KN-DEMO-001")
+        ids = [item["entry_id"] for item in search["items"]]
+        self.assertIn("KN-DEMO-001", ids)
+        self.assertTrue(any(i.startswith("KN-BASELINE-STAR-") for i in ids))
         got = at._dispatch(
             "knowledge.get", {"kind": "entry", "id": "KN-DEMO-001"}, self.version
         )
         self.assertEqual(got["item"]["entry_id"], "KN-DEMO-001")
         self.assertIn("DEMO-CLAIM-001", json.dumps(got, ensure_ascii=False))
+        baseline = at._dispatch(
+            "knowledge.search",
+            {"kind": "entry", "query": "命宮", "limit": 10},
+            self.version,
+        )
+        self.assertTrue(any(i["entry_id"].startswith("KN-BASELINE-PALACE-") for i in baseline["items"]))
         assertion = at._dispatch(
             "knowledge.get", {"kind": "assertion", "id": "DEMO-AS-001"}, self.version
         )
@@ -383,6 +391,22 @@ class CleanWorkbenchTests(unittest.TestCase):
                 __import__("yaml").safe_load((root / "docs/kb/section_tree.yaml").read_text(encoding="utf-8"))
             ))
             self.assertIn("MYSRC", {w["work_id"] for w in tree["works"]})
+
+    def test_clean_room_baseline_kb_is_populated_and_draft(self):
+        validation = at._dispatch("validate", {}, self.version)
+        counts = validation["counts"]
+        self.assertGreaterEqual(counts["entries_active"], 33)
+        self.assertGreaterEqual(counts["assertions_active"], 27)
+        self.assertGreaterEqual(counts["rules_active"], 27)
+        coverage = validation["knowledge_layer_scope_coverage"]
+        self.assertEqual(coverage["assertions"]["by_review_status"].get("draft"), 27)
+        self.assertEqual(coverage["rules"]["by_review_status"].get("draft"), 27)
+        search = at._dispatch(
+            "knowledge.search",
+            {"kind": "assertion", "query": "紫微", "limit": 5},
+            self.version,
+        )
+        self.assertTrue(any(i["assertion_id"].startswith("BASELINE-AS-") for i in search["items"]))
 
     def test_skill_prompt_and_clean_room_boundaries(self):
         self.assertEqual(pr.validate_practice(), [])

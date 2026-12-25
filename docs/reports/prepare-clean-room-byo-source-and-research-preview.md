@@ -20,8 +20,13 @@
   status and workbench/skill/prompt disclaimers.
 - **OpenSpec change artifacts:** proposal, design, tasks, and delta specs for
   `knowledge-byo-import` and `research-preview-readiness`.
-- **Tests:** synthetic BYO import tests (rights rejection, file generation) plus the
-  existing clean-room chart/tool/session/practice tests.
+- **Clean-room baseline KB (follow-up A):** `docs/kb/baseline_import.json` imports a
+  project-authored draft baseline: 12 palace entries, 14 main-star entries, 6 concept
+  entries, 26 assertions and 26 baseline rules, all `draft` and not human-expert
+  reviewed; no third-party source text.
+- **Tests:** synthetic BYO import tests (rights rejection, file generation), baseline
+  KB population/draft assertions, plus the existing clean-room chart/tool/session/practice
+  tests.
 
 ## Verification
 
