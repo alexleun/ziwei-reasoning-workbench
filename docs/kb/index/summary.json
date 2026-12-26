@@ -1,6 +1,6 @@
 {
   "assertion_version": "0.1.0",
-  "content_hash": "8bb942184dd292548505d715bd99062d94c3c4ebf4db6e7d02d812a0dcec3e2a",
+  "content_hash": "018a27910d92c388dc8b97c0ec7fbc68a5c81b1d395b99f74fd365102e329270",
   "counts": {
     "assertion_claims": 449,
     "assertions": 449,
@@ -18,7 +18,7 @@
     "rule_assertions": 947,
     "rules": 4066
   },
-  "db_bytes": 10391552,
+  "db_bytes": 10403840,
   "db_path": "docs/kb/index/knowledge.sqlite",
   "index_version": "2.1.0",
   "knowledge_version": "0.1.0",
@@ -36,7 +36,7 @@
     "clauses": "d2f3b466e44799da3dcde9c42eee9e1b60fc1a02a4f8f7a4d8e5f37651c668c1",
     "entries": "d707c6094f3318b13b69d16b5217f4fdfb354898077376b96d4943bc4227e500",
     "reviews": "d2802da59f734208d7a6e0c85c42d1d7b45e9c789607230e32c8d0885d504137",
-    "rules": "4e177695f92e9d490b4d1fb6d779e4355510664c08ad66ad43e0f4ad68fc3713",
+    "rules": "2673336e291324d05c0fad40e119811fc274853613773a32478dabd60ed3de35",
     "section_tree": "9a93dd0d0ae0abb93dcf9c03ce07c44e3a990d4a51cd56791750a901cd763195"
   },
   "table_counts": {

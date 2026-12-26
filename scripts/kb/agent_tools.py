@@ -35,6 +35,7 @@ from scripts.kb import change_analysis as change_analysis_mod
 from scripts.kb import entries as entries_mod
 from scripts.kb import index as index_mod
 from scripts.kb import practice as practice_mod
+from scripts.kb import rule_audit as rule_audit_mod
 from scripts.kb.rule_ambiguity import (
     AMBIGUITY_LEVELS,
     ambiguity_summary,
@@ -3899,8 +3900,22 @@ def _validation_schema_hints(errors: list[str]) -> list[str]:
             lambda e: "timing_windows" in e,
             "timing_windows: provide a non-empty list; each window needs `window_id`/`id`, "
             "`window`/`label`/`timeframe`, non-empty `layers`, declared `evidence_ids`, "
-            "`conditions`, `counter_examples`, `falsifiers`, allowed `status`, and monthly "
-            "windows need a `solar_date_range` object (non-monthly use null/omit).",
+            "`conditions`, `counter_examples`, `falsifiers`, allowed `status`; monthly "
+            "windows need `solar_date_range` basis lunar_month; daily windows need "
+            "`solar_date_range` basis lunar_day (start=end, day_count=1, lunar_day, leap); "
+            "hourly windows need both lunar_day `solar_date_range` and `time_range` "
+            "{start,end: HH:MM}; non-hourly windows omit/null `time_range`.",
+        ),
+        (
+            lambda e: any(token in e for token in (
+                "background-only", "broad_rule_acknowledgement", "acknowledges_broad_ambiguity",
+                "high-ambiguity broad rule",
+            )),
+            "broad-rule guardrail: high-ambiguity/background_only broad rule citations require "
+            "recorded semantic_review plus broad_rule_acknowledgement text or "
+            "semantic_review.acknowledges_broad_ambiguity=true; a premise citing only "
+            "background-only broad rule(s) cannot be an inference premise or hypothesis "
+            "supporting_evidence without a specific rule/entry/clause/assertion citation.",
         ),
         (
             lambda e: any(token in e for token in (
@@ -4249,6 +4264,62 @@ def _birth_time_guardrail(output: dict[str, Any]) -> dict[str, Any]:
 
 
 EVIDENCE_VALIDATE_ALLOWED = {"output"}
+TIME_RANGE_RE = re.compile(r"^(?:(?:[01]\d|2[0-3]):[0-5]\d|24:00)$")
+
+
+def _has_broad_rule_acknowledgement(item: dict[str, Any]) -> bool:
+    if item.get("acknowledges_broad_ambiguity") is True:
+        return True
+    for key in ("broad_rule_acknowledgement", "ambiguity_acknowledgement"):
+        value = item.get(key)
+        if isinstance(value, str) and value.strip():
+            return True
+    sr = item.get("semantic_review")
+    if isinstance(sr, dict):
+        if sr.get("acknowledges_broad_ambiguity") is True:
+            return True
+        for key in ("broad_rule_acknowledgement", "ambiguity_acknowledgement"):
+            value = sr.get(key)
+            if isinstance(value, str) and value.strip():
+                return True
+    return False
+
+
+def _validate_daily_solar_range(solar: Any, label: str, errors: list[str]) -> None:
+    if not isinstance(solar, dict):
+        errors.append(f"{label}: daily window requires solar_date_range object with basis lunar_day")
+        return
+    if not all(isinstance(solar.get(k), str) and solar.get(k).strip() for k in ("start", "end")):
+        errors.append(f"{label}: daily solar_date_range requires start/end strings")
+    elif solar.get("start") != solar.get("end"):
+        errors.append(f"{label}: daily solar_date_range requires start == end (one lunar day)")
+    if not isinstance(solar.get("day_count"), int) or isinstance(solar.get("day_count"), bool) or solar.get("day_count") != 1:
+        errors.append(f"{label}: daily solar_date_range requires integer day_count == 1")
+    if not isinstance(solar.get("lunar_month"), int) or isinstance(solar.get("lunar_month"), bool):
+        errors.append(f"{label}: daily solar_date_range requires integer lunar_month")
+    if not isinstance(solar.get("lunar_day"), int) or isinstance(solar.get("lunar_day"), bool):
+        errors.append(f"{label}: daily solar_date_range requires integer lunar_day")
+    if not isinstance(solar.get("leap"), bool):
+        errors.append(f"{label}: daily solar_date_range requires boolean leap")
+    if solar.get("basis") != "lunar_day":
+        errors.append(f"{label}: daily solar_date_range basis must be 'lunar_day'")
+
+
+def _validate_time_range(time_range: Any, label: str, errors: list[str]) -> None:
+    if not isinstance(time_range, dict):
+        errors.append(f"{label}: hourly window requires time_range object with start/end HH:MM")
+        return
+    start, end = time_range.get("start"), time_range.get("end")
+    ok_start = isinstance(start, str) and bool(TIME_RANGE_RE.fullmatch(start))
+    ok_end = isinstance(end, str) and bool(TIME_RANGE_RE.fullmatch(end))
+    if not ok_start or not ok_end:
+        errors.append(f"{label}: time_range requires start/end strings in HH:MM (or 24:00)")
+    elif start >= end:
+        errors.append(f"{label}: time_range requires start earlier than end")
+    if "branch" in time_range and time_range.get("branch") not in BRANCHES:
+        errors.append(f"{label}: time_range branch must be one of {BRANCHES}")
+    if "basis" in time_range and time_range.get("basis") not in {"shichen_table", "explicit"}:
+        errors.append(f"{label}: time_range basis must be 'shichen_table' or 'explicit'")
 
 
 def tool_evidence_validate(req: dict[str, Any], version: dict[str, Any]) -> dict[str, Any]:
@@ -4321,8 +4392,15 @@ def tool_evidence_validate(req: dict[str, Any], version: dict[str, Any]) -> dict
     # source_premises
     citation_count = 0
     rejected_source_ids: set[str] = set()
+    cited_broad_rule_ids: set[str] = set()
+    cited_by_ambiguity: dict[str, set[str]] = {"low": set(), "medium": set(), "high": set()}
+    source_premises_with_broad_rule_citations: set[str] = set()
+    background_only_rule_ids: set[str] = set()
+    acknowledged_background_only_rule_ids: set[str] = set()
+    unacknowledged_background_only_rule_ids: set[str] = set()
+    background_only_only_premise_ids: set[str] = set()
     for idx, item in enumerate(output["source_premises"]):
-        _register(item, "source_premises", idx)
+        premise_id = _register(item, "source_premises", idx)
         if not isinstance(item, dict):
             continue
         prov = item.get("provenance")
@@ -4402,12 +4480,43 @@ def tool_evidence_validate(req: dict[str, Any], version: dict[str, Any]) -> dict
         if not cites:
             errors.append(f"source_premises[{idx}]: empty citation")
             continue
+        non_background_citation = False
+        premise_background_only_ids: list[str] = []
         for cit in cites:
             err = _validate_citation(cit, ctx)
             if err:
                 errors.append(f"source_premises[{idx}]: {err}")
+                continue
+            citation_count += 1
+            if cit in ctx["rules_by_id"]:
+                rule = ctx["rules_by_id"][cit]
+                dis = get_rule_disambiguation(rule)
+                level = str(dis.get("ambiguity_level") or "none")
+                if level in {"low", "medium", "high"}:
+                    cited_broad_rule_ids.add(cit)
+                    cited_by_ambiguity[level].add(cit)
+                    if premise_id:
+                        source_premises_with_broad_rule_citations.add(premise_id)
+                if dis.get("background_only") or level == "high":
+                    background_only_rule_ids.add(cit)
+                    premise_background_only_ids.append(cit)
+                else:
+                    non_background_citation = True
             else:
-                citation_count += 1
+                non_background_citation = True
+        if premise_background_only_ids:
+            if recorded_review and _has_broad_rule_acknowledgement(item):
+                acknowledged_background_only_rule_ids.update(premise_background_only_ids)
+            else:
+                unacknowledged_background_only_rule_ids.update(premise_background_only_ids)
+                errors.append(
+                    f"source_premises[{idx}]: high-ambiguity broad rule citation(s) "
+                    f"{sorted(set(premise_background_only_ids))} require recorded semantic_review "
+                    "with broad_rule_acknowledgement text or acknowledges_broad_ambiguity=true "
+                    "(background-only clue, not sole support)"
+                )
+            if premise_id and not non_background_citation:
+                background_only_only_premise_ids.add(premise_id)
     # inferences
     for idx, item in enumerate(output["inferences"]):
         _register(item, "inferences", idx)
@@ -4501,8 +4610,14 @@ def tool_evidence_validate(req: dict[str, Any], version: dict[str, Any]) -> dict
                 errors.append(
                     f"{label}: references semantically rejected premise {ref_id}"
                 )
-    # rejected premise must not be cited as hypothesis supporting evidence
-    if rejected_source_ids:
+            elif ref_id in background_only_only_premise_ids:
+                errors.append(
+                    f"{label}: references background-only broad-rule premise {ref_id} "
+                    "without a specific citation; add a specific rule/entry/clause/assertion "
+                    "citation or keep it as background only"
+                )
+    # rejected premise and background-only broad-rule premises must not be supporting evidence
+    if rejected_source_ids or background_only_only_premise_ids:
         for idx, hyp in enumerate(output["hypotheses"]):
             if not isinstance(hyp, dict):
                 continue
@@ -4512,6 +4627,12 @@ def tool_evidence_validate(req: dict[str, Any], version: dict[str, Any]) -> dict
                 if ref_id in rejected_source_ids:
                     errors.append(
                         f"hypotheses[{idx}] ({hid}): supporting_evidence cites semantically rejected premise {ref_id}"
+                    )
+                if ref_id in background_only_only_premise_ids:
+                    errors.append(
+                        f"hypotheses[{idx}] ({hid}): supporting_evidence cites background-only "
+                        f"broad-rule premise {ref_id}; add a specific rule/entry/clause/assertion "
+                        "citation or mark as background/unknown"
                     )
 
     # timing_windows
@@ -4571,36 +4692,52 @@ def tool_evidence_validate(req: dict[str, Any], version: dict[str, Any]) -> dict
                 f"timing_windows[{idx}] ({wid}): status must be one of {sorted(HYPOTHESIS_STATUSES)}"
             )
         solar = tw.get("solar_date_range")
-        if "monthly" in layers:
+        time_range = tw.get("time_range")
+        label = f"timing_windows[{idx}] ({wid})"
+        if "hourly" in layers:
+            _validate_daily_solar_range(solar, label, errors)
+            _validate_time_range(time_range, label, errors)
+        elif "daily" in layers:
+            _validate_daily_solar_range(solar, label, errors)
+            if time_range is not None:
+                errors.append(f"{label}: non-hourly window must use time_range null/omitted")
+        elif "monthly" in layers:
             if not isinstance(solar, dict):
                 errors.append(
-                    f"timing_windows[{idx}] ({wid}): monthly window requires solar_date_range object"
+                    f"{label}: monthly window requires solar_date_range object"
                 )
             else:
                 if not all(isinstance(solar.get(k), str) and solar.get(k).strip() for k in ("start", "end")):
                     errors.append(
-                        f"timing_windows[{idx}] ({wid}): solar_date_range requires start/end strings"
+                        f"{label}: solar_date_range requires start/end strings"
                     )
                 if not isinstance(solar.get("day_count"), int) or isinstance(solar.get("day_count"), bool):
                     errors.append(
-                        f"timing_windows[{idx}] ({wid}): solar_date_range requires integer day_count"
+                        f"{label}: solar_date_range requires integer day_count"
                     )
                 if not isinstance(solar.get("lunar_month"), int) or isinstance(solar.get("lunar_month"), bool):
                     errors.append(
-                        f"timing_windows[{idx}] ({wid}): solar_date_range requires integer lunar_month"
+                        f"{label}: solar_date_range requires integer lunar_month"
                     )
                 if not isinstance(solar.get("leap"), bool):
                     errors.append(
-                        f"timing_windows[{idx}] ({wid}): solar_date_range requires boolean leap"
+                        f"{label}: solar_date_range requires boolean leap"
                     )
                 if solar.get("basis") != "lunar_month":
                     errors.append(
-                        f"timing_windows[{idx}] ({wid}): solar_date_range basis must be 'lunar_month'"
+                        f"{label}: solar_date_range basis must be 'lunar_month'"
                     )
-        elif solar is not None:
-            errors.append(
-                f"timing_windows[{idx}] ({wid}): non-monthly window must use solar_date_range null/omitted"
-            )
+            if time_range is not None:
+                errors.append(f"{label}: non-hourly window must use time_range null/omitted")
+        else:
+            if solar is not None:
+                errors.append(
+                    f"{label}: non-monthly/daily/hourly window must use solar_date_range null/omitted"
+                )
+            if time_range is not None:
+                errors.append(
+                    f"{label}: non-hourly window must use time_range null/omitted"
+                )
 
     # optional birth-time scenario layer and event-use policy
     raw_scenarios = output.get("chart_scenarios")
@@ -4671,6 +4808,30 @@ def tool_evidence_validate(req: dict[str, Any], version: dict[str, Any]) -> dict
 
     semantic_review_summary = _semantic_review_summary(output)
     birth_time_guardrail = _birth_time_guardrail(output)
+    broad_rule_guardrail = {
+        "status": (
+            "background_only_cited"
+            if background_only_rule_ids
+            else ("broad_rules_cited" if cited_broad_rule_ids else "no_broad_rules")
+        ),
+        "source_premises_with_broad_rule_citations": len(source_premises_with_broad_rule_citations),
+        "cited_broad_rule_ids": sorted(cited_broad_rule_ids),
+        "cited_by_ambiguity": {
+            level: len(ids) for level, ids in sorted(cited_by_ambiguity.items())
+        },
+        "background_only_rule_ids": sorted(background_only_rule_ids),
+        "acknowledged_background_only_rule_ids": sorted(acknowledged_background_only_rule_ids),
+        "unacknowledged_background_only_rule_ids": sorted(unacknowledged_background_only_rule_ids),
+        "background_only_only_premise_ids": sorted(background_only_only_premise_ids),
+        "background_only_only_premise_count": len(background_only_only_premise_ids),
+        "note": (
+            "High-ambiguity broad rules are background_only: cited premises require recorded "
+            "semantic_review plus explicit broad_rule_acknowledgement text or "
+            "acknowledges_broad_ambiguity=true; premises with only background-only citations "
+            "cannot be inference premises or hypothesis supporting evidence. Structural "
+            "guardrail only, not semantic/expert review."
+        ),
+    }
     output_hash = sha256_domain("structured-output", output)
     validation_hash = sha256_domain(
         "validation",
@@ -4693,6 +4854,7 @@ def tool_evidence_validate(req: dict[str, Any], version: dict[str, Any]) -> dict
                 "errors": errors,
                 "machine_validation": machine_note,
                 "schema_hints": _validation_schema_hints(errors),
+                "broad_rule_guardrail": broad_rule_guardrail,
                 "validation_hash": validation_hash,
                 "evidence_id": validation_evidence_id,
             },
@@ -4714,6 +4876,7 @@ def tool_evidence_validate(req: dict[str, Any], version: dict[str, Any]) -> dict
         "timing_window_count": len(output["timing_windows"]),
         "semantic_review_summary": semantic_review_summary,
         "birth_time_guardrail": birth_time_guardrail,
+        "broad_rule_guardrail": broad_rule_guardrail,
         "validation_hash": validation_hash,
         "evidence_id": validation_evidence_id,
     }
@@ -4961,6 +5124,7 @@ def tool_validate(req: dict[str, Any], version: dict[str, Any]) -> dict[str, Any
         },
         "clause_coverage": _clause_coverage(ctx),
         "broad_rule_ambiguity": ambiguity_summary(ctx["rules"]),
+        "rule_audit": rule_audit_mod.build_audit_summary(ctx["rules"]),
         "checks": [
             "canonical provenance helpers loaded",
             "source commit/content provenance present",

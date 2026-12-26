@@ -65,7 +65,10 @@
 
 - `METHOD-FOUNDATION`（18 條 draft 筆記）：把以上原則寫入 KB，可經 `knowledge.search kind=entry/assertion/rule work=METHOD` 查詢。
 - `METHOD-TEMPORAL-RES`：流月、流日、流時高解析度 draft 規則，以及大限／流年 cross-layer 觸發；條件直接用 `visible_sihua`、`direct_sihua`、`visible_stars`、`relation_visible_sihua.opposite` 等 layer facts。
-- `disambiguation` metadata（broad QUANSHU claim rules）：以 `none`／`low`／`medium`／`high` 標示條件具體程度；`knowledge.search kind=rule ambiguity=...` 可篩選，matched 時 specific rule 會排先於 high-ambiguity broad rule。
+- `disambiguation` metadata（broad QUANSHU claim rules）：以 `none`／`low`／`medium`／`high` 標示條件具體程度，並以 `inference_eligibility`／`background_only` 標示可用方式；high ambiguity broad rules 為 `background_only`。`knowledge.search kind=rule ambiguity=...` 可篩選，matched 時 specific rule 會排先於 high-ambiguity broad rule。
+- **Background-only gating**：引用 high-ambiguity broad rule 的 source premise 必須有 recorded `semantic_review` 加 `broad_rule_acknowledgement`（或 `acknowledges_broad_ambiguity=true`）；只引用 background-only broad rule(s) 的 premise 不可作 inference premise 或 hypothesis supporting evidence，除非另有 specific citation。`evidence.validate` 回 `broad_rule_guardrail`。
+- **Rule audit**：`scripts/kb/rule_audit.py` 產生 `docs/kb/rules/inference/audit_report.json`，記錄 duplicate condition groups、modality tension groups、same-claim broad→refined overlap 及 background-only counts；`validate` 回 `rule_audit`。呢啲只係 structural audit，不是 semantic review。
+- **Daily/hourly windows**：daily layer 提供 lunar-day `solar_date_range`（`basis="lunar_day"`），hourly layer 提供 `time_range`（出處：`time.shichen` 表；branch-only 子時列早子／夜子 candidates，不猜測）；`evidence.validate` 要求 daily/hourly timing windows 按解析度提供日期／時間範圍。
 - `docs/SPEC.md`、`docs/TOOL_CONTRACT.md`、`.opencode/skills/ziwei-reasoning-workbench/SKILL.md`、`scripts/kb/llm_consult.py` 的 Agent prompt 及 `AGENTS.md` 全部以本文件為底層原則。
 
 ## 5. 目前狀態

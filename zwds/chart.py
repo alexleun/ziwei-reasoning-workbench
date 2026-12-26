@@ -8,8 +8,8 @@ from pathlib import Path
 from typing import Any
 
 from .calendar import (
-    BRANCHES, STEMS, hour_ganzhi, lunar_day_ganzhi, lunar_month_stem,
-    lunar_month_solar_date_range,
+    BRANCHES, STEMS, hour_ganzhi, lunar_day_ganzhi, lunar_day_solar_date_range,
+    lunar_month_stem, lunar_month_solar_date_range,
 )
 from .errors import ChartError, InputValidationError, RuleNotFoundError
 from .rules import Ruleset, load_ruleset
@@ -635,11 +635,15 @@ def build_layers(chart: dict[str, Any], normalized: dict[str, Any], ruleset: Rul
         day_ganzhi = str(day_ganzhi)
         if len(day_ganzhi) != 2 or day_ganzhi[0] not in STEMS or day_ganzhi[1] not in BRANCHES:
             raise InputValidationError(f"Invalid day_ganzhi: {day_ganzhi!r}")
+        daily_solar_date_range = None
+        if isinstance(year, int) and not isinstance(year, bool):
+            daily_solar_date_range = lunar_day_solar_date_range(year, month, day, q_leap)
         daily = {
             "year_ganzhi": q_stem + q_branch,
             "lunar_month": month,
             "lunar_day": day,
             "leap": q_leap,
+            "solar_date_range": daily_solar_date_range,
             "day_ganzhi": day_ganzhi,
             "ming_branch": d_ming,
             "palaces": _layer_palaces(d_ming, natal_palace_by_branch, ruleset, star_positions),
@@ -663,9 +667,56 @@ def build_layers(chart: dict[str, Any], normalized: dict[str, Any], ruleset: Rul
             raise InputValidationError(f"Invalid query hour_branch: {hb!r}")
         h_ming = BRANCHES[(BR[daily["ming_branch"]] + BR[hb]) % 12]
         time_gz, _ = hour_ganzhi(daily["day_ganzhi"][0], hb)
+        candidate_rows = [
+            dict(row) for row in ruleset.table("time.shichen")["rows"]
+            if str(row.get("branch")) == hb
+        ]
+        selected_row = None
+        if isinstance(query.get("hour"), str):
+            try:
+                hh, mm = (int(x) for x in str(query["hour"]).split(":")[:2])
+                row = _shichen(ruleset, hh * 60 + mm)
+                if str(row.get("branch")) == hb:
+                    selected_row = row
+            except Exception:  # noqa: BLE001
+                selected_row = None
+        if selected_row is None and len(candidate_rows) == 1:
+            selected_row = candidate_rows[0]
+        if selected_row is not None:
+            time_range: dict[str, Any] = {
+                "branch": hb,
+                "start": selected_row.get("start"),
+                "end": selected_row.get("end"),
+                "name": selected_row.get("name"),
+                "day_part": selected_row.get("day_part") or None,
+                "basis": "shichen_table",
+                "resolved": True,
+                "ambiguous_day_part": False,
+            }
+        else:
+            time_range = {
+                "branch": hb,
+                "start": None,
+                "end": None,
+                "name": None,
+                "day_part": None,
+                "basis": "shichen_table",
+                "resolved": False,
+                "ambiguous_day_part": True,
+                "candidate_ranges": [
+                    {
+                        "name": row.get("name"),
+                        "start": row.get("start"),
+                        "end": row.get("end"),
+                        "day_part": row.get("day_part") or None,
+                    }
+                    for row in candidate_rows
+                ],
+            }
         hourly = {
             "hour_branch": hb,
             "hour_ganzhi": time_gz,
+            "time_range": time_range,
             "year_ganzhi": q_stem + q_branch,
             "ming_branch": h_ming,
             "palaces": _layer_palaces(h_ming, natal_palace_by_branch, ruleset, star_positions),

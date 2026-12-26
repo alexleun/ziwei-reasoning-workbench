@@ -1,0 +1,709 @@
+{
+  "ruleset_version": "0.5.0",
+  "samples": {
+    "duplicate_condition_groups": [
+      {
+        "ambiguity_levels": {
+          "high": 727
+        },
+        "condition_hash": "sha256:condition:62bd51f777440f472fe3fa33c1f5393832a6db0380c53ab023f91c37bd0e34d9",
+        "has_modality_tension": true,
+        "modalities": [
+          "主",
+          "原則",
+          "恐",
+          "未必",
+          "防"
+        ],
+        "rule_count": 727,
+        "rule_ids": [
+          "QUANSHU-CLAIM-RULE-V1-002-0001",
+          "QUANSHU-CLAIM-RULE-V1-002-0002",
+          "QUANSHU-CLAIM-RULE-V1-002-0003",
+          "QUANSHU-CLAIM-RULE-V1-002-0004",
+          "QUANSHU-CLAIM-RULE-V1-002-0005",
+          "QUANSHU-CLAIM-RULE-V1-002-0006",
+          "QUANSHU-CLAIM-RULE-V1-002-0007",
+          "QUANSHU-CLAIM-RULE-V1-002-0009"
+        ],
+        "truncated": true
+      },
+      {
+        "ambiguity_levels": {
+          "high": 516,
+          "unknown": 1
+        },
+        "condition_hash": "sha256:condition:f6d5b2afc21c27f6702de6d892ee835b413f01dfd34e2a9db313a15703258141",
+        "has_modality_tension": true,
+        "modalities": [
+          "主",
+          "原則",
+          "可能",
+          "恐",
+          "防"
+        ],
+        "rule_count": 517,
+        "rule_ids": [
+          "CLS-RULE-QUANSHU-V2-059-01",
+          "QUANSHU-CLAIM-RULE-V2-059-0001",
+          "QUANSHU-CLAIM-RULE-V2-059-0002",
+          "QUANSHU-CLAIM-RULE-V2-059-0003",
+          "QUANSHU-CLAIM-RULE-V2-059-0004",
+          "QUANSHU-CLAIM-RULE-V2-059-0005",
+          "QUANSHU-CLAIM-RULE-V2-059-0006",
+          "QUANSHU-CLAIM-RULE-V2-059-0007"
+        ],
+        "truncated": true
+      },
+      {
+        "ambiguity_levels": {
+          "high": 89,
+          "unknown": 15
+        },
+        "condition_hash": "sha256:condition:3c19bdf49fcec105b83a6867b2e186b43a5bd03bf0a8da50635617ba8de561ba",
+        "has_modality_tension": true,
+        "modalities": [
+          "主",
+          "原則",
+          "防"
+        ],
+        "rule_count": 104,
+        "rule_ids": [
+          "CLS-RULE-QUANSHU-V3-082-01",
+          "CLS-RULE-QUANSHU-V3-082-02",
+          "CLS-RULE-QUANSHU-V3-083-01",
+          "CLS-RULE-QUANSHU-V3-083-02",
+          "CLS-RULE-QUANSHU-V3-083-03",
+          "CLS-RULE-QUANSHU-V3-085-01",
+          "CLS-RULE-QUANSHU-V3-088-01",
+          "CLS-RULE-QUANSHU-V3-088-02"
+        ],
+        "truncated": true
+      },
+      {
+        "ambiguity_levels": {
+          "high": 32,
+          "unknown": 5
+        },
+        "condition_hash": "sha256:condition:c70bb325afda5193064708df85d6aca9a34361e827fec5564dd703da8b728acc",
+        "has_modality_tension": true,
+        "modalities": [
+          "主",
+          "原則",
+          "可能",
+          "恐"
+        ],
+        "rule_count": 37,
+        "rule_ids": [
+          "CLS-RULE-QUANSHU-V2-062-01",
+          "CLS-RULE-QUANSHU-V2-062-02",
+          "CLS-RULE-QUANSHU-V2-062-03",
+          "CLS-RULE-QUANSHU-V2-062-04",
+          "CLS-RULE-QUANSHU-V2-062-05",
+          "QUANSHU-CLAIM-RULE-V2-062-0001",
+          "QUANSHU-CLAIM-RULE-V2-062-0002",
+          "QUANSHU-CLAIM-RULE-V2-062-0003"
+        ],
+        "truncated": true
+      },
+      {
+        "ambiguity_levels": {
+          "high": 32,
+          "unknown": 5
+        },
+        "condition_hash": "sha256:condition:39af7cb2bdec225e0ed478c425d700c0c8a533922502e0b5cdc0aa2ebca151ab",
+        "has_modality_tension": false,
+        "modalities": [
+          "主",
+          "原則"
+        ],
+        "rule_count": 37,
+        "rule_ids": [
+          "CLS-RULE-QUANSHU-V2-067-01",
+          "CLS-RULE-QUANSHU-V2-067-02",
+          "CLS-RULE-QUANSHU-V2-067-03",
+          "CLS-RULE-QUANSHU-V2-067-04",
+          "CLS-RULE-QUANSHU-V2-067-05",
+          "QUANSHU-CLAIM-RULE-V2-067-0001",
+          "QUANSHU-CLAIM-RULE-V2-067-0002",
+          "QUANSHU-CLAIM-RULE-V2-067-0003"
+        ],
+        "truncated": true
+      },
+      {
+        "ambiguity_levels": {
+          "high": 32,
+          "unknown": 5
+        },
+        "condition_hash": "sha256:condition:806f9d625e062c1a24b900d2a18c0151e62198f5c39a8053790f459253a9030f",
+        "has_modality_tension": false,
+        "modalities": [
+          "主",
+          "原則",
+          "可能"
+        ],
+        "rule_count": 37,
+        "rule_ids": [
+          "CLS-RULE-QUANSHU-V2-070-01",
+          "CLS-RULE-QUANSHU-V2-070-02",
+          "CLS-RULE-QUANSHU-V2-070-03",
+          "CLS-RULE-QUANSHU-V2-070-04",
+          "CLS-RULE-QUANSHU-V2-070-05",
+          "QUANSHU-CLAIM-RULE-V2-070-0001",
+          "QUANSHU-CLAIM-RULE-V2-070-0002",
+          "QUANSHU-CLAIM-RULE-V2-070-0003"
+        ],
+        "truncated": true
+      },
+      {
+        "ambiguity_levels": {
+          "high": 29,
+          "unknown": 5
+        },
+        "condition_hash": "sha256:condition:d6b9a9456eecb05e1fe02381787d709157a001d873c6f9bb76b740aade5d31ff",
+        "has_modality_tension": true,
+        "modalities": [
+          "主",
+          "原則",
+          "防"
+        ],
+        "rule_count": 34,
+        "rule_ids": [
+          "CLS-RULE-QUANSHU-V2-063-01",
+          "CLS-RULE-QUANSHU-V2-063-02",
+          "CLS-RULE-QUANSHU-V2-063-03",
+          "CLS-RULE-QUANSHU-V2-063-04",
+          "CLS-RULE-QUANSHU-V2-063-05",
+          "QUANSHU-CLAIM-RULE-V2-063-0001",
+          "QUANSHU-CLAIM-RULE-V2-063-0002",
+          "QUANSHU-CLAIM-RULE-V2-063-0003"
+        ],
+        "truncated": true
+      },
+      {
+        "ambiguity_levels": {
+          "high": 27,
+          "unknown": 5
+        },
+        "condition_hash": "sha256:condition:97448f755a7bccca3c33c428b4af212c10620feba05e943ed445659da480dc31",
+        "has_modality_tension": false,
+        "modalities": [
+          "主",
+          "原則"
+        ],
+        "rule_count": 32,
+        "rule_ids": [
+          "CLS-RULE-QUANSHU-V2-069-01",
+          "CLS-RULE-QUANSHU-V2-069-02",
+          "CLS-RULE-QUANSHU-V2-069-03",
+          "CLS-RULE-QUANSHU-V2-069-04",
+          "CLS-RULE-QUANSHU-V2-069-05",
+          "QUANSHU-CLAIM-RULE-V2-069-0001",
+          "QUANSHU-CLAIM-RULE-V2-069-0002",
+          "QUANSHU-CLAIM-RULE-V2-069-0003"
+        ],
+        "truncated": true
+      }
+    ],
+    "modality_tension_groups": [
+      {
+        "ambiguity_levels": {
+          "high": 727
+        },
+        "assertive_rule_ids": [
+          "QUANSHU-CLAIM-RULE-V1-002-0002",
+          "QUANSHU-CLAIM-RULE-V1-002-0003",
+          "QUANSHU-CLAIM-RULE-V1-002-0016",
+          "QUANSHU-CLAIM-RULE-V1-002-0042",
+          "QUANSHU-CLAIM-RULE-V1-002-0046",
+          "QUANSHU-CLAIM-RULE-V1-003-0005",
+          "QUANSHU-CLAIM-RULE-V1-003-0009",
+          "QUANSHU-CLAIM-RULE-V1-003-0019"
+        ],
+        "cautious_rule_ids": [
+          "QUANSHU-CLAIM-RULE-V1-002-0001",
+          "QUANSHU-CLAIM-RULE-V1-002-0004",
+          "QUANSHU-CLAIM-RULE-V1-002-0029",
+          "QUANSHU-CLAIM-RULE-V1-002-0043",
+          "QUANSHU-CLAIM-RULE-V1-003-0014",
+          "QUANSHU-CLAIM-RULE-V1-003-0021",
+          "QUANSHU-CLAIM-RULE-V1-006-0007",
+          "QUANSHU-CLAIM-RULE-V1-006-0009"
+        ],
+        "condition_hash": "sha256:condition:62bd51f777440f472fe3fa33c1f5393832a6db0380c53ab023f91c37bd0e34d9",
+        "has_modality_tension": true,
+        "modalities": [
+          "主",
+          "原則",
+          "恐",
+          "未必",
+          "防"
+        ],
+        "rule_count": 727,
+        "rule_ids": [
+          "QUANSHU-CLAIM-RULE-V1-002-0001",
+          "QUANSHU-CLAIM-RULE-V1-002-0002",
+          "QUANSHU-CLAIM-RULE-V1-002-0003",
+          "QUANSHU-CLAIM-RULE-V1-002-0004",
+          "QUANSHU-CLAIM-RULE-V1-002-0005",
+          "QUANSHU-CLAIM-RULE-V1-002-0006",
+          "QUANSHU-CLAIM-RULE-V1-002-0007",
+          "QUANSHU-CLAIM-RULE-V1-002-0009"
+        ],
+        "truncated": true
+      },
+      {
+        "ambiguity_levels": {
+          "high": 516,
+          "unknown": 1
+        },
+        "assertive_rule_ids": [
+          "QUANSHU-CLAIM-RULE-V2-059-0001",
+          "QUANSHU-CLAIM-RULE-V2-059-0018",
+          "QUANSHU-CLAIM-RULE-V2-059-0023",
+          "QUANSHU-CLAIM-RULE-V2-059-0039",
+          "QUANSHU-CLAIM-RULE-V2-059-0043",
+          "QUANSHU-CLAIM-RULE-V2-059-0061",
+          "QUANSHU-CLAIM-RULE-V2-059-0063",
+          "QUANSHU-CLAIM-RULE-V2-059-0067"
+        ],
+        "cautious_rule_ids": [
+          "QUANSHU-CLAIM-RULE-V2-059-0022",
+          "QUANSHU-CLAIM-RULE-V2-059-0062",
+          "QUANSHU-CLAIM-RULE-V2-059-0066",
+          "QUANSHU-CLAIM-RULE-V2-059-0108",
+          "QUANSHU-CLAIM-RULE-V2-059-0189",
+          "QUANSHU-CLAIM-RULE-V2-059-0259",
+          "QUANSHU-CLAIM-RULE-V2-059-0303",
+          "QUANSHU-CLAIM-RULE-V2-059-0314"
+        ],
+        "condition_hash": "sha256:condition:f6d5b2afc21c27f6702de6d892ee835b413f01dfd34e2a9db313a15703258141",
+        "has_modality_tension": true,
+        "modalities": [
+          "主",
+          "原則",
+          "可能",
+          "恐",
+          "防"
+        ],
+        "rule_count": 517,
+        "rule_ids": [
+          "CLS-RULE-QUANSHU-V2-059-01",
+          "QUANSHU-CLAIM-RULE-V2-059-0001",
+          "QUANSHU-CLAIM-RULE-V2-059-0002",
+          "QUANSHU-CLAIM-RULE-V2-059-0003",
+          "QUANSHU-CLAIM-RULE-V2-059-0004",
+          "QUANSHU-CLAIM-RULE-V2-059-0005",
+          "QUANSHU-CLAIM-RULE-V2-059-0006",
+          "QUANSHU-CLAIM-RULE-V2-059-0007"
+        ],
+        "truncated": true
+      },
+      {
+        "ambiguity_levels": {
+          "high": 89,
+          "unknown": 15
+        },
+        "assertive_rule_ids": [
+          "CLS-RULE-QUANSHU-V3-082-02",
+          "CLS-RULE-QUANSHU-V3-083-02",
+          "CLS-RULE-QUANSHU-V3-083-03",
+          "CLS-RULE-QUANSHU-V3-088-05",
+          "QUANSHU-CLAIM-RULE-V3-082-0001",
+          "QUANSHU-CLAIM-RULE-V3-083-0002",
+          "QUANSHU-CLAIM-RULE-V3-083-0003",
+          "QUANSHU-CLAIM-RULE-V3-088-0005"
+        ],
+        "cautious_rule_ids": [
+          "CLS-RULE-QUANSHU-V3-088-03",
+          "QUANSHU-CLAIM-RULE-V3-088-0003",
+          "QUANSHU-CLAIM-RULE-V3-089-0002"
+        ],
+        "condition_hash": "sha256:condition:3c19bdf49fcec105b83a6867b2e186b43a5bd03bf0a8da50635617ba8de561ba",
+        "has_modality_tension": true,
+        "modalities": [
+          "主",
+          "原則",
+          "防"
+        ],
+        "rule_count": 104,
+        "rule_ids": [
+          "CLS-RULE-QUANSHU-V3-082-01",
+          "CLS-RULE-QUANSHU-V3-082-02",
+          "CLS-RULE-QUANSHU-V3-083-01",
+          "CLS-RULE-QUANSHU-V3-083-02",
+          "CLS-RULE-QUANSHU-V3-083-03",
+          "CLS-RULE-QUANSHU-V3-085-01",
+          "CLS-RULE-QUANSHU-V3-088-01",
+          "CLS-RULE-QUANSHU-V3-088-02"
+        ],
+        "truncated": true
+      },
+      {
+        "ambiguity_levels": {
+          "high": 32,
+          "unknown": 5
+        },
+        "assertive_rule_ids": [
+          "CLS-RULE-QUANSHU-V2-062-02",
+          "QUANSHU-CLAIM-RULE-V2-062-0001",
+          "QUANSHU-CLAIM-RULE-V2-062-0002",
+          "QUANSHU-CLAIM-RULE-V2-062-0003",
+          "QUANSHU-CLAIM-RULE-V2-062-0009",
+          "QUANSHU-CLAIM-RULE-V2-062-0012",
+          "QUANSHU-CLAIM-RULE-V2-062-0019",
+          "QUANSHU-CLAIM-RULE-V2-062-0021"
+        ],
+        "cautious_rule_ids": [
+          "QUANSHU-CLAIM-RULE-V2-062-0004"
+        ],
+        "condition_hash": "sha256:condition:c70bb325afda5193064708df85d6aca9a34361e827fec5564dd703da8b728acc",
+        "has_modality_tension": true,
+        "modalities": [
+          "主",
+          "原則",
+          "可能",
+          "恐"
+        ],
+        "rule_count": 37,
+        "rule_ids": [
+          "CLS-RULE-QUANSHU-V2-062-01",
+          "CLS-RULE-QUANSHU-V2-062-02",
+          "CLS-RULE-QUANSHU-V2-062-03",
+          "CLS-RULE-QUANSHU-V2-062-04",
+          "CLS-RULE-QUANSHU-V2-062-05",
+          "QUANSHU-CLAIM-RULE-V2-062-0001",
+          "QUANSHU-CLAIM-RULE-V2-062-0002",
+          "QUANSHU-CLAIM-RULE-V2-062-0003"
+        ],
+        "truncated": true
+      },
+      {
+        "ambiguity_levels": {
+          "high": 29,
+          "unknown": 5
+        },
+        "assertive_rule_ids": [
+          "CLS-RULE-QUANSHU-V2-063-04",
+          "QUANSHU-CLAIM-RULE-V2-063-0011",
+          "QUANSHU-CLAIM-RULE-V2-063-0022",
+          "QUANSHU-CLAIM-RULE-V2-063-0028"
+        ],
+        "cautious_rule_ids": [
+          "QUANSHU-CLAIM-RULE-V2-063-0006"
+        ],
+        "condition_hash": "sha256:condition:d6b9a9456eecb05e1fe02381787d709157a001d873c6f9bb76b740aade5d31ff",
+        "has_modality_tension": true,
+        "modalities": [
+          "主",
+          "原則",
+          "防"
+        ],
+        "rule_count": 34,
+        "rule_ids": [
+          "CLS-RULE-QUANSHU-V2-063-01",
+          "CLS-RULE-QUANSHU-V2-063-02",
+          "CLS-RULE-QUANSHU-V2-063-03",
+          "CLS-RULE-QUANSHU-V2-063-04",
+          "CLS-RULE-QUANSHU-V2-063-05",
+          "QUANSHU-CLAIM-RULE-V2-063-0001",
+          "QUANSHU-CLAIM-RULE-V2-063-0002",
+          "QUANSHU-CLAIM-RULE-V2-063-0003"
+        ],
+        "truncated": true
+      },
+      {
+        "ambiguity_levels": {
+          "high": 23,
+          "unknown": 5
+        },
+        "assertive_rule_ids": [
+          "CLS-RULE-QUANSHU-V2-068-04",
+          "QUANSHU-CLAIM-RULE-V2-068-0009"
+        ],
+        "cautious_rule_ids": [
+          "QUANSHU-CLAIM-RULE-V2-068-0010"
+        ],
+        "condition_hash": "sha256:condition:e1da408a5f28fb81019039d09cf2cb7e074325f79ae5ee745d2e8751e242a5ac",
+        "has_modality_tension": true,
+        "modalities": [
+          "主",
+          "原則",
+          "恐"
+        ],
+        "rule_count": 28,
+        "rule_ids": [
+          "CLS-RULE-QUANSHU-V2-068-01",
+          "CLS-RULE-QUANSHU-V2-068-02",
+          "CLS-RULE-QUANSHU-V2-068-03",
+          "CLS-RULE-QUANSHU-V2-068-04",
+          "CLS-RULE-QUANSHU-V2-068-05",
+          "QUANSHU-CLAIM-RULE-V2-068-0001",
+          "QUANSHU-CLAIM-RULE-V2-068-0002",
+          "QUANSHU-CLAIM-RULE-V2-068-0003"
+        ],
+        "truncated": true
+      },
+      {
+        "ambiguity_levels": {
+          "medium": 8,
+          "unknown": 4
+        },
+        "assertive_rule_ids": [
+          "CLS-RULE-QUANSHU-V1-012-01",
+          "QUANSHU-CLAIM-RULE-V1-012-0003",
+          "QUANSHU-CLAIM-RULE-V1-012-0005",
+          "QUANSHU-CLAIM-RULE-V1-012-0007",
+          "QUANSHU-CLAIM-RULE-V1-012-0008",
+          "QUANSHU-CLAIM-RULE-V1-012-0009"
+        ],
+        "cautious_rule_ids": [
+          "QUANSHU-CLAIM-RULE-V1-012-0001"
+        ],
+        "condition_hash": "sha256:condition:f0b5b86cd61fe0bf4e5348461b90c50cdd60156ab27a8f72179688a73dba2613",
+        "has_modality_tension": true,
+        "modalities": [
+          "主",
+          "原則",
+          "可能",
+          "恐"
+        ],
+        "rule_count": 12,
+        "rule_ids": [
+          "BASE-RULE-STAR-15",
+          "CLS-RULE-QUANSHU-V1-012-01",
+          "CLS-RULE-QUANSHU-V1-012-02",
+          "CLS-RULE-QUANSHU-V1-012-03",
+          "QUANSHU-CLAIM-RULE-V1-012-0001",
+          "QUANSHU-CLAIM-RULE-V1-012-0002",
+          "QUANSHU-CLAIM-RULE-V1-012-0003",
+          "QUANSHU-CLAIM-RULE-V1-012-0005"
+        ],
+        "truncated": true
+      },
+      {
+        "ambiguity_levels": {
+          "high": 2,
+          "unknown": 8
+        },
+        "assertive_rule_ids": [
+          "CLS-RULE-QUANSHU-V3-081-01",
+          "CLS-RULE-QUANSHU-V3-081-03",
+          "CLS-RULE-QUANSHU-V3-081-04",
+          "CLS-RULE-QUANSHU-V3-081-07",
+          "CLS-RULE-QUANSHU-V3-081-08",
+          "QUANSHU-CLAIM-RULE-V3-081-0002"
+        ],
+        "cautious_rule_ids": [
+          "CLS-RULE-QUANSHU-V3-081-06",
+          "QUANSHU-CLAIM-RULE-V3-081-0001"
+        ],
+        "condition_hash": "sha256:condition:09da80cef9f0d5cb77bacdecd794135235dfdd63746e32355412f9e8bcb4e68b",
+        "has_modality_tension": true,
+        "modalities": [
+          "主",
+          "原則",
+          "防"
+        ],
+        "rule_count": 10,
+        "rule_ids": [
+          "CLS-RULE-QUANSHU-V3-081-01",
+          "CLS-RULE-QUANSHU-V3-081-02",
+          "CLS-RULE-QUANSHU-V3-081-03",
+          "CLS-RULE-QUANSHU-V3-081-04",
+          "CLS-RULE-QUANSHU-V3-081-05",
+          "CLS-RULE-QUANSHU-V3-081-06",
+          "CLS-RULE-QUANSHU-V3-081-07",
+          "CLS-RULE-QUANSHU-V3-081-08"
+        ],
+        "truncated": true
+      }
+    ],
+    "same_claim_broad_refined_overlap": [
+      {
+        "broad_rule_ids": [
+          "QUANSHU-CLAIM-RULE-V1-012-0001"
+        ],
+        "claim_id": "QUANSHU-V1-012-0001",
+        "refined_rule_ids": [
+          "QUANSHU-REFINED-RULE-V1-012-0001-S04",
+          "QUANSHU-REFINED-RULE-V1-012-0001-S05",
+          "QUANSHU-REFINED-RULE-V1-012-0001-S06",
+          "QUANSHU-REFINED-RULE-V1-012-0001-S10",
+          "QUANSHU-REFINED-RULE-V1-012-0001-S11",
+          "QUANSHU-REFINED-RULE-V1-012-0001-S12",
+          "QUANSHU-REFINED-RULE-V1-012-0001-S13",
+          "QUANSHU-REFINED-RULE-V1-012-0001-S14",
+          "QUANSHU-REFINED-RULE-V1-012-0001-S15",
+          "QUANSHU-REFINED-RULE-V1-012-0001-S18",
+          "QUANSHU-REFINED-RULE-V1-012-0001-S19",
+          "QUANSHU-REFINED-RULE-V1-012-0001-S23"
+        ]
+      },
+      {
+        "broad_rule_ids": [
+          "QUANSHU-CLAIM-RULE-V1-019-0001"
+        ],
+        "claim_id": "QUANSHU-V1-019-0001",
+        "refined_rule_ids": [
+          "QUANSHU-REFINED-RULE-V1-019-0001-S03",
+          "QUANSHU-REFINED-RULE-V1-019-0001-S04",
+          "QUANSHU-REFINED-RULE-V1-019-0001-S05",
+          "QUANSHU-REFINED-RULE-V1-019-0001-S06",
+          "QUANSHU-REFINED-RULE-V1-019-0001-S07",
+          "QUANSHU-REFINED-RULE-V1-019-0001-S08",
+          "QUANSHU-REFINED-RULE-V1-019-0001-S09",
+          "QUANSHU-REFINED-RULE-V1-019-0001-S10",
+          "QUANSHU-REFINED-RULE-V1-019-0001-S11",
+          "QUANSHU-REFINED-RULE-V1-019-0001-S12",
+          "QUANSHU-REFINED-RULE-V1-019-0001-S13",
+          "QUANSHU-REFINED-RULE-V1-019-0001-S14"
+        ]
+      },
+      {
+        "broad_rule_ids": [
+          "QUANSHU-CLAIM-RULE-V1-023-0001"
+        ],
+        "claim_id": "QUANSHU-V1-023-0001",
+        "refined_rule_ids": [
+          "QUANSHU-REFINED-RULE-V1-023-0001-S01",
+          "QUANSHU-REFINED-RULE-V1-023-0001-S02",
+          "QUANSHU-REFINED-RULE-V1-023-0001-S06",
+          "QUANSHU-REFINED-RULE-V1-023-0001-S10",
+          "QUANSHU-REFINED-RULE-V1-023-0001-S11",
+          "QUANSHU-REFINED-RULE-V1-023-0001-S16",
+          "QUANSHU-REFINED-RULE-V1-023-0001-S22",
+          "QUANSHU-REFINED-RULE-V1-023-0001-S23",
+          "QUANSHU-REFINED-RULE-V1-023-0001-S26",
+          "QUANSHU-REFINED-RULE-V1-023-0001-S27",
+          "QUANSHU-REFINED-RULE-V1-023-0001-S28",
+          "QUANSHU-REFINED-RULE-V1-023-0001-S29"
+        ]
+      },
+      {
+        "broad_rule_ids": [
+          "QUANSHU-CLAIM-RULE-V1-022-0001"
+        ],
+        "claim_id": "QUANSHU-V1-022-0001",
+        "refined_rule_ids": [
+          "QUANSHU-REFINED-RULE-V1-022-0001-S02",
+          "QUANSHU-REFINED-RULE-V1-022-0001-S06",
+          "QUANSHU-REFINED-RULE-V1-022-0001-S07",
+          "QUANSHU-REFINED-RULE-V1-022-0001-S09",
+          "QUANSHU-REFINED-RULE-V1-022-0001-S10",
+          "QUANSHU-REFINED-RULE-V1-022-0001-S11",
+          "QUANSHU-REFINED-RULE-V1-022-0001-S12",
+          "QUANSHU-REFINED-RULE-V1-022-0001-S13",
+          "QUANSHU-REFINED-RULE-V1-022-0001-S15",
+          "QUANSHU-REFINED-RULE-V1-022-0001-S16",
+          "QUANSHU-REFINED-RULE-V1-022-0001-S17"
+        ]
+      },
+      {
+        "broad_rule_ids": [
+          "QUANSHU-CLAIM-RULE-V1-018-0001"
+        ],
+        "claim_id": "QUANSHU-V1-018-0001",
+        "refined_rule_ids": [
+          "QUANSHU-REFINED-RULE-V1-018-0001-S05",
+          "QUANSHU-REFINED-RULE-V1-018-0001-S06",
+          "QUANSHU-REFINED-RULE-V1-018-0001-S07",
+          "QUANSHU-REFINED-RULE-V1-018-0001-S08",
+          "QUANSHU-REFINED-RULE-V1-018-0001-S09",
+          "QUANSHU-REFINED-RULE-V1-018-0001-S13",
+          "QUANSHU-REFINED-RULE-V1-018-0001-S14",
+          "QUANSHU-REFINED-RULE-V1-018-0001-S19",
+          "QUANSHU-REFINED-RULE-V1-018-0001-S20",
+          "QUANSHU-REFINED-RULE-V1-018-0001-S21"
+        ]
+      },
+      {
+        "broad_rule_ids": [
+          "QUANSHU-CLAIM-RULE-V1-012-0009"
+        ],
+        "claim_id": "QUANSHU-V1-012-0009",
+        "refined_rule_ids": [
+          "QUANSHU-REFINED-RULE-V1-012-0009-S01",
+          "QUANSHU-REFINED-RULE-V1-012-0009-S02",
+          "QUANSHU-REFINED-RULE-V1-012-0009-S03",
+          "QUANSHU-REFINED-RULE-V1-012-0009-S04",
+          "QUANSHU-REFINED-RULE-V1-012-0009-S05",
+          "QUANSHU-REFINED-RULE-V1-012-0009-S06",
+          "QUANSHU-REFINED-RULE-V1-012-0009-S09",
+          "QUANSHU-REFINED-RULE-V1-012-0009-S10",
+          "QUANSHU-REFINED-RULE-V1-012-0009-S11"
+        ]
+      },
+      {
+        "broad_rule_ids": [
+          "QUANSHU-CLAIM-RULE-V1-017-0002"
+        ],
+        "claim_id": "QUANSHU-V1-017-0002",
+        "refined_rule_ids": [
+          "QUANSHU-REFINED-RULE-V1-017-0002-S01",
+          "QUANSHU-REFINED-RULE-V1-017-0002-S02",
+          "QUANSHU-REFINED-RULE-V1-017-0002-S03",
+          "QUANSHU-REFINED-RULE-V1-017-0002-S04",
+          "QUANSHU-REFINED-RULE-V1-017-0002-S05",
+          "QUANSHU-REFINED-RULE-V1-017-0002-S06",
+          "QUANSHU-REFINED-RULE-V1-017-0002-S07",
+          "QUANSHU-REFINED-RULE-V1-017-0002-S08",
+          "QUANSHU-REFINED-RULE-V1-017-0002-S10"
+        ]
+      },
+      {
+        "broad_rule_ids": [
+          "QUANSHU-CLAIM-RULE-V1-015-0001"
+        ],
+        "claim_id": "QUANSHU-V1-015-0001",
+        "refined_rule_ids": [
+          "QUANSHU-REFINED-RULE-V1-015-0001-S03",
+          "QUANSHU-REFINED-RULE-V1-015-0001-S06",
+          "QUANSHU-REFINED-RULE-V1-015-0001-S07",
+          "QUANSHU-REFINED-RULE-V1-015-0001-S08",
+          "QUANSHU-REFINED-RULE-V1-015-0001-S10",
+          "QUANSHU-REFINED-RULE-V1-015-0001-S11",
+          "QUANSHU-REFINED-RULE-V1-015-0001-S12",
+          "QUANSHU-REFINED-RULE-V1-015-0001-S14"
+        ]
+      }
+    ]
+  },
+  "schema_version": 1,
+  "summary": {
+    "background_only_broad_rules": 1628,
+    "broad_rules_with_refined_alternative": 971,
+    "by_ambiguity": {
+      "high": 1628,
+      "low": 20,
+      "medium": 120,
+      "none": 2298
+    },
+    "by_inference_eligibility": {
+      "background_only": 1628,
+      "requires_explicit_review": 120,
+      "structured_broad_candidate": 20,
+      "structured_candidate": 2298
+    },
+    "condition_groups_total": 1609,
+    "duplicate_condition_groups": 321,
+    "duplicate_condition_rule_count": 2778,
+    "largest_condition_group_rule_ids": [
+      "QUANSHU-CLAIM-RULE-V1-002-0001",
+      "QUANSHU-CLAIM-RULE-V1-002-0002",
+      "QUANSHU-CLAIM-RULE-V1-002-0003",
+      "QUANSHU-CLAIM-RULE-V1-002-0004",
+      "QUANSHU-CLAIM-RULE-V1-002-0005",
+      "QUANSHU-CLAIM-RULE-V1-002-0006",
+      "QUANSHU-CLAIM-RULE-V1-002-0007",
+      "QUANSHU-CLAIM-RULE-V1-002-0009"
+    ],
+    "largest_condition_group_size": 727,
+    "modality_tension_groups": 21,
+    "modality_tension_rule_count": 1536,
+    "note": "Deterministic structural audit only (condition signatures, modalities, source claim overlap). It is not semantic review, not expert validation and not accuracy.",
+    "refined_rules_covering_broad_claims": 1216,
+    "rules_total": 4066,
+    "same_claim_broad_refined_overlap_claims": 971
+  }
+}

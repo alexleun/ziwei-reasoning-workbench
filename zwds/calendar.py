@@ -159,6 +159,40 @@ def lunar_month_solar_date_range(year: int, month: int, leap: bool = False) -> d
         ) from exc
 
 
+def lunar_day_solar_date_range(
+    year: int, month: int, day: int, leap: bool = False
+) -> dict[str, Any] | None:
+    """Return inclusive Gregorian date range for one lunar day (deterministic).
+
+    A lunar day maps to one Gregorian date, so ``start == end`` and
+    ``day_count == 1``. Returns ``None`` when the requested lunar date does not
+    exist in that year (for example day 30 in a 29-day month) instead of guessing.
+    """
+    if isinstance(year, bool) or not isinstance(year, int) or year <= 0:
+        raise CalendarError(f"Invalid lunar year: {year!r}")
+    if isinstance(month, bool) or not isinstance(month, int) or not 1 <= month <= 12:
+        raise CalendarError(f"Invalid lunar month: {month!r}")
+    if isinstance(day, bool) or not isinstance(day, int) or not 1 <= day <= 30:
+        raise CalendarError(f"Invalid lunar day: {day!r}")
+    if not isinstance(leap, bool):
+        raise CalendarError(f"Invalid lunar leap flag: {leap!r}")
+    try:
+        lunar = Lunar.fromYmd(year, -month if leap else month, day)
+        solar = lunar.getSolar()
+        iso = f"{solar.getYear():04d}-{solar.getMonth():02d}-{solar.getDay():02d}"
+    except Exception:  # noqa: BLE001
+        return None
+    return {
+        "start": iso,
+        "end": iso,
+        "day_count": 1,
+        "lunar_month": month,
+        "lunar_day": day,
+        "leap": leap,
+        "basis": "lunar_day",
+    }
+
+
 def prev_solar_term(year: int, month: int, day: int, hour: int = 12, minute: int = 0) -> dict[str, Any]:
     data = solar_to_lunar(year, month, day, hour, minute)
     return data["prev_solar_term"]

@@ -339,6 +339,10 @@ def _validate_claim_rules(rules: list[dict[str, Any]], lines: list[str]) -> list
             expected_dis = classify_rule(rule)
             if dis.get("ambiguity_level") != expected_dis.get("ambiguity_level"):
                 errors.append(f"{rid}: disambiguation ambiguity_level out of date")
+            if dis.get("inference_eligibility") != expected_dis.get("inference_eligibility"):
+                errors.append(f"{rid}: disambiguation inference_eligibility out of date")
+            if bool(dis.get("background_only")) != bool(expected_dis.get("background_only")):
+                errors.append(f"{rid}: disambiguation background_only out of date")
             if not isinstance(dis.get("reasons"), list) or not dis.get("reasons"):
                 errors.append(f"{rid}: disambiguation reasons must be non-empty")
             if not str(dis.get("usage_note") or "").strip():

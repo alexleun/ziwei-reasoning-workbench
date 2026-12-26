@@ -45,7 +45,9 @@
 - Public-domain source：公有領域《紫微斗數全書》89 sections／2,085 claims（Wikisource attribution、revision、license metadata 保留）
 - Original method：`METHOD` **156 entries／assertions**，覆蓋底層易理五行原則、全盤觀察、時間層、高解析度流月／流日／流時規則、盤別、方法邊界及中州派方法啟發規則
 - 全部新內容仍為 `review_status: draft`；0 human-expert reviewed records；冇 expert／accuracy 宣稱
-- Broad rule ambiguity：`knowledge.search kind=rule ambiguity=high|medium|low|none` 可篩選；matched 時 refined／assertion／METHOD 規則優先於 high-ambiguity broad rule；`validate` 回報 `broad_rule_ambiguity`
+- Broad rule ambiguity／gating：`knowledge.search kind=rule ambiguity=high|medium|low|none` 可篩選；matched 時 refined／assertion／METHOD 規則優先於 high-ambiguity broad rule；high-ambiguity broad rules 為 `background_only`，`evidence.validate` 要求 acknowledgement 及 specific citation 才可作推論支持；`validate` 回報 `broad_rule_ambiguity` 同 `rule_audit`
+- Rule audit：`docs/kb/rules/inference/audit_report.json` 記錄 duplicate condition groups（321 groups／2,778 rules）、modality tension（21 groups）、same-claim broad→refined overlap（971 claims）及 background-only counts
+- Temporal windows：daily layer 有 lunar-day `solar_date_range`；hourly layer 有 `time_range`（早子／夜子 branch-only 會標示 ambiguous candidates）；`evidence.validate` 對 daily／hourly timing windows 做 deterministic schema validation
 
 ## 主要目錄
 
@@ -54,7 +56,8 @@
 - `scripts/kb/clauses.py` — classical clause schema／validator／coverage／review packet。
 - `scripts/kb/compile_classical_rules.py` — 編譯 classical clause、METHOD、assertion 規則。
 - `scripts/kb/compile_quanshu_claim_rules.py` — 編譯 QUANSHU broad claim-level 規則，嵌入 deterministic `disambiguation` metadata。
-- `scripts/kb/rule_ambiguity.py` — broad-rule ambiguity 分類（`none`／`low`／`medium`／`high`）及 summary。
+- `scripts/kb/rule_ambiguity.py` — broad-rule ambiguity 分類（`none`／`low`／`medium`／`high`）、`inference_eligibility`／`background_only` metadata 及 summary。
+- `scripts/kb/rule_audit.py` — deterministic rule overlap／modality tension audit，輸出 `docs/kb/rules/inference/audit_report.json`。
 - `scripts/kb/compile_quanshu_refined_rules.py` — 編譯 refined semantic sentence 規則（關係、簡寫星、亮度、四化疊加、宮位 context）。
 - `scripts/kb/practice.py` — qualitative practice rubric／friction diagnostics（不計 accuracy／hit-rate／learned weights）。
 - `.opencode/skills/ziwei-reasoning-workbench/SKILL.md` — 繁體中文 Agent Skill 合約。
@@ -94,7 +97,7 @@ Agent 使用流程：
 1. 先讀 `.opencode/skills/ziwei-reasoning-workbench/SKILL.md` 及 `docs/TOOL_CONTRACT.md`。
 2. 每次推斷先用 `chart.cast`／`chart.state`／`chart.transform`／`chart.diff` 取得事實，再用 `knowledge.search`／`knowledge.get` 查來源。
 3. 用 `evidence.validate` 檢查 structured output；如用 session，先 `session.call evidence.validate`，再以 `validated_output_ref` 記錄 `final_analysis`。
-4. 引用規則時留意 `disambiguation`；high-ambiguity broad rule 要先看 exact quote，並優先用 refined／assertion／METHOD 規則。
+4. 引用規則時留意 `disambiguation`；high-ambiguity broad rule 要先看 exact quote，並優先用 refined／assertion／METHOD 規則；如果引用 high-ambiguity broad rule，要加 `semantic_review` 加 `broad_rule_acknowledgement`（或 `acknowledges_broad_ambiguity=true`），而且唔可以只靠 background-only premise 支持 inference／hypothesis。
 5. 所有 outputs 保持條件性、列反證／falsifier／unknowns；不可用模型記憶、其他流派或網上資料補位；更高時間解析度不代表更高精確度。
 
 ## Clean-room 與來源政策

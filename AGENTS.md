@@ -37,7 +37,13 @@ recorded in `docs/FOUNDATIONS.md`:
   or fixed destiny, and state limitations explicitly.
 - Prefer rule layers in this order when citing: refined/assertion/classical/METHOD
   structured rules before broad QUANSHU breadth clues; inspect `disambiguation` metadata
-  and exact source quotes before using broad rules.
+  and exact source quotes before using broad rules. High-ambiguity broad rules are
+  `background_only` and require explicit `broad_rule_acknowledgement` plus a specific
+  citation before supporting an inference; check `scripts.kb.rule_audit --check` and
+  `docs/kb/rules/inference/audit_report.json` for structural overlap/tension audit.
+- Daily/hourly layer time metadata and timing-window validation must stay deterministic
+  (`basis=lunar_day` for daily; `time_range` from `time.shichen` for hourly; branch-only
+  子 must list 早子/夜子 candidates rather than guessing).
 - Keep `docs/FOUNDATIONS.md`, `README.md`, the skill, `docs/SPEC.md` and the LLM prompt
   aligned when behavior or counts change.
 

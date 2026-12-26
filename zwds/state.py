@@ -122,6 +122,7 @@ def build_state_snapshot(chart: dict[str, Any], *, layer: str = "natal") -> dict
             "leap": layer_obj.get("leap"),
             "leap_rule": layer_obj.get("leap_rule"),
             "solar_date_range": copy.deepcopy(layer_obj.get("solar_date_range")),
+            "time_range": copy.deepcopy(layer_obj.get("time_range")),
             "dou_jun": layer_obj.get("dou_jun"),
             "hour_branch": layer_obj.get("hour_branch"),
         }

@@ -150,6 +150,9 @@ The loop may call tools many times. A single call must not be required to retrie
 - Apply deterministic transformation operators (立極, 四化, 流曜, 借星, relations, pairs, interactions).
 - Support comparison/diff across layers (natal → big limit → annual → monthly → daily → hourly) and pan types, returning which palaces/stars/sihua/relations changed and how.
 - Missing layer/pan data must be reported explicitly; never silently fall back to natal.
+- Daily/hourly layers expose deterministic time metadata where derivable: daily lunar-day
+  `solar_date_range` (`basis="lunar_day"`) and hourly `time_range` from the shichen table
+  (branch-only 子 flags ambiguous early/late zi candidates instead of guessing).
 - Outputs must expose before/after evidence and operator provenance.
 
 ### FR-3 Knowledge corpus and retrieval
@@ -203,11 +206,18 @@ The loop may call tools many times. A single call must not be required to retrie
     context. Total **4,066** draft rules with `big_limit`/`annual`/`monthly`/`daily`/
     `hourly`/`pan_variant` coverage; monthly/daily/hourly include concrete high-resolution
     METHOD rules using visible/direct sihua, visible stars and opposite-relation sihua.
-    Broad rules carry `conclusion.disambiguation` metadata; `knowledge.search kind=rule`
-    supports `ambiguity=low|medium|high` filtering and specificity-aware matched ranking,
-    and `validate` reports `broad_rule_ambiguity` plus temporal per-layer
-    `rules_with_specific_condition` counts. Broad/refined rules remain draft machine
-    extraction, not human/expert-reviewed Zhongzhou-school precision.
+    Broad rules carry `conclusion.disambiguation` metadata (`ambiguity_level`,
+    `inference_eligibility`, `background_only`, `specificity`, `reasons`, usage note);
+    high-ambiguity broad rules are `background_only` and gated in `evidence.validate`
+    (acknowledgement required; background-only-only premises cannot be inference or
+    hypothesis supporting evidence without a specific citation); `knowledge.search
+    kind=rule` supports `ambiguity=low|medium|high` filtering and specificity-aware
+    matched ranking. `validate` reports `broad_rule_ambiguity`, `rule_audit` and temporal
+    per-layer `rules_with_specific_condition` counts; `scripts.kb.rule_audit` writes and
+    checks `docs/kb/rules/inference/audit_report.json` (duplicate condition groups,
+    modality tension, same-claim broad→refined overlap, background-only counts).
+    Broad/refined rules remain draft machine extraction, not human/expert-reviewed
+    Zhongzhou-school precision.
 - Provide search over:
   - entries/claims/passages by text, palace, star, sihua, relation, domain, work, section_id, entry_id, claim_id;
   - assertions and rules independently by ID, condition fields, palace/star, or text (not only as a side-effect of selected entries);
@@ -257,7 +267,7 @@ The loop may call tools many times. A single call must not be required to retrie
   1. chart/source observations with provenance (source premises include review status and premise/quote/caveat text);
   2. Agent inferences and reasoning;
   3. competing hypotheses / directions and possible changes;
-  4. timing windows with layers, conditions, counter-examples, falsifiers, status and monthly solar date range where available;
+  4. timing windows with layers, conditions, counter-examples, falsifiers, status and resolution-appropriate date/time schema (monthly lunar-month range, daily lunar-day range, hourly daily range + HH:MM time range);
   5. counter-evidence, unknowns and limitations;
   6. suggested next evidence/verification.
 - Outputs describe directions, possible changes and conditions, never fixed destiny or exact-prediction claims.

@@ -19,6 +19,9 @@
 - [x] **底層原則已記錄**：`docs/FOUNDATIONS.md`、`AGENTS.md`、README、skill 及 LLM prompt 已載明中國易變／氣理／五行／代數統計／星象為型而上、非科學非宿命及無人類專家審核；一切開發以這些原則為基礎。
 - [x] **Temporal 高解析度規則**：新增 40 條原創 METHOD draft 規則（流月 12、流日 8、流時 8、流年 4、大限 4、跨層 4），使用 `visible_sihua`／`direct_sihua`／`visible_stars`／`relation_visible_sihua.opposite` 等 layer facts；`validate` 回報 `rules_with_specific_condition`。
 - [x] **Broad-rule ambiguity**：1,768 條 broad QUANSHU rules 全部附 deterministic `disambiguation` metadata；`knowledge.search` 支援 `ambiguity` filter 及 specificity-aware matched ranking；`validate` 回報 `broad_rule_ambiguity`（high 1,628／medium 120／low 20）。
+- [x] **Background-only gating**：high-ambiguity broad rules = `inference_eligibility=background_only`；`evidence.validate` 要求 `semantic_review` + `broad_rule_acknowledgement`／`acknowledges_broad_ambiguity=true`，並且 background-only-only premise 不可作 inference premise／hypothesis supporting evidence（除非另有 specific citation）。
+- [x] **Rule audit**：`docs/kb/rules/inference/audit_report.json` 記錄 duplicate condition groups（321 groups／2,778 rules）、modality tension（21 groups）、same-claim broad→refined overlap（971 claims）及 background-only counts；`validate` 回報 `rule_audit`。
+- [x] **Daily/hourly time windows**：daily layer 有 lunar-day `solar_date_range`；hourly layer 有 `time_range`（子時 branch-only 標示早子／夜子 candidates）；`evidence.validate` 對 daily／hourly timing windows 做 deterministic schema validation。
 - [x] **Owner sign-off（release readiness）**：owner 已指示完成公眾使用前高優先項目、繁體中文介面／文件及原創中州派方法規則；**實際更改 repo visibility／公開發佈仍由 owner 另行執行**。
 
 ## 目前已交付
@@ -30,5 +33,6 @@
 - BYO source importer 及繁體中文 onboarding／quickstart。
 - 高優先 audit hardening：semantic review provenance／hard gate、`validated_output_ref` final-analysis audit、session verify/replay。
 - `docs/FOUNDATIONS.md` 底層原則（易變、氣理、五行、代數統計、星象為型而上、非科學非宿命、無人類專家）。
-- Broad-rule ambiguity metadata／filter／ranking 及 `validate` 的 `broad_rule_ambiguity` 覆蓋報告。
+- Broad-rule ambiguity metadata／filter／ranking、background-only gating、`validate` 的 `broad_rule_ambiguity` 及 `rule_audit` 報告。
+- `audit_report.json` deterministic overlap／modality tension audit；daily/hourly time metadata 及 timing-window validation。
 - `docs/SAFETY.md`、`docs/PRIVACY.md`、`docs/PUBLIC_PREVIEW_CHECKLIST.md`、`docs/QUICKSTART.md`。

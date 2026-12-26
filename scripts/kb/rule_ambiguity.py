@@ -15,6 +15,12 @@ from scripts.inference.schema import collect_predicates, is_vacuous_condition
 
 AMBIGUITY_LEVELS = ("none", "low", "medium", "high")
 AMBIGUOUS_LEVELS = {"medium", "high"}
+INFERENCE_ELIGIBILITY_BY_LEVEL = {
+    "none": "structured_candidate",
+    "low": "structured_broad_candidate",
+    "medium": "requires_explicit_review",
+    "high": "background_only",
+}
 
 
 def is_broad_rule(rule: dict[str, Any]) -> bool:
@@ -57,6 +63,8 @@ def classify_rule(rule: dict[str, Any]) -> dict[str, Any]:
             "ambiguity_level": "none",
             "ambiguous": False,
             "specificity": "structured_rule",
+            "inference_eligibility": "structured_candidate",
+            "background_only": False,
             "reasons": [],
             "requires_explicit_source_review": False,
             "usage_note": (
@@ -119,10 +127,13 @@ def classify_rule(rule: dict[str, Any]) -> dict[str, Any]:
             )
         )
     )
+    eligibility = INFERENCE_ELIGIBILITY_BY_LEVEL.get(level, "structured_candidate")
     return {
         "ambiguity_level": level,
         "ambiguous": level in AMBIGUOUS_LEVELS,
         "specificity": specificity,
+        "inference_eligibility": eligibility,
+        "background_only": level == "high",
         "reasons": sorted(set(reasons)),
         "category_tags": category_tags,
         "explicit_predicate_count": len(explicit),
@@ -137,12 +148,17 @@ def get_rule_disambiguation(rule: dict[str, Any]) -> dict[str, Any]:
     conclusion = rule.get("conclusion") if isinstance(rule.get("conclusion"), dict) else {}
     stored = conclusion.get("disambiguation")
     if isinstance(stored, dict) and stored.get("ambiguity_level") in AMBIGUITY_LEVELS:
-        return copy.deepcopy(stored)
+        out = copy.deepcopy(stored)
+        level = str(out.get("ambiguity_level"))
+        out.setdefault("inference_eligibility", INFERENCE_ELIGIBILITY_BY_LEVEL.get(level, "structured_candidate"))
+        out.setdefault("background_only", level == "high")
+        return out
     return classify_rule(rule)
 
 
 def ambiguity_summary(rules: list[dict[str, Any]]) -> dict[str, Any]:
     counts = {level: 0 for level in AMBIGUITY_LEVELS}
+    eligibility_counts: dict[str, int] = {}
     broad_total = 0
     for rule in rules:
         if not isinstance(rule, dict):
@@ -151,6 +167,8 @@ def ambiguity_summary(rules: list[dict[str, Any]]) -> dict[str, Any]:
         level = str(dis.get("ambiguity_level") or "none")
         if level in counts:
             counts[level] += 1
+        eligibility = str(dis.get("inference_eligibility") or INFERENCE_ELIGIBILITY_BY_LEVEL.get(level, "structured_candidate"))
+        eligibility_counts[eligibility] = eligibility_counts.get(eligibility, 0) + 1
         if is_broad_rule(rule):
             broad_total += 1
     ambiguous_total = counts["medium"] + counts["high"]
@@ -164,8 +182,20 @@ def ambiguity_summary(rules: list[dict[str, Any]]) -> dict[str, Any]:
         "high_ambiguity_ratio_of_broad": (
             round(counts["high"] / broad_total, 4) if broad_total else 0.0
         ),
+        "by_inference_eligibility": {
+            k: eligibility_counts[k] for k in sorted(eligibility_counts)
+        },
+        "background_only_broad_rules": counts["high"],
+        "background_only_rule_ids_sample": sorted(
+            str(r.get("rule_id"))
+            for r in rules
+            if isinstance(r, dict)
+            and is_broad_rule(r)
+            and get_rule_disambiguation(r).get("background_only")
+        )[:10],
         "note": (
-            "Ambiguity is structural/condition-based draft metadata, not semantic review; "
-            "prefer refined/assertion/METHOD rules and inspect exact source quotes before citing."
+            "Ambiguity/eligibility is structural/condition-based draft metadata, not semantic "
+            "review; high-ambiguity broad rules are background_only and require explicit "
+            "acknowledgement plus specific supporting citations before use as evidence."
         ),
     }

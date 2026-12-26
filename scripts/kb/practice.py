@@ -1222,6 +1222,8 @@ def validate_practice() -> list[str]:
             "FOUNDATIONS.md", "星象為型而上", "disambiguation", "ambiguity",
             "METHOD-TEMPORAL-RES", "rules_with_specific_condition",
             "broad_rule_ambiguity", "no human-expert review",
+            "background_only", "inference_eligibility", "broad_rule_acknowledgement",
+            "broad_rule_guardrail", "time_range", "rule_audit", "audit_report.json",
         ):
             if needle not in text:
                 errors.append(f"skill missing required guidance: {needle}")
@@ -1240,6 +1242,8 @@ def validate_practice() -> list[str]:
             "FOUNDATIONS.md", "星象為型而上", "disambiguation", "ambiguity",
             "METHOD-TEMPORAL-RES", "rules_with_specific_condition",
             "broad_rule_ambiguity", "human-expert review",
+            "background_only", "inference_eligibility", "broad_rule_acknowledgement",
+            "broad_rule_guardrail", "time_range", "rule_audit", "audit_report.json",
         ):
             if needle not in prompt:
                 errors.append(f"llm prompt missing required guidance: {needle}")

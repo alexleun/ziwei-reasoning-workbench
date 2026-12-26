@@ -194,8 +194,15 @@ Result: validated `state`, `state_hash`, `chart_hash`, `layer`, `pan_type`,
 cast with an integer query `year` include deterministic `solar_date_range`
 (`start`/`end` inclusive Gregorian dates, `day_count`, `lunar_month`, `leap`,
 `basis="lunar_month"`) on the layer and in `layer_metadata`; with `year_ganzhi`
-only it is null/omitted (no fabricated dates). `chart.state` (and compact
-summaries), `chart.transform` and `chart.diff` carry the range unchanged.
+only it is null/omitted (no fabricated dates). Daily layers cast with an integer query `year`/`month`/`day` include a deterministic
+lunar-day `solar_date_range` (`start == end`, `day_count: 1`, `lunar_month`,
+`lunar_day`, `leap`, `basis: "lunar_day"`; null when the lunar date is not derivable).
+Hourly layers include `time_range` derived from the `time.shichen` table (`start`/`end`
+HH:MM, `branch`, `name`, `day_part`, `basis: "shichen_table"`, `resolved`); when only
+`hour_branch=子` is supplied without a concrete time, metadata flags
+`resolved=false`, `ambiguous_day_part=true` and `candidate_ranges` instead of guessing.
+`chart.state` (and compact summaries), `chart.transform` and `chart.diff` preserve
+these ranges in `layer_metadata`.
 
 ### `chart.render`
 
@@ -256,7 +263,9 @@ clause), draft `method_rules.yaml` (original `METHOD` procedure rules) and draft
 assertions; `knowledge_refs` and source anchors preserved), `quanshu_claim_rules.yaml`
 (1,768 broad claim-level rules from structurally mapped QUANSHU claims with exact
 quote/line/claim anchors and deterministic `conclusion.disambiguation` metadata:
-`ambiguity_level` none/low/medium/high, `specificity`, `reasons`,
+`ambiguity_level` none/low/medium/high, `inference_eligibility`
+(structured_candidate / structured_broad_candidate / requires_explicit_review /
+background_only), `background_only` boolean, `specificity`, `reasons`,
 `requires_explicit_source_review`, `usage_note`) and `quanshu_refined_rules.yaml`
 (1,216 refined semantic sentence rules with relation-aware combos, shorthand stars,
 stacked sihua and palace/branch/brightness conditions); work/layer
@@ -278,7 +287,9 @@ conditions return `requires_palace` unless
 `palace` is supplied. `matched` is structural condition evaluation only — it does
 not verify the rule/clause textual star/subject, gender applicability, layer scope
 or semantic support, and the status legend says so. Rule cards include `disambiguation`; `ambiguity` filter returns
-only matching levels and `validate` reports `broad_rule_ambiguity` coverage. Quarantined entries and
+only matching levels and `validate` reports `broad_rule_ambiguity` and `rule_audit`
+coverage/audit summaries. High-ambiguity broad rules are `background_only` and are
+gated in `evidence.validate` (see below). Quarantined entries and
 claims/assertions/rules linked only to them are excluded from results/counts;
 direct `knowledge.get` returns `quarantined`.
 
@@ -443,8 +454,8 @@ session is supplied. Diagnostics are friction measures only, not accuracy/qualit
 scores. `improvement_actions` map findings to `feedback_target`
 (skill/retrieval/case_metadata/tool_usability) and
 `qualitative_only`/`no_accuracy_claim`/`no_weights`/`no_hit_rate_metric` flags.
-Machine flags do not establish semantic entailment; human owner review remains
-required.
+Machine flags do not establish semantic entailment; semantic support remains
+user/owner responsibility and there is no human-expert review gate.
 
 ## Session and transcript tools
 
@@ -505,7 +516,12 @@ Request `{"output": {...}}` with required layers:
   is a non-empty string or object with non-empty `status` (recommended
   `accepted`/`rejected`/`needs_review`) plus `note`/`reason`/`rejection_reason` text;
   per-premise `condition_match_review`/`application_note` text also counts as a
-  recorded review.
+  recorded review. Citing a high-ambiguity/background-only broad rule additionally
+  requires recorded `semantic_review` plus `broad_rule_acknowledgement` text or
+  `semantic_review.acknowledges_broad_ambiguity: true` (top-level
+  `broad_rule_acknowledgement` also accepted). A premise whose citations are only
+  background-only broad rule(s) cannot be used as `inferences[*].premise_ids` or
+  hypothesis `supporting_evidence` unless a specific/non-background citation is added.
 - Optional `chart_scenarios`: non-empty list (each has unique `scenario_id`/`id`,
   `birth_time`/`birth_input`/`time`/`label` text, `status` in
   `candidate`/`excluded`/`confirmed`/`needs_confirmation`, optional declared
@@ -523,10 +539,15 @@ Request `{"output": {...}}` with required layers:
   in declared evidence layers.
 - `timing_windows`: non-empty list; each window has `window_id`/`id`,
   `window`/`label`/`timeframe`, non-empty `layers`, declared `evidence_ids`,
-  non-empty `conditions`, `counter_examples`, `falsifiers`, allowed `status`;
-  windows with `monthly` layer require a valid `solar_date_range` object
-  (`start`/`end`/`day_count`/`lunar_month`/`leap`/`basis="lunar_month"`), while
-  non-monthly windows use null/omit.
+  non-empty `conditions`, `counter_examples`, `falsifiers`, allowed `status`. The
+  highest-resolution layer determines date/time schema: `monthly` requires
+  `solar_date_range` (`start`/`end`/`day_count`/`lunar_month`/`leap`/`basis="lunar_month"`);
+  `daily` requires lunar-day `solar_date_range` (`start == end`, `day_count == 1`,
+  `lunar_month`, `lunar_day`, `leap`, `basis="lunar_day"`); `hourly` requires both
+  lunar-day `solar_date_range` and `time_range` (`start`/`end` HH:MM or `24:00`,
+  optional `branch`, `day_part`, `basis` in `shichen_table`/`explicit`; start < end).
+  Non-hourly windows use null/omit `time_range`; non-monthly windows without daily
+  granularity use null/omit `solar_date_range`.
 - `unknowns`: list of strings/objects.
 
 Forbidden fixed-prediction fields (`verdict`, `destiny`, `exact_prediction`,
@@ -535,10 +556,12 @@ Forbidden fixed-prediction fields (`verdict`, `destiny`, `exact_prediction`,
 `human_review_required: true`; success returns deterministic `validation_hash`,
 `evidence_id`, `semantic_review_summary` (total recorded reviews/status counts,
 structural review counts, unreviewed/rejected IDs, warnings; machine cannot verify
-semantics) and `birth_time_guardrail`
-(uncertainty markers, scenario/event-policy presence, warnings) receipt fields;
-failure is exit 6 with errors (and
-validation_hash/evidence_id) in `error.details`. Running this tool via
+semantics), `birth_time_guardrail` (uncertainty markers, scenario/event-policy
+presence, warnings) and `broad_rule_guardrail` (cited broad rule IDs, counts by
+ambiguity, background-only IDs, acknowledged/unacknowledged IDs and
+background-only-only premise IDs); failure is exit 6 with errors (including
+`broad_rule_guardrail` when applicable) and validation_hash/evidence_id in
+`error.details`. Running this tool via
 `session.call` does not require output-internal inference evidence IDs to be
 pre-registered in the transcript and is budget-exempt for byte accounting.
 
@@ -563,11 +586,15 @@ not a replacement for the Agent CLI contract.
   review status, plus `temporal_layers` per-layer assertion/rule counts,
   layers without assertions/rules and deterministic warnings) so temporal source
   gaps are visible without claiming semantic verification or layer inactivity.
-  It also reports `counts.clauses_active`/`clauses_total` and `clause_coverage`
+  It also reports `counts.clauses_active`/`clauses_total`, `clause_coverage`
   (total, review/semantic-review breakdowns, per-work claims/sections/clauses
   coverage, covered sections with linked assertion/rule IDs, uncovered section
   count, `condition_expr_count`, linked/unlinked counts and deterministic
-  `orphan_links` diagnostics) — coverage visibility only, not expert review.
+  `orphan_links` diagnostics), `broad_rule_ambiguity` and `rule_audit` (duplicate
+  condition groups, largest group, modality-tension groups, same-claim
+  broad→refined overlap, background-only counts). The committed audit report is
+  `docs/kb/rules/inference/audit_report.json`; `python3 -m scripts.kb.rule_audit --check`
+  verifies it. These are coverage/structural diagnostics only, not expert review.
 - `benchmark` — measures representative chart/state/render/transform/diff/knowledge/
   case calls (`iterations`, `warmup`) and returns latency/result-byte metrics;
   latency is diagnostic and not a deterministic tool output.
