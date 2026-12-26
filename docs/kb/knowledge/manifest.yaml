@@ -1,5 +1,5 @@
 version: 1
-name: clean-room-demo-knowledge
+name: demo-knowledge
 schema_version: 1
 knowledge_version: 0.1.0
 files:

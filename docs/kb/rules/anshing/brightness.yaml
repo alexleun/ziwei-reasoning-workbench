@@ -2,7 +2,7 @@ version: 1
 tables:
   brightness.fourteen_main:
     description: Traditional Zi Wei Dou Shu ruleset entry brightness.fourteen_main
-      (clean-room structured parameters).
+      （原創結構化參數）.
     source:
     - TRAD-ANSING
     columns:
@@ -203,8 +203,7 @@ tables:
         紫微: 旺
     conflicts: []
   brightness.stem_stars:
-    description: Traditional Zi Wei Dou Shu ruleset entry brightness.stem_stars (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry brightness.stem_stars（原創結構化參數）.
     source:
     - TRAD-ANSING
     columns:
@@ -380,7 +379,7 @@ tables:
     conflicts: []
   brightness.branch_stars:
     description: Traditional Zi Wei Dou Shu ruleset entry brightness.branch_stars
-      (clean-room structured parameters).
+      （原創結構化參數）.
     source:
     - TRAD-ANSING
     columns:
@@ -646,8 +645,7 @@ tables:
         紅鸞: 廟
     conflicts: []
   brightness.month_stars:
-    description: Traditional Zi Wei Dou Shu ruleset entry brightness.month_stars (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry brightness.month_stars（原創結構化參數）.
     source:
     - TRAD-ANSING
     columns:
@@ -757,8 +755,7 @@ tables:
         左輔: 閑
     conflicts: []
   brightness.hour_stars:
-    description: Traditional Zi Wei Dou Shu ruleset entry brightness.hour_stars (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry brightness.hour_stars（原創結構化參數）.
     source:
     - TRAD-ANSING
     columns:
@@ -855,8 +852,7 @@ tables:
         文昌: 旺
     conflicts: []
   brightness.misc_stars:
-    description: Traditional Zi Wei Dou Shu ruleset entry brightness.misc_stars (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry brightness.misc_stars（原創結構化參數）.
     source:
     - TRAD-ANSING
     columns:

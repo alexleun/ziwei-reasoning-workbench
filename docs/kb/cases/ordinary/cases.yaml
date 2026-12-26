@@ -4,7 +4,7 @@ cases:
 - case_id: ORD-WEB-001
   source:
     source_kind: public_web_case
-    source_url: https://example.com/clean-room-demo-case
+    source_url: https://example.com/demo-case
     source_title: Clean-room synthetic demo case (not a real person)
     retrieved_at: '2026-12-25'
     anonymized: true
@@ -21,12 +21,12 @@ cases:
   presenting_topics:
   - work_career
   life_facts: []
-  notes: Synthetic clean-room demo case; not a real person and not ground truth.
+  notes: 原創示例案例；非真實人物，也不是基準答案。
   corpus_tier: calibration
 - case_id: ORD-WEB-002
   source:
     source_kind: public_web_case
-    source_url: https://example.com/clean-room-demo-case-2
+    source_url: https://example.com/demo-case-2
     source_title: Clean-room synthetic demo case 2 (not a real person)
     retrieved_at: '2026-12-26'
     anonymized: true
@@ -44,12 +44,12 @@ cases:
   - study_direction
   - career_direction
   life_facts: []
-  notes: Synthetic clean-room demo case; not a real person and not ground truth.
+  notes: 原創示例案例；非真實人物，也不是基準答案。
   corpus_tier: calibration
 - case_id: ORD-WEB-003
   source:
     source_kind: public_web_case
-    source_url: https://example.com/clean-room-demo-case-3
+    source_url: https://example.com/demo-case-3
     source_title: Clean-room synthetic demo case 3 (not a real person)
     retrieved_at: '2026-12-26'
     anonymized: true
@@ -67,12 +67,12 @@ cases:
   - relationship_direction
   - family_direction
   life_facts: []
-  notes: Synthetic clean-room demo case; not a real person and not ground truth.
+  notes: 原創示例案例；非真實人物，也不是基準答案。
   corpus_tier: calibration
 - case_id: ORD-WEB-004
   source:
     source_kind: public_web_case
-    source_url: https://example.com/clean-room-demo-case-4
+    source_url: https://example.com/demo-case-4
     source_title: Clean-room synthetic demo case 4 (not a real person)
     retrieved_at: '2026-12-26'
     anonymized: true
@@ -90,12 +90,12 @@ cases:
   - migration_direction
   - career_direction
   life_facts: []
-  notes: Synthetic clean-room demo case; not a real person and not ground truth.
+  notes: 原創示例案例；非真實人物，也不是基準答案。
   corpus_tier: collection
 - case_id: ORD-WEB-005
   source:
     source_kind: public_web_case
-    source_url: https://example.com/clean-room-demo-case-5
+    source_url: https://example.com/demo-case-5
     source_title: Clean-room synthetic demo case 5 (not a real person)
     retrieved_at: '2026-12-26'
     anonymized: true
@@ -113,5 +113,5 @@ cases:
   - study_direction
   - relationship_direction
   life_facts: []
-  notes: Synthetic clean-room demo case; not a real person and not ground truth.
+  notes: 原創示例案例；非真實人物，也不是基準答案。
   corpus_tier: collection

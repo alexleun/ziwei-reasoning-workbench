@@ -1,63 +1,62 @@
-# 知識庫（KB）— Clean Schema 與 BYO 來源匯入
+# 知識庫結構與內容
 
-本目錄是 **紫微斗數 Agent Skill + Clean-room KB 平台** 的知識庫層，包含 clean schema、project-authored draft baseline、公有領域《紫微斗數全書》匯入、原創 `METHOD` 筆記、clause／rules、synthetic demo cases 及 BYO source import 流程。
+本目錄是紫微斗數推理平台的知識庫層，包含資料結構、原創基礎資料、公開領域《紫微斗數全書》匯入內容、原創方法筆記、條文分解、規則層、示例案例與來源匯入流程。
 
-**本 repo 唔會 bundle 完整 corpus。** Clone 本 repo 不包含舊 private Project 2.2 或王亭之版權 corpus；用戶需依法提供自己擁有權利的來源，並用 `scripts.kb.import_source` 匯入（見 `docs/AGENT_ONBOARDING.md`）。本 repo 不含第三方版權 source texts、verbatim／derived passages。
+本專案未包含完整命理知識庫，也不包含第三方版權原文、逐字摘錄或衍生資料集。使用者可依 [`../AGENT_ONBOARDING.md`](../AGENT_ONBOARDING.md) 匯入自己擁有權利的公開領域、原創或已授權資料。
 
 ## 目錄結構
 
-- `section_tree.yaml` — works 及 section nodes。
-- `claims/` — line-based source claims（demo、baseline、studynotes、combos、sihua、playbook、quanshu、method）。
-- `knowledge/` — curated entries（`manifest.yaml`、`entries/*.yaml`）及 assertions（`assertions/manifest.yaml`、`assertions/entries/*.yaml`）及 generated summaries。
-- `clauses/` — classical clause layer（`manifest.yaml`、`quanshu.yaml`、`coverage.json`、`README.md`）：exact quote + claim／line anchors + subject／condition／outcome／caveats／review fields；全部 draft／needs_review（190 clauses；134 條有 executable `condition_expr`）。
-- `rules/anshing/` — 傳統安星計算參數（clean-room structured parameters）。
-- `rules/inference/` — clean-room draft 規則集：
-  - 27 seed rules（`rules.yaml`）
-  - 134 classical clause-derived rules（`classical_rules.yaml`）
-  - 156 METHOD procedure rules（`method_rules.yaml`；含 18 條易理五行底層原則、40 條高解析度時層規則及 25 條原創中州派方法啟發規則）
-  - 765 assertion-derived concrete／palace-expanded rules（`assertion_rules.yaml`）
-  - 1,768 QUANSHU broad claim-level rules（`quanshu_claim_rules.yaml`；每條附 `conclusion.disambiguation` ambiguity metadata、`inference_eligibility` 及 `background_only`）
-  - 1,216 QUANSHU refined semantic sentence rules（`quanshu_refined_rules.yaml`）
-  - source metadata（`sources.yaml`）
-  - `audit_report.json` — `scripts.kb.rule_audit` 產生的 deterministic overlap／modality tension／broad→refined coverage audit；`validate` 亦回報 `rule_audit` summary
-- `reviews/` — review records（目前 clause review packet 全部 pending；冇 human expert reviewed records）。
-- `cases/ordinary/` — synthetic demo cases；不含真人／scraped personal data。
-- `index/` — generated SQLite index 及 `summary.json`（用 `scripts.kb.index` 重建）。
-- `sources/` — project-authored、公有領域或 properly licensed source files 及 metadata。
+- `section_tree.yaml`：作品與章節樹。
+- `claims/`：逐行來源 claim，包含示例、基礎資料、學習筆記、組合、四化、流程清單、公開領域古籍與方法筆記。
+- `knowledge/`：整理後的條目與 assertion，含 manifest、條目檔與 assertion 檔。
+- `clauses/`：古籍條文分解層，包含 manifest、條文資料、覆蓋統計與說明文件。所有條文均為草稿，保留原文引文、claim 與行號範圍。
+- `rules/anshing/`：傳統安星計算所需的結構化參數。
+- `rules/inference/`：推論規則集：
+  - 27 條基礎規則（`rules.yaml`）
+  - 134 條條文規則（`classical_rules.yaml`）
+  - 156 條方法規則（`method_rules.yaml`，包含 18 條易理五行原則、40 條高解析度時間層規則與 25 條原創星曜組合方法）
+  - 765 條 assertion 延伸規則（`assertion_rules.yaml`）
+  - 1,768 條《紫微斗數全書》broad claim-level 規則（`quanshu_claim_rules.yaml`，含 `disambiguation`、`inference_eligibility` 與 `background_only` 中繼資料）
+  - 1,216 條《紫微斗數全書》精煉句規則（`quanshu_refined_rules.yaml`）
+  - 來源資訊（`sources.yaml`）
+  - 規則稽核報告（`audit_report.json`），由 `scripts.kb.rule_audit` 產生
+- `reviews/`：條文審核工具輸出（目前均為待審核狀態，尚無人類專家審核紀錄）。
+- `cases/ordinary/`：示例案例，不含真實個人資料。
+- `index/`：產生的 SQLite 索引與 `summary.json`，可使用 `python3 -m scripts.kb.index build` 重建。
+- `sources/`：原創、公開領域或合法授權的來源檔案與中繼資料。
 
-## BYO 來源匯入
+## 匯入自有來源
 
 ```bash
 python3 -m scripts.kb.import_source --input-file docs/kb/import.example.json
 ```
 
-Importer 要求 `rights_confirmed: true` 及非空 `license`；會寫入 source lines、metadata、claims、section tree、entries 及 optional assertions，然後重建 index（`--no-build` 可略過）。Request shape 見 `docs/kb/import.example.json`。
+匯入工具要求 `rights_confirmed: true` 與非空 `license`，會寫入來源文字、中繼資料、claim、章節樹、條目與可選 assertion，並重建索引。可使用 `--no-build` 略過索引重建。請求格式請參考 `docs/kb/import.example.json`。
 
-手動新增內容要沿用同一 schema：source 放 `docs/kb/sources/`、claims 放 `docs/kb/claims/`、entries 放 `docs/kb/knowledge/entries/`、assertions 放 `docs/kb/knowledge/assertions/entries/`；只有真正完成 review 後才可加入 `docs/kb/reviews/records/`。
+手動新增內容時，請沿用相同結構：來源放置於 `docs/kb/sources/`、claim 放置於 `docs/kb/claims/`、條目放置於 `docs/kb/knowledge/entries/`、assertion 放置於 `docs/kb/knowledge/assertions/entries/`。只有完成實際審核後，才可加入 `docs/kb/reviews/records/`。
 
-不可在未經許可下 commit 版權書籍、全文轉錄、verbatim passages 或 derived corpora；不可移除第三方來源的版權聲明／attribution；review status 要誠實（`draft` vs human-reviewed）。
+不得在未經許可的情況下提交版權書籍、全文轉錄、逐字摘錄或衍生資料集，也不得移除第三方來源的版權聲明與來源標示。審核狀態必須如實標示。
 
-## 目前已包含的 clean-room KB
+## 目前收錄內容
 
-- `BASELINE`（`docs/kb/baseline_import.json`）：12 宮 overview、14 主星、6 個推理概念、26 assertions + 26 rules；全部 project-authored draft。
-- `STUDYNOTES`（`docs/kb/study_notes_import.json`）：57 entries（12 宮細節、14 主星、14 輔佐煞曜、4 四化、7 layer／pan、6 method）+ 18 assertions。
-- `COMBOS`（`docs/kb/combos_import.json`）：168 palace × main-star combo entries + assertions，generic conditional wording。
-- `SIHUA_HINTS`（`docs/kb/sihua_hints_import.json`）：48 transformation × palace hints + assertions。
-- `PLAYBOOK`（`docs/kb/playbook_import.json`）：8 practical checklists + 5 assertions；layer_scope 已對齊 condition layers。
-- `QUANSHU`（`docs/kb/quanshu_import.json`）：公有領域《紫微斗數全書》卷一至卷三（zh.wikisource.org）— 89 sections／2,085 lines／459 chunked entries／27 star-palace assertions；mixed traditional／simplified source；全部 draft；source URLs／revisions／license 保留在 `docs/kb/sources/QUANSHU.meta.yaml`。
-- `clauses`（`docs/kb/clauses/quanshu.yaml`）：190 project-agent draft clauses across 66 sections；134 executable `condition_expr`；27 條 linked to draft QUANSHU assertions；全部 `draft` + `semantic_review: needs_review`；review packet 在 `docs/kb/reviews/clause-packet.json`。
-- `METHOD`（`docs/kb/method_import.json`）：156 project-authored 原創 method notes／entries／assertions，覆蓋 **18 條易變／氣理／五行／代數統計／星象為型而上底層原則**、**40 條流月／流日／流時高解析度規則及大限／流年觸發**、全盤觀察、時間層、12 宮 matrices、盤別、推理邊界及 **25 條中州派方法啟發的原創星曜組合／方法規則（自己文字，非複製）**；全部 draft；no third-party text。
-- derived rules：`classical_rules.yaml`（134）、`method_rules.yaml`（156）、`assertion_rules.yaml`（765）、`quanshu_claim_rules.yaml`（1,768 broad claim-level，附 ambiguity metadata）、`quanshu_refined_rules.yaml`（1,216 refined relation-aware sentence rules）；合共 **4,066 draft rules**。
-- 另加 5 個 synthetic demo cases 及 demo `KN-DEMO-001`／`DEMO-AS-001`／`DEMO-RULE-001`。
+- `BASELINE`（`docs/kb/baseline_import.json`）：十二宮概述、十四主星、六項推理概念、26 條 assertion 與 26 條規則，均為原創草稿。
+- `STUDYNOTES`（`docs/kb/study_notes_import.json`）：57 筆條目（十二宮細節、十四主星、十四輔佐煞曜、四化、七項時間層與盤別、六項方法）與 18 條 assertion。
+- `COMBOS`（`docs/kb/combos_import.json`）：168 筆宮位與主星組合條目及 assertion，使用一般化條件措辭。
+- `SIHUA_HINTS`（`docs/kb/sihua_hints_import.json`）：48 筆四化落宮提示與 assertion。
+- `PLAYBOOK`（`docs/kb/playbook_import.json`）：8 份實用檢查清單與 5 條 assertion。
+- `QUANSHU`（`docs/kb/quanshu_import.json`）：公開領域《紫微斗數全書》卷一至卷三（zh.wikisource.org），包含 89 個章節、2,085 行、459 筆分段條目與 27 條星曜宮位 assertion；來源網址、修訂版本與授權資料保留於 `docs/kb/sources/QUANSHU.meta.yaml`。
+- `clauses`（`docs/kb/clauses/quanshu.yaml`）：190 條草稿條文，分布於 66 個章節；134 條具可執行 `condition_expr`；27 條連結至草稿 assertion；全部為草稿並標示待語意審核。
+- `METHOD`（`docs/kb/method_import.json`）：156 筆原創方法筆記、條目與 assertion，包含 18 條易變、氣理、五行、代數統計與星象為型原則，40 條流月、流日、流時高解析度規則與大限流年觸發，以及 25 條原創星曜組合方法。
+- 規則檔：`classical_rules.yaml`（134）、`method_rules.yaml`（156）、`assertion_rules.yaml`（765）、`quanshu_claim_rules.yaml`（1,768）與 `quanshu_refined_rules.yaml`（1,216），合計 4,066 條草稿規則。
 
-## 目前 counts 與限制
+## 數量與限制
 
-目前 clean-room 總計：**929 entries／2,555 claims／449 assertions／4,066 rules／190 clauses**。
+目前總計：929 筆條目、2,555 筆 claim、449 筆 assertion、4,066 條規則與 190 條 clause。
 
-所有 baseline／study／method entries、assertions、clauses 及 rules 都是 `review_status: draft`，**未經 human-expert reviewed（本專案不設 human-expert review）**；project-authored 內容是 generic structural summary；`QUANSHU` 保留公有領域古籍及 Wikisource attribution／revisions，仍未做人手 semantic curation。`QUANSHU` broad rules 的 high-ambiguity 級別為 `background_only`，需在 `evidence.validate` 加 explicit acknowledgement；`audit_report.json` 記錄 duplicate condition groups、modality tension 及 broad→refined overlap，只作 structural audit，不是 semantic review。Clause decomposition 是 additive draft layer：exact quotes 是 source text，condition／outcome／caveats 是 derived draft fields；`reviewed` clauses 需要 approved hash-bound human/owner review record，不能由 `reviewer_type: agent` 自批。
+所有內容均為草稿，未經人類專家審核。`QUANSHU` 保留公開領域原文與 Wikisource 來源資訊，尚未完成人工語意整理。高歧義的 `QUANSHU` broad 規則標記為 `background_only`，引用時須依 `evidence.validate` 的要求提供語意檢視與具體來源。`audit_report.json` 記錄重複條件群組、語氣張力與 broad 至 refined 的重疊情形，僅供結構稽核。
 
-所有古籍古說／性別刻板／宿命式字句只作歷史文本研究，不是現代事實、專業建議或固定預測；公開發佈前仍需確認版本、司法管轄區及 license／attribution；不可匯入現代 annotated／translated editions 或王亭之原文而無合法權利。
+古籍原文與古代說法僅作歷史文本與條件檢索材料，不代表現代事實、專業建議或固定預測。匯入資料前應確認版本、授權與來源標示；不得匯入現代註解、翻譯或未授權資料。
 
-## Demo corpus
+## 示例資料
 
-`KN-DEMO-001`、`DEMO-CLAIM-001`、`DEMO-AS-001`、`DEMO-RULE-001`、`ORD-WEB-001` 是 synthetic project-authored examples，只作 tests／schema illustration；不是真人、不是 verified truth、不是 prediction labels，也不是 expert-reviewed source curation。
+`KN-DEMO-001`、`DEMO-CLAIM-001`、`DEMO-AS-001`、`DEMO-RULE-001` 與 `ORD-WEB-001` 為原創示例，僅供結構展示與測試使用，不代表真實人物、已驗證事實、預測標籤或專家審核內容。

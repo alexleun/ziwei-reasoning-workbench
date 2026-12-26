@@ -1,4 +1,4 @@
-"""Canonical JSON, deterministic hashing, provenance and version helpers (Project 2.0 v0).
+"""Canonical JSON, deterministic hashing, provenance and version helpers.
 
 This module is dependency-light and is shared by the v0 agent tool contract
 (`scripts.kb.agent_tools`) and its tests.  It deliberately contains no

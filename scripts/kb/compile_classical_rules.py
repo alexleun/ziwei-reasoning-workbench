@@ -1,4 +1,4 @@
-"""Deterministic compiler for clean-room classical and method draft rules.
+"""Deterministic compiler for original classical and method draft rules.
 
 Builds:
 - ``docs/kb/rules/inference/classical_rules.yaml`` from QUANSHU clauses carrying

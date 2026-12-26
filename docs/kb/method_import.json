@@ -1,9 +1,9 @@
 {
   "rights_confirmed": true,
-  "license": "Project-authored original clean-room method notes (draft; no third-party text)",
+  "license": "原創方法筆記（草稿；不含第三方原文）",
   "work_id": "METHOD",
-  "title": "易理五行與中州方法啟發的原創推理筆記（clean-room draft）",
-  "author": "Project contributors",
+  "title": "易理五行與原創推理方法筆記（draft）",
+  "author": "本專案貢獻者",
   "sections": [
     {
       "section_id": "METHOD-CORE",
@@ -127,8 +127,8 @@
       ]
     },
     {
-      "section_id": "METHOD-ZHONGZHOU",
-      "title": "中州派方法啟發的原創星曜組合規則（clean-room draft）",
+      "section_id": "METHOD-STAR-COMBOS",
+      "title": "原創星曜組合方法規則（draft）",
       "lines": [
         "紫微天府同宮／會照時，先看帝座統籌與天府庫藏兩種力量能否互相成全；再查輔弼、祿存與四化，不作單一富貴斷語。",
         "紫微天相同宮時，觀察帝座決斷與天相協調、文書、制度感之間的張力；要合看對宮與三方，不作必然掌權論。",
@@ -159,10 +159,10 @@
     },
     {
       "section_id": "METHOD-FOUNDATION",
-      "title": "易變氣理五行與代數統計底層原則（clean-room draft）",
+      "title": "易變氣理五行與代數統計底層原則（draft）",
       "lines": [
         "易變為體：紫微斗數以易之變易為體，時間、位置、氣勢與條件互相推移；任何盤面只是一個時點的條件模型，不是固定命運。",
-        "氣理為用：星曜取象以氣類相從，宮位是場域與位置，廟旺平陷表示相對氣勢強弱；呢啲只係模型語言，不是物理天體的直接因果。",
+        "氣理為用：星曜取象以氣類相從，宮位是場域與位置，廟旺平陷表示相對氣勢強弱；這些只是模型語言，不是物理天體的直接因果。",
         "五行生剋制化：以木火土金水的生、剋、制、化描述約束、承載、轉化與失衡；五行只作關係模型與權重語言，不作現代科學元素論。",
         "代數統計隱喻：把多星、多宮、多層、多化視為多因素組合的符號代數與條件統計；不作精確因果、概率校準、命中率或固定宿命預測。",
         "星象為型而上：星象是「型」與象徵分類，用來組織經驗、理解傾向與自我反思；不是天體決定論，也不是高精度科學。",
@@ -183,7 +183,7 @@
     },
     {
       "section_id": "METHOD-TEMPORAL-RES",
-      "title": "流月/流日/流時高解析度規則與大限流年觸發（clean-room draft）",
+      "title": "流月、流日、流時高解析度規則與大限流年觸發（draft）",
       "lines": [
         "流月命宮 visible_sihua 同時見化祿與化忌時，資源與張力並存；先分主星、對宮與三方，不作單一吉凶定論。",
         "流月命宮 direct_sihua 見化權而 visible_main_stars 非空時，觀察月內行動、責任與推動主題，並核對三方四正。",
@@ -2735,7 +2735,7 @@
     },
     {
       "entry_id": "KN-METHOD-074",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 74：紫府組合觀察",
       "subjects": {
@@ -2772,7 +2772,7 @@
     },
     {
       "entry_id": "KN-METHOD-075",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 75：紫相組合觀察",
       "subjects": {
@@ -2809,7 +2809,7 @@
     },
     {
       "entry_id": "KN-METHOD-076",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 76：紫破組合觀察",
       "subjects": {
@@ -2846,7 +2846,7 @@
     },
     {
       "entry_id": "KN-METHOD-077",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 77：紫貪組合觀察",
       "subjects": {
@@ -2883,7 +2883,7 @@
     },
     {
       "entry_id": "KN-METHOD-078",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 78：武府組合觀察",
       "subjects": {
@@ -2920,7 +2920,7 @@
     },
     {
       "entry_id": "KN-METHOD-079",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 79：武相組合觀察",
       "subjects": {
@@ -2957,7 +2957,7 @@
     },
     {
       "entry_id": "KN-METHOD-080",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 80：武殺組合觀察",
       "subjects": {
@@ -2994,7 +2994,7 @@
     },
     {
       "entry_id": "KN-METHOD-081",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 81：武破組合觀察",
       "subjects": {
@@ -3031,7 +3031,7 @@
     },
     {
       "entry_id": "KN-METHOD-082",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 82：武貪組合觀察",
       "subjects": {
@@ -3068,7 +3068,7 @@
     },
     {
       "entry_id": "KN-METHOD-083",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 83：廉府組合觀察",
       "subjects": {
@@ -3105,7 +3105,7 @@
     },
     {
       "entry_id": "KN-METHOD-084",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 84：廉相組合觀察",
       "subjects": {
@@ -3142,7 +3142,7 @@
     },
     {
       "entry_id": "KN-METHOD-085",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 85：廉殺組合觀察",
       "subjects": {
@@ -3179,7 +3179,7 @@
     },
     {
       "entry_id": "KN-METHOD-086",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 86：廉破組合觀察",
       "subjects": {
@@ -3216,7 +3216,7 @@
     },
     {
       "entry_id": "KN-METHOD-087",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 87：廉貪組合觀察",
       "subjects": {
@@ -3253,7 +3253,7 @@
     },
     {
       "entry_id": "KN-METHOD-088",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 88：同梁組合觀察",
       "subjects": {
@@ -3290,7 +3290,7 @@
     },
     {
       "entry_id": "KN-METHOD-089",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 89：同巨組合觀察",
       "subjects": {
@@ -3327,7 +3327,7 @@
     },
     {
       "entry_id": "KN-METHOD-090",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 90：機梁組合觀察",
       "subjects": {
@@ -3364,7 +3364,7 @@
     },
     {
       "entry_id": "KN-METHOD-091",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 91：機巨組合觀察",
       "subjects": {
@@ -3401,7 +3401,7 @@
     },
     {
       "entry_id": "KN-METHOD-092",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 92：陽梁組合觀察",
       "subjects": {
@@ -3438,7 +3438,7 @@
     },
     {
       "entry_id": "KN-METHOD-093",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 93：日月組合觀察",
       "subjects": {
@@ -3475,7 +3475,7 @@
     },
     {
       "entry_id": "KN-METHOD-094",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 94：星曜互涉：主星、輔佐、煞曜與對宮要合看，任何單星",
       "subjects": {
@@ -3508,7 +3508,7 @@
     },
     {
       "entry_id": "KN-METHOD-095",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 95：空宮借星：空宮先看對宮與三方借星，借入之星只作參",
       "subjects": {
@@ -3541,7 +3541,7 @@
     },
     {
       "entry_id": "KN-METHOD-096",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 96：四化層級：本命、大限、流年、流月四化分層列示，同",
       "subjects": {
@@ -3574,7 +3574,7 @@
     },
     {
       "entry_id": "KN-METHOD-097",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 97：六親與健康界線：六親與疾厄只作關係、作息與壓力主",
       "subjects": {
@@ -3606,7 +3606,7 @@
     },
     {
       "entry_id": "KN-METHOD-098",
-      "section_id": "METHOD-ZHONGZHOU",
+      "section_id": "METHOD-STAR-COMBOS",
       "domain": "auxiliary_profile",
       "title": "方法筆記 98：反證與 falsifier：每個方向要列支持、反",
       "subjects": {
@@ -3711,7 +3711,7 @@
           "line_end": 2
         }
       ],
-      "quote": "氣理為用：星曜取象以氣類相從，宮位是場域與位置，廟旺平陷表示相對氣勢強弱；呢啲只係模型語言，不是物理天體的直接因果。",
+      "quote": "氣理為用：星曜取象以氣類相從，宮位是場域與位置，廟旺平陷表示相對氣勢強弱；這些只是模型語言，不是物理天體的直接因果。",
       "related_entries": []
     },
     {
@@ -8403,7 +8403,7 @@
       "assertion_id": "METHOD-AS-074",
       "entry_id": "KN-METHOD-074",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0001"
+        "METHOD-METHOD-STAR-COMBOS-0001"
       ],
       "quote": "紫微天府同宮／會照時，先看帝座統籌與天府庫藏兩種力量能否互相成全；再查輔弼、祿存與四化，不作單一富貴斷語。",
       "layer_scope": [
@@ -8424,11 +8424,11 @@
         ]
       },
       "outcome": {
-        "summary": "紫府組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "summary": "紫府組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_combo"
+          "original_star_combo_method"
         ]
       },
       "modality": "原則",
@@ -8438,7 +8438,7 @@
       "assertion_id": "METHOD-AS-075",
       "entry_id": "KN-METHOD-075",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0002"
+        "METHOD-METHOD-STAR-COMBOS-0002"
       ],
       "quote": "紫微天相同宮時，觀察帝座決斷與天相協調、文書、制度感之間的張力；要合看對宮與三方，不作必然掌權論。",
       "layer_scope": [
@@ -8459,11 +8459,11 @@
         ]
       },
       "outcome": {
-        "summary": "紫相組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "summary": "紫相組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_combo"
+          "original_star_combo_method"
         ]
       },
       "modality": "原則",
@@ -8473,7 +8473,7 @@
       "assertion_id": "METHOD-AS-076",
       "entry_id": "KN-METHOD-076",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0003"
+        "METHOD-METHOD-STAR-COMBOS-0003"
       ],
       "quote": "紫微破軍同度時，觀察制度框架與破舊重整的拉扯；破軍主變動，需有吉化與後續承接，才可讀成開創而非只作動盪。",
       "layer_scope": [
@@ -8494,11 +8494,11 @@
         ]
       },
       "outcome": {
-        "summary": "紫破組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "summary": "紫破組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_combo"
+          "original_star_combo_method"
         ]
       },
       "modality": "原則",
@@ -8508,7 +8508,7 @@
       "assertion_id": "METHOD-AS-077",
       "entry_id": "KN-METHOD-077",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0004"
+        "METHOD-METHOD-STAR-COMBOS-0004"
       ],
       "quote": "紫微貪狼同宮時，觀察帝座威嚴與欲望探索的並存；需看廟陷、空劫與四化，不把桃花或才藝簡化為固定吉凶。",
       "layer_scope": [
@@ -8529,11 +8529,11 @@
         ]
       },
       "outcome": {
-        "summary": "紫貪組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "summary": "紫貪組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_combo"
+          "original_star_combo_method"
         ]
       },
       "modality": "原則",
@@ -8543,7 +8543,7 @@
       "assertion_id": "METHOD-AS-078",
       "entry_id": "KN-METHOD-078",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0005"
+        "METHOD-METHOD-STAR-COMBOS-0005"
       ],
       "quote": "武曲天府同宮時，觀察執行理財與庫藏保守的配合；要看祿存、昌曲與羊陀，區分穩健累積與過度保守。",
       "layer_scope": [
@@ -8564,11 +8564,11 @@
         ]
       },
       "outcome": {
-        "summary": "武府組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "summary": "武府組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_combo"
+          "original_star_combo_method"
         ]
       },
       "modality": "原則",
@@ -8578,7 +8578,7 @@
       "assertion_id": "METHOD-AS-079",
       "entry_id": "KN-METHOD-079",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0006"
+        "METHOD-METHOD-STAR-COMBOS-0006"
       ],
       "quote": "武曲天相同宮時，觀察財務執行與制度協調的互動；天相可緩和武曲剛直，但仍需看對宮沖照與四化。",
       "layer_scope": [
@@ -8599,11 +8599,11 @@
         ]
       },
       "outcome": {
-        "summary": "武相組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "summary": "武相組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_combo"
+          "original_star_combo_method"
         ]
       },
       "modality": "原則",
@@ -8613,7 +8613,7 @@
       "assertion_id": "METHOD-AS-080",
       "entry_id": "KN-METHOD-080",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0007"
+        "METHOD-METHOD-STAR-COMBOS-0007"
       ],
       "quote": "武曲七殺同度時，觀察資源決斷與高壓突破的張力；宜合看遷移、事業、羊陀火鈴，保留風險與反證。",
       "layer_scope": [
@@ -8634,11 +8634,11 @@
         ]
       },
       "outcome": {
-        "summary": "武殺組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "summary": "武殺組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_combo"
+          "original_star_combo_method"
         ]
       },
       "modality": "原則",
@@ -8648,7 +8648,7 @@
       "assertion_id": "METHOD-AS-081",
       "entry_id": "KN-METHOD-081",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0008"
+        "METHOD-METHOD-STAR-COMBOS-0008"
       ],
       "quote": "武曲破軍同宮時，觀察財務變革與重建能力；破耗並見時先看現金流、文件與時間層，不作必破或必發論。",
       "layer_scope": [
@@ -8669,11 +8669,11 @@
         ]
       },
       "outcome": {
-        "summary": "武破組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "summary": "武破組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_combo"
+          "original_star_combo_method"
         ]
       },
       "modality": "原則",
@@ -8683,7 +8683,7 @@
       "assertion_id": "METHOD-AS-082",
       "entry_id": "KN-METHOD-082",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0009"
+        "METHOD-METHOD-STAR-COMBOS-0009"
       ],
       "quote": "武曲貪狼同度時，觀察資源紀律與欲望機會的拉扯；火鈴可加強行動力，亦需防投機與過度擴張。",
       "layer_scope": [
@@ -8704,11 +8704,11 @@
         ]
       },
       "outcome": {
-        "summary": "武貪組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "summary": "武貪組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_combo"
+          "original_star_combo_method"
         ]
       },
       "modality": "原則",
@@ -8718,7 +8718,7 @@
       "assertion_id": "METHOD-AS-083",
       "entry_id": "KN-METHOD-083",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0010"
+        "METHOD-METHOD-STAR-COMBOS-0010"
       ],
       "quote": "廉貞天府同宮時，觀察規範原則與保守資源的互動；要分清廉貞的界線感與天府的穩定需求，不作單一吉凶。",
       "layer_scope": [
@@ -8739,11 +8739,11 @@
         ]
       },
       "outcome": {
-        "summary": "廉府組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "summary": "廉府組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_combo"
+          "original_star_combo_method"
         ]
       },
       "modality": "原則",
@@ -8753,7 +8753,7 @@
       "assertion_id": "METHOD-AS-084",
       "entry_id": "KN-METHOD-084",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0011"
+        "METHOD-METHOD-STAR-COMBOS-0011"
       ],
       "quote": "廉貞天相同宮時，觀察原則堅持與制度協調的張力；天相可制廉貞之激烈，但仍需看三方四正與四化。",
       "layer_scope": [
@@ -8774,11 +8774,11 @@
         ]
       },
       "outcome": {
-        "summary": "廉相組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "summary": "廉相組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_combo"
+          "original_star_combo_method"
         ]
       },
       "modality": "原則",
@@ -8788,7 +8788,7 @@
       "assertion_id": "METHOD-AS-085",
       "entry_id": "KN-METHOD-085",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0012"
+        "METHOD-METHOD-STAR-COMBOS-0012"
       ],
       "quote": "廉貞七殺同度時，觀察規範約束與開創壓力的並存；宜以專業、流程或技術責任承接，不作必然刑傷斷語。",
       "layer_scope": [
@@ -8809,11 +8809,11 @@
         ]
       },
       "outcome": {
-        "summary": "廉殺組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "summary": "廉殺組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_combo"
+          "original_star_combo_method"
         ]
       },
       "modality": "原則",
@@ -8823,7 +8823,7 @@
       "assertion_id": "METHOD-AS-086",
       "entry_id": "KN-METHOD-086",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0013"
+        "METHOD-METHOD-STAR-COMBOS-0013"
       ],
       "quote": "廉貞破軍同宮時，觀察原則重整與破舊改革的動力；需看空劫、羊陀火鈴與時間層，避免衝動破局。",
       "layer_scope": [
@@ -8844,11 +8844,11 @@
         ]
       },
       "outcome": {
-        "summary": "廉破組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "summary": "廉破組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_combo"
+          "original_star_combo_method"
         ]
       },
       "modality": "原則",
@@ -8858,7 +8858,7 @@
       "assertion_id": "METHOD-AS-087",
       "entry_id": "KN-METHOD-087",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0014"
+        "METHOD-METHOD-STAR-COMBOS-0014"
       ],
       "quote": "廉貞貪狼同度時，觀察界線、欲望與人際吸引力的張力；需看廟陷、空亡與四化，不作道德化或宿命式判斷。",
       "layer_scope": [
@@ -8879,11 +8879,11 @@
         ]
       },
       "outcome": {
-        "summary": "廉貪組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "summary": "廉貪組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_combo"
+          "original_star_combo_method"
         ]
       },
       "modality": "原則",
@@ -8893,7 +8893,7 @@
       "assertion_id": "METHOD-AS-088",
       "entry_id": "KN-METHOD-088",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0015"
+        "METHOD-METHOD-STAR-COMBOS-0015"
       ],
       "quote": "天同天梁同宮時，觀察福澤、協調與蔭庇、原則的配合；天梁可制天同之逸，但仍要注意落陷與煞曜干擾。",
       "layer_scope": [
@@ -8914,11 +8914,11 @@
         ]
       },
       "outcome": {
-        "summary": "同梁組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "summary": "同梁組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_combo"
+          "original_star_combo_method"
         ]
       },
       "modality": "原則",
@@ -8928,7 +8928,7 @@
       "assertion_id": "METHOD-AS-089",
       "entry_id": "KN-METHOD-089",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0016"
+        "METHOD-METHOD-STAR-COMBOS-0016"
       ],
       "quote": "天同巨門同宮時，觀察情緒協調與口舌是非的互動；巨門需看化祿化忌與對宮，不作必然口舌或孤克。",
       "layer_scope": [
@@ -8949,11 +8949,11 @@
         ]
       },
       "outcome": {
-        "summary": "同巨組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "summary": "同巨組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_combo"
+          "original_star_combo_method"
         ]
       },
       "modality": "原則",
@@ -8963,7 +8963,7 @@
       "assertion_id": "METHOD-AS-090",
       "entry_id": "KN-METHOD-090",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0017"
+        "METHOD-METHOD-STAR-COMBOS-0017"
       ],
       "quote": "天機天梁同宮時，觀察思考變動與原則庇蔭的配合；需看廟陷、昌曲與四化，不作單一宗教或技術定論。",
       "layer_scope": [
@@ -8984,11 +8984,11 @@
         ]
       },
       "outcome": {
-        "summary": "機梁組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "summary": "機梁組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_combo"
+          "original_star_combo_method"
         ]
       },
       "modality": "原則",
@@ -8998,7 +8998,7 @@
       "assertion_id": "METHOD-AS-091",
       "entry_id": "KN-METHOD-091",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0018"
+        "METHOD-METHOD-STAR-COMBOS-0018"
       ],
       "quote": "天機巨門同宮時，觀察策略變動與表達辯論的張力；需看對宮與流曜，保留不同解釋與反證。",
       "layer_scope": [
@@ -9019,11 +9019,11 @@
         ]
       },
       "outcome": {
-        "summary": "機巨組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "summary": "機巨組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_combo"
+          "original_star_combo_method"
         ]
       },
       "modality": "原則",
@@ -9033,7 +9033,7 @@
       "assertion_id": "METHOD-AS-092",
       "entry_id": "KN-METHOD-092",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0019"
+        "METHOD-METHOD-STAR-COMBOS-0019"
       ],
       "quote": "太陽天梁同宮／會照時，觀察公共付出與原則庇蔭的協調；需看廟陷、昌曲與四化，不作必然貴顯論。",
       "layer_scope": [
@@ -9054,11 +9054,11 @@
         ]
       },
       "outcome": {
-        "summary": "陽梁組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "summary": "陽梁組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_combo"
+          "original_star_combo_method"
         ]
       },
       "modality": "原則",
@@ -9068,7 +9068,7 @@
       "assertion_id": "METHOD-AS-093",
       "entry_id": "KN-METHOD-093",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0020"
+        "METHOD-METHOD-STAR-COMBOS-0020"
       ],
       "quote": "太陽太陰同宮／會照時，觀察外顯與內在、日生夜生的差異；不可只憑日月並見便斷吉凶，須合看廟陷與對宮。",
       "layer_scope": [
@@ -9089,11 +9089,11 @@
         ]
       },
       "outcome": {
-        "summary": "日月組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "summary": "日月組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_combo"
+          "original_star_combo_method"
         ]
       },
       "modality": "原則",
@@ -9103,7 +9103,7 @@
       "assertion_id": "METHOD-AS-094",
       "entry_id": "KN-METHOD-094",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0021"
+        "METHOD-METHOD-STAR-COMBOS-0021"
       ],
       "quote": "星曜互涉：主星、輔佐、煞曜與對宮要合看，任何單星都只作條件性權重，不作單一結論。",
       "layer_scope": [
@@ -9124,11 +9124,11 @@
         ]
       },
       "outcome": {
-        "summary": "中州派方法啟發的原創流程提示（draft）；只作條件性推理與反證檢查，不作固定斷語。",
+        "summary": "原創方法原則提示（draft）；只作條件性推理與反證檢查，不作固定斷語。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_principle"
+          "original_method_principle"
         ]
       },
       "modality": "原則",
@@ -9138,7 +9138,7 @@
       "assertion_id": "METHOD-AS-095",
       "entry_id": "KN-METHOD-095",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0022"
+        "METHOD-METHOD-STAR-COMBOS-0022"
       ],
       "quote": "空宮借星：空宮先看對宮與三方借星，借入之星只作參考，不可當成本宮正坐主星；需保留不確定性。",
       "layer_scope": [
@@ -9164,11 +9164,11 @@
         ]
       },
       "outcome": {
-        "summary": "中州派方法啟發的原創流程提示（draft）；只作條件性推理與反證檢查，不作固定斷語。",
+        "summary": "原創方法原則提示（draft）；只作條件性推理與反證檢查，不作固定斷語。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_principle"
+          "original_method_principle"
         ]
       },
       "modality": "原則",
@@ -9178,7 +9178,7 @@
       "assertion_id": "METHOD-AS-096",
       "entry_id": "KN-METHOD-096",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0023"
+        "METHOD-METHOD-STAR-COMBOS-0023"
       ],
       "quote": "四化層級：本命、大限、流年、流月四化分層列示，同星疊化與跨宮疊化要分開；不把化忌等同必然災禍。",
       "layer_scope": [
@@ -9207,11 +9207,11 @@
         ]
       },
       "outcome": {
-        "summary": "中州派方法啟發的原創流程提示（draft）；只作條件性推理與反證檢查，不作固定斷語。",
+        "summary": "原創方法原則提示（draft）；只作條件性推理與反證檢查，不作固定斷語。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_principle"
+          "original_method_principle"
         ]
       },
       "modality": "原則",
@@ -9221,7 +9221,7 @@
       "assertion_id": "METHOD-AS-097",
       "entry_id": "KN-METHOD-097",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0024"
+        "METHOD-METHOD-STAR-COMBOS-0024"
       ],
       "quote": "六親與健康界線：六親與疾厄只作關係、作息與壓力主題的條件性觀察，不作醫療診斷、婚姻結局或單一宮定論。",
       "layer_scope": [
@@ -9242,11 +9242,11 @@
         ]
       },
       "outcome": {
-        "summary": "中州派方法啟發的原創流程提示（draft）；只作條件性推理與反證檢查，不作固定斷語。",
+        "summary": "原創方法原則提示（draft）；只作條件性推理與反證檢查，不作固定斷語。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_principle"
+          "original_method_principle"
         ]
       },
       "modality": "原則",
@@ -9256,7 +9256,7 @@
       "assertion_id": "METHOD-AS-098",
       "entry_id": "KN-METHOD-098",
       "claim_ids": [
-        "METHOD-METHOD-ZHONGZHOU-0025"
+        "METHOD-METHOD-STAR-COMBOS-0025"
       ],
       "quote": "反證與 falsifier：每個方向要列支持、反證、可觀察 falsifier、競爭可能與下一步證據查詢；事件只作事後說明，不作選盤或準確率證明。",
       "layer_scope": [
@@ -9277,11 +9277,11 @@
         ]
       },
       "outcome": {
-        "summary": "中州派方法啟發的原創流程提示（draft）；只作條件性推理與反證檢查，不作固定斷語。",
+        "summary": "原創方法原則提示（draft）；只作條件性推理與反證檢查，不作固定斷語。",
         "tags": [
           "clean_room_method",
           "method_procedure",
-          "zhongzhou_inspired_principle"
+          "original_method_principle"
         ]
       },
       "modality": "原則",
@@ -9336,7 +9336,7 @@
       "claim_ids": [
         "METHOD-METHOD-FOUNDATION-0002"
       ],
-      "quote": "氣理為用：星曜取象以氣類相從，宮位是場域與位置，廟旺平陷表示相對氣勢強弱；呢啲只係模型語言，不是物理天體的直接因果。",
+      "quote": "氣理為用：星曜取象以氣類相從，宮位是場域與位置，廟旺平陷表示相對氣勢強弱；這些只是模型語言，不是物理天體的直接因果。",
       "layer_scope": [
         "natal",
         "big_limit",

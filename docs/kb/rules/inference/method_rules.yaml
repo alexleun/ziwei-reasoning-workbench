@@ -2767,7 +2767,7 @@ rules:
     - METHOD-METHOD-PAN-PALACE-0012
   review_status: draft
 - rule_id: METHOD-RULE-074
-  description: 方法流程提示 METHOD-AS-074（METHOD-ZHONGZHOU）：方法筆記 74：紫府組合觀察；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-074（METHOD-STAR-COMBOS）：方法筆記 74：紫府組合觀察；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -2786,13 +2786,13 @@ rules:
       op: contains
       value: 天府
   conclusion:
-    summary: 紫府組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。
+    summary: 紫府組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_combo
+    - original_star_combo_method
   source:
   - work: METHOD
     line_start: 74
@@ -2803,10 +2803,10 @@ rules:
   - assertion_id: METHOD-AS-074
     entry_id: KN-METHOD-074
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0001
+    - METHOD-METHOD-STAR-COMBOS-0001
   review_status: draft
 - rule_id: METHOD-RULE-075
-  description: 方法流程提示 METHOD-AS-075（METHOD-ZHONGZHOU）：方法筆記 75：紫相組合觀察；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-075（METHOD-STAR-COMBOS）：方法筆記 75：紫相組合觀察；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -2825,13 +2825,13 @@ rules:
       op: contains
       value: 天相
   conclusion:
-    summary: 紫相組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。
+    summary: 紫相組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_combo
+    - original_star_combo_method
   source:
   - work: METHOD
     line_start: 75
@@ -2842,10 +2842,10 @@ rules:
   - assertion_id: METHOD-AS-075
     entry_id: KN-METHOD-075
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0002
+    - METHOD-METHOD-STAR-COMBOS-0002
   review_status: draft
 - rule_id: METHOD-RULE-076
-  description: 方法流程提示 METHOD-AS-076（METHOD-ZHONGZHOU）：方法筆記 76：紫破組合觀察；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-076（METHOD-STAR-COMBOS）：方法筆記 76：紫破組合觀察；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -2864,13 +2864,13 @@ rules:
       op: contains
       value: 破軍
   conclusion:
-    summary: 紫破組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。
+    summary: 紫破組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_combo
+    - original_star_combo_method
   source:
   - work: METHOD
     line_start: 76
@@ -2881,10 +2881,10 @@ rules:
   - assertion_id: METHOD-AS-076
     entry_id: KN-METHOD-076
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0003
+    - METHOD-METHOD-STAR-COMBOS-0003
   review_status: draft
 - rule_id: METHOD-RULE-077
-  description: 方法流程提示 METHOD-AS-077（METHOD-ZHONGZHOU）：方法筆記 77：紫貪組合觀察；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-077（METHOD-STAR-COMBOS）：方法筆記 77：紫貪組合觀察；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -2903,13 +2903,13 @@ rules:
       op: contains
       value: 貪狼
   conclusion:
-    summary: 紫貪組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。
+    summary: 紫貪組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_combo
+    - original_star_combo_method
   source:
   - work: METHOD
     line_start: 77
@@ -2920,10 +2920,10 @@ rules:
   - assertion_id: METHOD-AS-077
     entry_id: KN-METHOD-077
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0004
+    - METHOD-METHOD-STAR-COMBOS-0004
   review_status: draft
 - rule_id: METHOD-RULE-078
-  description: 方法流程提示 METHOD-AS-078（METHOD-ZHONGZHOU）：方法筆記 78：武府組合觀察；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-078（METHOD-STAR-COMBOS）：方法筆記 78：武府組合觀察；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -2942,13 +2942,13 @@ rules:
       op: contains
       value: 天府
   conclusion:
-    summary: 武府組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。
+    summary: 武府組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_combo
+    - original_star_combo_method
   source:
   - work: METHOD
     line_start: 78
@@ -2959,10 +2959,10 @@ rules:
   - assertion_id: METHOD-AS-078
     entry_id: KN-METHOD-078
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0005
+    - METHOD-METHOD-STAR-COMBOS-0005
   review_status: draft
 - rule_id: METHOD-RULE-079
-  description: 方法流程提示 METHOD-AS-079（METHOD-ZHONGZHOU）：方法筆記 79：武相組合觀察；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-079（METHOD-STAR-COMBOS）：方法筆記 79：武相組合觀察；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -2981,13 +2981,13 @@ rules:
       op: contains
       value: 天相
   conclusion:
-    summary: 武相組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。
+    summary: 武相組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_combo
+    - original_star_combo_method
   source:
   - work: METHOD
     line_start: 79
@@ -2998,10 +2998,10 @@ rules:
   - assertion_id: METHOD-AS-079
     entry_id: KN-METHOD-079
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0006
+    - METHOD-METHOD-STAR-COMBOS-0006
   review_status: draft
 - rule_id: METHOD-RULE-080
-  description: 方法流程提示 METHOD-AS-080（METHOD-ZHONGZHOU）：方法筆記 80：武殺組合觀察；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-080（METHOD-STAR-COMBOS）：方法筆記 80：武殺組合觀察；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -3020,13 +3020,13 @@ rules:
       op: contains
       value: 七殺
   conclusion:
-    summary: 武殺組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。
+    summary: 武殺組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_combo
+    - original_star_combo_method
   source:
   - work: METHOD
     line_start: 80
@@ -3037,10 +3037,10 @@ rules:
   - assertion_id: METHOD-AS-080
     entry_id: KN-METHOD-080
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0007
+    - METHOD-METHOD-STAR-COMBOS-0007
   review_status: draft
 - rule_id: METHOD-RULE-081
-  description: 方法流程提示 METHOD-AS-081（METHOD-ZHONGZHOU）：方法筆記 81：武破組合觀察；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-081（METHOD-STAR-COMBOS）：方法筆記 81：武破組合觀察；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -3059,13 +3059,13 @@ rules:
       op: contains
       value: 破軍
   conclusion:
-    summary: 武破組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。
+    summary: 武破組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_combo
+    - original_star_combo_method
   source:
   - work: METHOD
     line_start: 81
@@ -3076,10 +3076,10 @@ rules:
   - assertion_id: METHOD-AS-081
     entry_id: KN-METHOD-081
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0008
+    - METHOD-METHOD-STAR-COMBOS-0008
   review_status: draft
 - rule_id: METHOD-RULE-082
-  description: 方法流程提示 METHOD-AS-082（METHOD-ZHONGZHOU）：方法筆記 82：武貪組合觀察；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-082（METHOD-STAR-COMBOS）：方法筆記 82：武貪組合觀察；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -3098,13 +3098,13 @@ rules:
       op: contains
       value: 貪狼
   conclusion:
-    summary: 武貪組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。
+    summary: 武貪組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_combo
+    - original_star_combo_method
   source:
   - work: METHOD
     line_start: 82
@@ -3115,10 +3115,10 @@ rules:
   - assertion_id: METHOD-AS-082
     entry_id: KN-METHOD-082
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0009
+    - METHOD-METHOD-STAR-COMBOS-0009
   review_status: draft
 - rule_id: METHOD-RULE-083
-  description: 方法流程提示 METHOD-AS-083（METHOD-ZHONGZHOU）：方法筆記 83：廉府組合觀察；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-083（METHOD-STAR-COMBOS）：方法筆記 83：廉府組合觀察；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -3137,13 +3137,13 @@ rules:
       op: contains
       value: 天府
   conclusion:
-    summary: 廉府組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。
+    summary: 廉府組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_combo
+    - original_star_combo_method
   source:
   - work: METHOD
     line_start: 83
@@ -3154,10 +3154,10 @@ rules:
   - assertion_id: METHOD-AS-083
     entry_id: KN-METHOD-083
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0010
+    - METHOD-METHOD-STAR-COMBOS-0010
   review_status: draft
 - rule_id: METHOD-RULE-084
-  description: 方法流程提示 METHOD-AS-084（METHOD-ZHONGZHOU）：方法筆記 84：廉相組合觀察；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-084（METHOD-STAR-COMBOS）：方法筆記 84：廉相組合觀察；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -3176,13 +3176,13 @@ rules:
       op: contains
       value: 天相
   conclusion:
-    summary: 廉相組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。
+    summary: 廉相組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_combo
+    - original_star_combo_method
   source:
   - work: METHOD
     line_start: 84
@@ -3193,10 +3193,10 @@ rules:
   - assertion_id: METHOD-AS-084
     entry_id: KN-METHOD-084
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0011
+    - METHOD-METHOD-STAR-COMBOS-0011
   review_status: draft
 - rule_id: METHOD-RULE-085
-  description: 方法流程提示 METHOD-AS-085（METHOD-ZHONGZHOU）：方法筆記 85：廉殺組合觀察；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-085（METHOD-STAR-COMBOS）：方法筆記 85：廉殺組合觀察；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -3215,13 +3215,13 @@ rules:
       op: contains
       value: 七殺
   conclusion:
-    summary: 廉殺組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。
+    summary: 廉殺組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_combo
+    - original_star_combo_method
   source:
   - work: METHOD
     line_start: 85
@@ -3232,10 +3232,10 @@ rules:
   - assertion_id: METHOD-AS-085
     entry_id: KN-METHOD-085
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0012
+    - METHOD-METHOD-STAR-COMBOS-0012
   review_status: draft
 - rule_id: METHOD-RULE-086
-  description: 方法流程提示 METHOD-AS-086（METHOD-ZHONGZHOU）：方法筆記 86：廉破組合觀察；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-086（METHOD-STAR-COMBOS）：方法筆記 86：廉破組合觀察；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -3254,13 +3254,13 @@ rules:
       op: contains
       value: 破軍
   conclusion:
-    summary: 廉破組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。
+    summary: 廉破組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_combo
+    - original_star_combo_method
   source:
   - work: METHOD
     line_start: 86
@@ -3271,10 +3271,10 @@ rules:
   - assertion_id: METHOD-AS-086
     entry_id: KN-METHOD-086
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0013
+    - METHOD-METHOD-STAR-COMBOS-0013
   review_status: draft
 - rule_id: METHOD-RULE-087
-  description: 方法流程提示 METHOD-AS-087（METHOD-ZHONGZHOU）：方法筆記 87：廉貪組合觀察；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-087（METHOD-STAR-COMBOS）：方法筆記 87：廉貪組合觀察；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -3293,13 +3293,13 @@ rules:
       op: contains
       value: 貪狼
   conclusion:
-    summary: 廉貪組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。
+    summary: 廉貪組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_combo
+    - original_star_combo_method
   source:
   - work: METHOD
     line_start: 87
@@ -3310,10 +3310,10 @@ rules:
   - assertion_id: METHOD-AS-087
     entry_id: KN-METHOD-087
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0014
+    - METHOD-METHOD-STAR-COMBOS-0014
   review_status: draft
 - rule_id: METHOD-RULE-088
-  description: 方法流程提示 METHOD-AS-088（METHOD-ZHONGZHOU）：方法筆記 88：同梁組合觀察；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-088（METHOD-STAR-COMBOS）：方法筆記 88：同梁組合觀察；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -3332,13 +3332,13 @@ rules:
       op: contains
       value: 天梁
   conclusion:
-    summary: 同梁組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。
+    summary: 同梁組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_combo
+    - original_star_combo_method
   source:
   - work: METHOD
     line_start: 88
@@ -3349,10 +3349,10 @@ rules:
   - assertion_id: METHOD-AS-088
     entry_id: KN-METHOD-088
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0015
+    - METHOD-METHOD-STAR-COMBOS-0015
   review_status: draft
 - rule_id: METHOD-RULE-089
-  description: 方法流程提示 METHOD-AS-089（METHOD-ZHONGZHOU）：方法筆記 89：同巨組合觀察；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-089（METHOD-STAR-COMBOS）：方法筆記 89：同巨組合觀察；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -3371,13 +3371,13 @@ rules:
       op: contains
       value: 巨門
   conclusion:
-    summary: 同巨組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。
+    summary: 同巨組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_combo
+    - original_star_combo_method
   source:
   - work: METHOD
     line_start: 89
@@ -3388,10 +3388,10 @@ rules:
   - assertion_id: METHOD-AS-089
     entry_id: KN-METHOD-089
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0016
+    - METHOD-METHOD-STAR-COMBOS-0016
   review_status: draft
 - rule_id: METHOD-RULE-090
-  description: 方法流程提示 METHOD-AS-090（METHOD-ZHONGZHOU）：方法筆記 90：機梁組合觀察；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-090（METHOD-STAR-COMBOS）：方法筆記 90：機梁組合觀察；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -3410,13 +3410,13 @@ rules:
       op: contains
       value: 天梁
   conclusion:
-    summary: 機梁組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。
+    summary: 機梁組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_combo
+    - original_star_combo_method
   source:
   - work: METHOD
     line_start: 90
@@ -3427,10 +3427,10 @@ rules:
   - assertion_id: METHOD-AS-090
     entry_id: KN-METHOD-090
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0017
+    - METHOD-METHOD-STAR-COMBOS-0017
   review_status: draft
 - rule_id: METHOD-RULE-091
-  description: 方法流程提示 METHOD-AS-091（METHOD-ZHONGZHOU）：方法筆記 91：機巨組合觀察；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-091（METHOD-STAR-COMBOS）：方法筆記 91：機巨組合觀察；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -3449,13 +3449,13 @@ rules:
       op: contains
       value: 巨門
   conclusion:
-    summary: 機巨組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。
+    summary: 機巨組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_combo
+    - original_star_combo_method
   source:
   - work: METHOD
     line_start: 91
@@ -3466,10 +3466,10 @@ rules:
   - assertion_id: METHOD-AS-091
     entry_id: KN-METHOD-091
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0018
+    - METHOD-METHOD-STAR-COMBOS-0018
   review_status: draft
 - rule_id: METHOD-RULE-092
-  description: 方法流程提示 METHOD-AS-092（METHOD-ZHONGZHOU）：方法筆記 92：陽梁組合觀察；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-092（METHOD-STAR-COMBOS）：方法筆記 92：陽梁組合觀察；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -3488,13 +3488,13 @@ rules:
       op: contains
       value: 天梁
   conclusion:
-    summary: 陽梁組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。
+    summary: 陽梁組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_combo
+    - original_star_combo_method
   source:
   - work: METHOD
     line_start: 92
@@ -3505,10 +3505,10 @@ rules:
   - assertion_id: METHOD-AS-092
     entry_id: KN-METHOD-092
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0019
+    - METHOD-METHOD-STAR-COMBOS-0019
   review_status: draft
 - rule_id: METHOD-RULE-093
-  description: 方法流程提示 METHOD-AS-093（METHOD-ZHONGZHOU）：方法筆記 93：日月組合觀察；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-093（METHOD-STAR-COMBOS）：方法筆記 93：日月組合觀察；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -3527,13 +3527,13 @@ rules:
       op: contains
       value: 太陰
   conclusion:
-    summary: 日月組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。
+    summary: 日月組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_combo
+    - original_star_combo_method
   source:
   - work: METHOD
     line_start: 93
@@ -3544,10 +3544,10 @@ rules:
   - assertion_id: METHOD-AS-093
     entry_id: KN-METHOD-093
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0020
+    - METHOD-METHOD-STAR-COMBOS-0020
   review_status: draft
 - rule_id: METHOD-RULE-094
-  description: 方法流程提示 METHOD-AS-094（METHOD-ZHONGZHOU）：方法筆記 94：星曜互涉：主星、輔佐、煞曜與對宮要合看，任何單星；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-094（METHOD-STAR-COMBOS）：方法筆記 94：星曜互涉：主星、輔佐、煞曜與對宮要合看，任何單星；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -3565,13 +3565,13 @@ rules:
       op: not_empty
       value: null
   conclusion:
-    summary: 中州派方法啟發的原創流程提示（draft）；只作條件性推理與反證檢查，不作固定斷語。
+    summary: 原創方法原則提示（draft）；只作條件性推理與反證檢查，不作固定斷語。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_principle
+    - original_method_principle
   source:
   - work: METHOD
     line_start: 94
@@ -3582,10 +3582,10 @@ rules:
   - assertion_id: METHOD-AS-094
     entry_id: KN-METHOD-094
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0021
+    - METHOD-METHOD-STAR-COMBOS-0021
   review_status: draft
 - rule_id: METHOD-RULE-095
-  description: 方法流程提示 METHOD-AS-095（METHOD-ZHONGZHOU）：方法筆記 95：空宮借星：空宮先看對宮與三方借星，借入之星只作參；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-095（METHOD-STAR-COMBOS）：方法筆記 95：空宮借星：空宮先看對宮與三方借星，借入之星只作參；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -3606,13 +3606,13 @@ rules:
       op: not_empty
       value: null
   conclusion:
-    summary: 中州派方法啟發的原創流程提示（draft）；只作條件性推理與反證檢查，不作固定斷語。
+    summary: 原創方法原則提示（draft）；只作條件性推理與反證檢查，不作固定斷語。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_principle
+    - original_method_principle
   source:
   - work: METHOD
     line_start: 95
@@ -3623,10 +3623,10 @@ rules:
   - assertion_id: METHOD-AS-095
     entry_id: KN-METHOD-095
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0022
+    - METHOD-METHOD-STAR-COMBOS-0022
   review_status: draft
 - rule_id: METHOD-RULE-096
-  description: 方法流程提示 METHOD-AS-096（METHOD-ZHONGZHOU）：方法筆記 96：四化層級：本命、大限、流年、流月四化分層列示，同；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-096（METHOD-STAR-COMBOS）：方法筆記 96：四化層級：本命、大限、流年、流月四化分層列示，同；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -3651,13 +3651,13 @@ rules:
       op: not_empty
       value: null
   conclusion:
-    summary: 中州派方法啟發的原創流程提示（draft）；只作條件性推理與反證檢查，不作固定斷語。
+    summary: 原創方法原則提示（draft）；只作條件性推理與反證檢查，不作固定斷語。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_principle
+    - original_method_principle
   source:
   - work: METHOD
     line_start: 96
@@ -3668,10 +3668,10 @@ rules:
   - assertion_id: METHOD-AS-096
     entry_id: KN-METHOD-096
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0023
+    - METHOD-METHOD-STAR-COMBOS-0023
   review_status: draft
 - rule_id: METHOD-RULE-097
-  description: 方法流程提示 METHOD-AS-097（METHOD-ZHONGZHOU）：方法筆記 97：六親與健康界線：六親與疾厄只作關係、作息與壓力主；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-097（METHOD-STAR-COMBOS）：方法筆記 97：六親與健康界線：六親與疾厄只作關係、作息與壓力主；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -3688,13 +3688,13 @@ rules:
       op: not_empty
       value: null
   conclusion:
-    summary: 中州派方法啟發的原創流程提示（draft）；只作條件性推理與反證檢查，不作固定斷語。
+    summary: 原創方法原則提示（draft）；只作條件性推理與反證檢查，不作固定斷語。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_principle
+    - original_method_principle
   source:
   - work: METHOD
     line_start: 97
@@ -3705,10 +3705,10 @@ rules:
   - assertion_id: METHOD-AS-097
     entry_id: KN-METHOD-097
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0024
+    - METHOD-METHOD-STAR-COMBOS-0024
   review_status: draft
 - rule_id: METHOD-RULE-098
-  description: 方法流程提示 METHOD-AS-098（METHOD-ZHONGZHOU）：方法筆記 98：反證與 falsifier：每個方向要列支持、反；只作 draft 流程檢查，不作固定預測。
+  description: 方法流程提示 METHOD-AS-098（METHOD-STAR-COMBOS）：方法筆記 98：反證與 falsifier：每個方向要列支持、反；只作 draft 流程檢查，不作固定預測。
   topic: core_inference
   rule_kind: procedure
   layer_scope:
@@ -3725,13 +3725,13 @@ rules:
       op: not_empty
       value: null
   conclusion:
-    summary: 中州派方法啟發的原創流程提示（draft）；只作條件性推理與反證檢查，不作固定斷語。
+    summary: 原創方法原則提示（draft）；只作條件性推理與反證檢查，不作固定斷語。
     tags:
     - clean_room_method
     - draft
     - method_procedure
     - method_rule
-    - zhongzhou_inspired_principle
+    - original_method_principle
   source:
   - work: METHOD
     line_start: 98
@@ -3742,7 +3742,7 @@ rules:
   - assertion_id: METHOD-AS-098
     entry_id: KN-METHOD-098
     claim_ids:
-    - METHOD-METHOD-ZHONGZHOU-0025
+    - METHOD-METHOD-STAR-COMBOS-0025
   review_status: draft
 - rule_id: METHOD-RULE-099
   description: 方法流程提示 METHOD-AS-099（METHOD-FOUNDATION）：原則筆記 01：易變為體；只作 draft 流程檢查，不作固定預測。
@@ -3828,7 +3828,7 @@ rules:
   - work: METHOD
     line_start: 100
     line_end: 100
-    quote: 氣理為用：星曜取象以氣類相從，宮位是場域與位置，廟旺平陷表示相對氣勢強弱；呢啲只係模型語言，不是物理天體的直接因果。
+    quote: 氣理為用：星曜取象以氣類相從，宮位是場域與位置，廟旺平陷表示相對氣勢強弱；這些只是模型語言，不是物理天體的直接因果。
     assertion_id: METHOD-AS-100
   knowledge_refs:
   - assertion_id: METHOD-AS-100

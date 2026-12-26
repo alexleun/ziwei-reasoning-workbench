@@ -1801,7 +1801,7 @@ entries:
   quote: 父母宮盤別對照：比較天盤、地盤與人盤時，重新核對父母宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
 - entry_id: KN-METHOD-074
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 74：紫府組合觀察
   subjects:
@@ -1828,7 +1828,7 @@ entries:
   quote: 紫微天府同宮／會照時，先看帝座統籌與天府庫藏兩種力量能否互相成全；再查輔弼、祿存與四化，不作單一富貴斷語。
 - entry_id: KN-METHOD-075
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 75：紫相組合觀察
   subjects:
@@ -1855,7 +1855,7 @@ entries:
   quote: 紫微天相同宮時，觀察帝座決斷與天相協調、文書、制度感之間的張力；要合看對宮與三方，不作必然掌權論。
 - entry_id: KN-METHOD-076
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 76：紫破組合觀察
   subjects:
@@ -1882,7 +1882,7 @@ entries:
   quote: 紫微破軍同度時，觀察制度框架與破舊重整的拉扯；破軍主變動，需有吉化與後續承接，才可讀成開創而非只作動盪。
 - entry_id: KN-METHOD-077
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 77：紫貪組合觀察
   subjects:
@@ -1909,7 +1909,7 @@ entries:
   quote: 紫微貪狼同宮時，觀察帝座威嚴與欲望探索的並存；需看廟陷、空劫與四化，不把桃花或才藝簡化為固定吉凶。
 - entry_id: KN-METHOD-078
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 78：武府組合觀察
   subjects:
@@ -1936,7 +1936,7 @@ entries:
   quote: 武曲天府同宮時，觀察執行理財與庫藏保守的配合；要看祿存、昌曲與羊陀，區分穩健累積與過度保守。
 - entry_id: KN-METHOD-079
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 79：武相組合觀察
   subjects:
@@ -1963,7 +1963,7 @@ entries:
   quote: 武曲天相同宮時，觀察財務執行與制度協調的互動；天相可緩和武曲剛直，但仍需看對宮沖照與四化。
 - entry_id: KN-METHOD-080
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 80：武殺組合觀察
   subjects:
@@ -1990,7 +1990,7 @@ entries:
   quote: 武曲七殺同度時，觀察資源決斷與高壓突破的張力；宜合看遷移、事業、羊陀火鈴，保留風險與反證。
 - entry_id: KN-METHOD-081
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 81：武破組合觀察
   subjects:
@@ -2017,7 +2017,7 @@ entries:
   quote: 武曲破軍同宮時，觀察財務變革與重建能力；破耗並見時先看現金流、文件與時間層，不作必破或必發論。
 - entry_id: KN-METHOD-082
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 82：武貪組合觀察
   subjects:
@@ -2044,7 +2044,7 @@ entries:
   quote: 武曲貪狼同度時，觀察資源紀律與欲望機會的拉扯；火鈴可加強行動力，亦需防投機與過度擴張。
 - entry_id: KN-METHOD-083
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 83：廉府組合觀察
   subjects:
@@ -2071,7 +2071,7 @@ entries:
   quote: 廉貞天府同宮時，觀察規範原則與保守資源的互動；要分清廉貞的界線感與天府的穩定需求，不作單一吉凶。
 - entry_id: KN-METHOD-084
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 84：廉相組合觀察
   subjects:
@@ -2098,7 +2098,7 @@ entries:
   quote: 廉貞天相同宮時，觀察原則堅持與制度協調的張力；天相可制廉貞之激烈，但仍需看三方四正與四化。
 - entry_id: KN-METHOD-085
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 85：廉殺組合觀察
   subjects:
@@ -2125,7 +2125,7 @@ entries:
   quote: 廉貞七殺同度時，觀察規範約束與開創壓力的並存；宜以專業、流程或技術責任承接，不作必然刑傷斷語。
 - entry_id: KN-METHOD-086
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 86：廉破組合觀察
   subjects:
@@ -2152,7 +2152,7 @@ entries:
   quote: 廉貞破軍同宮時，觀察原則重整與破舊改革的動力；需看空劫、羊陀火鈴與時間層，避免衝動破局。
 - entry_id: KN-METHOD-087
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 87：廉貪組合觀察
   subjects:
@@ -2179,7 +2179,7 @@ entries:
   quote: 廉貞貪狼同度時，觀察界線、欲望與人際吸引力的張力；需看廟陷、空亡與四化，不作道德化或宿命式判斷。
 - entry_id: KN-METHOD-088
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 88：同梁組合觀察
   subjects:
@@ -2206,7 +2206,7 @@ entries:
   quote: 天同天梁同宮時，觀察福澤、協調與蔭庇、原則的配合；天梁可制天同之逸，但仍要注意落陷與煞曜干擾。
 - entry_id: KN-METHOD-089
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 89：同巨組合觀察
   subjects:
@@ -2233,7 +2233,7 @@ entries:
   quote: 天同巨門同宮時，觀察情緒協調與口舌是非的互動；巨門需看化祿化忌與對宮，不作必然口舌或孤克。
 - entry_id: KN-METHOD-090
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 90：機梁組合觀察
   subjects:
@@ -2260,7 +2260,7 @@ entries:
   quote: 天機天梁同宮時，觀察思考變動與原則庇蔭的配合；需看廟陷、昌曲與四化，不作單一宗教或技術定論。
 - entry_id: KN-METHOD-091
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 91：機巨組合觀察
   subjects:
@@ -2287,7 +2287,7 @@ entries:
   quote: 天機巨門同宮時，觀察策略變動與表達辯論的張力；需看對宮與流曜，保留不同解釋與反證。
 - entry_id: KN-METHOD-092
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 92：陽梁組合觀察
   subjects:
@@ -2314,7 +2314,7 @@ entries:
   quote: 太陽天梁同宮／會照時，觀察公共付出與原則庇蔭的協調；需看廟陷、昌曲與四化，不作必然貴顯論。
 - entry_id: KN-METHOD-093
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 93：日月組合觀察
   subjects:
@@ -2341,7 +2341,7 @@ entries:
   quote: 太陽太陰同宮／會照時，觀察外顯與內在、日生夜生的差異；不可只憑日月並見便斷吉凶，須合看廟陷與對宮。
 - entry_id: KN-METHOD-094
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 94：星曜互涉：主星、輔佐、煞曜與對宮要合看，任何單星
   subjects:
@@ -2365,7 +2365,7 @@ entries:
   quote: 星曜互涉：主星、輔佐、煞曜與對宮要合看，任何單星都只作條件性權重，不作單一結論。
 - entry_id: KN-METHOD-095
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 95：空宮借星：空宮先看對宮與三方借星，借入之星只作參
   subjects:
@@ -2389,7 +2389,7 @@ entries:
   quote: 空宮借星：空宮先看對宮與三方借星，借入之星只作參考，不可當成本宮正坐主星；需保留不確定性。
 - entry_id: KN-METHOD-096
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 96：四化層級：本命、大限、流年、流月四化分層列示，同
   subjects:
@@ -2413,7 +2413,7 @@ entries:
   quote: 四化層級：本命、大限、流年、流月四化分層列示，同星疊化與跨宮疊化要分開；不把化忌等同必然災禍。
 - entry_id: KN-METHOD-097
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 97：六親與健康界線：六親與疾厄只作關係、作息與壓力主
   subjects:
@@ -2436,7 +2436,7 @@ entries:
   quote: 六親與健康界線：六親與疾厄只作關係、作息與壓力主題的條件性觀察，不作醫療診斷、婚姻結局或單一宮定論。
 - entry_id: KN-METHOD-098
   work: METHOD
-  section_id: METHOD-ZHONGZHOU
+  section_id: METHOD-STAR-COMBOS
   domain: auxiliary_profile
   title: 方法筆記 98：反證與 falsifier：每個方向要列支持、反
   subjects:
@@ -2514,7 +2514,7 @@ entries:
   line_spans:
   - line_start: 100
     line_end: 100
-  quote: 氣理為用：星曜取象以氣類相從，宮位是場域與位置，廟旺平陷表示相對氣勢強弱；呢啲只係模型語言，不是物理天體的直接因果。
+  quote: 氣理為用：星曜取象以氣類相從，宮位是場域與位置，廟旺平陷表示相對氣勢強弱；這些只是模型語言，不是物理天體的直接因果。
 - entry_id: KN-METHOD-101
   work: METHOD
   section_id: METHOD-FOUNDATION

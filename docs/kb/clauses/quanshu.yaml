@@ -31,11 +31,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-002-0001 (V1-002 太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-002-0001 (V1-002 太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -71,11 +71,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-002-0002 (V1-002 太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-002-0002 (V1-002 太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -110,11 +110,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-002-0003 (V1-002 太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-002-0003 (V1-002 太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -150,11 +150,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-002-0004 (V1-002 太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-002-0004 (V1-002 太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -189,11 +189,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-002-0007 (V1-002 太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-002-0007 (V1-002 太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -229,11 +229,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-002-0026 (V1-002 太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-002-0026 (V1-002 太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -269,11 +269,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-002-0032 (V1-002 太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-002-0032 (V1-002 太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -311,11 +311,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-002-0034 (V1-002 太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-002-0034 (V1-002 太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -353,11 +353,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-002-0039 (V1-002 太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-002-0039 (V1-002 太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -392,11 +392,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-002-0046 (V1-002 太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-002-0046 (V1-002 太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -433,11 +433,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-003-0009 (V1-003 形性賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-003-0009 (V1-003 形性賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -472,11 +472,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-003-0022 (V1-003 形性賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-003-0022 (V1-003 形性賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -511,11 +511,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-003-0026 (V1-003 形性賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-003-0026 (V1-003 形性賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -551,11 +551,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-003-0028 (V1-003 形性賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-003-0028 (V1-003 形性賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -590,11 +590,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-003-0029 (V1-003 形性賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-003-0029 (V1-003 形性賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -636,11 +636,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-004-0003 (V1-004 星垣論); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-004-0003 (V1-004 星垣論); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -680,11 +680,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-004-0006 (V1-004 星垣論); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-004-0006 (V1-004 星垣論); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -721,11 +721,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-004-0007 (V1-004 星垣論); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-004-0007 (V1-004 星垣論); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -762,11 +762,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-005-0002 (V1-005 斗數準繩); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-005-0002 (V1-005 斗數準繩); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -801,11 +801,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-005-0005 (V1-005 斗數準繩); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-005-0005 (V1-005 斗數準繩); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -840,11 +840,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-005-0006 (V1-005 斗數準繩); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-005-0006 (V1-005 斗數準繩); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -879,11 +879,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-005-0009 (V1-005 斗數準繩); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-005-0009 (V1-005 斗數準繩); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -918,11 +918,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-005-0013 (V1-005 斗數準繩); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-005-0013 (V1-005 斗數準繩); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -958,11 +958,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-006-0005 (V1-006 斗數發微論); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-006-0005 (V1-006 斗數發微論); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -997,11 +997,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-006-0006 (V1-006 斗數發微論); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-006-0006 (V1-006 斗數發微論); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -1036,11 +1036,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-006-0007 (V1-006 斗數發微論); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-006-0007 (V1-006 斗數發微論); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -1077,11 +1077,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-006-0009 (V1-006 斗數發微論); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-006-0009 (V1-006 斗數發微論); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -1116,11 +1116,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-006-0010 (V1-006 斗數發微論); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-006-0010 (V1-006 斗數發微論); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -1156,11 +1156,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-007-0005 (V1-007 重補斗數彀率); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-007-0005 (V1-007 重補斗數彀率); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -1196,11 +1196,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-007-0008 (V1-007 重補斗數彀率); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-007-0008 (V1-007 重補斗數彀率); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -1237,11 +1237,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-007-0013 (V1-007 重補斗數彀率); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-007-0013 (V1-007 重補斗數彀率); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -1278,11 +1278,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-007-0015 (V1-007 重補斗數彀率); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-007-0015 (V1-007 重補斗數彀率); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -1317,11 +1317,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-008-0001 (V1-008 增補太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-008-0001 (V1-008 增補太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -1357,11 +1357,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-008-0013 (V1-008 增補太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-008-0013 (V1-008 增補太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -1396,11 +1396,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-008-0020 (V1-008 增補太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-008-0020 (V1-008 增補太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -1437,11 +1437,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-008-0022 (V1-008 增補太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-008-0022 (V1-008 增補太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -1477,11 +1477,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-008-0029 (V1-008 增補太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-008-0029 (V1-008 增補太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -1524,11 +1524,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-010-0008 (V1-010 問紫微所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-010-0008 (V1-010 問紫微所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-010
@@ -1570,11 +1570,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-010-0020 (V1-010 問紫微所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-010-0020 (V1-010 問紫微所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -1614,11 +1614,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-010-0023 (V1-010 問紫微所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-010-0023 (V1-010 問紫微所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -1662,11 +1662,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-010-0026 (V1-010 問紫微所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-010-0026 (V1-010 問紫微所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -1707,11 +1707,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-011-0005 (V1-011 問天機所主如何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-011-0005 (V1-011 問天機所主如何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-011
@@ -1754,11 +1754,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-011-0006 (V1-011 問天機所主如何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-011-0006 (V1-011 問天機所主如何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -1798,11 +1798,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-011-0009 (V1-011 問天機所主如何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-011-0009 (V1-011 問天機所主如何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -1843,11 +1843,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-012-0005 (V1-012 問太陽所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-012-0005 (V1-012 問太陽所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-012
@@ -1890,11 +1890,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-012-0006 (V1-012 問太陽所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-012-0006 (V1-012 問太陽所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -1934,11 +1934,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-012-0007 (V1-012 問太陽所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-012-0007 (V1-012 問太陽所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -1979,11 +1979,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-013-0001 (V1-013 問武曲星所主為何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-013-0001 (V1-013 問武曲星所主為何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-013
@@ -2024,11 +2024,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-013-0001 (V1-013 問武曲星所主為何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-013-0001 (V1-013 問武曲星所主為何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -2073,11 +2073,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-013-0002 (V1-013 問武曲星所主為何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-013-0002 (V1-013 問武曲星所主為何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -2118,11 +2118,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-014-0001 (V1-014 問天同星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-014-0001 (V1-014 問天同星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-014
@@ -2164,11 +2164,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-014-0002 (V1-014 問天同星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-014-0002 (V1-014 問天同星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -2211,11 +2211,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-015-0001 (V1-015 問廉貞所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-015-0001 (V1-015 問廉貞所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-015
@@ -2257,11 +2257,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-015-0001 (V1-015 問廉貞所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-015-0001 (V1-015 問廉貞所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -2303,11 +2303,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-016-0001 (V1-016 問天府所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-016-0001 (V1-016 問天府所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-016
@@ -2348,11 +2348,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-016-0002 (V1-016 問天府所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-016-0002 (V1-016 問天府所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -2393,11 +2393,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-017-0001 (V1-017 問太陰星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-017-0001 (V1-017 問太陰星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-017
@@ -2439,11 +2439,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-017-0002 (V1-017 問太陰星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-017-0002 (V1-017 問太陰星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -2484,11 +2484,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-018-0001 (V1-018 問貪狼所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-018-0001 (V1-018 問貪狼所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-018
@@ -2532,11 +2532,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-018-0002 (V1-018 問貪狼所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-018-0002 (V1-018 問貪狼所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -2576,11 +2576,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-019-0002 (V1-019 問巨門所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-019-0002 (V1-019 問巨門所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-019
@@ -2623,11 +2623,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-019-0002 (V1-019 問巨門所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-019-0002 (V1-019 問巨門所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -2667,11 +2667,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-020-0001 (V1-020 問天相星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-020-0001 (V1-020 問天相星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-020
@@ -2713,11 +2713,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-020-0004 (V1-020 問天相星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-020-0004 (V1-020 問天相星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -2760,11 +2760,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-021-0004 (V1-021 問天梁星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-021-0004 (V1-021 問天梁星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-021
@@ -2807,11 +2807,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-021-0006 (V1-021 問天梁星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-021-0006 (V1-021 問天梁星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -2851,11 +2851,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-022-0001 (V1-022 問七殺星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-022-0001 (V1-022 問七殺星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-022
@@ -2896,11 +2896,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-022-0005 (V1-022 問七殺星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-022-0005 (V1-022 問七殺星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -2940,11 +2940,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-023-0001 (V1-023 問破軍所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-023-0001 (V1-023 問破軍所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-023
@@ -2985,11 +2985,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-023-0001 (V1-023 問破軍所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-023-0001 (V1-023 問破軍所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -3030,11 +3030,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-024-0004 (V1-024 問文昌星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-024-0004 (V1-024 問文昌星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -3075,11 +3075,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-025-0001 (V1-025 问文曲星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-025-0001 (V1-025 问文曲星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -3124,11 +3124,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-026-0003 (V1-026 问流年昌曲若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-026-0003 (V1-026 问流年昌曲若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -3168,11 +3168,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-027-0001 (V1-027 问左辅所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-027-0001 (V1-027 问左辅所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -3215,11 +3215,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-028-0004 (V1-028 问右弼所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-028-0004 (V1-028 问右弼所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -3256,11 +3256,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-029-0004 (V1-029 问天魁天钺星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-029-0004 (V1-029 问天魁天钺星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -3300,11 +3300,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-030-0004 (V1-030 问禄存星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-030-0004 (V1-030 问禄存星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -3345,11 +3345,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-031-0001 (V1-031 问天马星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-031-0001 (V1-031 问天马星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -3389,11 +3389,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-032-0001 (V1-032 问化禄星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-032-0001 (V1-032 问化禄星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -3433,11 +3433,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-033-0001 (V1-033 问化权星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-033-0001 (V1-033 问化权星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -3477,11 +3477,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-034-0001 (V1-034 问化科星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-034-0001 (V1-034 问化科星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -3521,11 +3521,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-035-0002 (V1-035 问化忌星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-035-0002 (V1-035 问化忌星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -3565,11 +3565,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-035-0002 (V1-035 问化忌星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-035-0002 (V1-035 问化忌星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -3609,11 +3609,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-036-0001 (V1-036 问擎羊星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-036-0001 (V1-036 问擎羊星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -3653,11 +3653,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-037-0001 (V1-037 问陀罗星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-037-0001 (V1-037 问陀罗星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -3694,11 +3694,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-038-0003 (V1-038 羊陀二星总论); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-038-0003 (V1-038 羊陀二星总论); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -3738,11 +3738,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-039-0003 (V1-039 问火星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-039-0003 (V1-039 问火星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -3786,11 +3786,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-040-0007 (V1-040 问铃星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-040-0007 (V1-040 问铃星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -3832,11 +3832,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-041-0004 (V1-041 羊陀火铃四星总论); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-041-0004 (V1-041 羊陀火铃四星总论); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -3873,11 +3873,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-042-0001 (V1-042 问天空地劫所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-042-0001 (V1-042 问天空地劫所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -3916,11 +3916,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-043-0001 (V1-043 问天伤天使所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-043-0001 (V1-043 问天伤天使所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -3960,11 +3960,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-044-0004 (V1-044 问天刑星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-044-0004 (V1-044 问天刑星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -4004,11 +4004,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-045-0001 (V1-045 问天姚星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-045-0001 (V1-045 问天姚星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -4045,11 +4045,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-046-0001 (V1-046 问天哭天虚二星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-046-0001 (V1-046 问天哭天虚二星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -4084,11 +4084,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-047-0001 (V1-047 斗数骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-047-0001 (V1-047 斗数骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -4123,11 +4123,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-047-0002 (V1-047 斗数骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-047-0002 (V1-047 斗数骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -4162,11 +4162,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-047-0007 (V1-047 斗数骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-047-0007 (V1-047 斗数骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -4201,11 +4201,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-047-0014 (V1-047 斗数骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-047-0014 (V1-047 斗数骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -4245,11 +4245,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-047-0025 (V1-047 斗数骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-047-0025 (V1-047 斗数骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -4288,11 +4288,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-047-0037 (V1-047 斗数骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-047-0037 (V1-047 斗数骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -4328,11 +4328,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-047-0038 (V1-047 斗数骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-047-0038 (V1-047 斗数骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -4367,11 +4367,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-047-0053 (V1-047 斗数骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-047-0053 (V1-047 斗数骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -4407,11 +4407,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-048-0020 (V1-048 女命骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-048-0020 (V1-048 女命骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -4446,11 +4446,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-048-0034 (V1-048 女命骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-048-0034 (V1-048 女命骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -4488,11 +4488,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-048-0038 (V1-048 女命骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-048-0038 (V1-048 女命骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -4531,11 +4531,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-048-0048 (V1-048 女命骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-048-0048 (V1-048 女命骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -4570,11 +4570,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-048-0067 (V1-048 女命骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-048-0067 (V1-048 女命骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -4616,11 +4616,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-059-0001 (V2-059 一 命宫); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-059-0001 (V2-059 一 命宫); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-059
@@ -4665,11 +4665,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-060-0001 (V2-060 二兄弟); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-060-0001 (V2-060 二兄弟); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-060
@@ -4714,11 +4714,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-060-0002 (V2-060 二兄弟); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-060-0002 (V2-060 二兄弟); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -4762,11 +4762,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-060-0005 (V2-060 二兄弟); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-060-0005 (V2-060 二兄弟); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -4809,11 +4809,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-060-0008 (V2-060 二兄弟); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-060-0008 (V2-060 二兄弟); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -4857,11 +4857,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-060-0010 (V2-060 二兄弟); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-060-0010 (V2-060 二兄弟); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -4906,11 +4906,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-061-0001 (V2-061 三妻妾); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-061-0001 (V2-061 三妻妾); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-061
@@ -4954,11 +4954,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-061-0005 (V2-061 三妻妾); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-061-0005 (V2-061 三妻妾); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -5002,11 +5002,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-061-0009 (V2-061 三妻妾); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-061-0009 (V2-061 三妻妾); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -5050,11 +5050,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-061-0011 (V2-061 三妻妾); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-061-0011 (V2-061 三妻妾); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -5094,11 +5094,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-061-0023 (V2-061 三妻妾); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-061-0023 (V2-061 三妻妾); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -5143,11 +5143,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-062-0009 (V2-062 四子女); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-062-0009 (V2-062 四子女); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-062
@@ -5194,11 +5194,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-062-0012 (V2-062 四子女); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-062-0012 (V2-062 四子女); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -5241,11 +5241,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-062-0017 (V2-062 四子女); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-062-0017 (V2-062 四子女); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -5288,11 +5288,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-062-0020 (V2-062 四子女); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-062-0020 (V2-062 四子女); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -5332,11 +5332,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-062-0028 (V2-062 四子女); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-062-0028 (V2-062 四子女); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -5380,11 +5380,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-063-0003 (V2-063 五财帛); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-063-0003 (V2-063 五财帛); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-063
@@ -5429,11 +5429,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-063-0004 (V2-063 五财帛); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-063-0004 (V2-063 五财帛); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -5476,11 +5476,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-063-0005 (V2-063 五财帛); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-063-0005 (V2-063 五财帛); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -5525,11 +5525,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-063-0011 (V2-063 五财帛); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-063-0011 (V2-063 五财帛); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -5572,11 +5572,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-063-0014 (V2-063 五财帛); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-063-0014 (V2-063 五财帛); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -5620,11 +5620,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-064-0002 (V2-064 六疾厄); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-064-0002 (V2-064 六疾厄); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-064
@@ -5669,11 +5669,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-064-0005 (V2-064 六疾厄); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-064-0005 (V2-064 六疾厄); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -5718,11 +5718,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-064-0007 (V2-064 六疾厄); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-064-0007 (V2-064 六疾厄); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -5764,11 +5764,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-064-0010 (V2-064 六疾厄); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-064-0010 (V2-064 六疾厄); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -5811,11 +5811,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-064-0011 (V2-064 六疾厄); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-064-0011 (V2-064 六疾厄); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -5859,11 +5859,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-065-0002 (V2-065 七迁移); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-065-0002 (V2-065 七迁移); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-065
@@ -5908,11 +5908,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-065-0004 (V2-065 七迁移); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-065-0004 (V2-065 七迁移); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -5956,11 +5956,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-065-0006 (V2-065 七迁移); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-065-0006 (V2-065 七迁移); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -6003,11 +6003,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-065-0009 (V2-065 七迁移); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-065-0009 (V2-065 七迁移); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -6051,11 +6051,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-065-0013 (V2-065 七迁移); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-065-0013 (V2-065 七迁移); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -6100,11 +6100,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-066-0001 (V2-066 八奴仆); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-066-0001 (V2-066 八奴仆); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-066
@@ -6149,11 +6149,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-066-0002 (V2-066 八奴仆); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-066-0002 (V2-066 八奴仆); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -6199,11 +6199,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-066-0004 (V2-066 八奴仆); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-066-0004 (V2-066 八奴仆); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -6247,11 +6247,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-066-0005 (V2-066 八奴仆); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-066-0005 (V2-066 八奴仆); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -6295,11 +6295,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-066-0006 (V2-066 八奴仆); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-066-0006 (V2-066 八奴仆); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -6343,11 +6343,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-067-0001 (V2-067 九官禄); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-067-0001 (V2-067 九官禄); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-067
@@ -6392,11 +6392,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-067-0002 (V2-067 九官禄); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-067-0002 (V2-067 九官禄); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -6439,11 +6439,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-067-0004 (V2-067 九官禄); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-067-0004 (V2-067 九官禄); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -6487,11 +6487,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-067-0006 (V2-067 九官禄); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-067-0006 (V2-067 九官禄); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -6535,11 +6535,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-067-0009 (V2-067 九官禄); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-067-0009 (V2-067 九官禄); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -6583,11 +6583,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-068-0002 (V2-068 十田宅); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-068-0002 (V2-068 十田宅); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-068
@@ -6631,11 +6631,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-068-0003 (V2-068 十田宅); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-068-0003 (V2-068 十田宅); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -6680,11 +6680,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-068-0005 (V2-068 十田宅); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-068-0005 (V2-068 十田宅); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -6728,11 +6728,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-068-0009 (V2-068 十田宅); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-068-0009 (V2-068 十田宅); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -6775,11 +6775,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-068-0014 (V2-068 十田宅); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-068-0014 (V2-068 十田宅); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -6824,11 +6824,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-069-0001 (V2-069 十一福德); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-069-0001 (V2-069 十一福德); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-069
@@ -6873,11 +6873,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-069-0002 (V2-069 十一福德); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-069-0002 (V2-069 十一福德); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -6921,11 +6921,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-069-0008 (V2-069 十一福德); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-069-0008 (V2-069 十一福德); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -6969,11 +6969,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-069-0010 (V2-069 十一福德); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-069-0010 (V2-069 十一福德); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -7017,11 +7017,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-069-0013 (V2-069 十一福德); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-069-0013 (V2-069 十一福德); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -7065,11 +7065,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-070-0011 (V2-070 十二父母); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-070-0011 (V2-070 十二父母); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-070
@@ -7115,11 +7115,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-070-0012 (V2-070 十二父母); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-070-0012 (V2-070 十二父母); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -7163,11 +7163,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-070-0013 (V2-070 十二父母); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-070-0013 (V2-070 十二父母); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -7211,11 +7211,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-070-0020 (V2-070 十二父母); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-070-0020 (V2-070 十二父母); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -7256,11 +7256,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-070-0028 (V2-070 十二父母); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-070-0028 (V2-070 十二父母); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -7305,11 +7305,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -7354,11 +7354,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -7407,11 +7407,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -7456,11 +7456,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -7503,11 +7503,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -7556,11 +7556,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -7603,11 +7603,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -7653,11 +7653,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-081-0002 (V3-081 论大限十年祸福何如); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-081-0002 (V3-081 论大限十年祸福何如); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -7702,11 +7702,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-082-0001 (V3-082 论二限太岁吉凶); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-082-0001 (V3-082 论二限太岁吉凶); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -7751,11 +7751,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-082-0001 (V3-082 论二限太岁吉凶); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-082-0001 (V3-082 论二限太岁吉凶); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -7800,11 +7800,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-083-0001 (V3-083 论行限分南北斗); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-083-0001 (V3-083 论行限分南北斗); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -7849,11 +7849,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-083-0002 (V3-083 论行限分南北斗); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-083-0002 (V3-083 论行限分南北斗); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -7898,11 +7898,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-083-0003 (V3-083 论行限分南北斗); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-083-0003 (V3-083 论行限分南北斗); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -7946,11 +7946,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-084-0001 (V3-084 论流年太岁吉凶星杀); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-084-0001 (V3-084 论流年太岁吉凶星杀); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -7995,11 +7995,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-085-0001 (V3-085 论阴骘延寿); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-085-0001 (V3-085 论阴骘延寿); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -8043,11 +8043,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-086-0001 (V3-086 论羊陀迭并); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-086-0001 (V3-086 论羊陀迭并); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -8092,11 +8092,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-087-0001 (V3-087 论七杀重逢); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-087-0001 (V3-087 论七杀重逢); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V3-087
@@ -8141,11 +8141,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-087-0002 (V3-087 论七杀重逢); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-087-0002 (V3-087 论七杀重逢); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -8190,11 +8190,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-088-0001 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-088-0001 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -8240,11 +8240,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-088-0002 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-088-0002 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -8289,11 +8289,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-088-0003 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-088-0003 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -8339,11 +8339,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-088-0004 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-088-0004 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -8388,11 +8388,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-088-0005 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-088-0005 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -8438,11 +8438,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-088-0006 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-088-0006 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -8487,11 +8487,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-088-0007 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-088-0007 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -8536,11 +8536,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-088-0008 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-088-0008 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
@@ -8585,11 +8585,11 @@ clauses:
   - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
-  notes: Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-088-0009 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); public-domain Wikisource attribution preserved; human/owner semantic review pending.
+  notes: 專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-088-0009 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
-    note: Project-agent draft extraction from public-domain classical text; semantic structure, context and modern applicability require human/owner review.
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []

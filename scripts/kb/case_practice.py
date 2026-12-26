@@ -1,4 +1,4 @@
-"""Project 2.0 M3 case practice retrieval: blind search, qualitative handles and reveal.
+"""紫微斗數推理工作台：案例練習檢索、盲化代碼與揭露。
 
 Cases are analogy/practice material only, never verified ground truth or
 prediction labels. Similarity uses fixed structural and birth-quality feature

@@ -1,45 +1,39 @@
 version: 1
 parameters:
   time.luoyang_basis:
-    description: Traditional Zi Wei Dou Shu ruleset entry time.luoyang_basis (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry time.luoyang_basis（原創結構化參數）.
     source:
     - TRAD-ANSING
     value: 以洛陽時間為推算基準；城市時差表為實作依據。
   time.offset_orientation:
     description: Traditional Zi Wei Dou Shu ruleset entry time.offset_orientation
-      (clean-room structured parameters).
+      （原創結構化參數）.
     source:
     - TRAD-ANSING
     value: corrected = local + offset_minutes
   time.hk_dst_rule:
-    description: Traditional Zi Wei Dou Shu ruleset entry time.hk_dst_rule (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry time.hk_dst_rule（原創結構化參數）.
     source:
     - TRAD-ANSING
     value: 夏令期間先減一小時
   time.taiwan_dst_rule:
-    description: Traditional Zi Wei Dou Shu ruleset entry time.taiwan_dst_rule (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry time.taiwan_dst_rule（原創結構化參數）.
     source:
     - TRAD-ANSING
     value: 日光節約／夏令期間先減一小時
   time.leap_month_rule:
-    description: Traditional Zi Wei Dou Shu ruleset entry time.leap_month_rule (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry time.leap_month_rule（原創結構化參數）.
     source:
     - TRAD-ANSING
     value: 閏月十五日前屬上月、十五日後屬下月（原文並註存疑）
   time.jieqi_rule:
-    description: Traditional Zi Wei Dou Shu ruleset entry time.jieqi_rule (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry time.jieqi_rule（原創結構化參數）.
     source:
     - TRAD-ANSING
     value: 紫微斗數以陰曆月直接推算；節氣資訊保留作記錄，閏月依前半月／後半月規則處理。
 tables:
   time.city_offsets:
-    description: Traditional Zi Wei Dou Shu ruleset entry time.city_offsets (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry time.city_offsets（原創結構化參數）.
     source:
     - TRAD-ANSING
     columns:
@@ -145,8 +139,7 @@ tables:
       - brunei
       offset_minutes: -10
   time.hk_dst:
-    description: Traditional Zi Wei Dou Shu ruleset entry time.hk_dst (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry time.hk_dst（原創結構化參數）.
     source:
     - TRAD-ANSING
     columns:
@@ -222,8 +215,7 @@ tables:
     - start: '1979-05-13'
       end: '1979-10-21'
   time.taiwan_dst:
-    description: Traditional Zi Wei Dou Shu ruleset entry time.taiwan_dst (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry time.taiwan_dst（原創結構化參數）.
     source:
     - TRAD-ANSING
     columns:
@@ -283,8 +275,7 @@ tables:
       start_md: 07-01
       end_md: 09-30
   time.shichen:
-    description: Traditional Zi Wei Dou Shu ruleset entry time.shichen (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry time.shichen（原創結構化參數）.
     source:
     - TRAD-ANSING
     columns:

@@ -1,7 +1,7 @@
 work_id: SIHUA_HINTS
 title: Project-authored sihua landing-palace hints (draft)
 author: Project contributors
-license: Project-authored original clean-room study notes; MIT/CC0-compatible repository terms
+license: 本專案原創學習筆記；依專案授權條款使用
 rights_confirmed: true
 source_file: docs/kb/sources/SIHUA_HINTS.txt
 notes: BYO source imported by scripts.kb.import_source; caller confirmed rights/license.

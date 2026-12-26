@@ -1,7 +1,7 @@
 work_id: PLAYBOOK
 title: Project-authored practical checklists (draft)
 author: Project contributors
-license: Project-authored original clean-room study notes; MIT/CC0-compatible repository terms
+license: 本專案原創學習筆記；依專案授權條款使用
 rights_confirmed: true
 source_file: docs/kb/sources/PLAYBOOK.txt
 notes: BYO source imported by scripts.kb.import_source; caller confirmed rights/license.

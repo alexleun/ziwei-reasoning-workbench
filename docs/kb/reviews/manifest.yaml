@@ -1,6 +1,6 @@
 version: 1
-name: clean-room-demo-reviews
+name: demo-reviews
 records_dir: records
-notes: 'Demo scaffold: add reviewed records only after human review. Clause reviews use kind=clause and reviewer_type human/owner; agent review alone cannot mark a clause reviewed.'
+notes: '僅在完成實際審核後新增審核紀錄。條文審核使用 kind=clause 與 reviewer_type human 或 owner；僅由 agent 審核不可標記為已審核。'
 clause_packet: clause-packet.json
 clause_summary: clause-summary.json

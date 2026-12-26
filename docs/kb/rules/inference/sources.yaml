@@ -8,7 +8,7 @@ sources:
     line_end: 1
     notes: Project-authored synthetic source used only for schema/demo tests.
   BASELINE:
-    work: Project-authored clean-room baseline notes
+    work: 原創基礎筆記（草稿）
     format: clean_text
     file: docs/kb/sources/BASELINE.txt
     line_start: 1
@@ -22,12 +22,12 @@ sources:
     line_end: 2085
     notes: Public-domain Qing-dynasty text from zh.wikisource.org (卷一至卷三); attribution/revisions preserved in docs/kb/sources/QUANSHU.meta.yaml; mixed traditional/simplified draft source.
   METHOD:
-    work: 易理五行與中州方法啟發的原創推理筆記（clean-room draft）
+    work: 易理五行與原創推理方法筆記（draft）
     format: clean_text
     file: docs/kb/sources/METHOD.txt
     line_start: 1
     line_end: 156
-    notes: Project-authored original clean-room method notes; no third-party source text; all draft.
+    notes: 本專案原創方法筆記；不含第三方原文；全部草稿。
   STUDYNOTES:
     work: Project-authored practical study notes (draft)
     format: clean_text

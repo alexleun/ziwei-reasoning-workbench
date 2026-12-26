@@ -1,4 +1,4 @@
-"""BYO (bring-your-own) source importer for the clean-room knowledge base.
+"""BYO (bring-your-own) source importer for the knowledge base.
 
 The importer only accepts source material for which the caller explicitly confirms
 rights/licensing. It writes project-owned/imported source lines, claims, section
@@ -371,7 +371,7 @@ def import_source(req: dict[str, Any], *, root: Path = ROOT, build: bool = False
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Import BYO licensed/own source into the clean-room KB")
+    parser = argparse.ArgumentParser(description="Import BYO licensed/own source into the knowledge base")
     parser.add_argument("--input-file", default=None)
     parser.add_argument("--input-json", default=None)
     parser.add_argument("--no-build", action="store_true")

@@ -1,4 +1,4 @@
-"""Project 2.0 v0 agent tool contract: chart, knowledge, session and evidence tools.
+"""紫微斗數推理工作台 Agent tool contract: chart, knowledge, session and evidence tools.
 
 The CLI is JSON-in / JSON-out.  Each command reads one JSON object request from
 ``--input-file``, ``--input-json`` or stdin and writes one deterministic JSON
@@ -2330,7 +2330,7 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
                 "reviewed": "Reviewed computational reference; not verified truth and not prediction.",
                 "quarantined": "Excluded from search/counts by default; direct get returns quarantined error.",
                 "condition_match": "Optional structural chart/state condition hint (matched/unmatched/unknown/requires_palace/out_of_layer_scope/not_evaluable); matched is structural-only, not a semantic verdict — still review rule text, star/subject, gender applicability and layer scope.",
-                "clause_policy": "Clause quote is exact source text; condition_text/outcome_text/notes/caveats are draft analytical fields and require human/owner semantic review; not verified truth or prediction.",
+                "clause_policy": "Clause quote is exact source text; condition_text/outcome_text/notes/caveats are draft analytical fields that require semantic review; not verified truth or prediction.",
                 "broad_ambiguity": "Rule items carry disambiguation metadata (none/low/medium/high). High-ambiguity broad rules use generic section/palace context; prefer refined/assertion/METHOD rules, inspect exact quotes and record semantic_review before citing.",
             },
             "page_info": page_info,
@@ -2479,7 +2479,7 @@ def tool_knowledge_get(req: dict[str, Any], version: dict[str, Any]) -> dict[str
             "draft": "Draft/curated source premise; not reviewed evidence and not verified truth.",
             "reviewed": "Reviewed computational reference; not verified truth and not prediction.",
             "quarantined": "Quarantined material is unavailable and excluded by default.",
-            "clause_policy": "Clause quote is exact source text; derived analytical fields require human/owner semantic review and are not verified truth or prediction.",
+            "clause_policy": "Clause quote is exact source text; derived analytical fields require semantic review and are not verified truth or prediction.",
             "broad_ambiguity": "Rule item disambiguation (none/low/medium/high) is structural condition metadata; high-ambiguity broad rules require exact-quote inspection and semantic_review before citation.",
         },
         "machine_note": "Knowledge items are source/reference premises, not conclusions; preserve draft/reviewed status.",
@@ -5300,7 +5300,7 @@ def _read_request(args: argparse.Namespace, *, optional: bool) -> dict[str, Any]
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = JsonArgumentParser(description="Project 2.0 v0 agent tool contract (CLI JSON)")
+    parser = JsonArgumentParser(description="紫微斗數推理工作台 Agent tool contract (CLI JSON)")
     sub = parser.add_subparsers(dest="command", required=True)
     for name in sorted(ALL_COMMANDS):
         p = sub.add_parser(name)

@@ -1,8 +1,7 @@
 version: 1
 parameters:
   stars.day_stars:
-    description: Traditional Zi Wei Dou Shu ruleset entry stars.day_stars (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.day_stars（原創結構化參數）.
     source:
     - TRAD-ANSING
     method: day_stars
@@ -23,8 +22,7 @@ parameters:
       direction: 1
       offset: -2
   stars.mingshen_stars:
-    description: Traditional Zi Wei Dou Shu ruleset entry stars.mingshen_stars (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.mingshen_stars（原創結構化參數）.
     source:
     - TRAD-ANSING
     method: mingshen_year_stars
@@ -32,8 +30,7 @@ parameters:
     longevity_base: 身宮
     direction: 1
   stars.changsheng_order:
-    description: Traditional Zi Wei Dou Shu ruleset entry stars.changsheng_order (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.changsheng_order（原創結構化參數）.
     source:
     - TRAD-ANSING
     order:
@@ -53,8 +50,7 @@ parameters:
       陽男陰女: 1
       陰男陽女: -1
   stars.boshi_order:
-    description: Traditional Zi Wei Dou Shu ruleset entry stars.boshi_order (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.boshi_order（原創結構化參數）.
     source:
     - TRAD-ANSING
     order:
@@ -75,8 +71,7 @@ parameters:
       陽男陰女: 1
       陰男陽女: -1
   stars.jiangqian_order:
-    description: Traditional Zi Wei Dou Shu ruleset entry stars.jiangqian_order (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.jiangqian_order（原創結構化參數）.
     source:
     - TRAD-ANSING
     order:
@@ -95,8 +90,7 @@ parameters:
     start: 將星
     direction: 1
   stars.suiqian_order:
-    description: Traditional Zi Wei Dou Shu ruleset entry stars.suiqian_order (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.suiqian_order（原創結構化參數）.
     source:
     - TRAD-ANSING
     order:
@@ -115,8 +109,7 @@ parameters:
     start: 歲建
     direction: 1
   stars.xiaoxian_rule:
-    description: Traditional Zi Wei Dou Shu ruleset entry stars.xiaoxian_rule (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.xiaoxian_rule（原創結構化參數）.
     source:
     - TRAD-ANSING
     start_field: 小限起宮
@@ -124,8 +117,7 @@ parameters:
       男: 1
       女: -1
   stars.doujun_rule:
-    description: Traditional Zi Wei Dou Shu ruleset entry stars.doujun_rule (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.doujun_rule（原創結構化參數）.
     source:
     - TRAD-ANSING
     method: doujun
@@ -133,15 +125,14 @@ parameters:
     hour_direction: 1
   stars.tianpan_dipan_renpan:
     description: Traditional Zi Wei Dou Shu ruleset entry stars.tianpan_dipan_renpan
-      (clean-room structured parameters).
+      （原創結構化參數）.
     source:
     - TRAD-ANSING
     method: pan_variants
     earth_base: 身宮
     human_base: 福德宮
   foundation.ju_numbers:
-    description: Traditional Zi Wei Dou Shu ruleset entry foundation.ju_numbers (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry foundation.ju_numbers（原創結構化參數）.
     source:
     - TRAD-ANSING
     values:
@@ -152,8 +143,7 @@ parameters:
       火六局: 6
 tables:
   stars.jiazi:
-    description: Traditional Zi Wei Dou Shu ruleset entry stars.jiazi (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.jiazi（原創結構化參數）.
     source:
     - TRAD-ANSING
     rows:
@@ -278,8 +268,7 @@ tables:
     - index: 59
       ganzhi: 癸亥
   stars.ziwei:
-    description: Traditional Zi Wei Dou Shu ruleset entry stars.ziwei (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.ziwei（原創結構化參數）.
     source:
     - TRAD-ANSING
     columns:
@@ -471,8 +460,7 @@ tables:
       土五局: 未
       火六局: 午
   stars.tianfu:
-    description: Traditional Zi Wei Dou Shu ruleset entry stars.tianfu (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.tianfu（原創結構化參數）.
     source:
     - TRAD-ANSING
     rows:
@@ -501,8 +489,7 @@ tables:
     - ziwei: 亥
       tianfu: 巳
   stars.fourteen:
-    description: Traditional Zi Wei Dou Shu ruleset entry stars.fourteen (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.fourteen（原創結構化參數）.
     source:
     - TRAD-ANSING
     columns:
@@ -703,8 +690,7 @@ tables:
       七殺: 亥
       破軍: 卯
   stars.by_month:
-    description: Traditional Zi Wei Dou Shu ruleset entry stars.by_month (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.by_month（原創結構化參數）.
     source:
     - TRAD-ANSING
     columns:
@@ -827,8 +813,7 @@ tables:
       天月: 寅
       陰煞: 辰
   stars.by_hour:
-    description: Traditional Zi Wei Dou Shu ruleset entry stars.by_hour (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.by_hour（原創結構化參數）.
     source:
     - TRAD-ANSING
     columns:
@@ -925,8 +910,7 @@ tables:
       台輔: 巳
       封誥: 丑
   stars.by_year_stem:
-    description: Traditional Zi Wei Dou Shu ruleset entry stars.by_year_stem (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.by_year_stem（原創結構化參數）.
     source:
     - TRAD-ANSING
     columns:
@@ -1084,8 +1068,7 @@ tables:
       流昌: 卯
       流曲: 亥
   stars.sihua:
-    description: Traditional Zi Wei Dou Shu ruleset entry stars.sihua (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.sihua（原創結構化參數）.
     source:
     - TRAD-ANSING
     columns:
@@ -1146,8 +1129,7 @@ tables:
       化科: 太陰
       化忌: 貪狼
   stars.by_year_branch:
-    description: Traditional Zi Wei Dou Shu ruleset entry stars.by_year_branch (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.by_year_branch（原創結構化參數）.
     source:
     - TRAD-ANSING
     rows:
@@ -1428,8 +1410,7 @@ tables:
       小限起宮: 丑
       將星: 卯
   stars.fire_bells:
-    description: Traditional Zi Wei Dou Shu ruleset entry stars.fire_bells (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.fire_bells（原創結構化參數）.
     source:
     - TRAD-ANSING
     columns:
@@ -1631,8 +1612,7 @@ tables:
       火星: 申
       鈴星: 酉
   stars.xunkong:
-    description: Traditional Zi Wei Dou Shu ruleset entry stars.xunkong (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.xunkong（原創結構化參數）.
     source:
     - TRAD-ANSING
     columns:
@@ -1880,8 +1860,7 @@ tables:
       - 子
       - 丑
   stars.changsheng:
-    description: Traditional Zi Wei Dou Shu ruleset entry stars.changsheng (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry stars.changsheng（原創結構化參數）.
     source:
     - TRAD-ANSING
     columns:

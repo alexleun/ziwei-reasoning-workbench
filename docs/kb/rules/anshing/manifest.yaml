@@ -1,5 +1,5 @@
 version: 1
-name: clean-room-anshing-ruleset
+name: original-anshing-ruleset
 ruleset_version: 1.0.0
 files:
 - sources.yaml

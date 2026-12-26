@@ -1,14 +1,14 @@
 schema_version: 1
-title: Whole-chart Zi Wei Dou Shu reasoning methods (clean-room demo)
-description: Project-authored generic reasoning checklist for the clean-room scaffold; not copied from any third-party source.
+title: 紫微斗數全盤推理方法（草稿）
+description: 本專案原創的全盤推理檢查清單；不對應任何第三方課程或流派，全部內容為草稿。
 methods:
 - id: WM-DEMO-01
-  name: Whole-chart observation order
-  stage: chart-review
+  name: 全盤觀察次序
+  stage: 全盤檢視
   reasoning_moves:
   - 立極
   - 三方四正
-  instruction: Observe background/parents/property first, then life palace, mental palace, topic palace, star combinations, brightness, transformations, borrowed stars and temporal layers; state uncertainty and competing directions.
+  instruction: 先觀察父母與田宅背景，再觀察命宮、福德與主題宮位，接著檢查星系組合、亮度、四化、空宮借星、三方四正、對宮與鄰宮互涉，以及時間層變化；明確保留不確定性與競爭方向。
   entry_id: KN-DEMO-001
   claim_ids:
   - DEMO-CLAIM-001
@@ -67,7 +67,7 @@ methods:
   stage: foundation
   reasoning_moves:
   - 對比排除
-  instruction: 本專案不設 human-expert review；紫微斗數不是高精度科學、不是自然科學、不是宿命論；所有內容維持 draft，不作 expert validation、accuracy、hit-rate、learned weights 或 fixed destiny 宣稱。
+  instruction: 本專案不設人類專家審核；紫微斗數不是高精度科學、不是自然科學、不是宿命論；所有內容維持草稿，不作專家驗證、準確率、命中率、學習權重或固定宿命宣稱。
   entry_id: KN-METHOD-104
   claim_ids:
   - METHOD-METHOD-FOUNDATION-0006
@@ -78,7 +78,7 @@ methods:
   - 立極
   - 層級交叉
   - 應期觸發
-  instruction: 先以流月命宮與四化作背景，再以流日命宮與四化重疊；流日不得取代流月；引用 tool 的 solar_date_range 及 leap_rule，不捏造日期。
+  instruction: 先以流月命宮與四化作背景，再以流日命宮與四化重疊；流日不得取代流月；引用工具提供的 solar_date_range 與 leap_rule，不捏造日期。
   entry_id: KN-METHOD-153
   claim_ids:
   - METHOD-METHOD-TEMPORAL-RES-0037
@@ -88,7 +88,7 @@ methods:
   reasoning_moves:
   - 層級交叉
   - 對比排除
-  instruction: 流月流日流時只增加條件窗口與觸發層次；更高解析度不代表更高精確度；仍要保留 unknowns、反證及出生時間不確定性。
+  instruction: 流月、流日與流時僅增加條件窗口與觸發層次；更高解析度不代表更高精確度；仍須保留未知、反證與出生時間不確定性。
   entry_id: KN-METHOD-156
   claim_ids:
   - METHOD-METHOD-TEMPORAL-RES-0040

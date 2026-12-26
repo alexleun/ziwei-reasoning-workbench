@@ -1,10 +1,11 @@
 work_id: METHOD
-title: 易理五行與中州方法啟發的原創推理筆記（clean-room draft）
-author: Project contributors
-license: Project-authored original clean-room method notes (draft; no third-party text)
+title: 易理五行與原創推理方法筆記（draft）
+author: 本專案貢獻者
+license: 原創方法筆記（草稿；不含第三方原文）
 rights_confirmed: true
 source_file: docs/kb/sources/METHOD.txt
-notes: Project-authored original clean-room notes; all entries/assertions/rules remain draft; not expert-reviewed.
-source_work: 易理五行與中州方法啟發的原創推理筆記（clean-room draft）
-source_edition: Project-authored original clean-room foundations, temporal-resolution and Zhongzhou-inspired notes; no third-party text copied or derived verbatim.
-attribution: Project contributors（原創方法筆記；不隸屬任何作者、出版社或流派；不聲稱專家審核）。
+notes: 本專案原創方法筆記；全部條目、assertion 與規則維持草稿狀態，未經人類專家審核。
+source_work: 易理五行與原創推理方法筆記（draft）
+source_edition: 本專案原創編寫的原則、時間層與星曜組合方法筆記；不含第三方原文或逐字衍生內容。
+attribution: 本專案貢獻者（原創方法筆記；不隸屬任何作者、出版社或流派；不聲稱專家審核）。
+license_note: 僅供研究、學習與自我反思的草稿內容；全部條目、assertion 與規則維持草稿狀態，未經人類專家審核。

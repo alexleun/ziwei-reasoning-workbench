@@ -1229,7 +1229,7 @@ def _generate_investigation_hypotheses(trace: dict[str, Any]) -> list[dict[str, 
                     pieces.append(f"{star}{typ}")
             signals.append({
                 "signal_kind": "inherited_sihua",
-                "statement": f"生年四化繼承（{'、'.join(pieces)}）喺 {pname} 形成長期背景，與本層四化分層疊加",
+                "statement": f"生年四化繼承（{'、'.join(pieces)}）在 {pname} 形成長期背景，與本層四化分層疊加",
                 "support": [t for t in triggers if "生年四化繼承" in t][:2] or [f"生年繼承：{'、'.join(pieces)}"],
                 "challenge": (["本層四化與生年繼承同時存在，須分層權衡"] if active_by_type else []),
                 "falsifier": "若本層事件未反映生年背景，或本層四化反轉主象，繼承假設減弱",

@@ -2,7 +2,7 @@ schema_version: 2
 ruleset_version: 0.5.0
 rules:
 - rule_id: DEMO-RULE-001
-  description: 'Demo clean-room rule: a palace containing 紫微 may be reviewed as a structural signal.'
+  description: '示例規則：宮位含紫微時，可作為結構訊號觀察。'
   topic: 命格
   rule_kind: seed
   layer_scope:

@@ -1,8 +1,7 @@
 version: 1
 parameters:
   foundation.ming_shen:
-    description: Traditional Zi Wei Dou Shu ruleset entry foundation.ming_shen (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry foundation.ming_shen（原創結構化參數）.
     source:
     - TRAD-ANSING
     method: an_ming_shen
@@ -11,8 +10,7 @@ parameters:
     ming_direction: -1
     shen_direction: 1
   foundation.wuhu_dun:
-    description: Traditional Zi Wei Dou Shu ruleset entry foundation.wuhu_dun (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry foundation.wuhu_dun（原創結構化參數）.
     source:
     - TRAD-ANSING
     method: wuhu_dun
@@ -29,8 +27,7 @@ parameters:
       癸: 甲
 tables:
   foundation.stems:
-    description: Traditional Zi Wei Dou Shu ruleset entry foundation.stems (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry foundation.stems（原創結構化參數）.
     source:
     - TRAD-ANSING
     rows:
@@ -75,8 +72,7 @@ tables:
       yin_yang: 陰
       element: 水
   foundation.branches:
-    description: Traditional Zi Wei Dou Shu ruleset entry foundation.branches (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry foundation.branches（原創結構化參數）.
     source:
     - TRAD-ANSING
     rows:
@@ -141,8 +137,7 @@ tables:
       element: 水
       zodiac: 豬
   foundation.liuhe:
-    description: Traditional Zi Wei Dou Shu ruleset entry foundation.liuhe (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry foundation.liuhe（原創結構化參數）.
     source:
     - TRAD-ANSING
     rows:
@@ -165,8 +160,7 @@ tables:
       b: 未
       element: 日月
   foundation.liuchong:
-    description: Traditional Zi Wei Dou Shu ruleset entry foundation.liuchong (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry foundation.liuchong（原創結構化參數）.
     source:
     - TRAD-ANSING
     rows:
@@ -183,8 +177,7 @@ tables:
     - a: 巳
       b: 亥
   foundation.sanhe:
-    description: Traditional Zi Wei Dou Shu ruleset entry foundation.sanhe (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry foundation.sanhe（原創結構化參數）.
     source:
     - TRAD-ANSING
     rows:
@@ -222,7 +215,7 @@ tables:
       - 丑
   foundation.palace_order:
     description: Traditional Zi Wei Dou Shu ruleset entry foundation.palace_order
-      (clean-room structured parameters).
+      （原創結構化參數）.
     source:
     - TRAD-ANSING
     rows:
@@ -251,8 +244,7 @@ tables:
     - index: 11
       palace: 父母宮
   foundation.wuxing_ju:
-    description: Traditional Zi Wei Dou Shu ruleset entry foundation.wuxing_ju (clean-room
-      structured parameters).
+    description: Traditional Zi Wei Dou Shu ruleset entry foundation.wuxing_ju（原創結構化參數）.
     source:
     - TRAD-ANSING
     columns:

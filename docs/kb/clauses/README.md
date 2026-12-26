@@ -1,21 +1,19 @@
-# Classical Clause Decomposition Layer（古籍條文分解層）
+# 古籍條文分解層
 
-本目錄是 additive **draft clause layer**，建基於既有 source claims 之上；不會取代 `sources/`、`claims/`、`entries/`、`assertions/` 或 `rules/`。
+本目錄是建立於來源 claim 之上的草稿條文層，不會取代 `sources/`、`claims/`、`entries/`、`assertions/` 或 `rules/`。
 
-Clause 是將公有領域古籍的一句／短段落拆成 structured fields，同時保留 exact source quote、claim ID 及 line anchors。原文是主要證據；clause fields 是 derived draft analysis，未經 review 前不可當成 expert truth。
+條文將公開領域古籍的句子或短段落拆分為結構化欄位，同時保留原文引文、claim 識別碼與行號範圍。原文是主要證據；條文的條件、結果、注意事項等欄位屬於草稿分析，未完成審核前不得視為專家結論。
 
-## Layout
+## 檔案配置
 
-- `manifest.yaml` — clause files registry（目前 `quanshu.yaml`）。
-- `quanshu.yaml` — 190 project-agent draft clauses，來自公有領域《紫微斗數全書》（Wikisource 卷一至卷三）；全部 `review_status: draft`、`semantic_review.status: needs_review`。
-- `coverage.json` — generated coverage summary（claims／section、clause draft／reviewed counts、condition_expr、links、orphan diagnostics、uncovered sections）。
-- `docs/kb/reviews/clause-packet.json` + `clause-summary.json` — owner／human review packet（`python3 -m scripts.kb.clauses packet` 產生）。
-- `scripts/kb/clauses.py` — loader／validator／serializer／coverage／packet CLI。
-- Index：SQLite 新增 `clauses`、`clause_claims`、`clause_assertions`、`clause_rules`（index schema v3）。
+- `manifest.yaml`：條文檔案清單（目前為 `quanshu.yaml`）。
+- `quanshu.yaml`：190 條草稿條文，來自公開領域《紫微斗數全書》（Wikisource 卷一至卷三）；全部為 `review_status: draft` 與 `semantic_review.status: needs_review`。
+- `coverage.json`：覆蓋統計，包含各章節 claim 與條文數量、條件表達式、連結、孤立連結與未覆蓋章節。
+- `docs/kb/reviews/clause-packet.json` 與 `clause-summary.json`：審核工具輸出，可使用 `python3 -m scripts.kb.clauses packet` 產生。
+- `scripts/kb/clauses.py`：載入、驗證、輸出、覆蓋統計與審核包命令列工具。
+- 索引：SQLite 包含 `clauses`、`clause_claims`、`clause_assertions` 與 `clause_rules` 資料表。
 
-## Clause schema（v1）
-
-必填欄位（YAML 欄位名保留英文）：
+## 條文欄位
 
 ```yaml
 clause_id: CL-QUANSHU-V1-010-01
@@ -33,25 +31,25 @@ subject:
   palaces: [交友宮, 疾厄宮, 兄弟宮]
   sihua: []
   layer_scope: [natal]
-condition_text: 原文條件語句（保留原文；非條件句要標明「原文泛論」）
-condition_expr: # optional executable tree，沿用 inference fact schema
+condition_text: 原文條件語句（保留原文；非條件句標明為原文泛論）
+condition_expr: # 可選的可執行條件樹
   all:
     - fact: palace.{palace}.main_stars
       op: contains
       value: 紫微
-outcome_text: 原文結論／範圍；不可把 paraphrase 當 quote
+outcome_text: 原文結論或範圍；不可將轉述當作引文
 outcome_tags: [classical_quanshu, batch1_star_qa, conditional, mixed]
 modality: 原則
-polarity: mixed # positive|negative|neutral|caveat|mixed
+polarity: mixed
 caveats:
-  - 公有領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
-  - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
-notes: Project-agent draft extraction；quote exact；semantic review pending。
-review_status: draft # draft|needs_review|reviewed|rejected
+  - 公開領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
+  - 原文含古代說法、性別刻板或宿命式用語，僅作歷史文本研究與條件檢索，不視為現代事實或固定斷語。
+notes: 專案草稿抽取；原文引文精確；語意審核待完成。
+review_status: draft
 semantic_review:
-  status: needs_review # accepted|rejected|needs_review
-  note: Project-agent draft；human/owner semantic review pending。
-  reviewer_type: agent # agent|human|owner
+  status: needs_review
+  note: 專案草稿；語意審核待完成。
+  reviewer_type: agent
 assertion_ids: []
 rule_ids: []
 review_record_id: null
@@ -59,14 +57,14 @@ review_record_id: null
 
 ## 設計規則
 
-1. **Exact quote fidelity**：`quote` 必須是 referenced claim `raw_text` 的 exact substring（whitespace-normalized）；line anchors 必須等於 claim line range。虛構／anchor 不符會被拒絕及不 index。
-2. **No fabricated provenance**：`source_url` 必須是有效 http(s) URL，且在 source metadata pages／revisions 內；QUANSHU volume revision mapping（V1→卷一、V2→卷二、V3→卷三）會檢查。
-3. **Subjects controlled**：stars／palaces／sihua／layer values 用既有 canonical vocabulary；`condition_expr` optional，但如有就必須通過 `validate_condition` 及 known fact prefixes。
-4. **Quote vs analysis 分離**：`quote` 是 source text；`condition_text`、`outcome_text`、`notes`、`caveats` 是 derived draft analysis；除非等於 quote，不可講成原文。
-5. **Draft by default**：新 clause 由 `draft`／`needs_review` 開始。
-6. **Rejected clauses** 不可在 `assertion_ids`／`rule_ids` 作 positive support link。
-7. **禁止 fields／claims**：`accuracy`、`hit_rate`、`destiny`、`fixed_destiny`、`exact_prediction`、`prediction_accuracy`、`learned_weights` 及 accuracy／fixed-destiny claim terms 會被拒絕。
-8. **Public-domain attribution**：QUANSHU 保留 Wikisource URLs、revision IDs、license metadata 及 caveat；不匯入現代 annotated／translated editions；混合繁簡及古說／性別刻板／宿命字句只作歷史文本。
+1. **原文精確性**：`quote` 必須是對應 claim 的原文子字串（忽略空白差異）；行號範圍必須與 claim 相符。虛構內容或行號不符會被拒絕且不進入索引。
+2. **來源可追溯**：`source_url` 必須是有效的 http(s) 網址，且存在於來源中繼資料的頁面與修訂版本中；《紫微斗數全書》各卷修訂版本會比對對應卷別。
+3. **受控詞彙**：星曜、宮位、四化與時間層使用既定詞彙；`condition_expr` 可選，若提供則必須通過條件驗證與已知欄位前綴檢查。
+4. **原文與分析分離**：`quote` 是來源文字；`condition_text`、`outcome_text`、`notes` 與 `caveats` 是草稿分析，除非與引文相同，不得稱為原文。
+5. **預設草稿**：新條文以 `draft` 與 `needs_review` 開始。
+6. **拒絕條文**：`rejected` 條文不得在 `assertion_ids` 或 `rule_ids` 中作為正面支持連結。
+7. **禁止欄位與聲明**：`accuracy`、`hit_rate`、`destiny`、`fixed_destiny`、`exact_prediction`、`prediction_accuracy`、`learned_weights` 及相關聲明會被拒絕。
+8. **公開領域來源標示**：《紫微斗數全書》保留 Wikisource 網址、修訂版本、授權資訊與注意事項；不匯入現代註解或翻譯版本。
 
 ## 驗證指令
 
@@ -78,61 +76,62 @@ python3 -m scripts.kb.clauses packet
 python3 -m scripts.kb.index build
 ```
 
-`python3 -m scripts.check full` 包含 clause validation、index validation 及 focused clause tests。
+## 審核流程
 
-## Review workflow（hash-bound）
-
-1. 抽取／propose clauses，保留 exact quotes；保持 `draft` + `needs_review`。
-2. 跑 `clauses validate` 修正 quote／anchor／schema／condition／link errors。
-3. 重建 index；clauses 立即以 draft 身份可搜尋。
-4. owner／human 審核後在 `docs/kb/reviews/records/` 記錄 hash-bound review record：
+1. 抽取或提出條文，保留精確原文，維持 `draft` 與 `needs_review`。
+2. 執行 `clauses validate`，修正引文、行號、欄位、條件與連結錯誤。
+3. 重建索引後，條文會以草稿狀態進入檢索。
+4. 完成審核後，於 `docs/kb/reviews/records/` 記錄符合內容雜湊的審核紀錄：
 
 ```yaml
 schema_version: 1
 review_id: REV-CL-0001
-reviewer: "Owner name"
-reviewer_type: owner # agent|human|owner；clause reviewed 需要 human/owner
+reviewer: "審核者"
+reviewer_type: owner
 reviewed_at: "2026-12-26"
-decision: approved # approved|rejected
+decision: approved
 targets:
   - kind: clause
     id: CL-QUANSHU-V1-010-01
-    content_hash: "<sha256 of clause_core, see clauses.py clause_content_hash>"
-notes: "Quote、anchors、conditions、caveats 已檢查。"
+    content_hash: "<clause_core 的 sha256>"
+notes: "引文、行號、條件與注意事項已檢查。"
 checks:
-  - quote exact substring verified
-  - line anchors verified
-  - subject/condition reviewed
+  - 已驗證原文子字串
+  - 已驗證行號範圍
+  - 已檢查主體與條件
 ```
 
-5. 只有 approved matching-hash review record 才可將 clause 改為 `review_status: reviewed`、`semantic_review.status: accepted` 及 matching `review_record_id`。`reviewer_type: agent` 的可作 review note，但**不可**標 clause reviewed。
-6. rejected record／rejected clause 保持 `review_status: rejected`，不可作 positive support。
-7. 任何 clause core content 改動會令舊 hash 失效，需重新 review。
+5. 只有符合內容雜湊的核准審核紀錄，才可將條文設為 `review_status: reviewed`、`semantic_review.status: accepted` 並填寫對應 `review_record_id`。`reviewer_type: agent` 的紀錄僅供備註，不可將條文標記為已審核。
+6. 拒絕的審核紀錄或條文維持拒絕狀態，不得作為正面支持。
+7. 條文核心內容變更後，舊雜湊即失效，須重新審核。
 
-## 目前 extraction batches（QUANSHU，全部 draft）
+## 目前覆蓋範圍
 
-- Batch 1 諸星問答論／四化／輔佐煞曜：**57** clauses（target 40–80）。
-- Batch 2 十二宮：**56** clauses（target 30–60）。
-- Batch 3 大限／二限／流年／太歲：**27** clauses（target 25–50）。
-- Batch 4 星垣論／斗數準繩／發微論／賦文：**50** clauses（target 30–60）。
-- Total：**190** clauses across **66/89** sections；**134** 有 executable `condition_expr`（主／輔星、宮位、temporal layer context）；**27** 條 link 到現有 draft QUANSHU assertions；全部仍 `draft`／`needs_review`。134 條 executable clauses 會編譯成 `docs/kb/rules/inference/classical_rules.yaml`；連同 `assertion_rules.yaml`、`method_rules.yaml`（156）、`quanshu_claim_rules.yaml`（1,768，附 ambiguity metadata）及 `quanshu_refined_rules.yaml`（1,216），ruleset 合共 **4,066 draft rules**。Coverage gaps 見 `coverage.json`；未覆蓋 sections 是 curation gaps，不是古典內容無關。
+- 第一批（諸星問答論、四化、輔佐煞曜）：57 條。
+- 第二批（十二宮）：56 條。
+- 第三批（大限、二限、流年、太歲）：27 條。
+- 第四批（星垣論、斗數準繩、發微論、賦文）：50 條。
+- 合計：190 條，分布於 66 個章節；134 條具可執行條件表達式；27 條連結至草稿 assertion；全部維持草稿與待審狀態。
 
-## Search／get 用法
+134 條可執行條文會編譯為 `docs/kb/rules/inference/classical_rules.yaml`；連同 `assertion_rules.yaml`、`method_rules.yaml`（156）、`quanshu_claim_rules.yaml`（1,768）與 `quanshu_refined_rules.yaml`（1,216），規則集合計 4,066 條草稿規則。覆蓋缺口見 `coverage.json`；未覆蓋章節屬於整理缺口，不代表該章節無關。
+
+## 檢索與取得
 
 ```bash
 python3 -m scripts.kb.agent_tools knowledge.search --input-json '{
   "kind": "clause", "work": "QUANSHU", "star": "紫微", "palace": "命宮",
   "layer": "natal", "modality": "主", "polarity": "positive", "limit": 5
 }'
+
 python3 -m scripts.kb.agent_tools knowledge.get --input-json '{
   "kind": "clause", "id": "CL-QUANSHU-V1-010-01"
 }'
 ```
 
-Clause filters 包括 `work`、`section_id`、`star`、`palace`、`sihua`、`layer`／`layer_scope`、`modality`、`polarity`、`review_status`、`claim_id`、`assertion_id`、`rule_id`、`clause_id`、text query 及 optional `chart`／`chart_file` 的 structural `condition_match` hints（`matched`／`unmatched`／`unknown`／`requires_palace`／`out_of_layer_scope`／`not_evaluable`）；`matched` 只係 structural，不是 semantic support。Clause citations 用 `[clause_id]`（只接受現存 clause ID）；`knowledge.get kind="clause"` 回傳 full record、exact source claim passage、source anchor、provenance、linked assertion／rule IDs 及 semantic-review status。
+條文檢索支援 `work`、`section_id`、`star`、`palace`、`sihua`、`layer`、`layer_scope`、`modality`、`polarity`、`review_status`、`claim_id`、`assertion_id`、`rule_id`、`clause_id`、文字查詢，以及可選的 `chart` 或 `chart_file` 條件提示。`matched` 僅代表結構條件成立，不代表語意支持。條文引用使用 `[clause_id]`。
 
 ## 限制
 
-- 不會批量將全部 2,085 claims／rules 轉成 clause；只分解選定高價值條文。全部 clauses 是 project-agent draft，不是 human／expert reviewed，也不是 verified truth。
-- 原文可能含古說、性別刻板或宿命式語言；caveats 已保留，不可作 fixed predictions 或現代專業建議。
-- 公有領域狀態依 Wikisource 頁面標示；公開發佈前仍需確認版本／司法管轄區／attribution；modern annotated／translated／commentary editions 未經許可不可匯入。
+- 不會將全部 2,085 條 claim 大量轉為條文，僅分解選定的高價值條文。所有條文均為草稿，不是已驗證事實或專家審核內容。
+- 原文可能包含古代說法、性別刻板或宿命式語言，注意事項已保留；不得作為固定預測或現代專業建議。
+- 公開領域狀態依 Wikisource 頁面標示；匯入前仍應確認版本、司法管轄區與來源標示要求。

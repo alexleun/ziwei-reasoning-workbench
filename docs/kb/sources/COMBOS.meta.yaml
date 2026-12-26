@@ -1,7 +1,7 @@
 work_id: COMBOS
 title: Project-authored palace-star combination notes (draft)
 author: Project contributors
-license: Project-authored original clean-room study notes; MIT/CC0-compatible repository terms
+license: 本專案原創學習筆記；依專案授權條款使用
 rights_confirmed: true
 source_file: docs/kb/sources/COMBOS.txt
 notes: BYO source imported by scripts.kb.import_source; caller confirmed rights/license.

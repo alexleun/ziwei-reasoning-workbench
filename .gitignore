@@ -5,3 +5,12 @@ __pycache__/
 *.egg-info/
 .DS_Store
 var/
+
+# Development-only files and folders (not part of the public project)
+/openspec/
+/tests/
+/docs/reports/
+/AGENTS.md
+/docs/SPEC.md
+/docs/PUBLIC_PREVIEW_CHECKLIST.md
+/scripts/check.py

@@ -1,23 +1,17 @@
-# Notice — clean-room source policy
+# 來源與使用聲明
 
-This repository is a clean-room scaffold. It intentionally does not include:
+本專案以獨立編寫方式建立，知識庫與文件不包含第三方版權書籍、PDF、DOCX、全文轉錄、逐字摘錄或由版權作品衍生的資料集。
 
-- third-party copyrighted books, PDFs, DOCX files or full-text transcriptions;
-- verbatim source passages or claims extracted from such works;
-- knowledge entries, assertions or compiled rules derived from such works;
-- real personal case records or session logs.
+## 收錄內容
 
-The `docs/kb/` demo content is synthetic and project-authored. The `docs/kb/rules/anshing/`
-files contain structured traditional Zi Wei Dou Shu calculation parameters with generic
-descriptions and no third-party source text; they are included so the deterministic
-chart engine can run.
+- `docs/kb/` 內的基礎資料、方法筆記、組合提示、四化提示與流程清單，均由本專案原創編寫，標示為草稿。
+- 公有領域《紫微斗數全書》條文取自 Wikisource，來源網址、修訂版本與授權資料保留於 `docs/kb/sources/QUANSHU.meta.yaml`。
+- `docs/kb/rules/anshing/` 為傳統排盤所需之結構化參數，內容為一般化描述，不含第三方原文。
 
-If you import your own sources under `docs/kb/`, you are responsible for confirming
-that you have the right to use, store and redistribute them. Keep source attribution
-and any required notices with the imported material. Do not remove copyright notices
-or attribution from third-party works; if you do not have permission, do not import
-the work — use public-domain, self-authored or properly licensed material instead.
+## 匯入責任
 
-This project is not affiliated with or endorsed by any author, publisher or lineage
-school. Zi Wei Dou Shu outputs are conditional reasoning aids, not professional advice
-or predictions.
+使用者自行匯入資料時，須確認自己擁有使用、儲存與再發布該資料的權利，並保留必要的來源標示與版權聲明。請勿匯入無權使用的版權書籍、現代註解、翻譯或未授權資料；建議使用公開領域、自行原創或已取得合法授權的內容。
+
+## 使用範圍
+
+本專案與任何作者、出版社或流派均無隸屬或背書關係。輸出內容僅作研究、學習與自我反思輔助，不構成專業建議，也不提供固定宿命或精確預測。

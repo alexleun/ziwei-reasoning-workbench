@@ -1,4 +1,4 @@
-"""Project 2.0 M4 practice loop: skill rubric, case exercises and qualitative error review.
+"""紫微斗數推理工作台：練習評分、案例練習與質性檢視。
 
 This module never trains or tunes model weights, never computes accuracy or
 hit-rate metrics, and never treats case facts as prediction labels.
@@ -1205,7 +1205,7 @@ def validate_practice() -> list[str]:
     if required_errors:
         errors.append(f"error taxonomy missing FR-8 entries: {sorted(required_errors)}")
     if not SKILL_PATH.exists():
-        errors.append(f"clean-room reasoning skill missing: {SKILL_PATH}")
+        errors.append(f"reasoning skill missing: {SKILL_PATH}")
     else:
         text = SKILL_PATH.read_text(encoding="utf-8")
         for needle in (
@@ -1257,7 +1257,7 @@ def main(argv: list[str] | None = None) -> int:
     import json as _json
     import sys
 
-    parser = argparse.ArgumentParser(description="Project 2.0 reasoning practice rubric and skill validation")
+    parser = argparse.ArgumentParser(description="紫微斗數推理工作台：練習評分與 Skill 驗證")
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("validate")
     sub.add_parser("summary")

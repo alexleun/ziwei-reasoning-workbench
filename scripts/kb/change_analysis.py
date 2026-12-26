@@ -1,4 +1,4 @@
-"""Project 2.0 M2 change analysis: chart transform, temporal layer diff and pan diff."""
+"""紫微斗數推理工作台：命盤轉換、時間層差異與盤別差異。"""
 from __future__ import annotations
 
 import copy

@@ -26,7 +26,7 @@
         "line_end": 3,
         "line_start": 3,
         "modality": "可能",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-002-0001 (V1-002 太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-002-0001 (V1-002 太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "caveat",
@@ -50,7 +50,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "a640ed67dacaa012df4beee11dfa0a9b09e300052112e273e1d686be472aa1e0",
+      "content_hash": "6b05ad84fbefa8077c25a8f4f7a925da7e1f2cec47beb4c384130c664ee4179a",
       "id": "CL-QUANSHU-V1-002-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -89,7 +89,7 @@
         "line_end": 4,
         "line_start": 4,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-002-0002 (V1-002 太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-002-0002 (V1-002 太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -115,7 +115,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "84ef8b0c720fde819d11b5b1ee12bca417a6553100076d17dd6e0d8bceb2ea5b",
+      "content_hash": "49f91766624ff5c42d0de36383a56df8f4755a9c10f53475613e23e23ae905db",
       "id": "CL-QUANSHU-V1-002-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -154,7 +154,7 @@
         "line_end": 5,
         "line_start": 5,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-002-0003 (V1-002 太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-002-0003 (V1-002 太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -178,7 +178,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "ca849d2c9e92b7eb82291fe714bc5bb390f8bb299ac2125d89b1a9cfe987cf26",
+      "content_hash": "5d5eeb37c5cd1dd51c44d3c3e51452dd237a70ebf5630a2e336accbc1fd9dc45",
       "id": "CL-QUANSHU-V1-002-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -217,7 +217,7 @@
         "line_end": 6,
         "line_start": 6,
         "modality": "防",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-002-0004 (V1-002 太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-002-0004 (V1-002 太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -243,7 +243,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "5526e3cb5125a008a12f26d1b859edc09ca404d80743dbe5c000bea2dd21a6dc",
+      "content_hash": "840bd4c214a9cac96b568afcec174d8b2c8284388ab4097323fa690e12ae3a03",
       "id": "CL-QUANSHU-V1-002-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -282,7 +282,7 @@
         "line_end": 9,
         "line_start": 9,
         "modality": "可能",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-002-0007 (V1-002 太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-002-0007 (V1-002 太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -306,7 +306,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "516ee33e355de98ce356790c1d217b0b4af4e093a4ed06610d1211b1e51886aa",
+      "content_hash": "d3db8a5760e4fd667b449928868a53b5e9eb99ec4984a4b21592b14a9964a3de",
       "id": "CL-QUANSHU-V1-002-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -345,7 +345,7 @@
         "line_end": 28,
         "line_start": 28,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-002-0026 (V1-002 太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-002-0026 (V1-002 太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -371,7 +371,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "ddf6f875066cb1be201d0d49be89cff2c1b67fc255820deac01a8b8396fc5a27",
+      "content_hash": "4e3f3dc8de89674b96ea5cda47411f9bc25ea5e5086ddf14d73484607fb7d4d9",
       "id": "CL-QUANSHU-V1-002-06",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -410,7 +410,7 @@
         "line_end": 34,
         "line_start": 34,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-002-0032 (V1-002 太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-002-0032 (V1-002 太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -436,7 +436,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "9a02f120688f6397b8c8ee770753b11b34aca365091f0c78ec6df407ed2ef338",
+      "content_hash": "b800423017cd11266c994d5ca4f08cd9eefcd1300d6c42e6fa19c71e79e35e85",
       "id": "CL-QUANSHU-V1-002-07",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -475,7 +475,7 @@
         "line_end": 36,
         "line_start": 36,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-002-0034 (V1-002 太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-002-0034 (V1-002 太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -504,7 +504,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "cdf70115673e98e43d1276cb58539cd84580b3b6a80b421625c67c852d696228",
+      "content_hash": "7a47b914bc1a520b0d6d0793569e48bf851d30172d0007079fa8eb85fe546c3e",
       "id": "CL-QUANSHU-V1-002-08",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -543,7 +543,7 @@
         "line_end": 41,
         "line_start": 41,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-002-0039 (V1-002 太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-002-0039 (V1-002 太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -571,7 +571,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "fce2fc6ec804611006d9acda29e449005c07b7b77c7dc74ddb101784bd916fe4",
+      "content_hash": "ed8d69f9f9ccdaaca586c4afcb95ba7a0030ced2d7b90cd34713d626654019cc",
       "id": "CL-QUANSHU-V1-002-09",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -610,7 +610,7 @@
         "line_end": 48,
         "line_start": 48,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-002-0046 (V1-002 太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-002-0046 (V1-002 太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -634,7 +634,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "0208078698ad10e1191cfa9630aa070718088d67798b400fad0c9c944fa13061",
+      "content_hash": "60ae0b4e61c06e2d7de4d08eede53ee58c9442172455835843fe93dd93ab0a70",
       "id": "CL-QUANSHU-V1-002-10",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -673,7 +673,7 @@
         "line_end": 57,
         "line_start": 57,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-003-0009 (V1-003 形性賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-003-0009 (V1-003 形性賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -700,7 +700,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "4d7887f73535bf04ff436dab1d6ca101d1bf9357506279487b72601928912856",
+      "content_hash": "833e7e54871a8bc4dd381137156aa785cca0dc7d7d405f6194fd3920a6688eb1",
       "id": "CL-QUANSHU-V1-003-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -739,7 +739,7 @@
         "line_end": 70,
         "line_start": 70,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-003-0022 (V1-003 形性賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-003-0022 (V1-003 形性賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -763,7 +763,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "74657b87e31a28bf5ac795112fce83dc7580138e26e0b7e30f6e37464b43911f",
+      "content_hash": "c0e0650cb3b64c48f5845f48bf2976e495f7651fcd388ad6879bcebbe0e735d9",
       "id": "CL-QUANSHU-V1-003-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -802,7 +802,7 @@
         "line_end": 74,
         "line_start": 74,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-003-0026 (V1-003 形性賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-003-0026 (V1-003 形性賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -826,7 +826,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "0adc4ba9aa645fedaab421eb475a8e4382abcfa3972bd3c1e6be4d23e6d060f8",
+      "content_hash": "3252d165bbd5be157124d0605102f83b3be0d2980b6580cbe0c93ec9306abf73",
       "id": "CL-QUANSHU-V1-003-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -865,7 +865,7 @@
         "line_end": 76,
         "line_start": 76,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-003-0028 (V1-003 形性賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-003-0028 (V1-003 形性賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -891,7 +891,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "aacd1001ce0e259e5623b9e80c68762fcfd9ca6e7f797c3969d64b3f26ac7afa",
+      "content_hash": "9373919fb45de3589844d202b818267b2dfc81a35d4c6d05968ea90911931c53",
       "id": "CL-QUANSHU-V1-003-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -930,7 +930,7 @@
         "line_end": 77,
         "line_start": 77,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-003-0029 (V1-003 形性賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-003-0029 (V1-003 形性賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -954,7 +954,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "31281797454df69d971649d08170cf1f52b3bef1e843c4b4597b38cf648e176e",
+      "content_hash": "ab9d7e8bd99275faf1c9cb0870851d7b616630342cf70479249b33c5fadc94ef",
       "id": "CL-QUANSHU-V1-003-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -993,7 +993,7 @@
         "line_end": 83,
         "line_start": 83,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-004-0003 (V1-004 星垣論); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-004-0003 (V1-004 星垣論); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -1025,7 +1025,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "4496cf7fba5920c41d0d65e4caea90c0d02375623d20bab3208b9a79c8084794",
+      "content_hash": "48c1f059b37955902bac3d925661178615da4f4681ef22f2f49ebbb6d3cf4cb8",
       "id": "CL-QUANSHU-V1-004-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -1064,7 +1064,7 @@
         "line_end": 86,
         "line_start": 86,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-004-0006 (V1-004 星垣論); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-004-0006 (V1-004 星垣論); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -1094,7 +1094,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "269db27f28fb91bf2d070515a33cb743e7a27c3e2785a8ea471c814936eba8f4",
+      "content_hash": "bd90fd0f438249aab2041be90c1dfb378612d63e949c6f8d317d2b4172ef29df",
       "id": "CL-QUANSHU-V1-004-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -1133,7 +1133,7 @@
         "line_end": 87,
         "line_start": 87,
         "modality": "可能",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-004-0007 (V1-004 星垣論); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-004-0007 (V1-004 星垣論); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -1160,7 +1160,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "72824760d92e839fd318717953b8d1ccf34c6fafbb925d2e2e7dea74e7281116",
+      "content_hash": "b05193274ad7c8a61eca36f677f8b0855e686c370a5dcadd147d36a014066e0e",
       "id": "CL-QUANSHU-V1-004-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -1199,7 +1199,7 @@
         "line_end": 90,
         "line_start": 90,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-005-0002 (V1-005 斗數準繩); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-005-0002 (V1-005 斗數準繩); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -1226,7 +1226,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "db4f50ed1cecedc28dfd603102f641db9101745425d148806da4b36af0eed39a",
+      "content_hash": "772a9785ac841f69d08560d0e16d340cade5f79ca84afd1c29f25dae908d2616",
       "id": "CL-QUANSHU-V1-005-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -1265,7 +1265,7 @@
         "line_end": 93,
         "line_start": 93,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-005-0005 (V1-005 斗數準繩); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-005-0005 (V1-005 斗數準繩); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -1289,7 +1289,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "cf46a3bc6dc178d5c6bc6c22cd31e773ba0e03173a625aeabd5b0e2768e9c53b",
+      "content_hash": "0cf9ca096e107409c97d2a82a2880ab6a43abb471f889d5a9cf0fb25da22c146",
       "id": "CL-QUANSHU-V1-005-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -1328,7 +1328,7 @@
         "line_end": 94,
         "line_start": 94,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-005-0006 (V1-005 斗數準繩); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-005-0006 (V1-005 斗數準繩); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -1352,7 +1352,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "76bdb70aeefd03b30c3b221feae0f7cea4dcaca58f0a4e54d81e9d77ba4e53ed",
+      "content_hash": "1a034542a75a85bf3822f250da6cf6fa7e7aeedca6578b5a1f3eac92bb887afb",
       "id": "CL-QUANSHU-V1-005-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -1391,7 +1391,7 @@
         "line_end": 97,
         "line_start": 97,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-005-0009 (V1-005 斗數準繩); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-005-0009 (V1-005 斗數準繩); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -1415,7 +1415,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "1e5b9edcb4b9e1f7de37b4f3ff6c78bd364e786c3b76749d4230a7fd037826e2",
+      "content_hash": "43043f607f72fa0fe6c308b707670ebcff2fa63da78f89e8cb7550a391686a7c",
       "id": "CL-QUANSHU-V1-005-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -1454,7 +1454,7 @@
         "line_end": 101,
         "line_start": 101,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-005-0013 (V1-005 斗數準繩); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-005-0013 (V1-005 斗數準繩); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -1478,7 +1478,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "5239f80dc16af573b042e3feb7f1f32b940f3bcc50ae7ad1c989c16b16506217",
+      "content_hash": "2dcc628cceebd287e1f79248d066a863c458ee4937e499c18a649c83c165d00a",
       "id": "CL-QUANSHU-V1-005-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -1517,7 +1517,7 @@
         "line_end": 106,
         "line_start": 106,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-006-0005 (V1-006 斗數發微論); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-006-0005 (V1-006 斗數發微論); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -1543,7 +1543,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "1cf873f7b3ee4dbf5d87773f4607b64738eea39fb531153c0a56c76f04fca792",
+      "content_hash": "fa4681a3a93c10053cb673342f0932a652dfe8c3b4bbfe30ad1dc554bc91bbbf",
       "id": "CL-QUANSHU-V1-006-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -1582,7 +1582,7 @@
         "line_end": 107,
         "line_start": 107,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-006-0006 (V1-006 斗數發微論); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-006-0006 (V1-006 斗數發微論); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -1606,7 +1606,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "2bcf19d18af4087c2a7c8294447b197bcb1db6a1ea185298215e30766a3a5fab",
+      "content_hash": "3cb3ba2285f14baee8ed49dca42ac0c646c9cbc9989b3107a353ae6eb30780bb",
       "id": "CL-QUANSHU-V1-006-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -1645,7 +1645,7 @@
         "line_end": 108,
         "line_start": 108,
         "modality": "未必",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-006-0007 (V1-006 斗數發微論); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-006-0007 (V1-006 斗數發微論); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "caveat",
@@ -1669,7 +1669,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "ff7f484880140f5a4f81947d6cf21b434b7b5a1e3a2dcb285c3d185e5ed0280e",
+      "content_hash": "d09475f98c03df669700133f2267555db4d964be1417e3a8ff1f89dd963866e4",
       "id": "CL-QUANSHU-V1-006-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -1708,7 +1708,7 @@
         "line_end": 110,
         "line_start": 110,
         "modality": "防",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-006-0009 (V1-006 斗數發微論); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-006-0009 (V1-006 斗數發微論); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -1735,7 +1735,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "495023b732912aa5e9bcfe7531322e42f8e8ee1c3721d7276e52cebadab8cdba",
+      "content_hash": "005efee9b926c0cca89a2ddcf45751b119ec01094c10a20376d56dfea224cd0b",
       "id": "CL-QUANSHU-V1-006-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -1774,7 +1774,7 @@
         "line_end": 111,
         "line_start": 111,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-006-0010 (V1-006 斗數發微論); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-006-0010 (V1-006 斗數發微論); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -1798,7 +1798,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "404ea8959cd07607aa88dcacb3ee13d36425fdd69fc25526bf635aa9331b7937",
+      "content_hash": "13811178aee127a888f49d048b4a15098d0400caf8c50b1a447af39d6069378d",
       "id": "CL-QUANSHU-V1-006-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -1837,7 +1837,7 @@
         "line_end": 126,
         "line_start": 126,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-007-0005 (V1-007 重補斗數彀率); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-007-0005 (V1-007 重補斗數彀率); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -1863,7 +1863,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "3f68861c5c8870fa630328b8d8c73aff12b619cd9aa66900cf64b2075c1677b8",
+      "content_hash": "0c419421d0b3f7c39057d152e14aba5c50d6c69bbc8c023d794345a3e7444bb9",
       "id": "CL-QUANSHU-V1-007-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -1902,7 +1902,7 @@
         "line_end": 129,
         "line_start": 129,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-007-0008 (V1-007 重補斗數彀率); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-007-0008 (V1-007 重補斗數彀率); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -1928,7 +1928,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "1e0c054670c29c669a1536c1916a7f9faee23b027563a08dfaf486b24ed23d21",
+      "content_hash": "ee88d1a5623fde897cf9c75e6d4f3df276b67cc280d406115a3c3ec4517033d2",
       "id": "CL-QUANSHU-V1-007-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -1967,7 +1967,7 @@
         "line_end": 134,
         "line_start": 134,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-007-0013 (V1-007 重補斗數彀率); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-007-0013 (V1-007 重補斗數彀率); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -1994,7 +1994,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "93ae920e4566eee0f5d3f83f3852473b6b7cad1d5fad99e516a82f9ca8169f01",
+      "content_hash": "325039fff9660f18959909d0c8b27275b74805f1fe379c5608ea00b4a29d8d2b",
       "id": "CL-QUANSHU-V1-007-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -2033,7 +2033,7 @@
         "line_end": 136,
         "line_start": 136,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-007-0015 (V1-007 重補斗數彀率); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-007-0015 (V1-007 重補斗數彀率); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -2060,7 +2060,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "6a2d4fb8ad7d98a96c94aeada31a97152db87349c4476270aa467394296b7b56",
+      "content_hash": "62625c3ead2e76ca25f1ad791b166316f019d048c74e8f18f1e66fdb78d30982",
       "id": "CL-QUANSHU-V1-007-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -2099,7 +2099,7 @@
         "line_end": 142,
         "line_start": 142,
         "modality": "防",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-008-0001 (V1-008 增補太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-008-0001 (V1-008 增補太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -2123,7 +2123,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "baf7a7885be8e60c29675f34538719e8cb0a137f725b717c63180b57e921f860",
+      "content_hash": "1d2427b38db82d730ea77ede60b8104b5893ddef45a42c03b172536ddb525cb4",
       "id": "CL-QUANSHU-V1-008-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -2162,7 +2162,7 @@
         "line_end": 154,
         "line_start": 154,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-008-0013 (V1-008 增補太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-008-0013 (V1-008 增補太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -2188,7 +2188,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "c676f7f378fa657abecdf59f119bfe2a1c57e29ece3a1433ce4cf4be3f18c762",
+      "content_hash": "8026f1aec1c74766c699d865f551af8ebb4d03da58743ec7aa00f2e96c157f00",
       "id": "CL-QUANSHU-V1-008-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -2227,7 +2227,7 @@
         "line_end": 161,
         "line_start": 161,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-008-0020 (V1-008 增補太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-008-0020 (V1-008 增補太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -2251,7 +2251,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "2a7595de5d1d30e9c4021df72c3654cdd5071e45c3ceac8fb8815137e9d87cc1",
+      "content_hash": "b5f56fefa4e65600c25d75f4bed21f40ded770bf8dff363a5123ded6d3e22026",
       "id": "CL-QUANSHU-V1-008-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -2290,7 +2290,7 @@
         "line_end": 163,
         "line_start": 163,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-008-0022 (V1-008 增補太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-008-0022 (V1-008 增補太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -2317,7 +2317,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "2ba1e8dc46167182577b84581e6b1f50c160b5cfc2b8c50a5338615b6cad38f1",
+      "content_hash": "2c6f07fbcd3ec4d0dde012474e2d8aea26b5294d96b5d69286037dfebd1c18ec",
       "id": "CL-QUANSHU-V1-008-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -2356,7 +2356,7 @@
         "line_end": 170,
         "line_start": 170,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-008-0029 (V1-008 增補太微賦); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-008-0029 (V1-008 增補太微賦); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -2382,7 +2382,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "1dfdd138c297383a31bd67ecd281a7033d24a23479939f91abc93e4577826c4b",
+      "content_hash": "039b2dd437ba2afe074ff9172bbc0e3c0d03a15a61c6b16868dbac5240138a01",
       "id": "CL-QUANSHU-V1-008-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -2429,7 +2429,7 @@
         "line_end": 183,
         "line_start": 183,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-010-0008 (V1-010 問紫微所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-010-0008 (V1-010 問紫微所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -2459,7 +2459,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "6c0ef1335b790ff1a7ed7246d50bcef0e9c7188862e3b56627ebd26855e13d84",
+      "content_hash": "586bb42172f8a9492df061ab567c94b3692d6d9140794246ff1c620ef502452f",
       "id": "CL-QUANSHU-V1-010-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -2508,7 +2508,7 @@
         "line_end": 195,
         "line_start": 195,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-010-0020 (V1-010 問紫微所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-010-0020 (V1-010 問紫微所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -2536,7 +2536,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "28d794b45959e84c8190273c323f8ec7c0640583a9c1cf775cb51f18ff0f4341",
+      "content_hash": "bb63a6421b5f6140ada7175b2f55e187a4fbb9c8a4f8435699049fe32b64b8aa",
       "id": "CL-QUANSHU-V1-010-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -2583,7 +2583,7 @@
         "line_end": 198,
         "line_start": 198,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-010-0023 (V1-010 問紫微所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-010-0023 (V1-010 問紫微所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -2609,7 +2609,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "08c332cf70681b1906b371dc262bb397b1be8da8be2a2807f0f6843c51d741d7",
+      "content_hash": "79068b2ca71bfec9d65d8e64ca227b262842079e5d21ab65494cb91acb317f91",
       "id": "CL-QUANSHU-V1-010-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -2656,7 +2656,7 @@
         "line_end": 201,
         "line_start": 201,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-010-0026 (V1-010 問紫微所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-010-0026 (V1-010 問紫微所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -2686,7 +2686,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "a709e45ca5ccdacb883468bc24223fdd8b59035fb7f406a4ce33146b0a9b4d2d",
+      "content_hash": "6e5e7f7ebf36e47830eacafc1b37bf84c7df0dd2a3032666828d4c1e14a2e990",
       "id": "CL-QUANSHU-V1-010-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -2733,7 +2733,7 @@
         "line_end": 207,
         "line_start": 207,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-011-0005 (V1-011 問天機所主如何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-011-0005 (V1-011 問天機所主如何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -2760,7 +2760,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "9d8f948ef64d15781436a16b019500e8b1f3e77e0d93e9b54ab7f15cad7d3586",
+      "content_hash": "2e363abbbeb52936e823c26329776099db3ed01db527552eecd00c7f652abf24",
       "id": "CL-QUANSHU-V1-011-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -2809,7 +2809,7 @@
         "line_end": 208,
         "line_start": 208,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-011-0006 (V1-011 問天機所主如何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-011-0006 (V1-011 問天機所主如何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -2837,7 +2837,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "c5be6c67552051a3e05e0a0e63dfc2aebcce72333cb43c943e02191659655cfe",
+      "content_hash": "da5b3d87122b3b1697f12f72ed7359f0e2c08b2be9ab760ab91b87b17a6cdc09",
       "id": "CL-QUANSHU-V1-011-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -2884,7 +2884,7 @@
         "line_end": 211,
         "line_start": 211,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-011-0009 (V1-011 問天機所主如何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-011-0009 (V1-011 問天機所主如何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -2910,7 +2910,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "940182d3690c4cf5e261b004a842920a2fed66dac1e5de24766fbf98150bf5a3",
+      "content_hash": "7b2d09dcd7cf2dbdc0415228f4f5c67749e82cada7e3a472d36c94ef06047a02",
       "id": "CL-QUANSHU-V1-011-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -2957,7 +2957,7 @@
         "line_end": 216,
         "line_start": 216,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-012-0005 (V1-012 問太陽所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-012-0005 (V1-012 問太陽所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -2985,7 +2985,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "8b6794a0b412c9d6426b90411c5810e70c860df090654dd98ce4eed00395f990",
+      "content_hash": "d29779a3c5663aebfab3fb1cccdaf2a3bed19133eed1e21d4cb319b2e25a7f40",
       "id": "CL-QUANSHU-V1-012-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -3034,7 +3034,7 @@
         "line_end": 217,
         "line_start": 217,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-012-0006 (V1-012 問太陽所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-012-0006 (V1-012 問太陽所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -3062,7 +3062,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "5594a052e5f9bb7d07c6f1e3fdbfc71ad367e2bc303920a047bc82dc7645cb9a",
+      "content_hash": "2d44c87493c30171395804b00988f652ebba9ffe316e6fd374d6c50f9b6ef529",
       "id": "CL-QUANSHU-V1-012-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -3109,7 +3109,7 @@
         "line_end": 218,
         "line_start": 218,
         "modality": "可能",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-012-0007 (V1-012 問太陽所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-012-0007 (V1-012 問太陽所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -3135,7 +3135,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "c31175b10cd3ae1bac648d426babcf67276d614955d6396de3ff277fea0896a1",
+      "content_hash": "d17bd1394350f3d63c1bb82c7721731d1cb29ac2ac933f4aae6a2019faa44105",
       "id": "CL-QUANSHU-V1-012-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -3182,7 +3182,7 @@
         "line_end": 221,
         "line_start": 221,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-013-0001 (V1-013 問武曲星所主為何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-013-0001 (V1-013 問武曲星所主為何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -3209,7 +3209,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "7e308dc58ec38cec6c35a1ec69e3d4bbe99a4768ae3cf2fd23d295fdf2f1ae49",
+      "content_hash": "9102f88764904657d93637f07520244c67f26c13576f255b7528857eb1fbf80c",
       "id": "CL-QUANSHU-V1-013-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -3258,7 +3258,7 @@
         "line_end": 221,
         "line_start": 221,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-013-0001 (V1-013 問武曲星所主為何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-013-0001 (V1-013 問武曲星所主為何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -3284,7 +3284,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "bafadfe7ccbb7dc95b420d81278e84cca833645a177b6c68c49f6270acf2b890",
+      "content_hash": "a3b580f9ea23cc1d933a65cc1ea9b3375e6df9f96d115bc91e7b2e9381de9edb",
       "id": "CL-QUANSHU-V1-013-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -3331,7 +3331,7 @@
         "line_end": 222,
         "line_start": 222,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-013-0002 (V1-013 問武曲星所主為何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-013-0002 (V1-013 問武曲星所主為何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -3363,7 +3363,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "ff2b28857fed744c362a7a1848bb6c109b7c285ab80a38421d7f4f4e99f8b3e9",
+      "content_hash": "8952dccdb643a9d3711d4fecc6f8239b4055f3c0ee79afdefd3562c28c7036de",
       "id": "CL-QUANSHU-V1-013-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -3410,7 +3410,7 @@
         "line_end": 223,
         "line_start": 223,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-014-0001 (V1-014 問天同星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-014-0001 (V1-014 問天同星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -3438,7 +3438,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "9dbb9103b8d0f18e4bdbbcfaaa1cec133c6cc8c3e3af1be054094d65a43e4f64",
+      "content_hash": "35bd851ca7eaa3f066eb19f94fb7cfc3dd12fb0252a1a75170b74e9e39dd5ad4",
       "id": "CL-QUANSHU-V1-014-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -3487,7 +3487,7 @@
         "line_end": 224,
         "line_start": 224,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-014-0002 (V1-014 問天同星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-014-0002 (V1-014 問天同星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -3515,7 +3515,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "22274a58429df714c7ea2c7f7915e92416f18eb5dfaa5ab716d56f2129e9b0fd",
+      "content_hash": "5c49ea9121862297e8056a4ec77fae6bef3e79b00bf3e878d2c5b31cfcc02925",
       "id": "CL-QUANSHU-V1-014-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -3562,7 +3562,7 @@
         "line_end": 225,
         "line_start": 225,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-015-0001 (V1-015 問廉貞所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-015-0001 (V1-015 問廉貞所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -3592,7 +3592,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "d643451d33f8d14dadedc8fb437b87f7c514bb342bb3498509039864bdc8996c",
+      "content_hash": "28a55ff1dfb7d9a73f731b7551c1cd5fccf61f6507eb6fd1c297e97b8bb5577f",
       "id": "CL-QUANSHU-V1-015-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -3641,7 +3641,7 @@
         "line_end": 225,
         "line_start": 225,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-015-0001 (V1-015 問廉貞所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-015-0001 (V1-015 問廉貞所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -3669,7 +3669,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "52dd987a8c71abee01f67a63386cc2e518cb72bdd5a8cdaad7f505d563466e28",
+      "content_hash": "9f7954c1e7502ad44fcfa8a03a23c6b6110af4c99305645f1ca1803a52d8141b",
       "id": "CL-QUANSHU-V1-015-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -3716,7 +3716,7 @@
         "line_end": 228,
         "line_start": 228,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-016-0001 (V1-016 問天府所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-016-0001 (V1-016 問天府所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -3745,7 +3745,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "98e95853950397db04395609b40f05dc21bc139b73ae59958570d457141ee033",
+      "content_hash": "eb6b70bacea04700fded0d56ff5d4139e4ab8b0b275d56e2e4c3ceac1eedb7c2",
       "id": "CL-QUANSHU-V1-016-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -3794,7 +3794,7 @@
         "line_end": 229,
         "line_start": 229,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-016-0002 (V1-016 問天府所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-016-0002 (V1-016 問天府所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -3820,7 +3820,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "ca9ce73d52eb465551e40c2c0f6627fef9236e2ab8d5175e1d8563b054ae5041",
+      "content_hash": "717cca69fc5bfb66039266735fe8ab736dde59e23ab2f043f4db2d4fad28c862",
       "id": "CL-QUANSHU-V1-016-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -3867,7 +3867,7 @@
         "line_end": 233,
         "line_start": 233,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-017-0001 (V1-017 問太陰星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-017-0001 (V1-017 問太陰星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -3894,7 +3894,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "3ab3d343c71da0632ceec68a3ab4d1f8ba74040954444554c3c43fbf3968e76e",
+      "content_hash": "0582cbdac86b3917d18f2252e0683b99040c94e73eeb3039e062dc03eb3a8f68",
       "id": "CL-QUANSHU-V1-017-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -3943,7 +3943,7 @@
         "line_end": 234,
         "line_start": 234,
         "modality": "恐",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-017-0002 (V1-017 問太陰星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-017-0002 (V1-017 問太陰星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -3970,7 +3970,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "f0354550dbc96a8824c2f5330bfbf9badae41219c5edb13386eacca75981527f",
+      "content_hash": "ed4277d2f2938bcfba981eeba3d5fc66e48ba3597d61628dd40723eb7fa1a7ea",
       "id": "CL-QUANSHU-V1-017-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -4017,7 +4017,7 @@
         "line_end": 235,
         "line_start": 235,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-018-0001 (V1-018 問貪狼所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-018-0001 (V1-018 問貪狼所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -4044,7 +4044,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "64e8d5831cbfb55e05e56148c7496f490900aafdd0b08e7175b0631896817379",
+      "content_hash": "96fddbe99795bd7c1cc3a16fdb384e496e3c040279461360717a04b609208214",
       "id": "CL-QUANSHU-V1-018-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -4093,7 +4093,7 @@
         "line_end": 236,
         "line_start": 236,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-018-0002 (V1-018 問貪狼所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-018-0002 (V1-018 問貪狼所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -4123,7 +4123,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "bd8488a88ced94299f9aa1c6a9f5cd2df96f95111135b95968ab191b7284b9d7",
+      "content_hash": "fe2e6e2a1c7553c7e1c64db77490ed65dc7207606bd262a8d1827ad36db166ce",
       "id": "CL-QUANSHU-V1-018-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -4170,7 +4170,7 @@
         "line_end": 239,
         "line_start": 239,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-019-0002 (V1-019 問巨門所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-019-0002 (V1-019 問巨門所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -4196,7 +4196,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "4e2384d4ff0808b34cf2fa728b6279d1536b0c6036e2ba980171acae95a25d02",
+      "content_hash": "86c2134680865ef297f3dd26d1db33cfab3dcf6be8d5b2223827bcc51ec7cf68",
       "id": "CL-QUANSHU-V1-019-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -4245,7 +4245,7 @@
         "line_end": 239,
         "line_start": 239,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-019-0002 (V1-019 問巨門所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-019-0002 (V1-019 問巨門所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -4273,7 +4273,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "439b20cb72868e7237c65d92260cd6157504a436824adaeb16a16c2e84486451",
+      "content_hash": "a716274abffd16891e64b94a47e03dfb78e976e4eebb20ce1dcdb62e80394f64",
       "id": "CL-QUANSHU-V1-019-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -4320,7 +4320,7 @@
         "line_end": 240,
         "line_start": 240,
         "modality": "可能",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-020-0001 (V1-020 問天相星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-020-0001 (V1-020 問天相星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -4346,7 +4346,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "2ae177855d8d63b016417d9859066e04a270d228507db9a2a5322eb7c27936ef",
+      "content_hash": "5bac3b86e3b0ed18d35ef15339df448d2c0d5b16bbf3827bb3c4c34cbd4f9003",
       "id": "CL-QUANSHU-V1-020-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -4395,7 +4395,7 @@
         "line_end": 243,
         "line_start": 243,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-020-0004 (V1-020 問天相星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-020-0004 (V1-020 問天相星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -4423,7 +4423,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "dc56ddaea30badc92495e766881cfe2c79208ace8a6299fee784d3c119ed47b6",
+      "content_hash": "fc233d55a8d6d2f6f4f4bf9daa837c559910bb96c7004a94d59790ab9865e4d7",
       "id": "CL-QUANSHU-V1-020-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -4470,7 +4470,7 @@
         "line_end": 248,
         "line_start": 248,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-021-0004 (V1-021 問天梁星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-021-0004 (V1-021 問天梁星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -4500,7 +4500,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "31d242f19098b5271ac675a0df192df38934b197675960f7b662974dd4b73523",
+      "content_hash": "4d96540cca1d0037f65234918a90bf9a3efa4d02adc080de7ba7480d4acf2e66",
       "id": "CL-QUANSHU-V1-021-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -4549,7 +4549,7 @@
         "line_end": 250,
         "line_start": 250,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-021-0006 (V1-021 問天梁星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-021-0006 (V1-021 問天梁星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -4577,7 +4577,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "bd3ef0f8ba643576e9c6e73b348ecc5e1839dbcab87c8d92608aef361920df55",
+      "content_hash": "5a2e648492c267c1f053409dd026ea2c4bfc12a4271a0a6c7b12627378d8d0e5",
       "id": "CL-QUANSHU-V1-021-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -4624,7 +4624,7 @@
         "line_end": 251,
         "line_start": 251,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-022-0001 (V1-022 問七殺星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-022-0001 (V1-022 問七殺星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -4650,7 +4650,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "e7f50d60c80b531a346eed58d9c9f6916ced8db7a57006aabb9b69b4e6345a5a",
+      "content_hash": "d31ab5453d9a5bd203fd4c9265c35ed578ac67e9f97b9818b5e3fed7ac85d6cb",
       "id": "CL-QUANSHU-V1-022-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -4699,7 +4699,7 @@
         "line_end": 255,
         "line_start": 255,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-022-0005 (V1-022 問七殺星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-022-0005 (V1-022 問七殺星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -4725,7 +4725,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "9ef37cdd50bea6266e194b15d41808a7450872af758fb0cd253724b0ff4a762d",
+      "content_hash": "b36462a1e05b2946a23d7b6a3155537439b7d55d09626ac8c92ff3e6398950c6",
       "id": "CL-QUANSHU-V1-022-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -4772,7 +4772,7 @@
         "line_end": 256,
         "line_start": 256,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-023-0001 (V1-023 問破軍所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-023-0001 (V1-023 問破軍所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -4798,7 +4798,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "b594d92b6e394327309cbb3e9065e336ec18c27f0d021d5e836cfada44877c3c",
+      "content_hash": "a68916c44ca0e0e03d855c15b3b4543231b3e0aebcf3dd12cace3be57a2665b8",
       "id": "CL-QUANSHU-V1-023-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -4847,7 +4847,7 @@
         "line_end": 256,
         "line_start": 256,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-023-0001 (V1-023 問破軍所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-023-0001 (V1-023 問破軍所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch1_star_qa",
           "classical_quanshu",
@@ -4873,7 +4873,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "946b332c67cebeead498ff21e7b2aad539031d9f8c721f70fd586c61219a2eb8",
+      "content_hash": "a50cc1853e99641513c426e00ed1ac0b3d2779bef9444e3477dd58ef0794ca2c",
       "id": "CL-QUANSHU-V1-023-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -4920,7 +4920,7 @@
         "line_end": 261,
         "line_start": 261,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-024-0004 (V1-024 問文昌星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-024-0004 (V1-024 問文昌星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -4947,7 +4947,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "2ee40e2b41713a37ebc64d98d8f8f6653b37b989abcfca59ae2ce0ce404c83d6",
+      "content_hash": "6dabf63b4c7acc13dbd38c108c635e079a6f47713b5d78cd0d5f7442b80eba33",
       "id": "CL-QUANSHU-V1-024-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -4994,7 +4994,7 @@
         "line_end": 262,
         "line_start": 262,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-025-0001 (V1-025 问文曲星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-025-0001 (V1-025 问文曲星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -5021,7 +5021,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "1b73c61ddd04deb2b1807d4f683c858c95a224434131f00c04adf26a5c00bce9",
+      "content_hash": "2935eb8fcde468f90feb7c86b1f725347d49ac893e71789872f8c1e54f81fdf5",
       "id": "CL-QUANSHU-V1-025-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -5075,7 +5075,7 @@
         "line_end": 267,
         "line_start": 267,
         "modality": "恐",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-026-0003 (V1-026 问流年昌曲若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-026-0003 (V1-026 问流年昌曲若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -5102,7 +5102,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "dce246e09d025bd99818fd2ef681a7153545e41232811b89cf76be13d6f035fa",
+      "content_hash": "ac224abafe490fad2a953923fa69b07b34da636e3bb25d9dfa5f2718908cf72e",
       "id": "CL-QUANSHU-V1-026-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -5149,7 +5149,7 @@
         "line_end": 270,
         "line_start": 270,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-027-0001 (V1-027 问左辅所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-027-0001 (V1-027 问左辅所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -5175,7 +5175,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "ff1ad8b24d4f8888cc3526251a5a76fcb30143a8694a49f21494be3547dbbcce",
+      "content_hash": "832c98ac4a93ca401b6cdbfc47e10ce1c0d4206f8e49ccb6cb4051f929ff9e86",
       "id": "CL-QUANSHU-V1-027-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -5222,7 +5222,7 @@
         "line_end": 274,
         "line_start": 274,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-028-0004 (V1-028 问右弼所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-028-0004 (V1-028 问右弼所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -5252,7 +5252,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "795aac773771be4f01201e43247dad19277eb455e28f9212918a76caec85d730",
+      "content_hash": "51f5b7ba855979bb1c334bb876f0f374e676a14a725749ed1bcc15885463f31c",
       "id": "CL-QUANSHU-V1-028-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -5291,7 +5291,7 @@
         "line_end": 280,
         "line_start": 280,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-029-0004 (V1-029 问天魁天钺星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-029-0004 (V1-029 问天魁天钺星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -5318,7 +5318,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "4045f32d696703f16e784375a807b9be1abb9e39b47ea02be350af3ad9b63c7d",
+      "content_hash": "2fe36ab48fd45482e690b296fa34825377afa7744933e409103fcbfbbe7a8876",
       "id": "CL-QUANSHU-V1-029-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -5365,7 +5365,7 @@
         "line_end": 284,
         "line_start": 284,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-030-0004 (V1-030 问禄存星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-030-0004 (V1-030 问禄存星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -5391,7 +5391,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "646204f67d405b266f5e8773f517aea2c800e87c6ef3c55ab3651d38a1a95c53",
+      "content_hash": "5d192b98b5ba7cd68ed086766114eac1f7c3e24d3843cc9378eb0140c09acda3",
       "id": "CL-QUANSHU-V1-030-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -5438,7 +5438,7 @@
         "line_end": 288,
         "line_start": 288,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-031-0001 (V1-031 问天马星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-031-0001 (V1-031 问天马星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -5465,7 +5465,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "fb007f133ba90c47c31faa46877cfefa8d4b588a051dd365af163236b3a45470",
+      "content_hash": "4bc0e31039fc76c733d161c3a92205c8d64a8e51f483acfadbdafd044606d358",
       "id": "CL-QUANSHU-V1-031-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -5512,7 +5512,7 @@
         "line_end": 289,
         "line_start": 289,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-032-0001 (V1-032 问化禄星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-032-0001 (V1-032 问化禄星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -5538,7 +5538,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "dd8cb04cd8dc6a3b40203b2195873387ea07d1f878a08c54809cb029141f8d68",
+      "content_hash": "bc196fdbf5d2c8a1ca6cce49116412cf5a9148d3b5320fe39ca47a88acd078a4",
       "id": "CL-QUANSHU-V1-032-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -5585,7 +5585,7 @@
         "line_end": 290,
         "line_start": 290,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-033-0001 (V1-033 问化权星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-033-0001 (V1-033 问化权星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -5611,7 +5611,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "b6bd4f46ac54d9df4e325140614e5f2b1db4566934c8fdf5451cebfb2285a295",
+      "content_hash": "deab4a4b579f5aec9025836a67a20dd1c74665a0781edbbc6b870032805b7295",
       "id": "CL-QUANSHU-V1-033-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -5658,7 +5658,7 @@
         "line_end": 291,
         "line_start": 291,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-034-0001 (V1-034 问化科星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-034-0001 (V1-034 问化科星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -5684,7 +5684,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "2a069dcd8621d08406210f065966082ece7fbf9d305d2be4538b01545bb3d98e",
+      "content_hash": "35b0f40926064894faf927106c8c5413cd4a6afd6a2c72801500f081a84522b8",
       "id": "CL-QUANSHU-V1-034-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -5731,7 +5731,7 @@
         "line_end": 293,
         "line_start": 293,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-035-0002 (V1-035 问化忌星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-035-0002 (V1-035 问化忌星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -5757,7 +5757,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "bf132b9883083756c6ed93117efc23c66bbf4c892b73e1bbb98b99dc385c4469",
+      "content_hash": "0a602e1b2a0b463c9a74a113d16ef81ca40f18b6bdfbb4d92cdfbfba05067777",
       "id": "CL-QUANSHU-V1-035-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -5804,7 +5804,7 @@
         "line_end": 293,
         "line_start": 293,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-035-0002 (V1-035 问化忌星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-035-0002 (V1-035 问化忌星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -5830,7 +5830,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "2e2061e544075ecdefed841c92aa4ff1415cc10a5bcced8154db8a4eaeba7757",
+      "content_hash": "6d4bec733b3bef145e086d915d58678018096ddd5e27978a9a04c4b471cc86b0",
       "id": "CL-QUANSHU-V1-035-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -5877,7 +5877,7 @@
         "line_end": 294,
         "line_start": 294,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-036-0001 (V1-036 问擎羊星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-036-0001 (V1-036 问擎羊星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -5903,7 +5903,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "e795256b8303240dcdd333c09e59b9092385c79cefec69d2f71a652da3c91390",
+      "content_hash": "5e9a41852a4c715b980577bf5aa33f5a6fa1c1e3bb41d09de7de227b40018ec0",
       "id": "CL-QUANSHU-V1-036-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -5950,7 +5950,7 @@
         "line_end": 295,
         "line_start": 295,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-037-0001 (V1-037 问陀罗星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-037-0001 (V1-037 问陀罗星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -5976,7 +5976,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "bbbe64b8b0fded5b1255d77f8148ae800dcafc00d91b70557800d943429b3c6f",
+      "content_hash": "319f71fcc25a1a76ff05612cc13084e38123dbc3afc8659559a8f826eb6d9115",
       "id": "CL-QUANSHU-V1-037-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -6015,7 +6015,7 @@
         "line_end": 298,
         "line_start": 298,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-038-0003 (V1-038 羊陀二星总论); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-038-0003 (V1-038 羊陀二星总论); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -6042,7 +6042,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "d84169514b41ed22cfdff1ca997116876b4283f7da72598ec47b00fc0139a541",
+      "content_hash": "9f1080d07544592d1b601c79a9f44db091e71cab2f1cc52210709514ef3b3be0",
       "id": "CL-QUANSHU-V1-038-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -6089,7 +6089,7 @@
         "line_end": 304,
         "line_start": 304,
         "modality": "可能",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-039-0003 (V1-039 问火星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-039-0003 (V1-039 问火星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -6115,7 +6115,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "38974cbb186c3caab4e39a9776960af4dd5395a89c45a378689e7c0481b0f061",
+      "content_hash": "0c9e086129f88819d4c5539de76d4600ac8d16fd38f87ae4451790182a66051f",
       "id": "CL-QUANSHU-V1-039-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -6162,7 +6162,7 @@
         "line_end": 315,
         "line_start": 315,
         "modality": "可能",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-040-0007 (V1-040 问铃星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-040-0007 (V1-040 问铃星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -6193,7 +6193,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "387ae2980ea005f153c71485fef8a28c25e6b6f727fdfd52ea3fd694afb33373",
+      "content_hash": "7a688b7c0a00e5b73f9c8f408d8f68fd4a6f60fed9e46f8eee5557dec66c42ed",
       "id": "CL-QUANSHU-V1-040-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -6232,7 +6232,7 @@
         "line_end": 320,
         "line_start": 320,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-041-0004 (V1-041 羊陀火铃四星总论); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-041-0004 (V1-041 羊陀火铃四星总论); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -6265,7 +6265,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "c72748f3584a215645abb6e586c124f34007fd35ef306c7d9311bd7f9edd965a",
+      "content_hash": "11b5d9eb3d44b84118d55f56a9b4d562e584f9df7026e72ef334870043447d6d",
       "id": "CL-QUANSHU-V1-041-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -6304,7 +6304,7 @@
         "line_end": 321,
         "line_start": 321,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-042-0001 (V1-042 问天空地劫所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-042-0001 (V1-042 问天空地劫所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -6331,7 +6331,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "25ed6ac8f2f319b929118c60401f3795957003fa5f179b6320d9af89caca1aab",
+      "content_hash": "0d3ec387f62e635711aa8b55c6c8a91fe220dfe276d7e257bcfd946aaaaed9e0",
       "id": "CL-QUANSHU-V1-042-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -6370,7 +6370,7 @@
         "line_end": 324,
         "line_start": 324,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-043-0001 (V1-043 问天伤天使所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-043-0001 (V1-043 问天伤天使所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -6399,7 +6399,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "45404644a99c9e7662ed03da9006f5386d1b4f75153c52589394e4c9be099c53",
+      "content_hash": "d1cf25861ed00de1697885abdb8973c1177c30304718e658c37e459b41bb6758",
       "id": "CL-QUANSHU-V1-043-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -6446,7 +6446,7 @@
         "line_end": 329,
         "line_start": 329,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-044-0004 (V1-044 问天刑星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-044-0004 (V1-044 问天刑星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -6472,7 +6472,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "622731991461ab9466eb000d87b48e2505bacaad730fb3fd4e745f18feebc2fe",
+      "content_hash": "4545fb0428b33cfb0e6c55267b82022e461da541aef3fa68066c0812ed7d4f54",
       "id": "CL-QUANSHU-V1-044-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -6519,7 +6519,7 @@
         "line_end": 331,
         "line_start": 331,
         "modality": "恐",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-045-0001 (V1-045 问天姚星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-045-0001 (V1-045 问天姚星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -6545,7 +6545,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "ccb87b5658174e833901134c0e2bee287c2cd2a5b910c4758c343e3388cc3118",
+      "content_hash": "1534fdb94735bebb8ce6b85b8e9cb267e65816ea1a250382312d060c847d7e73",
       "id": "CL-QUANSHU-V1-045-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -6584,7 +6584,7 @@
         "line_end": 336,
         "line_start": 336,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch1_star_qa); exact quote from QUANSHU-V1-046-0001 (V1-046 问天哭天虚二星所主若何？); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch1_star_qa); exact quote from QUANSHU-V1-046-0001 (V1-046 问天哭天虚二星所主若何？); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "auxiliary_or_sihua_qa",
           "batch1_star_qa",
@@ -6611,7 +6611,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "84eed5287ad68c45fe4632d8d7c094bb25f052c2e550ec5ac57cad127fec902f",
+      "content_hash": "4f0b1c09bd872000aa47c1540cbdc962016244f4b884011e8cc84aab039c7f73",
       "id": "CL-QUANSHU-V1-046-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -6650,7 +6650,7 @@
         "line_end": 337,
         "line_start": 337,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-047-0001 (V1-047 斗数骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-047-0001 (V1-047 斗数骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -6674,7 +6674,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "bfc4f8aad58533bc133a85afc30c640f6b6e9b59225ea193617092dd11ef8f73",
+      "content_hash": "d7e64f0fa35930fe1994d5c705e088aa20ac82433c3375bf3e37e385f1d9854b",
       "id": "CL-QUANSHU-V1-047-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -6713,7 +6713,7 @@
         "line_end": 338,
         "line_start": 338,
         "modality": "可能",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-047-0002 (V1-047 斗数骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-047-0002 (V1-047 斗数骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -6737,7 +6737,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "837c43c84d40fdc99376291f2b41e459e2d3e8362deff05940bf70402f266372",
+      "content_hash": "ffc7624d4f1693c963e9a9800f165063343b0a83dca05293e485fbcb1ea23401",
       "id": "CL-QUANSHU-V1-047-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -6776,7 +6776,7 @@
         "line_end": 343,
         "line_start": 343,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-047-0007 (V1-047 斗数骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-047-0007 (V1-047 斗数骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -6800,7 +6800,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "3b4e4c9ee0f9df20ef043037e42ae9d8e1b5738ba047232ac1307e15c4df32ed",
+      "content_hash": "7e576cb22960891911cbe6171df75fa18d023d43ececd6c54b31b999a1afb145",
       "id": "CL-QUANSHU-V1-047-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -6839,7 +6839,7 @@
         "line_end": 350,
         "line_start": 350,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-047-0014 (V1-047 斗数骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-047-0014 (V1-047 斗数骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -6863,7 +6863,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "52bfc2b42f9d439480a5f95df9b3d42a8ff5b204265f63f24305120119410201",
+      "content_hash": "64700bd81e553124a6fef7cd003aac23c46fa65a1227119d40460032a28b806c",
       "id": "CL-QUANSHU-V1-047-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -6902,7 +6902,7 @@
         "line_end": 361,
         "line_start": 361,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-047-0025 (V1-047 斗数骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-047-0025 (V1-047 斗数骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -6932,7 +6932,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "9f0c9e6d10ccf0f65f7abe11f81786c5442cdb28baa672b7f7ec5cc45ca0c3ac",
+      "content_hash": "87f0f8717ef62fc6d07bef591025d8fd61643e39d5302453248a670ddc0496e0",
       "id": "CL-QUANSHU-V1-047-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -6971,7 +6971,7 @@
         "line_end": 373,
         "line_start": 373,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-047-0037 (V1-047 斗数骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-047-0037 (V1-047 斗数骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -7000,7 +7000,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "548b6710a501ac8adf749a56c0e78eedbe1e164c2e5e244458a2e9f24092e78d",
+      "content_hash": "9c625f1c37469408a61da4a996ec3d206de9f74e08d4379e48aec24dbb072f93",
       "id": "CL-QUANSHU-V1-047-06",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -7039,7 +7039,7 @@
         "line_end": 374,
         "line_start": 374,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-047-0038 (V1-047 斗数骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-047-0038 (V1-047 斗数骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -7065,7 +7065,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "1d20af07365f19213d2e3fb8d7cddda095af038aed555d10af82a715d282c588",
+      "content_hash": "a71ad58b8b6ecb724f476cdfa53a873342c1ffdbea4b0027b5f9c6cf21af1cbb",
       "id": "CL-QUANSHU-V1-047-07",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -7104,7 +7104,7 @@
         "line_end": 389,
         "line_start": 389,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-047-0053 (V1-047 斗数骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-047-0053 (V1-047 斗数骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -7128,7 +7128,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "5e40e01f0b01eb27154a3a6c6cf9ff3e382b52ac1b33d28b34c9b213e2129a59",
+      "content_hash": "2e11ea3b5f2a32c7ee425bbb7ed4dd82b9989e5093410a03a21377342c483ebe",
       "id": "CL-QUANSHU-V1-047-08",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -7167,7 +7167,7 @@
         "line_end": 440,
         "line_start": 440,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-048-0020 (V1-048 女命骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-048-0020 (V1-048 女命骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -7193,7 +7193,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "150ce50fc4bf5b3990bb572f25b1825ac3232876e322c3fe75f73fff54146154",
+      "content_hash": "47e3abb57d5691f842982b28bb4017168479c70632623dfbc47bba65f550f877",
       "id": "CL-QUANSHU-V1-048-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -7232,7 +7232,7 @@
         "line_end": 454,
         "line_start": 454,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-048-0034 (V1-048 女命骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-048-0034 (V1-048 女命骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -7256,7 +7256,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "41933d930a2221ee138e1fe419eadd5b389bea7da46edb57295a3906ee856aae",
+      "content_hash": "a17114862146202c3f8908bba3cf57f9502545c5aaa8455372cf06cc9bca3c01",
       "id": "CL-QUANSHU-V1-048-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -7295,7 +7295,7 @@
         "line_end": 458,
         "line_start": 458,
         "modality": "可能",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-048-0038 (V1-048 女命骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-048-0038 (V1-048 女命骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "caveat",
@@ -7324,7 +7324,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "878989993e53d35266f5620568dca5e7f201907271c3d6c2e0ae79a9240aa32c",
+      "content_hash": "d9db14ba2967e06534c579888d9a2114a3f4902faccfa6239ed120a24ea93d80",
       "id": "CL-QUANSHU-V1-048-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -7363,7 +7363,7 @@
         "line_end": 468,
         "line_start": 468,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-048-0048 (V1-048 女命骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-048-0048 (V1-048 女命骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -7393,7 +7393,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "b5ceee7763188477098b4ac23078fc21bdf5545ebc649452a948900862cac8c4",
+      "content_hash": "41c75b9f9dd85ce3226356242a1876442a49c0fb0f97bb6500e3a0de51022104",
       "id": "CL-QUANSHU-V1-048-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -7432,7 +7432,7 @@
         "line_end": 487,
         "line_start": 487,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch4_verse_method); exact quote from QUANSHU-V1-048-0067 (V1-048 女命骨髓赋); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-048-0067 (V1-048 女命骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch4_verse_method",
           "classical_quanshu",
@@ -7456,7 +7456,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "1afb4bf7be3e50562460e1c7c3e6af52e000bc7347d2d805228ec3e0a8971211",
+      "content_hash": "8edcd0bde3fa7c693176516646776153a406a5c49f9ebc2e516a4cbc21934f5d",
       "id": "CL-QUANSHU-V1-048-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -7503,7 +7503,7 @@
         "line_end": 824,
         "line_start": 824,
         "modality": "可能",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-059-0001 (V2-059 一 命宫); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-059-0001 (V2-059 一 命宫); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -7532,7 +7532,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "fec0baa070a3012a037021eb11ef46c85e51fc53356a93d6aa174f94065cfaa6",
+      "content_hash": "787ae5b9b55fe1926ab15be761f6db2c73f8465f1c29f44cffa65833ea6e88c2",
       "id": "CL-QUANSHU-V2-059-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -7581,7 +7581,7 @@
         "line_end": 1342,
         "line_start": 1342,
         "modality": "可能",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-060-0001 (V2-060 二兄弟); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-060-0001 (V2-060 二兄弟); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -7612,7 +7612,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "c93fc18a4505f2f236b5738ad1a2ecd5136128624e5398ccc4fc295c9b5a24fa",
+      "content_hash": "9429c7d0febfe98e92497657898719bf753b8ab436fd7abcfa751165b614d42d",
       "id": "CL-QUANSHU-V2-060-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -7661,7 +7661,7 @@
         "line_end": 1343,
         "line_start": 1343,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-060-0002 (V2-060 二兄弟); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-060-0002 (V2-060 二兄弟); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -7692,7 +7692,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "e5431c5b0ce20403ac72fd0e7d0191d382c9ff5376455be5b20193a5bfffe4e5",
+      "content_hash": "dec878ce9d581bf71aad936e032106692b13332923c49bddaabde80629490a92",
       "id": "CL-QUANSHU-V2-060-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -7739,7 +7739,7 @@
         "line_end": 1346,
         "line_start": 1346,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-060-0005 (V2-060 二兄弟); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-060-0005 (V2-060 二兄弟); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "caveat",
@@ -7770,7 +7770,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "241f48a6e1a335f0ecb7f8ec94d9e60f443735cdfc7984373ad91e63b328929e",
+      "content_hash": "b66aa4d4a6c0dc9ffee60f2c6c8d16a3189e059453ab93893f24a95840ff4bab",
       "id": "CL-QUANSHU-V2-060-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -7817,7 +7817,7 @@
         "line_end": 1349,
         "line_start": 1349,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-060-0008 (V2-060 二兄弟); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-060-0008 (V2-060 二兄弟); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -7847,7 +7847,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "ba28691d5fc02ae69b55e9ce67eb9c2f7880fa86b35b2e4fd61e9d5bfb9106d2",
+      "content_hash": "611aad4f049a5774f4cf26275bcbea9220375dd07d88919ba006fcc25accf713",
       "id": "CL-QUANSHU-V2-060-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -7894,7 +7894,7 @@
         "line_end": 1351,
         "line_start": 1351,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-060-0010 (V2-060 二兄弟); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-060-0010 (V2-060 二兄弟); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -7925,7 +7925,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "fc833e04759da90cee452915c20ba4abed1d419a68dfd430c8a07a4029c3b6c9",
+      "content_hash": "5c7dea6dad6f2a8f158a735188bbaf73f7e28c7b3e7a682a82a0d3584e8403a7",
       "id": "CL-QUANSHU-V2-060-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -7972,7 +7972,7 @@
         "line_end": 1364,
         "line_start": 1364,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-061-0001 (V2-061 三妻妾); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-061-0001 (V2-061 三妻妾); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -8004,7 +8004,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "51c2724670577375772fa4dd5bfbf665d70ba5825f4ab59bed50fb2d9733bb90",
+      "content_hash": "691d28b498f72c1e2a1eee8dc8f5e3730bb5a9de15f9d29afaae9db6b08ac08d",
       "id": "CL-QUANSHU-V2-061-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -8053,7 +8053,7 @@
         "line_end": 1368,
         "line_start": 1368,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-061-0005 (V2-061 三妻妾); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-061-0005 (V2-061 三妻妾); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -8083,7 +8083,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "d8ec855efd5cfb4514d070c5998ff041d4dadee98389aea40f1fcbf1e2e0e81f",
+      "content_hash": "4101852482f23052aaf14f25463aa5f350272a328260b90bb3126871bbf8fef5",
       "id": "CL-QUANSHU-V2-061-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -8130,7 +8130,7 @@
         "line_end": 1372,
         "line_start": 1372,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-061-0009 (V2-061 三妻妾); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-061-0009 (V2-061 三妻妾); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -8161,7 +8161,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "efa632e296d0e138593dc552838d64c687e8a83baf58baa91f2f0cd4a6aed295",
+      "content_hash": "df0d55310806d6f916fab4fa579215273146fd3f4d66d2982d7fe84e05e32a71",
       "id": "CL-QUANSHU-V2-061-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -8208,7 +8208,7 @@
         "line_end": 1374,
         "line_start": 1374,
         "modality": "可能",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-061-0011 (V2-061 三妻妾); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-061-0011 (V2-061 三妻妾); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -8239,7 +8239,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "d54e7748dff0b0de4a334fe926cf0dd8c6cc2d7fa214268871bdaa59d93e8beb",
+      "content_hash": "08f0763b9446ac0da0f59baf3b966268b3c4094e818574406ab4df53bd9b0ead",
       "id": "CL-QUANSHU-V2-061-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -8286,7 +8286,7 @@
         "line_end": 1386,
         "line_start": 1386,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-061-0023 (V2-061 三妻妾); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-061-0023 (V2-061 三妻妾); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -8312,7 +8312,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "31f155c15008e6bc59f59ba75deec1c51bb25535998418210ef940f89f919f9b",
+      "content_hash": "873ec2186dd804aeb2a3d87472cdef7173cc42004d582dd99e172c58f95bdd11",
       "id": "CL-QUANSHU-V2-061-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -8359,7 +8359,7 @@
         "line_end": 1395,
         "line_start": 1395,
         "modality": "可能",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-062-0009 (V2-062 四子女); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-062-0009 (V2-062 四子女); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -8391,7 +8391,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "93a3475a5fef8e759c4048e84431e220e67f51b383267bf1e6e49531a1ce9d4f",
+      "content_hash": "a79ce54a48a08fbc1e3d61c67f01b917006dfca56cee0537221da33da4761c2c",
       "id": "CL-QUANSHU-V2-062-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -8440,7 +8440,7 @@
         "line_end": 1398,
         "line_start": 1398,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-062-0012 (V2-062 四子女); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-062-0012 (V2-062 四子女); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -8473,7 +8473,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "c37ddbd990f55d5fb401a2bf91cd97d57ca9d9a30f83ecc39ecaa85d3d79eef5",
+      "content_hash": "ed9d84d3568bedd54585569b34108807b73bb31e39f20a75a3e55956dd061aaa",
       "id": "CL-QUANSHU-V2-062-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -8520,7 +8520,7 @@
         "line_end": 1403,
         "line_start": 1403,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-062-0017 (V2-062 四子女); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-062-0017 (V2-062 四子女); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -8550,7 +8550,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "3b0d984645a97da365204592d869ff9846a95f199aaadedd32f8339b976f94b1",
+      "content_hash": "3586698d06151cd76a5b38e3db224ca7aa66b262c8011dbcfd88f3cb49fe7432",
       "id": "CL-QUANSHU-V2-062-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -8597,7 +8597,7 @@
         "line_end": 1406,
         "line_start": 1406,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-062-0020 (V2-062 四子女); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-062-0020 (V2-062 四子女); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -8627,7 +8627,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "fdf55b34c66e4b2f82807353717699d6089502e6610e0e525e16ed47fba1dad7",
+      "content_hash": "9c5307cbd2eb9b2d2c9b3f6f5bba3c2cde5416c6c48edce6e299659ea19a72c2",
       "id": "CL-QUANSHU-V2-062-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -8674,7 +8674,7 @@
         "line_end": 1414,
         "line_start": 1414,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-062-0028 (V2-062 四子女); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-062-0028 (V2-062 四子女); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -8700,7 +8700,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "1c5eb107006015ddff6792c0a60b45b658186d855e5ed5e5c0cfdbadd1b5af02",
+      "content_hash": "5159c2efd3762ebc971b90b00da0f76578f7a079d2dec38762de37b5fb030dc5",
       "id": "CL-QUANSHU-V2-062-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -8747,7 +8747,7 @@
         "line_end": 1421,
         "line_start": 1421,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-063-0003 (V2-063 五财帛); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-063-0003 (V2-063 五财帛); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -8778,7 +8778,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "b330150b9516efd3cf10a071c1963a8ceb44d0ee7565f8a1bea1926e53acb5be",
+      "content_hash": "e3153efc8b12b32ae2796d28dc38957f09517c2676db25ec0bdbd10e42f8aec0",
       "id": "CL-QUANSHU-V2-063-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -8827,7 +8827,7 @@
         "line_end": 1422,
         "line_start": 1422,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-063-0004 (V2-063 五财帛); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-063-0004 (V2-063 五财帛); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -8858,7 +8858,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "37efc4a8580d4a3a23725294ae4daabfe56eda1d51d6a47b936401a45dfef52b",
+      "content_hash": "522d7322da44e2dcd457f5b688bc0d55b7fd3c1b48c332cf0b0223dd3e4bfd35",
       "id": "CL-QUANSHU-V2-063-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -8905,7 +8905,7 @@
         "line_end": 1423,
         "line_start": 1423,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-063-0005 (V2-063 五财帛); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-063-0005 (V2-063 五财帛); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -8935,7 +8935,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "6447ed25080fdab66c9e175eccfb74de17fa960a080b39dbaaabd791c8875b57",
+      "content_hash": "bc6d8ecb0e3731f04615f6a2565e07b9aff9c941df57d7233fc4a8fe13353aae",
       "id": "CL-QUANSHU-V2-063-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -8982,7 +8982,7 @@
         "line_end": 1429,
         "line_start": 1429,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-063-0011 (V2-063 五财帛); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-063-0011 (V2-063 五财帛); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -9014,7 +9014,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "e0821302be8e8f51fc6237738f4936c1e790e1ac715db993c242a8bced66b145",
+      "content_hash": "4343a0b6d5c5afe3ed31bd65de4ac6fcba59d0e849a037a29699c05bff6ab870",
       "id": "CL-QUANSHU-V2-063-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -9061,7 +9061,7 @@
         "line_end": 1432,
         "line_start": 1432,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-063-0014 (V2-063 五财帛); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-063-0014 (V2-063 五财帛); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -9091,7 +9091,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "1f59ba47293dd7dcf99c05e9ab4e2526ab8168c70a8b3fd745f92bfbdbfe20ad",
+      "content_hash": "ee793dc58c3568b1c0a90e8abb69e8db6ba172a6e2b515f1b93fae094fcb5383",
       "id": "CL-QUANSHU-V2-063-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -9138,7 +9138,7 @@
         "line_end": 1449,
         "line_start": 1449,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-064-0002 (V2-064 六疾厄); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-064-0002 (V2-064 六疾厄); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -9169,7 +9169,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "12a1467540856740e5fa6043aa69ee989d37e3a9a80a62a17fb4e262045ea77a",
+      "content_hash": "d2d6ffb375cfd05efc1b11d433d5fda29eb5a2716047e6e7da5e86a32516cddd",
       "id": "CL-QUANSHU-V2-064-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -9218,7 +9218,7 @@
         "line_end": 1452,
         "line_start": 1452,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-064-0005 (V2-064 六疾厄); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-064-0005 (V2-064 六疾厄); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -9249,7 +9249,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "4592ca19335917fb346c6342b806e058f4270c2cb04ef94d4231d3ba801fa6b5",
+      "content_hash": "206083d2c03f701146a308f444033ff4111b69ec97a3f041820df283229932ad",
       "id": "CL-QUANSHU-V2-064-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -9296,7 +9296,7 @@
         "line_end": 1454,
         "line_start": 1454,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-064-0007 (V2-064 六疾厄); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-064-0007 (V2-064 六疾厄); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -9328,7 +9328,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "106c20d7c6afe93a272f65c6ff7acc6a15148c801f80607c58072fbcf185aa03",
+      "content_hash": "b0c874e1701b59a8de8cba620dd481708266631f8d5098e2adaedc0d52ae4fde",
       "id": "CL-QUANSHU-V2-064-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -9375,7 +9375,7 @@
         "line_end": 1457,
         "line_start": 1457,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-064-0010 (V2-064 六疾厄); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-064-0010 (V2-064 六疾厄); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -9404,7 +9404,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "5f2ef2fbfee7761e301181f2fe87f691d8e5dee7742d92cd632cc8bbdcf69d68",
+      "content_hash": "6d5ba654d973d14fab1ec0a0b0c172c300cfccad168d81df66eba93fccaa62ff",
       "id": "CL-QUANSHU-V2-064-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -9451,7 +9451,7 @@
         "line_end": 1458,
         "line_start": 1458,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-064-0011 (V2-064 六疾厄); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-064-0011 (V2-064 六疾厄); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -9481,7 +9481,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "be1d7f61697884265da6f751e034d0472a21fe8beeacb954ffddd6b25a5c9f37",
+      "content_hash": "c8f127bdd80744958bf7d2d1f83cfcf9b7bc209403d51754c20b9cc99cbfdf34",
       "id": "CL-QUANSHU-V2-064-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -9528,7 +9528,7 @@
         "line_end": 1472,
         "line_start": 1472,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-065-0002 (V2-065 七迁移); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-065-0002 (V2-065 七迁移); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -9559,7 +9559,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "5c01301801a50b3948f51dc7340a0f8bc59f561c832364c08f96914d73ee4b30",
+      "content_hash": "9040272dc3da2e378dac5c608db24038d2db0abc06e63b727fe021eec5789257",
       "id": "CL-QUANSHU-V2-065-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -9608,7 +9608,7 @@
         "line_end": 1474,
         "line_start": 1474,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-065-0004 (V2-065 七迁移); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-065-0004 (V2-065 七迁移); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -9639,7 +9639,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "a0dd321d3f6d51286845880cddb53f206ed16c6048aca833b0791a7b5bf3c608",
+      "content_hash": "288ded4615ae2898799181dcd8ebc8ec00187c306cc97ae290bf84fe5bb01247",
       "id": "CL-QUANSHU-V2-065-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -9686,7 +9686,7 @@
         "line_end": 1476,
         "line_start": 1476,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-065-0006 (V2-065 七迁移); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-065-0006 (V2-065 七迁移); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -9717,7 +9717,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "428accc2d45f90b55495c6aaaef61277ea6cfa340059db8fc7fbbad4025b9b43",
+      "content_hash": "8489246f1cee2553452aab0a462b920ef3b15366d62ca54111234928cb6060c7",
       "id": "CL-QUANSHU-V2-065-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -9764,7 +9764,7 @@
         "line_end": 1479,
         "line_start": 1479,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-065-0009 (V2-065 七迁移); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-065-0009 (V2-065 七迁移); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -9794,7 +9794,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "aefde5fae531c1643792dab962d33b0ab3a61d4843b224a9d65055098c3509f7",
+      "content_hash": "4f6ef5172a11a74c3db766c3bbfc5ddb3174091eb9fd3053977bd182d3f3f6f1",
       "id": "CL-QUANSHU-V2-065-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -9841,7 +9841,7 @@
         "line_end": 1483,
         "line_start": 1483,
         "modality": "可能",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-065-0013 (V2-065 七迁移); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-065-0013 (V2-065 七迁移); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -9872,7 +9872,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "a1fe79bc568ea438793ee2ec012420472d725ced3a4484e337925105bce5b28c",
+      "content_hash": "bc3154cf21abbc198756d61745eaced0d920182c9b52a55d52c1fbaa4b75013a",
       "id": "CL-QUANSHU-V2-065-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -9919,7 +9919,7 @@
         "line_end": 1495,
         "line_start": 1495,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-066-0001 (V2-066 八奴仆); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-066-0001 (V2-066 八奴仆); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -9951,7 +9951,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "8228189e432ff6121c005701d5b2a2a20c92b0f245814faf0caa740b482fb536",
+      "content_hash": "b392825c725e5d41ae218fc4f2edca2d9ae632c6c97cf72360129b3929c9a243",
       "id": "CL-QUANSHU-V2-066-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -10000,7 +10000,7 @@
         "line_end": 1496,
         "line_start": 1496,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-066-0002 (V2-066 八奴仆); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-066-0002 (V2-066 八奴仆); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -10031,7 +10031,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "503a5907eda95dd781eecc3ec8e317289a8a6aae8d3f683465e25459b64eb3c2",
+      "content_hash": "1b4d47355baa2f3b750f3b8f3f785bfd9fa59593c821886eb3e28871576de563",
       "id": "CL-QUANSHU-V2-066-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -10078,7 +10078,7 @@
         "line_end": 1498,
         "line_start": 1498,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-066-0004 (V2-066 八奴仆); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-066-0004 (V2-066 八奴仆); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -10111,7 +10111,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "4e4d29984da5b032748bd0b7d2cb96234ca0cf6ad53ea9e9f1d99a667b259596",
+      "content_hash": "8c9ba72752e2fe02b16f584d3f517a05355a1edc07a88ac45578800d0895cc82",
       "id": "CL-QUANSHU-V2-066-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -10158,7 +10158,7 @@
         "line_end": 1499,
         "line_start": 1499,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-066-0005 (V2-066 八奴仆); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-066-0005 (V2-066 八奴仆); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -10189,7 +10189,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "cf76ed55b0a696c7dda69544c12df73bf4aa2b9c0aa2e50b29143c09f598b7dd",
+      "content_hash": "a4cc298b88887698174f71a60b8b3cd49a9384c6e8803ce6b0810e4c92f193d8",
       "id": "CL-QUANSHU-V2-066-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -10236,7 +10236,7 @@
         "line_end": 1500,
         "line_start": 1500,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-066-0006 (V2-066 八奴仆); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-066-0006 (V2-066 八奴仆); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -10267,7 +10267,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "c7efc745ac71de6583a78b0a8393a528556cbcaa55f4710966366b18540c000f",
+      "content_hash": "a604b29525a20a6df2b8b63490c4571006ce6776a76729ed69d08e1be66551a6",
       "id": "CL-QUANSHU-V2-066-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -10314,7 +10314,7 @@
         "line_end": 1519,
         "line_start": 1519,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-067-0001 (V2-067 九官禄); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-067-0001 (V2-067 九官禄); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -10345,7 +10345,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "d2499fee5196693cf040a5dfe4247374aab3d830169e5906e0c2503e7a3708fb",
+      "content_hash": "2cbd895b2907fd0a9b37515801e688b8dc0096291cad1e0736146d85a5add252",
       "id": "CL-QUANSHU-V2-067-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -10394,7 +10394,7 @@
         "line_end": 1520,
         "line_start": 1520,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-067-0002 (V2-067 九官禄); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-067-0002 (V2-067 九官禄); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -10425,7 +10425,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "3c0068fd6bbad66954335f3aa80c88c4ac31bc3d1ca1d8a954f025b9240cae20",
+      "content_hash": "e3ddc156619799f8081191b07169d2a88a15333d30e91ad23c925f559b5fceea",
       "id": "CL-QUANSHU-V2-067-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -10472,7 +10472,7 @@
         "line_end": 1522,
         "line_start": 1522,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-067-0004 (V2-067 九官禄); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-067-0004 (V2-067 九官禄); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -10502,7 +10502,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "bf49225516371c84f1612cc7e8c0d181ea111d1ae7ba870b075bdb7e535070e1",
+      "content_hash": "d2475986ce90b94a636dbf1648eed5329846bf94a281eec074895ef65fdd3732",
       "id": "CL-QUANSHU-V2-067-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -10549,7 +10549,7 @@
         "line_end": 1524,
         "line_start": 1524,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-067-0006 (V2-067 九官禄); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-067-0006 (V2-067 九官禄); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -10580,7 +10580,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "555717463993cbb3dc7c5c831200a0d98810faacedc8299fc422cc2df33dcc46",
+      "content_hash": "a9e554ab33b45fd338f6a693614ba82cd3596675dadd20fbc4d74d02f2091bda",
       "id": "CL-QUANSHU-V2-067-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -10627,7 +10627,7 @@
         "line_end": 1527,
         "line_start": 1527,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-067-0009 (V2-067 九官禄); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-067-0009 (V2-067 九官禄); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -10658,7 +10658,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "6c85ece7552b5a2da319512c6915d8ef1906947b63bbc8ba0f3b1c6925564179",
+      "content_hash": "58e18203f75cc03f78ee136a121c2eca58949e317f346b1aa84a2c6a0c8c5c1f",
       "id": "CL-QUANSHU-V2-067-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -10705,7 +10705,7 @@
         "line_end": 1557,
         "line_start": 1557,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-068-0002 (V2-068 十田宅); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-068-0002 (V2-068 十田宅); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -10736,7 +10736,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "200ca40d5fb05ae60513bc88060e37592c7a7a574d70c9407294647ad1bc6d40",
+      "content_hash": "529f3541805896234636b2a53cb250564a07dcd89fd3aece5e1b282587e66862",
       "id": "CL-QUANSHU-V2-068-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -10785,7 +10785,7 @@
         "line_end": 1558,
         "line_start": 1558,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-068-0003 (V2-068 十田宅); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-068-0003 (V2-068 十田宅); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -10815,7 +10815,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "1ff0338cf06f9fca325c37a7828d348cecd8c5179b7831b9a567fdfd881e905c",
+      "content_hash": "cf0da7c6ac755f829e2f9f074b386741cd37581163f38f51df230fa1ed59551b",
       "id": "CL-QUANSHU-V2-068-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -10862,7 +10862,7 @@
         "line_end": 1560,
         "line_start": 1560,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-068-0005 (V2-068 十田宅); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-068-0005 (V2-068 十田宅); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -10894,7 +10894,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "ef9d2e15588d6d1466a582425c6d7adf8e86a6fdf00a5878bf1093159eb57b01",
+      "content_hash": "1b729b2436e5f0ce58bc53f67b8783405170791c6dca4574257a03b06283a8c6",
       "id": "CL-QUANSHU-V2-068-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -10941,7 +10941,7 @@
         "line_end": 1564,
         "line_start": 1564,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-068-0009 (V2-068 十田宅); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-068-0009 (V2-068 十田宅); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -10972,7 +10972,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "3b17147f67ce28f88ae82b046615341ff7f1231e7160673484cca92280a201e0",
+      "content_hash": "e89f9d198bc8104d5f9b09a97952f26a5c7d7f1d05bfcd4fa806a2478227dfa3",
       "id": "CL-QUANSHU-V2-068-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11019,7 +11019,7 @@
         "line_end": 1569,
         "line_start": 1569,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-068-0014 (V2-068 十田宅); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-068-0014 (V2-068 十田宅); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -11049,7 +11049,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "5068baa3f92234d5e8ace443aaa212ece77f7db12487a34846c682f2547e82c0",
+      "content_hash": "a0987505ee1ed279e4d274c794a29c2dd7cdf6cee2035010a994a7f5f46e7d81",
       "id": "CL-QUANSHU-V2-068-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11096,7 +11096,7 @@
         "line_end": 1579,
         "line_start": 1579,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-069-0001 (V2-069 十一福德); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-069-0001 (V2-069 十一福德); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -11128,7 +11128,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "0907e4a82724957d86024faa9d9955c4cddbf43a0f5cd6b257717099b303cc4b",
+      "content_hash": "66f83996ba5f1d2ffe0ffcae5803aaf46ca32e80024ffe0a8b44c9aec9ba59b6",
       "id": "CL-QUANSHU-V2-069-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -11177,7 +11177,7 @@
         "line_end": 1580,
         "line_start": 1580,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-069-0002 (V2-069 十一福德); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-069-0002 (V2-069 十一福德); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -11208,7 +11208,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "db76b5012e9c3194d54eae13923a1ae3b1048c509929472f597afbc9d6156a63",
+      "content_hash": "77e793e53393af49f4c02b759e784b489910ca365363b6a30d36b488ed25c92f",
       "id": "CL-QUANSHU-V2-069-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11255,7 +11255,7 @@
         "line_end": 1586,
         "line_start": 1586,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-069-0008 (V2-069 十一福德); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-069-0008 (V2-069 十一福德); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -11286,7 +11286,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "384d1e14dc94ff04adc76b2f6d1b9629989c14cea22b7de8026099da0344236a",
+      "content_hash": "5aac5bb011f818163cc2663575616d1607af5117ef60268f56c911dfbb9acce9",
       "id": "CL-QUANSHU-V2-069-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11333,7 +11333,7 @@
         "line_end": 1588,
         "line_start": 1588,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-069-0010 (V2-069 十一福德); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-069-0010 (V2-069 十一福德); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -11364,7 +11364,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "ae227644408d647ed2b018281ed3de0327be01687b51a06e946c72bb1d3b7ee8",
+      "content_hash": "89787b9e359ce20850859fb3b17a24f4b76a0a375e95cc87f4edfe9f3fc482a5",
       "id": "CL-QUANSHU-V2-069-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11411,7 +11411,7 @@
         "line_end": 1591,
         "line_start": 1591,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-069-0013 (V2-069 十一福德); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-069-0013 (V2-069 十一福德); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -11442,7 +11442,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "a7cfb5af471dc2f901be9d2cf846435cc63b9b827918471e3e790d84e82e967a",
+      "content_hash": "e209b96140d788cd6da881e1a365ad3f4921c447f4817cfac2108bbf5faf9655",
       "id": "CL-QUANSHU-V2-069-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11489,7 +11489,7 @@
         "line_end": 1616,
         "line_start": 1616,
         "modality": "可能",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-070-0011 (V2-070 十二父母); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-070-0011 (V2-070 十二父母); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -11520,7 +11520,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "deb66e48f532f690a4ce043802c6245cc522392e4f53aef4e60126925391b3c7",
+      "content_hash": "030663149c8a435eee78d20578007d7fc3bd77b39313d0137beaf3c408f3362f",
       "id": "CL-QUANSHU-V2-070-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -11569,7 +11569,7 @@
         "line_end": 1617,
         "line_start": 1617,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-070-0012 (V2-070 十二父母); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-070-0012 (V2-070 十二父母); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -11601,7 +11601,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "1288c55cbcb853981a8039f8cd90a29e14bdda8f6728504787df0aa40648f48b",
+      "content_hash": "22f874fb18a26880e8a3104883a245b90912114cc54b4702abdc31ca7c93512e",
       "id": "CL-QUANSHU-V2-070-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11648,7 +11648,7 @@
         "line_end": 1618,
         "line_start": 1618,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-070-0013 (V2-070 十二父母); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-070-0013 (V2-070 十二父母); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -11679,7 +11679,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "fcd62fcb32a7c8614f94b252c0d9a68282fe0f99f27f38a60cc5cfd981c793b1",
+      "content_hash": "553100dbb6985396156357913b12e5ea46b38515729ab6e5d5fed52b445ff6a2",
       "id": "CL-QUANSHU-V2-070-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11726,7 +11726,7 @@
         "line_end": 1625,
         "line_start": 1625,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-070-0020 (V2-070 十二父母); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-070-0020 (V2-070 十二父母); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -11757,7 +11757,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "7e7bf8a5c1876ad49f69fc9dc1a727d7737cf36ed8f55893dd43675abe16a315",
+      "content_hash": "6a0bcc6959e324678cbb25ec30b748fbaf73ea8438780a5787c30007a81f1e94",
       "id": "CL-QUANSHU-V2-070-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11804,7 +11804,7 @@
         "line_end": 1633,
         "line_start": 1633,
         "modality": "可能",
-        "notes": "Project-agent draft clause extraction (batch2_palaces); exact quote from QUANSHU-V2-070-0028 (V2-070 十二父母); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-070-0028 (V2-070 十二父母); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch2_palaces",
           "classical_quanshu",
@@ -11832,7 +11832,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "b87f587e8a160086a79888ab446f11e53348834e4635dcaa77b2bc0d2ec93292",
+      "content_hash": "d78557eff9e0bc6da2d9c185f10693a21a40d43f415e6c025f13c142f997a848",
       "id": "CL-QUANSHU-V2-070-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11886,7 +11886,7 @@
         "line_end": 1692,
         "line_start": 1692,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "classical_quanshu",
@@ -11913,7 +11913,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "27768d9eb0544ed65540425b250b1d7a73aae946abd77c584d7e9786c90b8729",
+      "content_hash": "1cd3a0d76b3c59fdc028c6835615eb630062ba0c231cb512ab2f83d8ae575807",
       "id": "CL-QUANSHU-V3-081-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11967,7 +11967,7 @@
         "line_end": 1692,
         "line_start": 1692,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "classical_quanshu",
@@ -11994,7 +11994,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "93a158359f87cb2a10162039fd1a65d2a22cb35eb810c1daf543b7fc255e8eab",
+      "content_hash": "43942e0f446f41b34fcd1e1a25bc03e619ce8f3ae5e992b60da9c2fd20dfd825",
       "id": "CL-QUANSHU-V3-081-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12048,7 +12048,7 @@
         "line_end": 1692,
         "line_start": 1692,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "classical_quanshu",
@@ -12079,7 +12079,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "c057e87e379d6f339b97bfb5a8f4af1d67f0572ae1cfd861a11e7d4521193f09",
+      "content_hash": "d493197ba1b97f04aded178c6259e142f38982f78f058a7ba4e607098b593feb",
       "id": "CL-QUANSHU-V3-081-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12133,7 +12133,7 @@
         "line_end": 1692,
         "line_start": 1692,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "classical_quanshu",
@@ -12160,7 +12160,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "7dace854eee89000040ae45561241a7ce6e03c5fb67a1b5acbe3adb619296fdc",
+      "content_hash": "2054f00d1c4535fc803fe20ee9366dacf70b4ff5d40b53073e34b0b5f9310c5e",
       "id": "CL-QUANSHU-V3-081-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12214,7 +12214,7 @@
         "line_end": 1692,
         "line_start": 1692,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "classical_quanshu",
@@ -12238,7 +12238,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "10f9c18ce3c1e247a9204fe6b52ef8c1cac00cc546f44b9ae3d9a95706d2f315",
+      "content_hash": "d3b652fd8fe91221c16f08b83aaaf55ff35c21eb8b6b02e9d313fd4ccf5ba574",
       "id": "CL-QUANSHU-V3-081-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12292,7 +12292,7 @@
         "line_end": 1692,
         "line_start": 1692,
         "modality": "防",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "classical_quanshu",
@@ -12323,7 +12323,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "a9f0df468fe3e5ada447698806206aae355d72b951be3d94dda4f187d67dc96a",
+      "content_hash": "f6f1fc4e2268eda9f995072451527fa62a37f0d52ec87fbd0062f43bfd1c7b7e",
       "id": "CL-QUANSHU-V3-081-06",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12377,7 +12377,7 @@
         "line_end": 1692,
         "line_start": 1692,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-081-0001 (V3-081 论大限十年祸福何如); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "classical_quanshu",
@@ -12401,7 +12401,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "f0d1f839177e570d4ec6aa1465b1132376a138c5459a86f700a95708d0d71c8b",
+      "content_hash": "fe6d11edb9d9a824713c2e9250397dc0505b71d2eeafbe832250e7f3c861427f",
       "id": "CL-QUANSHU-V3-081-07",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12455,7 +12455,7 @@
         "line_end": 1693,
         "line_start": 1693,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-081-0002 (V3-081 论大限十年祸福何如); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-081-0002 (V3-081 论大限十年祸福何如); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "classical_quanshu",
@@ -12483,7 +12483,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "9b4d5242bd56f4fa6f62f5be0175268484f104762f27843d912c671d2b0194af",
+      "content_hash": "d4f84ba48278c3699bf9bb888e85208b24d8230a2b0f03b9f4fc07b15f8d177a",
       "id": "CL-QUANSHU-V3-081-08",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12538,7 +12538,7 @@
         "line_end": 1694,
         "line_start": 1694,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-082-0001 (V3-082 论二限太岁吉凶); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-082-0001 (V3-082 论二限太岁吉凶); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "classical_quanshu",
@@ -12563,7 +12563,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "958f667852cfef3ba76fe16c2cf4e12f945f5397bfb1cc0cfe93d2f0af085728",
+      "content_hash": "116de89ac702b50f9735d2955894498e5331d41a5f78e77ba2d1f5390eb67ed9",
       "id": "CL-QUANSHU-V3-082-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12618,7 +12618,7 @@
         "line_end": 1694,
         "line_start": 1694,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-082-0001 (V3-082 论二限太岁吉凶); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-082-0001 (V3-082 论二限太岁吉凶); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "classical_quanshu",
@@ -12643,7 +12643,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "5a5f02f7d45a331740b8841c79e28853f96afc18f48cc1e83df130226a00f120",
+      "content_hash": "39ea04d81ab364ca687cb8e0dca49c577a12e57cbfbdbd28a03bbf0c996271ca",
       "id": "CL-QUANSHU-V3-082-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12698,7 +12698,7 @@
         "line_end": 1695,
         "line_start": 1695,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-083-0001 (V3-083 论行限分南北斗); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-083-0001 (V3-083 论行限分南北斗); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "classical_quanshu",
@@ -12723,7 +12723,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "1b34afe886814e89a108d68ec16417129ab845cf00a6ce607efe1db3437fab48",
+      "content_hash": "188952c67ca73f9a14f6af6a3182e24bb8e4da3d43a0fd74143dca5721abb98b",
       "id": "CL-QUANSHU-V3-083-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12778,7 +12778,7 @@
         "line_end": 1696,
         "line_start": 1696,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-083-0002 (V3-083 论行限分南北斗); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-083-0002 (V3-083 论行限分南北斗); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "classical_quanshu",
@@ -12803,7 +12803,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "26c83406ac70cba314b5a17d88f495b7dc4b8a1f2f7eba2ebb1edf55e4500aec",
+      "content_hash": "f2fa1ec676748966d07a0c3830f131dc4035fd58f86b1c6556b136eb1c883830",
       "id": "CL-QUANSHU-V3-083-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12858,7 +12858,7 @@
         "line_end": 1697,
         "line_start": 1697,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-083-0003 (V3-083 论行限分南北斗); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-083-0003 (V3-083 论行限分南北斗); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "classical_quanshu",
@@ -12883,7 +12883,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "5a920b6501e099f8b004162282ed01d6dbd06cda1a2e8967eeabe3ad883697f6",
+      "content_hash": "df95f5a07391a0c3e145f4a91661c5d09d101cdecd569e2d3cdc245d9ebf716f",
       "id": "CL-QUANSHU-V3-083-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12937,7 +12937,7 @@
         "line_end": 1698,
         "line_start": 1698,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-084-0001 (V3-084 论流年太岁吉凶星杀); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-084-0001 (V3-084 论流年太岁吉凶星杀); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "classical_quanshu",
@@ -12963,7 +12963,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "dc07024512e26af65b34222986dcafff5455b05764f951b5339e79c938be658c",
+      "content_hash": "5adbb06917f80383ce40f0363b247e668e48f9c85e73e831a0fc40a70ee0d449",
       "id": "CL-QUANSHU-V3-084-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -13018,7 +13018,7 @@
         "line_end": 1699,
         "line_start": 1699,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-085-0001 (V3-085 论阴骘延寿); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-085-0001 (V3-085 论阴骘延寿); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "classical_quanshu",
@@ -13043,7 +13043,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "03495251001e013cd4c3f6c4f5a5c4ff11a1d558e8ed06d3233f6abcfdc5b6ec",
+      "content_hash": "da3a05208921e6515f161ceef6a59153364843515788d6b8d01d3517aef03711",
       "id": "CL-QUANSHU-V3-085-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -13097,7 +13097,7 @@
         "line_end": 1700,
         "line_start": 1700,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-086-0001 (V3-086 论羊陀迭并); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-086-0001 (V3-086 论羊陀迭并); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "classical_quanshu",
@@ -13123,7 +13123,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "620f191d124067770a4023ce7e465335441d9ae280f10a635d38c1ad4afc0a04",
+      "content_hash": "252efd75a11f2ed31c6707b899d5a54caca96873888ba65c74b2e9b97d9b5da5",
       "id": "CL-QUANSHU-V3-086-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -13177,7 +13177,7 @@
         "line_end": 1701,
         "line_start": 1701,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-087-0001 (V3-087 论七杀重逢); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-087-0001 (V3-087 论七杀重逢); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "classical_quanshu",
@@ -13204,7 +13204,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "eee020321e05002815f1f2b85a362ae01f6a5d8ddeeb6beb1e6c0aeba5efca9f",
+      "content_hash": "34092ec80b8b233a7ec3b068ebfba9105ac79039bf6b1d2bd024752a38fc1562",
       "id": "CL-QUANSHU-V3-087-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -13260,7 +13260,7 @@
         "line_end": 1702,
         "line_start": 1702,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-087-0002 (V3-087 论七杀重逢); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-087-0002 (V3-087 论七杀重逢); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "classical_quanshu",
@@ -13286,7 +13286,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "9dba441e14033d00321e85c9761df945d73d95be9d183cd150f7a1e4864770ae",
+      "content_hash": "fbc58f1196443d6a8c013a018d98aa3da3363db6fdc93b6cae5ef79fd11f00ab",
       "id": "CL-QUANSHU-V3-087-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -13341,7 +13341,7 @@
         "line_end": 1703,
         "line_start": 1703,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-088-0001 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-088-0001 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "caveat",
@@ -13366,7 +13366,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "ea4955cba88b0bf75a874b5a446f333824d0b0bf077b152736bf109dd9bb1930",
+      "content_hash": "1581b874be2aa751370c060dc684103478aa4587947e04ec4e35333518a6945c",
       "id": "CL-QUANSHU-V3-088-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -13421,7 +13421,7 @@
         "line_end": 1704,
         "line_start": 1704,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-088-0002 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-088-0002 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "caveat",
@@ -13448,7 +13448,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "17c220555a84af86b86448f3d59570d6fb70a15b66e8974647ed563e2a4aa44d",
+      "content_hash": "298b0908afab0e3e989c2d5b054625a20429a9a583dbe64d7d81af0e58f5586a",
       "id": "CL-QUANSHU-V3-088-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -13503,7 +13503,7 @@
         "line_end": 1705,
         "line_start": 1705,
         "modality": "防",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-088-0003 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-088-0003 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "caveat",
@@ -13528,7 +13528,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "c6d946c1e66a66f95cd954159713588e550b71548454cc696198f58e9fce08b3",
+      "content_hash": "a3611e93d1a2a0b7fa055f1b78cf36446e8fe1f2250ea0e698c040d596a83bbf",
       "id": "CL-QUANSHU-V3-088-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -13583,7 +13583,7 @@
         "line_end": 1706,
         "line_start": 1706,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-088-0004 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-088-0004 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "classical_quanshu",
@@ -13610,7 +13610,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "26bae261401929b12b076b2668e154931ea49fff38c1d40165d314b87560b4a4",
+      "content_hash": "b4641fc669e41ccef0a365550ac66887d6501628e770bed6d40d8e2121aa4be0",
       "id": "CL-QUANSHU-V3-088-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -13665,7 +13665,7 @@
         "line_end": 1707,
         "line_start": 1707,
         "modality": "主",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-088-0005 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-088-0005 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "caveat",
@@ -13690,7 +13690,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "8f04d75e8dab59b2ecec3dcba6c519b3fa560e39ea24df01802314d9505e4217",
+      "content_hash": "7f0ef1e8eca82b0813dee79993a6e9889a2de1901878b5505bc85051587733f3",
       "id": "CL-QUANSHU-V3-088-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -13745,7 +13745,7 @@
         "line_end": 1708,
         "line_start": 1708,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-088-0006 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-088-0006 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "caveat",
@@ -13772,7 +13772,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "54452c339ccb6cefcc5b91989710e40618459a27f2a058ff31ff6505f0c1ff39",
+      "content_hash": "3bfe6715c1a6f9045c373e4689d6cb905943f7e17049ec41eb2ab11f6179657f",
       "id": "CL-QUANSHU-V3-088-06",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -13827,7 +13827,7 @@
         "line_end": 1709,
         "line_start": 1709,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-088-0007 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-088-0007 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "classical_quanshu",
@@ -13852,7 +13852,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "5184fc24e6c6710ddd29febc00f331eecea2b68b891b6c90371bd5c46ed3649a",
+      "content_hash": "7c4a9cba01c504cc5468e440965108f29ba4f205601fda49e8c37b578d916208",
       "id": "CL-QUANSHU-V3-088-07",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -13907,7 +13907,7 @@
         "line_end": 1710,
         "line_start": 1710,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-088-0008 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-088-0008 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "caveat",
@@ -13932,7 +13932,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "176342a07bd0c241f441d34017621635a9e159407285dbcca50d35968badb243",
+      "content_hash": "d8c8e2f00f65d50c32d797f5de9024c700ee89099ae6e327f92d993b338997a8",
       "id": "CL-QUANSHU-V3-088-08",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -13987,7 +13987,7 @@
         "line_end": 1711,
         "line_start": 1711,
         "modality": "原則",
-        "notes": "Project-agent draft clause extraction (batch3_temporal); exact quote from QUANSHU-V3-088-0009 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); public-domain Wikisource attribution preserved; human/owner semantic review pending.",
+        "notes": "專案草稿條文抽取 (batch3_temporal); exact quote from QUANSHU-V3-088-0009 (V3-088 论大小限星辰过十二宫遇十二支所忌诀); 保留 Wikisource 公開領域來源標示；語意審核待完成。",
         "outcome_tags": [
           "batch3_temporal",
           "caveat",
@@ -14012,7 +14012,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "90ffd6605d97d832ca763c275508d2741f99d8dfbb75eb7fc14084666bbf864a",
+      "content_hash": "85f7e34e68af79c6b5e6c0da796ac6419a6c83b06d325bb89dfc2a3fc86b7034",
       "id": "CL-QUANSHU-V3-088-09",
       "kind": "clause",
       "linked_assertion_ids": [],

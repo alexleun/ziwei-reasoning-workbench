@@ -1,5 +1,5 @@
 version: 1
-name: clean-room-inference-ruleset
+name: original-inference-ruleset
 ruleset_version: 0.5.0
 files:
 - sources.yaml
