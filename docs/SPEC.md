@@ -153,7 +153,7 @@ The loop may call tools many times. A single call must not be required to retrie
 ### FR-3 Knowledge corpus and retrieval
 
 - Preserve the curated clean-room corpus with source anchors and provenance: current
-  committed state has 798 entries, 2,424 claims, 318 assertions and 186 rules (all
+  committed state has 798 entries, 2,424 claims, 318 assertions and 951 rules (all
   project-authored/imported draft unless explicitly reviewed), plus 5 synthetic demo
   cases. `METHOD` adds 25 original clean-room method notes/entries/assertions covering
   whole-chart method, temporal/pan layers and reasoning boundaries. The public-domain 《紫微斗數全書》 (Wikisource 卷一至卷三) originally imported
@@ -181,10 +181,13 @@ The loop may call tools many times. A single call must not be required to retrie
     rule;
   - deterministic clause→rule compilation adds 134 draft classical rules
     (`classical_rules.yaml`, exact QUANSHU source/line/clause_id anchors) and 25
-    draft METHOD procedure rules (`method_rules.yaml`, linked to METHOD assertions),
-    giving 186 total draft rules with `big_limit`/`annual`/`monthly`/`daily`/`hourly`/
-    `pan_variant` layer coverage; these are thin draft coverage, not expert-reviewed
-    Zhongzhou-school parity.
+    draft METHOD procedure rules (`method_rules.yaml`, linked to METHOD assertions);
+    assertion→rule compilation adds 765 draft rules (`assertion_rules.yaml`) from
+    existing clean-room assertions (COMBOS/SIHUA_HINTS/BASELINE/STUDYNOTES/PLAYBOOK/
+    QUANSHU), expanding `{palace}` placeholders to 12 concrete palace rules with
+    source anchors and assertion/entry/claim refs. Total **951** draft rules with
+    `big_limit`/`annual`/`monthly`/`daily`/`hourly`/`pan_variant` coverage; daily/
+    hourly/pan remain thin and this is not expert-reviewed Zhongzhou-school parity.
 - Provide search over:
   - entries/claims/passages by text, palace, star, sihua, relation, domain, work, section_id, entry_id, claim_id;
   - assertions and rules independently by ID, condition fields, palace/star, or text (not only as a side-effect of selected entries);

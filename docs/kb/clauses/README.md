@@ -154,7 +154,8 @@ checks:
   `condition_expr` (main/auxiliary star, palace and temporal layer contexts);
   **27** link to existing draft QUANSHU assertions; all 190 remain `draft` and
   `needs_review` pending owner/human review. The 134 executable clauses are compiled
-  into draft `docs/kb/rules/inference/classical_rules.yaml` (no quote copy as outcome). Coverage gaps are listed in
+  into draft `docs/kb/rules/inference/classical_rules.yaml` (no quote copy as outcome);
+  alongside `assertion_rules.yaml` the clean-room ruleset totals 951 draft rules. Coverage gaps are listed in
   `coverage.json`; uncovered sections are source-curation gaps, not absence of
   classical relevance.
 

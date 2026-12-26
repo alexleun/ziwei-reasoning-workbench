@@ -13,7 +13,7 @@ sources:
     file: docs/kb/sources/BASELINE.txt
     line_start: 1
     line_end: 32
-    notes: Project-authored original structural notes; no third-party source text.
+    notes: Project-authored original structural notes; draft; no third-party text.
   QUANSHU:
     work: 紫微斗數全書（公有領域古籍原文）
     format: clean_text
@@ -28,3 +28,31 @@ sources:
     line_start: 1
     line_end: 25
     notes: Project-authored original clean-room method notes; no third-party source text; all draft.
+  STUDYNOTES:
+    work: Project-authored practical study notes (draft)
+    format: clean_text
+    file: docs/kb/sources/STUDYNOTES.txt
+    line_start: 1
+    line_end: 57
+    notes: Project-authored original study notes; draft; no third-party text.
+  PLAYBOOK:
+    work: Project-authored practical checklists (draft)
+    format: clean_text
+    file: docs/kb/sources/PLAYBOOK.txt
+    line_start: 1
+    line_end: 8
+    notes: Project-authored original practical checklists; draft; no third-party text.
+  COMBOS:
+    work: Project-authored palace-star combination notes (draft)
+    format: clean_text
+    file: docs/kb/sources/COMBOS.txt
+    line_start: 1
+    line_end: 168
+    notes: Project-authored original palace-star combination notes; draft; no third-party text.
+  SIHUA_HINTS:
+    work: Project-authored sihua landing-palace hints (draft)
+    format: clean_text
+    file: docs/kb/sources/SIHUA_HINTS.txt
+    line_start: 1
+    line_end: 48
+    notes: Project-authored original sihua hints; draft; no third-party text.

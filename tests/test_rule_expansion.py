@@ -36,10 +36,14 @@ class RuleExpansionTests(unittest.TestCase):
         self.assertGreaterEqual(len(conditioned), 130)
         self.assertEqual(cl.validate_clauses(), [])
         self.assertEqual(cr.check_documents(), [])
-        classical_doc, method_doc = cr.build_documents()
+        classical_doc, method_doc, assertion_doc = cr.build_documents()
         self.assertEqual(len(classical_doc["rules"]), 134)
         self.assertEqual(len(method_doc["rules"]), 25)
-        self.assertTrue(all(r["review_status"] == "draft" for r in classical_doc["rules"] + method_doc["rules"]))
+        self.assertEqual(len(assertion_doc["rules"]), 765)
+        self.assertTrue(all(
+            r["review_status"] == "draft"
+            for r in classical_doc["rules"] + method_doc["rules"] + assertion_doc["rules"]
+        ))
         classical_by_id = {r["rule_id"]: r for r in classical_doc["rules"]}
         method_by_id = {r["rule_id"]: r for r in method_doc["rules"]}
         self.assertIn("CLS-RULE-QUANSHU-V3-081-01", classical_by_id)
@@ -57,13 +61,15 @@ class RuleExpansionTests(unittest.TestCase):
         counts = validation["counts"]
         self.assertGreaterEqual(counts["entries_active"], 798)
         self.assertGreaterEqual(counts["assertions_active"], 318)
-        self.assertGreaterEqual(counts["rules_active"], 186)
+        self.assertGreaterEqual(counts["rules_active"], 951)
         self.assertEqual(counts["clauses_active"], 190)
         rules_coverage = validation["knowledge_layer_scope_coverage"]["rules"]
         by_layer = rules_coverage["by_layer_scope"]
         for layer in ("natal", "big_limit", "annual", "monthly", "daily", "hourly", "pan_variant"):
             self.assertGreater(by_layer.get(layer, 0), 0, layer)
-        self.assertEqual(rules_coverage["by_review_status"], {"draft": 186})
+        self.assertGreaterEqual(by_layer["big_limit"], 29)
+        self.assertGreaterEqual(by_layer["annual"], 26)
+        self.assertEqual(rules_coverage["by_review_status"], {"draft": 951})
         self.assertEqual(validation["clause_coverage"]["total"], 190)
         self.assertEqual(validation["clause_coverage"]["condition_expr_count"], 134)
         self.assertEqual(validation["clause_coverage"]["orphan_links"], [])
@@ -142,6 +148,52 @@ class RuleExpansionTests(unittest.TestCase):
         with self.assertRaises(ToolError) as err:
             at._dispatch("knowledge.get", {"kind": "rule", "id": "CLS-RULE-NO-SUCH"}, self.version)
         self.assertEqual(err.exception.code, "not_found")
+
+    def test_clean_room_assertion_rules_expanded_and_searchable(self):
+        combos = at._dispatch(
+            "knowledge.search",
+            {"kind": "rule", "work": "COMBOS", "limit": 50},
+            self.version,
+        )
+        self.assertEqual(combos["page_info"]["total"], 168)
+        self.assertTrue(any(i["rule_id"] == "ASSERT-RULE-COMBO-AS-001" for i in combos["items"]))
+        self.assertTrue(all(i["review_status"] == "draft" for i in combos["items"]))
+
+        playbook_pan = at._dispatch(
+            "knowledge.search",
+            {"kind": "rule", "work": "PLAYBOOK", "layer": "pan_variant", "limit": 10},
+            self.version,
+        )
+        self.assertEqual(playbook_pan["page_info"]["total"], 1)
+        self.assertEqual(playbook_pan["items"][0]["rule_id"], "ASSERT-RULE-PLAYBOOK-AS-05")
+
+        playbook_daily = at._dispatch(
+            "knowledge.search",
+            {"kind": "rule", "work": "PLAYBOOK", "layer": "daily", "limit": 10},
+            self.version,
+        )
+        self.assertEqual(playbook_daily["page_info"]["total"], 1)
+        self.assertEqual(playbook_daily["items"][0]["rule_id"], "ASSERT-RULE-PLAYBOOK-AS-04")
+        self.assertEqual(playbook_daily["items"][0]["rule_kind"], "procedure")
+
+        expanded = at._dispatch(
+            "knowledge.get",
+            {"kind": "rule", "id": "ASSERT-RULE-QUANSHU-AS-V1-010-MG"},
+            self.version,
+        )
+        self.assertEqual(expanded["item"]["condition"]["all"][0]["value"], "紫微")
+        self.assertIn("palace.命宮.main_stars", expanded["item"]["condition"]["all"][0]["fact"])
+        self.assertEqual(expanded["item"]["source"][0]["work"], "QUANSHU")
+        self.assertEqual(expanded["item"]["knowledge_refs"][0]["assertion_id"], "QUANSHU-AS-V1-010")
+
+        combo_rule = at._dispatch(
+            "knowledge.get",
+            {"kind": "rule", "id": "ASSERT-RULE-COMBO-AS-001"},
+            self.version,
+        )
+        self.assertEqual(combo_rule["item"]["source"][0]["work"], "COMBOS")
+        self.assertEqual(combo_rule["item"]["knowledge_refs"][0]["assertion_id"], "COMBO-AS-001")
+        self.assertEqual(combo_rule["item"]["review_status"], "draft")
 
 
 if __name__ == "__main__":

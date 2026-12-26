@@ -1,6 +1,6 @@
 {
   "assertion_version": "0.1.0",
-  "content_hash": "524b38be3ab6ab58fe76f6dec28fc8c4256e21c855d71fc5dcf0ba91b7817e7e",
+  "content_hash": "e44f82682f206ed794d9e939fda2fe75f97eb495d99b8e9c085d03509b86db66",
   "counts": {
     "assertion_claims": 318,
     "assertions": 318,
@@ -15,10 +15,10 @@
     "entry_subjects": 642,
     "review_records": 0,
     "review_targets": 0,
-    "rule_assertions": 51,
-    "rules": 186
+    "rule_assertions": 816,
+    "rules": 951
   },
-  "db_bytes": 2596864,
+  "db_bytes": 3702784,
   "db_path": "docs/kb/index/knowledge.sqlite",
   "index_version": "2.1.0",
   "knowledge_version": "0.1.0",
@@ -31,12 +31,12 @@
   "schema_version": 3,
   "smaller_than_retired_jsonl": true,
   "source_hashes": {
-    "assertions": "19365e65d442b0d73df5438e27f790ad4a5c79f4f655c2a5ebb497eda1244e7b",
+    "assertions": "42ead10df7593c3b21d0f615e5d46d4979da73897e3afaa9271cf292247735f3",
     "claims": "78f19f236089e746d5d000887d5ccc2d28c984dd2c1e62f98e9ac32194f4ff7a",
     "clauses": "d2f3b466e44799da3dcde9c42eee9e1b60fc1a02a4f8f7a4d8e5f37651c668c1",
     "entries": "66c5e117fe8833865afc073504969c5594e3be5df902337b19d78b30707e2e41",
     "reviews": "d2802da59f734208d7a6e0c85c42d1d7b45e9c789607230e32c8d0885d504137",
-    "rules": "3d11646f3543f568e030e95405c81e52419a7e9093a41427167bb2206cb5c75b",
+    "rules": "4f5d812aec7bf3f1a9c09381c56661daafd8f6f1d0d4a1710bdff8add05f39ff",
     "section_tree": "56b5b8b23b88a5c6b057d01424259390c4d63feb25d2f6743419247609a12525"
   },
   "table_counts": {
@@ -53,7 +53,7 @@
     "entry_subjects": 642,
     "review_records": 0,
     "review_targets": 0,
-    "rule_assertions": 51,
-    "rules": 186
+    "rule_assertions": 816,
+    "rules": 951
   }
 }

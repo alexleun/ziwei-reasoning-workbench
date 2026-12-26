@@ -7,3 +7,4 @@ files:
 - compiled_rules.yaml
 - classical_rules.yaml
 - method_rules.yaml
+- assertion_rules.yaml

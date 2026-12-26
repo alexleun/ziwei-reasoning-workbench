@@ -295,7 +295,7 @@
       ],
       "quote": "先確認大限宮位、干支與年齡範圍，再看大限命宮、三方四正、四化與本命疊宮；用 chart.diff 找變化，列條件、反例與未知。",
       "layer_scope": [
-        "natal"
+        "big_limit"
       ],
       "conditions": {
         "all": [
@@ -323,7 +323,7 @@
       ],
       "quote": "先確認流年干支與流年命宮，再對照大限與本命；用 chart.state/diff 看流年四化與宮位變化，只作條件性年度觀察。",
       "layer_scope": [
-        "natal"
+        "annual"
       ],
       "conditions": {
         "all": [
@@ -351,7 +351,7 @@
       ],
       "quote": "先確認查詢年月與 chart.state 的 solar_date_range，再看流月立極、四化與流曜；缺日期時不可猜測月份，不作必然應期。",
       "layer_scope": [
-        "natal"
+        "monthly"
       ],
       "conditions": {
         "all": [
@@ -379,7 +379,8 @@
       ],
       "quote": "流日流時變動快、訊號短暫；需明確日期與時辰，只用 deterministic state/diff 資料，不作重大決策依據。",
       "layer_scope": [
-        "natal"
+        "daily",
+        "hourly"
       ],
       "conditions": {
         "all": [
@@ -407,7 +408,7 @@
       ],
       "quote": "比較天盤、地盤、人盤時，用 chart.diff 明示 from_pan/to_pan 與盤別差異；注意主星、命宮與四化位置變化，保留不確定性。",
       "layer_scope": [
-        "natal"
+        "pan_variant"
       ],
       "conditions": {
         "all": [

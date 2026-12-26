@@ -51,8 +51,10 @@ Use the JSON CLI tools in `scripts.kb.agent_tools` (see `docs/TOOL_CONTRACT.md`)
   filters include `modality`/`polarity`/`section_id`; `knowledge.get kind=clause`
   returns the full clause, exact source claim passage, source anchor and linked IDs.
   Draft derived rules are searchable via `kind=rule` with `work=QUANSHU` (classical
-  clause rules, source includes `clause_id`) and `work=METHOD` (original method
-  procedure rules; `METHOD` entries/assertions are draft too). Temporal/pan coverage
+  clause rules, source includes `clause_id`), `work=METHOD` (original method
+  procedure rules; `METHOD` entries/assertions are draft too) and clean-room assertion
+  works (`COMBOS`/`SIHUA_HINTS`/`BASELINE`/`STUDYNOTES`/`PLAYBOOK`; `assertion_rules.yaml`
+  expands `{palace}` to concrete palace rules; total 951 draft rules). Temporal/pan coverage
   (`big_limit`/`annual`/`monthly`/`daily`/`hourly`/`pan_variant`) is thin draft
   coverage, not expert-reviewed Zhongzhou parity; never present it as complete rules.
   Multi-term search tries strict all-terms first; if zero results it returns a
