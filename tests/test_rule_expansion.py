@@ -61,19 +61,19 @@ class RuleExpansionTests(unittest.TestCase):
         counts = validation["counts"]
         self.assertGreaterEqual(counts["entries_active"], 846)
         self.assertGreaterEqual(counts["assertions_active"], 366)
-        self.assertGreaterEqual(counts["rules_active"], 3430)
+        self.assertGreaterEqual(counts["rules_active"], 3983)
         self.assertEqual(counts["clauses_active"], 190)
         rules_coverage = validation["knowledge_layer_scope_coverage"]["rules"]
         by_layer = rules_coverage["by_layer_scope"]
         for layer in ("natal", "big_limit", "annual", "monthly", "daily", "hourly", "pan_variant"):
             self.assertGreater(by_layer.get(layer, 0), 0, layer)
-        self.assertGreaterEqual(by_layer["big_limit"], 143)
-        self.assertGreaterEqual(by_layer["annual"], 141)
+        self.assertGreaterEqual(by_layer["big_limit"], 146)
+        self.assertGreaterEqual(by_layer["annual"], 151)
         self.assertGreaterEqual(by_layer["monthly"], 17)
         self.assertGreaterEqual(by_layer["daily"], 14)
         self.assertGreaterEqual(by_layer["hourly"], 14)
         self.assertGreaterEqual(by_layer["pan_variant"], 16)
-        self.assertEqual(rules_coverage["by_review_status"], {"draft": 3430})
+        self.assertEqual(rules_coverage["by_review_status"], {"draft": 3983})
         self.assertEqual(validation["clause_coverage"]["total"], 190)
         self.assertEqual(validation["clause_coverage"]["condition_expr_count"], 134)
         self.assertEqual(validation["clause_coverage"]["orphan_links"], [])
@@ -245,7 +245,7 @@ class RuleExpansionTests(unittest.TestCase):
 
         self.assertEqual(qrr.check_document(), [])
         doc = qrr.build_document()
-        self.assertEqual(len(doc["rules"]), 663)
+        self.assertEqual(len(doc["rules"]), 1216)
         self.assertTrue(all(r["review_status"] == "draft" for r in doc["rules"]))
         self.assertTrue(all(len(r["condition"].get("all", [])) >= 2 for r in doc["rules"]))
 
@@ -254,7 +254,7 @@ class RuleExpansionTests(unittest.TestCase):
             {"kind": "rule", "query": "refined_semantic_rule", "limit": 20},
             self.version,
         )
-        self.assertGreaterEqual(search["page_info"]["total"], 600)
+        self.assertGreaterEqual(search["page_info"]["total"], 1200)
         self.assertTrue(all(i["review_status"] == "draft" for i in search["items"]))
         self.assertTrue(any(i["rule_id"].startswith("QUANSHU-REFINED-RULE-") for i in search["items"]))
 
@@ -279,6 +279,35 @@ class RuleExpansionTests(unittest.TestCase):
         self.assertEqual(predicates[1]["all"][1]["fact"], "palace.{palace}.branch")
         self.assertEqual(predicates[1]["all"][1]["value"], ["午"])
         self.assertIn("refined_star_branch", got["item"]["conclusion"]["tags"])
+
+        relation = at._dispatch(
+            "knowledge.get",
+            {"kind": "rule", "id": "QUANSHU-REFINED-RULE-V1-002-0034-S01"},
+            self.version,
+        )
+        cond_text = str(relation["item"]["condition"])
+        self.assertIn("palace.事業宮.relation_stars.sanfang_sizheng", cond_text)
+        self.assertIn("文昌", cond_text)
+        self.assertIn("refined_combo_sanfang", relation["item"]["conclusion"]["tags"])
+
+        shorthand = at._dispatch(
+            "knowledge.search",
+            {"kind": "rule", "query": "refined_star_shorthand", "limit": 5},
+            self.version,
+        )
+        self.assertGreaterEqual(shorthand["page_info"]["total"], 500)
+        stack = at._dispatch(
+            "knowledge.search",
+            {"kind": "rule", "query": "refined_sihua_stack", "limit": 5},
+            self.version,
+        )
+        self.assertGreaterEqual(stack["page_info"]["total"], 90)
+        sanfang = at._dispatch(
+            "knowledge.search",
+            {"kind": "rule", "query": "refined_combo_sanfang", "limit": 5},
+            self.version,
+        )
+        self.assertGreaterEqual(sanfang["page_info"]["total"], 40)
 
 
 if __name__ == "__main__":

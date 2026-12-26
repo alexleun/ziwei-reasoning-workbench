@@ -56,7 +56,41 @@ BRIGHTNESS_MAP = {
     "平": ["平"], "廟旺": ["廟", "旺"], "旺廟": ["廟", "旺"],
 }
 COMBO_MARKERS = ("同宮", "同度", "同垣", "同位", "並守", "並", "會照", "會", "照", "逢", "遇", "加", "與")
+SAME_PALACE_MARKERS = ("同宮", "同度", "同垣", "同位", "並守", "並")
+OPPOSITE_MARKERS = ("對沖", "相沖", "對宮", "沖", "衝")
+SANFANG_MARKERS = ("會照", "合照", "三合", "三方", "會", "照", "拱", "朝")
 SENTENCE_SPLIT_RE = re.compile(r"(?<=[。！？；;!?])")
+PALACE_ALIASES = (
+    ("命宮", "命宮"), ("身命", "命宮"), ("兄弟", "兄弟宮"), ("夫妻", "夫妻宮"),
+    ("妻宮", "夫妻宮"), ("妻妾", "夫妻宮"), ("夫宮", "夫妻宮"), ("子女", "子女宮"),
+    ("男女", "子女宮"), ("子息", "子女宮"), ("財帛", "財帛宮"), ("疾厄", "疾厄宮"),
+    ("遷移", "遷移宮"), ("奴僕", "交友宮"), ("交友", "交友宮"), ("官祿", "事業宮"),
+    ("事業", "事業宮"), ("田宅", "田宅宮"), ("福德", "福德宮"), ("父母", "父母宮"),
+)
+SHORTHAND_STARS = {
+    "紫府": ["紫微", "天府"], "紫相": ["紫微", "天相"], "紫破": ["紫微", "破軍"],
+    "紫貪": ["紫微", "貪狼"], "紫殺": ["紫微", "七殺"],
+    "武府": ["武曲", "天府"], "武相": ["武曲", "天相"], "武殺": ["武曲", "七殺"],
+    "武破": ["武曲", "破軍"], "武貪": ["武曲", "貪狼"],
+    "廉府": ["廉貞", "天府"], "廉相": ["廉貞", "天相"], "廉殺": ["廉貞", "七殺"],
+    "廉破": ["廉貞", "破軍"], "廉貪": ["廉貞", "貪狼"],
+    "同梁": ["天同", "天梁"], "同巨": ["天同", "巨門"], "同陰": ["天同", "太陰"],
+    "機梁": ["天機", "天梁"], "機巨": ["天機", "巨門"], "機陰": ["天機", "太陰"],
+    "機月": ["天機", "太陰"], "陽梁": ["太陽", "天梁"], "日月": ["太陽", "太陰"],
+    "巨日": ["太陽", "巨門"], "陽巨": ["太陽", "巨門"],
+    "左右": ["左輔", "右弼"], "輔弼": ["左輔", "右弼"], "昌曲": ["文昌", "文曲"],
+    "魁鉞": ["天魁", "天鉞"], "羊陀": ["擎羊", "陀羅"], "火鈴": ["火星", "鈴星"],
+    "空劫": ["地空", "地劫"], "劫空": ["地空", "地劫"], "府相": ["天府", "天相"],
+    "殺破狼": ["七殺", "破軍", "貪狼"], "刑殺": ["天刑", "七殺"],
+    "刑囚": ["天刑", "廉貞"], "文耗": ["文昌", "大耗"],
+}
+SIHUA_SHORTHAND = {
+    "科權祿": ["化祿", "化權", "化科"], "祿權科": ["化祿", "化權", "化科"],
+    "權祿科": ["化權", "化祿", "化科"], "權祿": ["化祿", "化權"],
+    "祿權": ["化祿", "化權"], "科權": ["化權", "化科"], "權科": ["化權", "化科"],
+    "科祿": ["化祿", "化科"], "祿科": ["化祿", "化科"],
+    "祿忌": ["化祿", "化忌"], "權忌": ["化權", "化忌"], "科忌": ["化科", "化忌"],
+}
 
 
 def _tr(text: str) -> str:
@@ -79,25 +113,55 @@ def _split_sentences(text: str) -> list[str]:
     return [part.strip() for part in SENTENCE_SPLIT_RE.split(str(text)) if part and part.strip()]
 
 
-def _detect_features(raw: str) -> dict[str, Any]:
+def _detect_features(raw: str, section_id: str = "") -> dict[str, Any]:
     text = _tr(raw)
     stars = sorted(s for s in STARS if s in text)
-    palaces = sorted(p for p in CANONICAL_PALACES if p in text)
+    shorthand_hits = sorted(token for token in SHORTHAND_STARS if token in text)
+    for token in shorthand_hits:
+        stars = sorted(set(stars) | set(SHORTHAND_STARS[token]))
+    # Section context: only fill missing subject context when no explicit star
+    # was detected in the sentence (avoids cross-sentence misattribution).
+    if not stars:
+        if section_id in claim_rules_mod.MAIN_STAR_SECTIONS:
+            stars = [claim_rules_mod.MAIN_STAR_SECTIONS[section_id]]
+        elif section_id in claim_rules_mod.AUX_STAR_SECTIONS:
+            stars = list(claim_rules_mod.AUX_STAR_SECTIONS[section_id])
+    palaces = {canon for alias, canon in PALACE_ALIASES if alias in text}
+    # Palace chapters V2-060..070 are palace-bound; V2-059 is a mixed 命宮 compendium.
+    if section_id in claim_rules_mod.PALACE_SECTIONS and section_id != "V2-059":
+        palaces.add(claim_rules_mod.PALACE_SECTIONS[section_id])
     branches = sorted(b for b in BRANCHES if b in text)
     sihua = sorted(s for s in SIHUA if s in text)
+    if section_id in claim_rules_mod.SIHUA_SECTIONS:
+        sihua = sorted(set(sihua) | {claim_rules_mod.SIHUA_SECTIONS[section_id]})
+    shorthand_sihua = sorted(token for token in SIHUA_SHORTHAND if token in text)
+    for token in shorthand_sihua:
+        sihua = sorted(set(sihua) | set(SIHUA_SHORTHAND[token]))
     brightness = sorted(
         {mapped for term, mapped in BRIGHTNESS_MAP.items() if term in text for mapped in mapped}
     )
     brightness_terms = sorted({term for term in BRIGHTNESS_MAP if term in text})
     has_combo_marker = any(marker in text for marker in COMBO_MARKERS)
+    if any(marker in text for marker in SAME_PALACE_MARKERS):
+        relation_mode = "same_palace"
+    elif any(marker in text for marker in OPPOSITE_MARKERS):
+        relation_mode = "opposite"
+    elif any(marker in text for marker in SANFANG_MARKERS):
+        relation_mode = "sanfang"
+    else:
+        relation_mode = "unspecified"
     return {
         "stars": stars,
-        "palaces": palaces,
+        "palaces": sorted(palaces),
         "branches": branches,
         "sihua": sihua,
         "brightness_values": brightness,
         "brightness_terms": brightness_terms,
         "has_combo_marker": has_combo_marker,
+        "relation_mode": relation_mode,
+        "shorthand_hits": shorthand_hits,
+        "shorthand_sihua": shorthand_sihua,
+        "section_id": section_id,
     }
 
 
@@ -127,11 +191,12 @@ def _sihua_condition(features: dict[str, Any]) -> dict[str, Any] | None:
     sihua = features["sihua"]
     if not sihua:
         return None
-    preds = [
-        {"fact": f"palace.{{palace}}.direct_sihua.{kind}", "op": "not_empty", "value": None}
-        for kind in sihua
-    ]
-    return preds[0] if len(preds) == 1 else {"any": preds}
+    if len(sihua) >= 2:
+        return {"all": [
+            {"fact": f"palace.{{palace}}.visible_sihua.{kind}", "op": "not_empty", "value": None}
+            for kind in sihua
+        ]}
+    return {"fact": f"palace.{{palace}}.direct_sihua.{sihua[0]}", "op": "not_empty", "value": None}
 
 
 def _specificity_tags(features: dict[str, Any]) -> list[str]:
@@ -146,14 +211,24 @@ def _specificity_tags(features: dict[str, Any]) -> list[str]:
         tags.append("refined_star_sihua")
     elif features["sihua"]:
         tags.append("refined_sihua")
+    if len(features["sihua"]) >= 2 or features["shorthand_sihua"]:
+        tags.append("refined_sihua_stack")
+    if features["shorthand_hits"]:
+        tags.append("refined_star_shorthand")
     if (
         features["stars"]
         and len(features["stars"]) in {2, 3}
         and features["has_combo_marker"]
         and "refined_star_branch" not in tags
-        and "refined_star_palace" not in tags
     ):
         tags.append("refined_star_combo")
+        mode = features.get("relation_mode")
+        if mode == "same_palace":
+            tags.append("refined_combo_same_palace")
+        elif mode == "opposite":
+            tags.append("refined_combo_opposite")
+        elif mode == "sanfang":
+            tags.append("refined_combo_sanfang")
     return tags
 
 
@@ -167,7 +242,7 @@ def _specific_conditions(features: dict[str, Any], tags: list[str]) -> list[dict
             _star_presence(stars),
             {"fact": "palace.{palace}.branch", "op": "in", "value": list(branches)},
         ]})
-    elif "refined_star_palace" in tags:
+    elif "refined_star_palace" in tags and "refined_star_combo" not in tags:
         pairs = []
         for palace in palaces:
             for star in stars:
@@ -189,10 +264,45 @@ def _specific_conditions(features: dict[str, Any], tags: list[str]) -> list[dict
         if cond is not None:
             parts.append(cond)
     if "refined_star_combo" in tags:
-        parts.append({"all": [
-            {"fact": "palace.{palace}.stars", "op": "contains", "value": star}
-            for star in stars
-        ]})
+        mode = features.get("relation_mode")
+        section_id = str(features.get("section_id") or "")
+        base = (
+            [claim_rules_mod.MAIN_STAR_SECTIONS[section_id]]
+            if section_id in claim_rules_mod.MAIN_STAR_SECTIONS
+            and claim_rules_mod.MAIN_STAR_SECTIONS[section_id] in stars
+            else None
+        )
+        if base and len(stars) >= 2:
+            primary = base[0]
+            others = [star for star in stars if star != primary]
+        else:
+            primary = stars[0]
+            others = stars[1:]
+        palace_token = palaces[0] if len(palaces) == 1 else "{palace}"
+        if mode == "opposite" and others:
+            parts.append({"all": [
+                {"fact": f"palace.{palace_token}.stars", "op": "contains", "value": primary},
+                *[
+                    {"fact": f"palace.{palace_token}.relation_stars.opposite", "op": "contains", "value": other}
+                    for other in others
+                ],
+            ]})
+        elif mode == "sanfang" and others:
+            parts.append({"all": [
+                {"fact": f"palace.{palace_token}.stars", "op": "contains", "value": primary},
+                *[
+                    {"any": [
+                        {"fact": f"palace.{palace_token}.stars", "op": "contains", "value": other},
+                        {"fact": f"palace.{palace_token}.relation_stars.sanfang_sizheng", "op": "contains", "value": other},
+                    ]}
+                    for other in others
+                ],
+            ]})
+        else:
+            parts.append({"all": [
+                {"fact": f"palace.{palace_token}.stars", "op": "contains", "value": star}
+                for star in stars
+            ]})
     return parts
 
 
@@ -234,7 +344,7 @@ def build_refined_rules(claims: list[dict[str, Any]] | None = None) -> list[dict
             dedupe_key = (sid, normalize_text(raw))
             if dedupe_key in seen_text:
                 continue
-            features = _detect_features(raw)
+            features = _detect_features(raw, sid)
             tags = _specificity_tags(features)
             if not tags:
                 continue

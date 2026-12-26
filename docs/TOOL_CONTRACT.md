@@ -43,7 +43,7 @@ cat request.json | python3 -m scripts.kb.agent_tools chart.state
     "anshing_ruleset_version": "1.0.0",
     "knowledge_version": "0.1.0",
     "assertion_version": "0.1.0",
-    "inference_ruleset_version": "0.4.0",
+    "inference_ruleset_version": "0.5.0",
     "knowledge_index_schema_version": 3,
     "knowledge_index_version": "2.1.0",
     "index_hash": "2566..."
@@ -251,8 +251,9 @@ clause), draft `method_rules.yaml` (original `METHOD` procedure rules) and draft
 `assertion_rules.yaml` (765 concrete/palace-expanded rules from existing clean-room
 assertions; `knowledge_refs` and source anchors preserved), `quanshu_claim_rules.yaml`
 (1,768 broad claim-level rules from structurally mapped QUANSHU claims with exact
-quote/line/claim anchors) and `quanshu_refined_rules.yaml` (663 refined semantic
-sentence rules with star/branch/palace/brightness/sihua/combo conditions); work/layer
+quote/line/claim anchors) and `quanshu_refined_rules.yaml` (1,216 refined semantic
+sentence rules with relation-aware combos, shorthand stars, stacked sihua and
+palace/branch/brightness conditions); work/layer
 filters surface `QUANSHU`/`METHOD` and temporal/pan layer coverage. Clause search adds filters `section_id`,
 `clause_id`, `modality`, `polarity`; clause items carry exact `quote` + `claim_id`/
 line/source anchors, `subject` (stars/palaces/sihua/layer_scope), `condition_text`,

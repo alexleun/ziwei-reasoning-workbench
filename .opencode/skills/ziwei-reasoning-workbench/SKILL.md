@@ -56,8 +56,9 @@ Use the JSON CLI tools in `scripts.kb.agent_tools` (see `docs/TOOL_CONTRACT.md`)
   works (`COMBOS`/`SIHUA_HINTS`/`BASELINE`/`STUDYNOTES`/`PLAYBOOK`; `assertion_rules.yaml`
   expands `{palace}` to concrete palace rules) and broad `QUANSHU` claim-level rules
   (`quanshu_claim_rules.yaml`; source `claim_id`/line/quote preserved) and refined
-  sentence rules (`quanshu_refined_rules.yaml`; star/branch/palace/brightness/sihua/
-  combo conditions, tagged `refined_semantic_rule`); total 3,430 draft rules.
+  sentence rules (`quanshu_refined_rules.yaml`; relation-aware same-palace/opposite/
+  sanfang combos, shorthand stars, stacked sihua, star/branch/palace/brightness
+  conditions, tagged `refined_semantic_rule`); total 3,983 draft rules.
   Coverage includes monthly/daily/hourly/pan palace matrices; broad/refined rules are
   draft machine extraction, not human/expert semantic precision. Temporal/pan coverage
   (`big_limit`/`annual`/`monthly`/`daily`/`hourly`/`pan_variant`) is thin draft
