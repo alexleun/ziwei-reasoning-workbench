@@ -6,5 +6,8 @@ files:
 - entries/demo.yaml
 - entries/imported_baseline.yaml
 - entries/imported_studynotes.yaml
+- entries/imported_playbook.yaml
+- entries/imported_combos.yaml
+- entries/imported_sihua_hints.yaml
 coverage: coverage.yaml
 summary: summary.json

@@ -1448,6 +1448,29 @@ def _normalize_kind(raw: Any) -> str:
     return aliases[val]
 
 
+SIMPLIFIED_TERM_MAP = str.maketrans({
+    "宫": "宮", "禄": "祿", "权": "權", "马": "馬", "钺": "鉞",
+    "财": "財", "业": "業", "迁": "遷", "阴": "陰", "阳": "陽",
+    "机": "機", "杀": "殺", "门": "門", "贪": "貪", "辅": "輔",
+    "贞": "貞", "军": "軍", "铃": "鈴", "罗": "羅", "盘": "盤",
+    "层": "層", "时": "時", "间": "間", "与": "與", "为": "為",
+    "无": "無", "实": "實", "际": "際", "变": "變", "动": "動",
+    "学": "學", "习": "習", "证": "證", "书": "書", "资": "資",
+    "压": "壓", "关": "關", "数": "數", "术": "術",
+})
+QUERY_TERM_ALIASES = {
+    "命盘": "命宮",
+    "命盤": "命宮",
+    "星盘": "命宮",
+    "星盤": "命宮",
+}
+
+
+def _canonical_query_term(term: str) -> str:
+    term = term.translate(SIMPLIFIED_TERM_MAP)
+    return QUERY_TERM_ALIASES.get(term, term)
+
+
 def _query_terms(query: str | None) -> tuple[str, list[str]]:
     if query is None:
         return "", []
@@ -1462,7 +1485,7 @@ def _query_terms(query: str | None) -> tuple[str, list[str]]:
     norm = _norm_text(query).strip()
     if not norm:
         return "", []
-    terms = [t for t in re.split(r"\s+", norm) if t]
+    terms = [_canonical_query_term(t) for t in re.split(r"\s+", norm) if t]
     return norm, terms
 
 

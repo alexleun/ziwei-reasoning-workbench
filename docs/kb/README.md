@@ -53,7 +53,13 @@ The scaffold includes project-authored **draft** study material:
   12 detailed palace notes, 14 detailed main-star notes, 14 auxiliary/affliction star
   notes, 4 transformation notes, 7 layer/pan notes and 6 method/scope notes
   (57 entries + 18 auxiliary/transformation assertions);
-- plus synthetic demo `KN-DEMO-001` / `DEMO-AS-001` / `DEMO-RULE-001`.
+- `COMBOS` (`docs/kb/combos_import.json`): 168 palace × main-star combination entries
+  and assertions with generic conditional wording;
+- `SIHUA_HINTS` (`docs/kb/sihua_hints_import.json`): 48 transformation × palace landing
+  hints and assertions;
+- `PLAYBOOK` (`docs/kb/playbook_import.json`): 8 practical checklists (layer/pan/
+  birth-time/semantic-review) + 5 assertions;
+- plus 5 synthetic demo cases and demo `KN-DEMO-001` / `DEMO-AS-001` / `DEMO-RULE-001`.
 
 All baseline/study-note entries, assertions and rules are `review_status: draft` and
 are **not** human-expert reviewed. All text is original project-authored structural

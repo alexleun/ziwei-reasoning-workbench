@@ -65,3 +65,33 @@ works:
     title: 推理方法與界線筆記
     line_start: 52
     line_end: 57
+- work_id: PLAYBOOK
+  title: Project-authored practical checklists (draft)
+  author: Project contributors
+  source_file: docs/kb/sources/PLAYBOOK.txt
+  nodes:
+  - section_id: CHECKLIST
+    parent_id: null
+    title: 實用檢查清單
+    line_start: 1
+    line_end: 8
+- work_id: COMBOS
+  title: Project-authored palace-star combination notes (draft)
+  author: Project contributors
+  source_file: docs/kb/sources/COMBOS.txt
+  nodes:
+  - section_id: MATRIX
+    parent_id: null
+    title: 十二宮主星組合筆記
+    line_start: 1
+    line_end: 168
+- work_id: SIHUA_HINTS
+  title: Project-authored sihua landing-palace hints (draft)
+  author: Project contributors
+  source_file: docs/kb/sources/SIHUA_HINTS.txt
+  nodes:
+  - section_id: HINTS
+    parent_id: null
+    title: 四化落宮條件提示
+    line_start: 1
+    line_end: 48

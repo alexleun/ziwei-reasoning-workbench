@@ -5,4 +5,5 @@
 - [x] 1.3 Rebuild clean-room index; verify counts/search/validation and add baseline KB tests.
 - [x] 1.4 Update KB/README/report documentation with baseline scope and draft/not-expert-reviewed limits.
 - [x] 1.5 Expand with project-authored `STUDYNOTES` batch (57 draft entries + 18 assertions covering palaces, main stars, auxiliary/affliction stars, transformations, layers and method); rebuild index and add search tests.
+- [x] 1.6 Add practical batch: `COMBOS` (168 combos/assertions), `SIHUA_HINTS` (48 hints/assertions), `PLAYBOOK` (8 checklists/5 assertions), 4 synthetic cases, and simplified/alias search canonicalization; rebuild/test.
 - [ ] 2.1 Owner review of baseline content; human/expert curation remains future work.

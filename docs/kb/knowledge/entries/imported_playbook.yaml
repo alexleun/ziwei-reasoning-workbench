@@ -1,0 +1,194 @@
+version: 1
+entries:
+- entry_id: KN-PLAYBOOK-01
+  work: PLAYBOOK
+  section_id: CHECKLIST
+  domain: palace_overview
+  title: 大限檢查清單
+  subjects:
+    stars: []
+    palaces: []
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: big_limit
+  related_entries: []
+  line_spans:
+  - line_start: 1
+    line_end: 1
+  quote: 先確認大限宮位、干支與年齡範圍，再看大限命宮、三方四正、四化與本命疊宮；用 chart.diff 找變化，列條件、反例與未知。
+- entry_id: KN-PLAYBOOK-02
+  work: PLAYBOOK
+  section_id: CHECKLIST
+  domain: palace_overview
+  title: 流年檢查清單
+  subjects:
+    stars: []
+    palaces: []
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: annual
+  related_entries: []
+  line_spans:
+  - line_start: 2
+    line_end: 2
+  quote: 先確認流年干支與流年命宮，再對照大限與本命；用 chart.state/diff 看流年四化與宮位變化，只作條件性年度觀察。
+- entry_id: KN-PLAYBOOK-03
+  work: PLAYBOOK
+  section_id: CHECKLIST
+  domain: palace_overview
+  title: 流月檢查清單
+  subjects:
+    stars: []
+    palaces: []
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: monthly
+  related_entries: []
+  line_spans:
+  - line_start: 3
+    line_end: 3
+  quote: 先確認查詢年月與 chart.state 的 solar_date_range，再看流月立極、四化與流曜；缺日期時不可猜測月份，不作必然應期。
+- entry_id: KN-PLAYBOOK-04
+  work: PLAYBOOK
+  section_id: CHECKLIST
+  domain: palace_overview
+  title: 流日流時檢查清單
+  subjects:
+    stars: []
+    palaces: []
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: daily
+  related_entries: []
+  line_spans:
+  - line_start: 4
+    line_end: 4
+  quote: 流日流時變動快、訊號短暫；需明確日期與時辰，只用 deterministic state/diff 資料，不作重大決策依據。
+- entry_id: KN-PLAYBOOK-05
+  work: PLAYBOOK
+  section_id: CHECKLIST
+  domain: palace_overview
+  title: 天地人盤比較清單
+  subjects:
+    stars: []
+    palaces: []
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: pan.type
+    op: exists
+    value: null
+  related_entries: []
+  line_spans:
+  - line_start: 5
+    line_end: 5
+  quote: 比較天盤、地盤、人盤時，用 chart.diff 明示 from_pan/to_pan 與盤別差異；注意主星、命宮與四化位置變化，保留不確定性。
+- entry_id: KN-PLAYBOOK-06
+  work: PLAYBOOK
+  section_id: CHECKLIST
+  domain: galaxy_profile
+  title: 出生時辰情境清單
+  subjects:
+    stars: []
+    palaces: []
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: palace.{palace}.main_stars
+    op: contains
+    value: 紫微
+  related_entries: []
+  line_spans:
+  - line_start: 6
+    line_end: 6
+  quote: 出生時間只有時辰、近邊界或有 DST 疑問時，列出早子/晚子或邊界替代 chart_scenarios 與 event_use_policy；不可用事件事後選盤。
+- entry_id: KN-PLAYBOOK-07
+  work: PLAYBOOK
+  section_id: CHECKLIST
+  domain: galaxy_profile
+  title: 模糊／不相容輸入清單
+  subjects:
+    stars: []
+    palaces: []
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: palace.{palace}.main_stars
+    op: contains
+    value: 紫微
+  related_entries: []
+  line_spans:
+  - line_start: 7
+    line_end: 7
+  quote: 出生資料不足、農曆閏月或地點未知時，先回報 unknowns 與需要確認的資料；不要靜默補值或把推測當已確認。
+- entry_id: KN-PLAYBOOK-08
+  work: PLAYBOOK
+  section_id: CHECKLIST
+  domain: galaxy_profile
+  title: 來源與語義覆核清單
+  subjects:
+    stars: []
+    palaces: []
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: palace.{palace}.main_stars
+    op: contains
+    value: 紫微
+  related_entries: []
+  line_spans:
+  - line_start: 8
+    line_end: 8
+  quote: 每個 source premise 要保留 review_status、citation 與 semantic_review；結構 condition_match=matched 不等於語義支持，rejected 前題不可作支持證據。

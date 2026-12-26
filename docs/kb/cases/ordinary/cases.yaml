@@ -23,3 +23,95 @@ cases:
   life_facts: []
   notes: Synthetic clean-room demo case; not a real person and not ground truth.
   corpus_tier: calibration
+- case_id: ORD-WEB-002
+  source:
+    source_kind: public_web_case
+    source_url: https://example.com/clean-room-demo-case-2
+    source_title: Clean-room synthetic demo case 2 (not a real person)
+    retrieved_at: '2026-12-26'
+    anonymized: true
+  birth_data:
+    calendar: solar
+    date: '1988-03-15'
+    time: 08:00
+    time_branch: 辰
+    gender: female
+    location: 洛陽
+    location_assumption: synthetic demo input
+  birth_time_confidence: documented_time
+  time_basis: reported_time
+  presenting_topics:
+  - study_direction
+  - career_direction
+  life_facts: []
+  notes: Synthetic clean-room demo case; not a real person and not ground truth.
+  corpus_tier: calibration
+- case_id: ORD-WEB-003
+  source:
+    source_kind: public_web_case
+    source_url: https://example.com/clean-room-demo-case-3
+    source_title: Clean-room synthetic demo case 3 (not a real person)
+    retrieved_at: '2026-12-26'
+    anonymized: true
+  birth_data:
+    calendar: solar
+    date: '1992-11-02'
+    time: '20:30'
+    time_branch: 戌
+    gender: male
+    location: 洛陽
+    location_assumption: synthetic demo input
+  birth_time_confidence: approximate_time
+  time_basis: approximate
+  presenting_topics:
+  - relationship_direction
+  - family_direction
+  life_facts: []
+  notes: Synthetic clean-room demo case; not a real person and not ground truth.
+  corpus_tier: calibration
+- case_id: ORD-WEB-004
+  source:
+    source_kind: public_web_case
+    source_url: https://example.com/clean-room-demo-case-4
+    source_title: Clean-room synthetic demo case 4 (not a real person)
+    retrieved_at: '2026-12-26'
+    anonymized: true
+  birth_data:
+    calendar: lunar
+    date: '1985-06-18'
+    time: 04:30
+    time_branch: 寅
+    gender: female
+    location: 洛陽
+    location_assumption: synthetic demo input
+  birth_time_confidence: branch_only
+  time_basis: branch_midpoint
+  presenting_topics:
+  - migration_direction
+  - career_direction
+  life_facts: []
+  notes: Synthetic clean-room demo case; not a real person and not ground truth.
+  corpus_tier: collection
+- case_id: ORD-WEB-005
+  source:
+    source_kind: public_web_case
+    source_url: https://example.com/clean-room-demo-case-5
+    source_title: Clean-room synthetic demo case 5 (not a real person)
+    retrieved_at: '2026-12-26'
+    anonymized: true
+  birth_data:
+    calendar: solar
+    date: '1995-01-20'
+    time: 06:15
+    time_branch: 卯
+    gender: male
+    location: 洛陽
+    location_assumption: synthetic demo input
+  birth_time_confidence: documented_time
+  time_basis: reported_time
+  presenting_topics:
+  - study_direction
+  - relationship_direction
+  life_facts: []
+  notes: Synthetic clean-room demo case; not a real person and not ground truth.
+  corpus_tier: collection

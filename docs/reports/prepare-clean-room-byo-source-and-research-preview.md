@@ -31,6 +31,10 @@
 - **Study-note expansion batch:** `docs/kb/study_notes_import.json` imports
   `STUDYNOTES` (57 project-authored draft entries + 18 assertions): detailed palace,
   main-star, auxiliary/affliction, transformation, layer/pan and method notes.
+- **Practical expansion batch:** `COMBOS` (168 palace × main-star combos + 168
+  assertions), `SIHUA_HINTS` (48 transformation × palace hints + 48 assertions),
+  `PLAYBOOK` (8 checklists + 5 assertions), 4 additional synthetic cases, and
+  simplified-Chinese/alias query canonicalization for knowledge search.
 - **Tests:** synthetic BYO import tests (rights rejection, file generation), baseline/
   study-note KB population/draft assertions, plus the existing clean-room chart/tool/
   session/practice tests.

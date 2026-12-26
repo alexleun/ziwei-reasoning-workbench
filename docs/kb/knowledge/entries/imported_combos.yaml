@@ -1,0 +1,4370 @@
+version: 1
+entries:
+- entry_id: KN-COMBO-001
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 紫微在命宮
+  subjects:
+    stars:
+    - 紫微
+    palaces:
+    - 命宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.命宮.main_stars
+    op: contains
+    value: 紫微
+  related_entries: []
+  line_spans:
+  - line_start: 1
+    line_end: 1
+  quote: 紫微在命宮時，可把「核心、統籌與標準」放到「個人氣質與人生主題」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-002
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天機在命宮
+  subjects:
+    stars:
+    - 天機
+    palaces:
+    - 命宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.命宮.main_stars
+    op: contains
+    value: 天機
+  related_entries: []
+  line_spans:
+  - line_start: 2
+    line_end: 2
+  quote: 天機在命宮時，可把「思考、規劃與變動」放到「個人氣質與人生主題」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-003
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陽在命宮
+  subjects:
+    stars:
+    - 太陽
+    palaces:
+    - 命宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.命宮.main_stars
+    op: contains
+    value: 太陽
+  related_entries: []
+  line_spans:
+  - line_start: 3
+    line_end: 3
+  quote: 太陽在命宮時，可把「外顯、付出與公共面向」放到「個人氣質與人生主題」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-004
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 武曲在命宮
+  subjects:
+    stars:
+    - 武曲
+    palaces:
+    - 命宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.命宮.main_stars
+    op: contains
+    value: 武曲
+  related_entries: []
+  line_spans:
+  - line_start: 4
+    line_end: 4
+  quote: 武曲在命宮時，可把「執行、資源與決斷」放到「個人氣質與人生主題」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-005
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天同在命宮
+  subjects:
+    stars:
+    - 天同
+    palaces:
+    - 命宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.命宮.main_stars
+    op: contains
+    value: 天同
+  related_entries: []
+  line_spans:
+  - line_start: 5
+    line_end: 5
+  quote: 天同在命宮時，可把「和緩、適應與享受」放到「個人氣質與人生主題」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-006
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 廉貞在命宮
+  subjects:
+    stars:
+    - 廉貞
+    palaces:
+    - 命宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.命宮.main_stars
+    op: contains
+    value: 廉貞
+  related_entries: []
+  line_spans:
+  - line_start: 6
+    line_end: 6
+  quote: 廉貞在命宮時，可把「界線、規範與情緒張力」放到「個人氣質與人生主題」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-007
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天府在命宮
+  subjects:
+    stars:
+    - 天府
+    palaces:
+    - 命宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.命宮.main_stars
+    op: contains
+    value: 天府
+  related_entries: []
+  line_spans:
+  - line_start: 7
+    line_end: 7
+  quote: 天府在命宮時，可把「儲備、管理與穩定」放到「個人氣質與人生主題」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-008
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陰在命宮
+  subjects:
+    stars:
+    - 太陰
+    palaces:
+    - 命宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.命宮.main_stars
+    op: contains
+    value: 太陰
+  related_entries: []
+  line_spans:
+  - line_start: 8
+    line_end: 8
+  quote: 太陰在命宮時，可把「內在、照顧與細膩觀察」放到「個人氣質與人生主題」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-009
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 貪狼在命宮
+  subjects:
+    stars:
+    - 貪狼
+    palaces:
+    - 命宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.命宮.main_stars
+    op: contains
+    value: 貪狼
+  related_entries: []
+  line_spans:
+  - line_start: 9
+    line_end: 9
+  quote: 貪狼在命宮時，可把「欲望、社交與多樣探索」放到「個人氣質與人生主題」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-010
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 巨門在命宮
+  subjects:
+    stars:
+    - 巨門
+    palaces:
+    - 命宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.命宮.main_stars
+    op: contains
+    value: 巨門
+  related_entries: []
+  line_spans:
+  - line_start: 10
+    line_end: 10
+  quote: 巨門在命宮時，可把「言語、辨識與爭議」放到「個人氣質與人生主題」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-011
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天相在命宮
+  subjects:
+    stars:
+    - 天相
+    palaces:
+    - 命宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.命宮.main_stars
+    op: contains
+    value: 天相
+  related_entries: []
+  line_spans:
+  - line_start: 11
+    line_end: 11
+  quote: 天相在命宮時，可把「協調、制度與介面」放到「個人氣質與人生主題」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-012
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天梁在命宮
+  subjects:
+    stars:
+    - 天梁
+    palaces:
+    - 命宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.命宮.main_stars
+    op: contains
+    value: 天梁
+  related_entries: []
+  line_spans:
+  - line_start: 12
+    line_end: 12
+  quote: 天梁在命宮時，可把「保護、原則與長輩或制度資源」放到「個人氣質與人生主題」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-013
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 七殺在命宮
+  subjects:
+    stars:
+    - 七殺
+    palaces:
+    - 命宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.命宮.main_stars
+    op: contains
+    value: 七殺
+  related_entries: []
+  line_spans:
+  - line_start: 13
+    line_end: 13
+  quote: 七殺在命宮時，可把「突破、壓力與重整」放到「個人氣質與人生主題」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-014
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 破軍在命宮
+  subjects:
+    stars:
+    - 破軍
+    palaces:
+    - 命宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.命宮.main_stars
+    op: contains
+    value: 破軍
+  related_entries: []
+  line_spans:
+  - line_start: 14
+    line_end: 14
+  quote: 破軍在命宮時，可把「變革、破舊與重建」放到「個人氣質與人生主題」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-015
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 紫微在兄弟宮
+  subjects:
+    stars:
+    - 紫微
+    palaces:
+    - 兄弟宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.兄弟宮.main_stars
+    op: contains
+    value: 紫微
+  related_entries: []
+  line_spans:
+  - line_start: 15
+    line_end: 15
+  quote: 紫微在兄弟宮時，可把「核心、統籌與標準」放到「同輩、合作與資源互動」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-016
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天機在兄弟宮
+  subjects:
+    stars:
+    - 天機
+    palaces:
+    - 兄弟宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.兄弟宮.main_stars
+    op: contains
+    value: 天機
+  related_entries: []
+  line_spans:
+  - line_start: 16
+    line_end: 16
+  quote: 天機在兄弟宮時，可把「思考、規劃與變動」放到「同輩、合作與資源互動」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-017
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陽在兄弟宮
+  subjects:
+    stars:
+    - 太陽
+    palaces:
+    - 兄弟宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.兄弟宮.main_stars
+    op: contains
+    value: 太陽
+  related_entries: []
+  line_spans:
+  - line_start: 17
+    line_end: 17
+  quote: 太陽在兄弟宮時，可把「外顯、付出與公共面向」放到「同輩、合作與資源互動」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-018
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 武曲在兄弟宮
+  subjects:
+    stars:
+    - 武曲
+    palaces:
+    - 兄弟宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.兄弟宮.main_stars
+    op: contains
+    value: 武曲
+  related_entries: []
+  line_spans:
+  - line_start: 18
+    line_end: 18
+  quote: 武曲在兄弟宮時，可把「執行、資源與決斷」放到「同輩、合作與資源互動」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-019
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天同在兄弟宮
+  subjects:
+    stars:
+    - 天同
+    palaces:
+    - 兄弟宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.兄弟宮.main_stars
+    op: contains
+    value: 天同
+  related_entries: []
+  line_spans:
+  - line_start: 19
+    line_end: 19
+  quote: 天同在兄弟宮時，可把「和緩、適應與享受」放到「同輩、合作與資源互動」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-020
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 廉貞在兄弟宮
+  subjects:
+    stars:
+    - 廉貞
+    palaces:
+    - 兄弟宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.兄弟宮.main_stars
+    op: contains
+    value: 廉貞
+  related_entries: []
+  line_spans:
+  - line_start: 20
+    line_end: 20
+  quote: 廉貞在兄弟宮時，可把「界線、規範與情緒張力」放到「同輩、合作與資源互動」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-021
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天府在兄弟宮
+  subjects:
+    stars:
+    - 天府
+    palaces:
+    - 兄弟宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.兄弟宮.main_stars
+    op: contains
+    value: 天府
+  related_entries: []
+  line_spans:
+  - line_start: 21
+    line_end: 21
+  quote: 天府在兄弟宮時，可把「儲備、管理與穩定」放到「同輩、合作與資源互動」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-022
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陰在兄弟宮
+  subjects:
+    stars:
+    - 太陰
+    palaces:
+    - 兄弟宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.兄弟宮.main_stars
+    op: contains
+    value: 太陰
+  related_entries: []
+  line_spans:
+  - line_start: 22
+    line_end: 22
+  quote: 太陰在兄弟宮時，可把「內在、照顧與細膩觀察」放到「同輩、合作與資源互動」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-023
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 貪狼在兄弟宮
+  subjects:
+    stars:
+    - 貪狼
+    palaces:
+    - 兄弟宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.兄弟宮.main_stars
+    op: contains
+    value: 貪狼
+  related_entries: []
+  line_spans:
+  - line_start: 23
+    line_end: 23
+  quote: 貪狼在兄弟宮時，可把「欲望、社交與多樣探索」放到「同輩、合作與資源互動」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-024
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 巨門在兄弟宮
+  subjects:
+    stars:
+    - 巨門
+    palaces:
+    - 兄弟宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.兄弟宮.main_stars
+    op: contains
+    value: 巨門
+  related_entries: []
+  line_spans:
+  - line_start: 24
+    line_end: 24
+  quote: 巨門在兄弟宮時，可把「言語、辨識與爭議」放到「同輩、合作與資源互動」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-025
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天相在兄弟宮
+  subjects:
+    stars:
+    - 天相
+    palaces:
+    - 兄弟宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.兄弟宮.main_stars
+    op: contains
+    value: 天相
+  related_entries: []
+  line_spans:
+  - line_start: 25
+    line_end: 25
+  quote: 天相在兄弟宮時，可把「協調、制度與介面」放到「同輩、合作與資源互動」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-026
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天梁在兄弟宮
+  subjects:
+    stars:
+    - 天梁
+    palaces:
+    - 兄弟宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.兄弟宮.main_stars
+    op: contains
+    value: 天梁
+  related_entries: []
+  line_spans:
+  - line_start: 26
+    line_end: 26
+  quote: 天梁在兄弟宮時，可把「保護、原則與長輩或制度資源」放到「同輩、合作與資源互動」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-027
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 七殺在兄弟宮
+  subjects:
+    stars:
+    - 七殺
+    palaces:
+    - 兄弟宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.兄弟宮.main_stars
+    op: contains
+    value: 七殺
+  related_entries: []
+  line_spans:
+  - line_start: 27
+    line_end: 27
+  quote: 七殺在兄弟宮時，可把「突破、壓力與重整」放到「同輩、合作與資源互動」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-028
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 破軍在兄弟宮
+  subjects:
+    stars:
+    - 破軍
+    palaces:
+    - 兄弟宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.兄弟宮.main_stars
+    op: contains
+    value: 破軍
+  related_entries: []
+  line_spans:
+  - line_start: 28
+    line_end: 28
+  quote: 破軍在兄弟宮時，可把「變革、破舊與重建」放到「同輩、合作與資源互動」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-029
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 紫微在夫妻宮
+  subjects:
+    stars:
+    - 紫微
+    palaces:
+    - 夫妻宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.夫妻宮.main_stars
+    op: contains
+    value: 紫微
+  related_entries: []
+  line_spans:
+  - line_start: 29
+    line_end: 29
+  quote: 紫微在夫妻宮時，可把「核心、統籌與標準」放到「親密關係與合作模式」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-030
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天機在夫妻宮
+  subjects:
+    stars:
+    - 天機
+    palaces:
+    - 夫妻宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.夫妻宮.main_stars
+    op: contains
+    value: 天機
+  related_entries: []
+  line_spans:
+  - line_start: 30
+    line_end: 30
+  quote: 天機在夫妻宮時，可把「思考、規劃與變動」放到「親密關係與合作模式」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-031
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陽在夫妻宮
+  subjects:
+    stars:
+    - 太陽
+    palaces:
+    - 夫妻宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.夫妻宮.main_stars
+    op: contains
+    value: 太陽
+  related_entries: []
+  line_spans:
+  - line_start: 31
+    line_end: 31
+  quote: 太陽在夫妻宮時，可把「外顯、付出與公共面向」放到「親密關係與合作模式」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-032
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 武曲在夫妻宮
+  subjects:
+    stars:
+    - 武曲
+    palaces:
+    - 夫妻宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.夫妻宮.main_stars
+    op: contains
+    value: 武曲
+  related_entries: []
+  line_spans:
+  - line_start: 32
+    line_end: 32
+  quote: 武曲在夫妻宮時，可把「執行、資源與決斷」放到「親密關係與合作模式」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-033
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天同在夫妻宮
+  subjects:
+    stars:
+    - 天同
+    palaces:
+    - 夫妻宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.夫妻宮.main_stars
+    op: contains
+    value: 天同
+  related_entries: []
+  line_spans:
+  - line_start: 33
+    line_end: 33
+  quote: 天同在夫妻宮時，可把「和緩、適應與享受」放到「親密關係與合作模式」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-034
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 廉貞在夫妻宮
+  subjects:
+    stars:
+    - 廉貞
+    palaces:
+    - 夫妻宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.夫妻宮.main_stars
+    op: contains
+    value: 廉貞
+  related_entries: []
+  line_spans:
+  - line_start: 34
+    line_end: 34
+  quote: 廉貞在夫妻宮時，可把「界線、規範與情緒張力」放到「親密關係與合作模式」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-035
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天府在夫妻宮
+  subjects:
+    stars:
+    - 天府
+    palaces:
+    - 夫妻宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.夫妻宮.main_stars
+    op: contains
+    value: 天府
+  related_entries: []
+  line_spans:
+  - line_start: 35
+    line_end: 35
+  quote: 天府在夫妻宮時，可把「儲備、管理與穩定」放到「親密關係與合作模式」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-036
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陰在夫妻宮
+  subjects:
+    stars:
+    - 太陰
+    palaces:
+    - 夫妻宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.夫妻宮.main_stars
+    op: contains
+    value: 太陰
+  related_entries: []
+  line_spans:
+  - line_start: 36
+    line_end: 36
+  quote: 太陰在夫妻宮時，可把「內在、照顧與細膩觀察」放到「親密關係與合作模式」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-037
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 貪狼在夫妻宮
+  subjects:
+    stars:
+    - 貪狼
+    palaces:
+    - 夫妻宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.夫妻宮.main_stars
+    op: contains
+    value: 貪狼
+  related_entries: []
+  line_spans:
+  - line_start: 37
+    line_end: 37
+  quote: 貪狼在夫妻宮時，可把「欲望、社交與多樣探索」放到「親密關係與合作模式」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-038
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 巨門在夫妻宮
+  subjects:
+    stars:
+    - 巨門
+    palaces:
+    - 夫妻宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.夫妻宮.main_stars
+    op: contains
+    value: 巨門
+  related_entries: []
+  line_spans:
+  - line_start: 38
+    line_end: 38
+  quote: 巨門在夫妻宮時，可把「言語、辨識與爭議」放到「親密關係與合作模式」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-039
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天相在夫妻宮
+  subjects:
+    stars:
+    - 天相
+    palaces:
+    - 夫妻宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.夫妻宮.main_stars
+    op: contains
+    value: 天相
+  related_entries: []
+  line_spans:
+  - line_start: 39
+    line_end: 39
+  quote: 天相在夫妻宮時，可把「協調、制度與介面」放到「親密關係與合作模式」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-040
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天梁在夫妻宮
+  subjects:
+    stars:
+    - 天梁
+    palaces:
+    - 夫妻宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.夫妻宮.main_stars
+    op: contains
+    value: 天梁
+  related_entries: []
+  line_spans:
+  - line_start: 40
+    line_end: 40
+  quote: 天梁在夫妻宮時，可把「保護、原則與長輩或制度資源」放到「親密關係與合作模式」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-041
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 七殺在夫妻宮
+  subjects:
+    stars:
+    - 七殺
+    palaces:
+    - 夫妻宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.夫妻宮.main_stars
+    op: contains
+    value: 七殺
+  related_entries: []
+  line_spans:
+  - line_start: 41
+    line_end: 41
+  quote: 七殺在夫妻宮時，可把「突破、壓力與重整」放到「親密關係與合作模式」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-042
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 破軍在夫妻宮
+  subjects:
+    stars:
+    - 破軍
+    palaces:
+    - 夫妻宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.夫妻宮.main_stars
+    op: contains
+    value: 破軍
+  related_entries: []
+  line_spans:
+  - line_start: 42
+    line_end: 42
+  quote: 破軍在夫妻宮時，可把「變革、破舊與重建」放到「親密關係與合作模式」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-043
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 紫微在子女宮
+  subjects:
+    stars:
+    - 紫微
+    palaces:
+    - 子女宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.子女宮.main_stars
+    op: contains
+    value: 紫微
+  related_entries: []
+  line_spans:
+  - line_start: 43
+    line_end: 43
+  quote: 紫微在子女宮時，可把「核心、統籌與標準」放到「子女、創作與成果管理」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-044
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天機在子女宮
+  subjects:
+    stars:
+    - 天機
+    palaces:
+    - 子女宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.子女宮.main_stars
+    op: contains
+    value: 天機
+  related_entries: []
+  line_spans:
+  - line_start: 44
+    line_end: 44
+  quote: 天機在子女宮時，可把「思考、規劃與變動」放到「子女、創作與成果管理」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-045
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陽在子女宮
+  subjects:
+    stars:
+    - 太陽
+    palaces:
+    - 子女宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.子女宮.main_stars
+    op: contains
+    value: 太陽
+  related_entries: []
+  line_spans:
+  - line_start: 45
+    line_end: 45
+  quote: 太陽在子女宮時，可把「外顯、付出與公共面向」放到「子女、創作與成果管理」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-046
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 武曲在子女宮
+  subjects:
+    stars:
+    - 武曲
+    palaces:
+    - 子女宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.子女宮.main_stars
+    op: contains
+    value: 武曲
+  related_entries: []
+  line_spans:
+  - line_start: 46
+    line_end: 46
+  quote: 武曲在子女宮時，可把「執行、資源與決斷」放到「子女、創作與成果管理」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-047
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天同在子女宮
+  subjects:
+    stars:
+    - 天同
+    palaces:
+    - 子女宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.子女宮.main_stars
+    op: contains
+    value: 天同
+  related_entries: []
+  line_spans:
+  - line_start: 47
+    line_end: 47
+  quote: 天同在子女宮時，可把「和緩、適應與享受」放到「子女、創作與成果管理」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-048
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 廉貞在子女宮
+  subjects:
+    stars:
+    - 廉貞
+    palaces:
+    - 子女宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.子女宮.main_stars
+    op: contains
+    value: 廉貞
+  related_entries: []
+  line_spans:
+  - line_start: 48
+    line_end: 48
+  quote: 廉貞在子女宮時，可把「界線、規範與情緒張力」放到「子女、創作與成果管理」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-049
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天府在子女宮
+  subjects:
+    stars:
+    - 天府
+    palaces:
+    - 子女宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.子女宮.main_stars
+    op: contains
+    value: 天府
+  related_entries: []
+  line_spans:
+  - line_start: 49
+    line_end: 49
+  quote: 天府在子女宮時，可把「儲備、管理與穩定」放到「子女、創作與成果管理」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-050
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陰在子女宮
+  subjects:
+    stars:
+    - 太陰
+    palaces:
+    - 子女宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.子女宮.main_stars
+    op: contains
+    value: 太陰
+  related_entries: []
+  line_spans:
+  - line_start: 50
+    line_end: 50
+  quote: 太陰在子女宮時，可把「內在、照顧與細膩觀察」放到「子女、創作與成果管理」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-051
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 貪狼在子女宮
+  subjects:
+    stars:
+    - 貪狼
+    palaces:
+    - 子女宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.子女宮.main_stars
+    op: contains
+    value: 貪狼
+  related_entries: []
+  line_spans:
+  - line_start: 51
+    line_end: 51
+  quote: 貪狼在子女宮時，可把「欲望、社交與多樣探索」放到「子女、創作與成果管理」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-052
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 巨門在子女宮
+  subjects:
+    stars:
+    - 巨門
+    palaces:
+    - 子女宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.子女宮.main_stars
+    op: contains
+    value: 巨門
+  related_entries: []
+  line_spans:
+  - line_start: 52
+    line_end: 52
+  quote: 巨門在子女宮時，可把「言語、辨識與爭議」放到「子女、創作與成果管理」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-053
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天相在子女宮
+  subjects:
+    stars:
+    - 天相
+    palaces:
+    - 子女宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.子女宮.main_stars
+    op: contains
+    value: 天相
+  related_entries: []
+  line_spans:
+  - line_start: 53
+    line_end: 53
+  quote: 天相在子女宮時，可把「協調、制度與介面」放到「子女、創作與成果管理」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-054
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天梁在子女宮
+  subjects:
+    stars:
+    - 天梁
+    palaces:
+    - 子女宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.子女宮.main_stars
+    op: contains
+    value: 天梁
+  related_entries: []
+  line_spans:
+  - line_start: 54
+    line_end: 54
+  quote: 天梁在子女宮時，可把「保護、原則與長輩或制度資源」放到「子女、創作與成果管理」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-055
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 七殺在子女宮
+  subjects:
+    stars:
+    - 七殺
+    palaces:
+    - 子女宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.子女宮.main_stars
+    op: contains
+    value: 七殺
+  related_entries: []
+  line_spans:
+  - line_start: 55
+    line_end: 55
+  quote: 七殺在子女宮時，可把「突破、壓力與重整」放到「子女、創作與成果管理」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-056
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 破軍在子女宮
+  subjects:
+    stars:
+    - 破軍
+    palaces:
+    - 子女宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.子女宮.main_stars
+    op: contains
+    value: 破軍
+  related_entries: []
+  line_spans:
+  - line_start: 56
+    line_end: 56
+  quote: 破軍在子女宮時，可把「變革、破舊與重建」放到「子女、創作與成果管理」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-057
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 紫微在財帛宮
+  subjects:
+    stars:
+    - 紫微
+    palaces:
+    - 財帛宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.財帛宮.main_stars
+    op: contains
+    value: 紫微
+  related_entries: []
+  line_spans:
+  - line_start: 57
+    line_end: 57
+  quote: 紫微在財帛宮時，可把「核心、統籌與標準」放到「資源使用與財務習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-058
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天機在財帛宮
+  subjects:
+    stars:
+    - 天機
+    palaces:
+    - 財帛宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.財帛宮.main_stars
+    op: contains
+    value: 天機
+  related_entries: []
+  line_spans:
+  - line_start: 58
+    line_end: 58
+  quote: 天機在財帛宮時，可把「思考、規劃與變動」放到「資源使用與財務習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-059
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陽在財帛宮
+  subjects:
+    stars:
+    - 太陽
+    palaces:
+    - 財帛宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.財帛宮.main_stars
+    op: contains
+    value: 太陽
+  related_entries: []
+  line_spans:
+  - line_start: 59
+    line_end: 59
+  quote: 太陽在財帛宮時，可把「外顯、付出與公共面向」放到「資源使用與財務習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-060
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 武曲在財帛宮
+  subjects:
+    stars:
+    - 武曲
+    palaces:
+    - 財帛宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.財帛宮.main_stars
+    op: contains
+    value: 武曲
+  related_entries: []
+  line_spans:
+  - line_start: 60
+    line_end: 60
+  quote: 武曲在財帛宮時，可把「執行、資源與決斷」放到「資源使用與財務習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-061
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天同在財帛宮
+  subjects:
+    stars:
+    - 天同
+    palaces:
+    - 財帛宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.財帛宮.main_stars
+    op: contains
+    value: 天同
+  related_entries: []
+  line_spans:
+  - line_start: 61
+    line_end: 61
+  quote: 天同在財帛宮時，可把「和緩、適應與享受」放到「資源使用與財務習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-062
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 廉貞在財帛宮
+  subjects:
+    stars:
+    - 廉貞
+    palaces:
+    - 財帛宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.財帛宮.main_stars
+    op: contains
+    value: 廉貞
+  related_entries: []
+  line_spans:
+  - line_start: 62
+    line_end: 62
+  quote: 廉貞在財帛宮時，可把「界線、規範與情緒張力」放到「資源使用與財務習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-063
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天府在財帛宮
+  subjects:
+    stars:
+    - 天府
+    palaces:
+    - 財帛宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.財帛宮.main_stars
+    op: contains
+    value: 天府
+  related_entries: []
+  line_spans:
+  - line_start: 63
+    line_end: 63
+  quote: 天府在財帛宮時，可把「儲備、管理與穩定」放到「資源使用與財務習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-064
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陰在財帛宮
+  subjects:
+    stars:
+    - 太陰
+    palaces:
+    - 財帛宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.財帛宮.main_stars
+    op: contains
+    value: 太陰
+  related_entries: []
+  line_spans:
+  - line_start: 64
+    line_end: 64
+  quote: 太陰在財帛宮時，可把「內在、照顧與細膩觀察」放到「資源使用與財務習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-065
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 貪狼在財帛宮
+  subjects:
+    stars:
+    - 貪狼
+    palaces:
+    - 財帛宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.財帛宮.main_stars
+    op: contains
+    value: 貪狼
+  related_entries: []
+  line_spans:
+  - line_start: 65
+    line_end: 65
+  quote: 貪狼在財帛宮時，可把「欲望、社交與多樣探索」放到「資源使用與財務習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-066
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 巨門在財帛宮
+  subjects:
+    stars:
+    - 巨門
+    palaces:
+    - 財帛宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.財帛宮.main_stars
+    op: contains
+    value: 巨門
+  related_entries: []
+  line_spans:
+  - line_start: 66
+    line_end: 66
+  quote: 巨門在財帛宮時，可把「言語、辨識與爭議」放到「資源使用與財務習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-067
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天相在財帛宮
+  subjects:
+    stars:
+    - 天相
+    palaces:
+    - 財帛宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.財帛宮.main_stars
+    op: contains
+    value: 天相
+  related_entries: []
+  line_spans:
+  - line_start: 67
+    line_end: 67
+  quote: 天相在財帛宮時，可把「協調、制度與介面」放到「資源使用與財務習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-068
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天梁在財帛宮
+  subjects:
+    stars:
+    - 天梁
+    palaces:
+    - 財帛宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.財帛宮.main_stars
+    op: contains
+    value: 天梁
+  related_entries: []
+  line_spans:
+  - line_start: 68
+    line_end: 68
+  quote: 天梁在財帛宮時，可把「保護、原則與長輩或制度資源」放到「資源使用與財務習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-069
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 七殺在財帛宮
+  subjects:
+    stars:
+    - 七殺
+    palaces:
+    - 財帛宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.財帛宮.main_stars
+    op: contains
+    value: 七殺
+  related_entries: []
+  line_spans:
+  - line_start: 69
+    line_end: 69
+  quote: 七殺在財帛宮時，可把「突破、壓力與重整」放到「資源使用與財務習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-070
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 破軍在財帛宮
+  subjects:
+    stars:
+    - 破軍
+    palaces:
+    - 財帛宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.財帛宮.main_stars
+    op: contains
+    value: 破軍
+  related_entries: []
+  line_spans:
+  - line_start: 70
+    line_end: 70
+  quote: 破軍在財帛宮時，可把「變革、破舊與重建」放到「資源使用與財務習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-071
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 紫微在疾厄宮
+  subjects:
+    stars:
+    - 紫微
+    palaces:
+    - 疾厄宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.疾厄宮.main_stars
+    op: contains
+    value: 紫微
+  related_entries: []
+  line_spans:
+  - line_start: 71
+    line_end: 71
+  quote: 紫微在疾厄宮時，可把「核心、統籌與標準」放到「身心負荷與健康習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-072
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天機在疾厄宮
+  subjects:
+    stars:
+    - 天機
+    palaces:
+    - 疾厄宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.疾厄宮.main_stars
+    op: contains
+    value: 天機
+  related_entries: []
+  line_spans:
+  - line_start: 72
+    line_end: 72
+  quote: 天機在疾厄宮時，可把「思考、規劃與變動」放到「身心負荷與健康習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-073
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陽在疾厄宮
+  subjects:
+    stars:
+    - 太陽
+    palaces:
+    - 疾厄宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.疾厄宮.main_stars
+    op: contains
+    value: 太陽
+  related_entries: []
+  line_spans:
+  - line_start: 73
+    line_end: 73
+  quote: 太陽在疾厄宮時，可把「外顯、付出與公共面向」放到「身心負荷與健康習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-074
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 武曲在疾厄宮
+  subjects:
+    stars:
+    - 武曲
+    palaces:
+    - 疾厄宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.疾厄宮.main_stars
+    op: contains
+    value: 武曲
+  related_entries: []
+  line_spans:
+  - line_start: 74
+    line_end: 74
+  quote: 武曲在疾厄宮時，可把「執行、資源與決斷」放到「身心負荷與健康習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-075
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天同在疾厄宮
+  subjects:
+    stars:
+    - 天同
+    palaces:
+    - 疾厄宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.疾厄宮.main_stars
+    op: contains
+    value: 天同
+  related_entries: []
+  line_spans:
+  - line_start: 75
+    line_end: 75
+  quote: 天同在疾厄宮時，可把「和緩、適應與享受」放到「身心負荷與健康習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-076
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 廉貞在疾厄宮
+  subjects:
+    stars:
+    - 廉貞
+    palaces:
+    - 疾厄宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.疾厄宮.main_stars
+    op: contains
+    value: 廉貞
+  related_entries: []
+  line_spans:
+  - line_start: 76
+    line_end: 76
+  quote: 廉貞在疾厄宮時，可把「界線、規範與情緒張力」放到「身心負荷與健康習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-077
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天府在疾厄宮
+  subjects:
+    stars:
+    - 天府
+    palaces:
+    - 疾厄宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.疾厄宮.main_stars
+    op: contains
+    value: 天府
+  related_entries: []
+  line_spans:
+  - line_start: 77
+    line_end: 77
+  quote: 天府在疾厄宮時，可把「儲備、管理與穩定」放到「身心負荷與健康習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-078
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陰在疾厄宮
+  subjects:
+    stars:
+    - 太陰
+    palaces:
+    - 疾厄宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.疾厄宮.main_stars
+    op: contains
+    value: 太陰
+  related_entries: []
+  line_spans:
+  - line_start: 78
+    line_end: 78
+  quote: 太陰在疾厄宮時，可把「內在、照顧與細膩觀察」放到「身心負荷與健康習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-079
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 貪狼在疾厄宮
+  subjects:
+    stars:
+    - 貪狼
+    palaces:
+    - 疾厄宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.疾厄宮.main_stars
+    op: contains
+    value: 貪狼
+  related_entries: []
+  line_spans:
+  - line_start: 79
+    line_end: 79
+  quote: 貪狼在疾厄宮時，可把「欲望、社交與多樣探索」放到「身心負荷與健康習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-080
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 巨門在疾厄宮
+  subjects:
+    stars:
+    - 巨門
+    palaces:
+    - 疾厄宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.疾厄宮.main_stars
+    op: contains
+    value: 巨門
+  related_entries: []
+  line_spans:
+  - line_start: 80
+    line_end: 80
+  quote: 巨門在疾厄宮時，可把「言語、辨識與爭議」放到「身心負荷與健康習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-081
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天相在疾厄宮
+  subjects:
+    stars:
+    - 天相
+    palaces:
+    - 疾厄宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.疾厄宮.main_stars
+    op: contains
+    value: 天相
+  related_entries: []
+  line_spans:
+  - line_start: 81
+    line_end: 81
+  quote: 天相在疾厄宮時，可把「協調、制度與介面」放到「身心負荷與健康習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-082
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天梁在疾厄宮
+  subjects:
+    stars:
+    - 天梁
+    palaces:
+    - 疾厄宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.疾厄宮.main_stars
+    op: contains
+    value: 天梁
+  related_entries: []
+  line_spans:
+  - line_start: 82
+    line_end: 82
+  quote: 天梁在疾厄宮時，可把「保護、原則與長輩或制度資源」放到「身心負荷與健康習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-083
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 七殺在疾厄宮
+  subjects:
+    stars:
+    - 七殺
+    palaces:
+    - 疾厄宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.疾厄宮.main_stars
+    op: contains
+    value: 七殺
+  related_entries: []
+  line_spans:
+  - line_start: 83
+    line_end: 83
+  quote: 七殺在疾厄宮時，可把「突破、壓力與重整」放到「身心負荷與健康習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-084
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 破軍在疾厄宮
+  subjects:
+    stars:
+    - 破軍
+    palaces:
+    - 疾厄宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.疾厄宮.main_stars
+    op: contains
+    value: 破軍
+  related_entries: []
+  line_spans:
+  - line_start: 84
+    line_end: 84
+  quote: 破軍在疾厄宮時，可把「變革、破舊與重建」放到「身心負荷與健康習慣」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-085
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 紫微在遷移宮
+  subjects:
+    stars:
+    - 紫微
+    palaces:
+    - 遷移宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.遷移宮.main_stars
+    op: contains
+    value: 紫微
+  related_entries: []
+  line_spans:
+  - line_start: 85
+    line_end: 85
+  quote: 紫微在遷移宮時，可把「核心、統籌與標準」放到「外出、移動與環境轉換」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-086
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天機在遷移宮
+  subjects:
+    stars:
+    - 天機
+    palaces:
+    - 遷移宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.遷移宮.main_stars
+    op: contains
+    value: 天機
+  related_entries: []
+  line_spans:
+  - line_start: 86
+    line_end: 86
+  quote: 天機在遷移宮時，可把「思考、規劃與變動」放到「外出、移動與環境轉換」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-087
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陽在遷移宮
+  subjects:
+    stars:
+    - 太陽
+    palaces:
+    - 遷移宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.遷移宮.main_stars
+    op: contains
+    value: 太陽
+  related_entries: []
+  line_spans:
+  - line_start: 87
+    line_end: 87
+  quote: 太陽在遷移宮時，可把「外顯、付出與公共面向」放到「外出、移動與環境轉換」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-088
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 武曲在遷移宮
+  subjects:
+    stars:
+    - 武曲
+    palaces:
+    - 遷移宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.遷移宮.main_stars
+    op: contains
+    value: 武曲
+  related_entries: []
+  line_spans:
+  - line_start: 88
+    line_end: 88
+  quote: 武曲在遷移宮時，可把「執行、資源與決斷」放到「外出、移動與環境轉換」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-089
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天同在遷移宮
+  subjects:
+    stars:
+    - 天同
+    palaces:
+    - 遷移宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.遷移宮.main_stars
+    op: contains
+    value: 天同
+  related_entries: []
+  line_spans:
+  - line_start: 89
+    line_end: 89
+  quote: 天同在遷移宮時，可把「和緩、適應與享受」放到「外出、移動與環境轉換」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-090
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 廉貞在遷移宮
+  subjects:
+    stars:
+    - 廉貞
+    palaces:
+    - 遷移宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.遷移宮.main_stars
+    op: contains
+    value: 廉貞
+  related_entries: []
+  line_spans:
+  - line_start: 90
+    line_end: 90
+  quote: 廉貞在遷移宮時，可把「界線、規範與情緒張力」放到「外出、移動與環境轉換」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-091
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天府在遷移宮
+  subjects:
+    stars:
+    - 天府
+    palaces:
+    - 遷移宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.遷移宮.main_stars
+    op: contains
+    value: 天府
+  related_entries: []
+  line_spans:
+  - line_start: 91
+    line_end: 91
+  quote: 天府在遷移宮時，可把「儲備、管理與穩定」放到「外出、移動與環境轉換」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-092
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陰在遷移宮
+  subjects:
+    stars:
+    - 太陰
+    palaces:
+    - 遷移宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.遷移宮.main_stars
+    op: contains
+    value: 太陰
+  related_entries: []
+  line_spans:
+  - line_start: 92
+    line_end: 92
+  quote: 太陰在遷移宮時，可把「內在、照顧與細膩觀察」放到「外出、移動與環境轉換」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-093
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 貪狼在遷移宮
+  subjects:
+    stars:
+    - 貪狼
+    palaces:
+    - 遷移宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.遷移宮.main_stars
+    op: contains
+    value: 貪狼
+  related_entries: []
+  line_spans:
+  - line_start: 93
+    line_end: 93
+  quote: 貪狼在遷移宮時，可把「欲望、社交與多樣探索」放到「外出、移動與環境轉換」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-094
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 巨門在遷移宮
+  subjects:
+    stars:
+    - 巨門
+    palaces:
+    - 遷移宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.遷移宮.main_stars
+    op: contains
+    value: 巨門
+  related_entries: []
+  line_spans:
+  - line_start: 94
+    line_end: 94
+  quote: 巨門在遷移宮時，可把「言語、辨識與爭議」放到「外出、移動與環境轉換」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-095
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天相在遷移宮
+  subjects:
+    stars:
+    - 天相
+    palaces:
+    - 遷移宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.遷移宮.main_stars
+    op: contains
+    value: 天相
+  related_entries: []
+  line_spans:
+  - line_start: 95
+    line_end: 95
+  quote: 天相在遷移宮時，可把「協調、制度與介面」放到「外出、移動與環境轉換」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-096
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天梁在遷移宮
+  subjects:
+    stars:
+    - 天梁
+    palaces:
+    - 遷移宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.遷移宮.main_stars
+    op: contains
+    value: 天梁
+  related_entries: []
+  line_spans:
+  - line_start: 96
+    line_end: 96
+  quote: 天梁在遷移宮時，可把「保護、原則與長輩或制度資源」放到「外出、移動與環境轉換」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-097
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 七殺在遷移宮
+  subjects:
+    stars:
+    - 七殺
+    palaces:
+    - 遷移宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.遷移宮.main_stars
+    op: contains
+    value: 七殺
+  related_entries: []
+  line_spans:
+  - line_start: 97
+    line_end: 97
+  quote: 七殺在遷移宮時，可把「突破、壓力與重整」放到「外出、移動與環境轉換」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-098
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 破軍在遷移宮
+  subjects:
+    stars:
+    - 破軍
+    palaces:
+    - 遷移宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.遷移宮.main_stars
+    op: contains
+    value: 破軍
+  related_entries: []
+  line_spans:
+  - line_start: 98
+    line_end: 98
+  quote: 破軍在遷移宮時，可把「變革、破舊與重建」放到「外出、移動與環境轉換」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-099
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 紫微在交友宮
+  subjects:
+    stars:
+    - 紫微
+    palaces:
+    - 交友宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.交友宮.main_stars
+    op: contains
+    value: 紫微
+  related_entries: []
+  line_spans:
+  - line_start: 99
+    line_end: 99
+  quote: 紫微在交友宮時，可把「核心、統籌與標準」放到「朋友、社群與合作網絡」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-100
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天機在交友宮
+  subjects:
+    stars:
+    - 天機
+    palaces:
+    - 交友宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.交友宮.main_stars
+    op: contains
+    value: 天機
+  related_entries: []
+  line_spans:
+  - line_start: 100
+    line_end: 100
+  quote: 天機在交友宮時，可把「思考、規劃與變動」放到「朋友、社群與合作網絡」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-101
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陽在交友宮
+  subjects:
+    stars:
+    - 太陽
+    palaces:
+    - 交友宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.交友宮.main_stars
+    op: contains
+    value: 太陽
+  related_entries: []
+  line_spans:
+  - line_start: 101
+    line_end: 101
+  quote: 太陽在交友宮時，可把「外顯、付出與公共面向」放到「朋友、社群與合作網絡」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-102
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 武曲在交友宮
+  subjects:
+    stars:
+    - 武曲
+    palaces:
+    - 交友宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.交友宮.main_stars
+    op: contains
+    value: 武曲
+  related_entries: []
+  line_spans:
+  - line_start: 102
+    line_end: 102
+  quote: 武曲在交友宮時，可把「執行、資源與決斷」放到「朋友、社群與合作網絡」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-103
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天同在交友宮
+  subjects:
+    stars:
+    - 天同
+    palaces:
+    - 交友宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.交友宮.main_stars
+    op: contains
+    value: 天同
+  related_entries: []
+  line_spans:
+  - line_start: 103
+    line_end: 103
+  quote: 天同在交友宮時，可把「和緩、適應與享受」放到「朋友、社群與合作網絡」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-104
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 廉貞在交友宮
+  subjects:
+    stars:
+    - 廉貞
+    palaces:
+    - 交友宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.交友宮.main_stars
+    op: contains
+    value: 廉貞
+  related_entries: []
+  line_spans:
+  - line_start: 104
+    line_end: 104
+  quote: 廉貞在交友宮時，可把「界線、規範與情緒張力」放到「朋友、社群與合作網絡」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-105
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天府在交友宮
+  subjects:
+    stars:
+    - 天府
+    palaces:
+    - 交友宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.交友宮.main_stars
+    op: contains
+    value: 天府
+  related_entries: []
+  line_spans:
+  - line_start: 105
+    line_end: 105
+  quote: 天府在交友宮時，可把「儲備、管理與穩定」放到「朋友、社群與合作網絡」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-106
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陰在交友宮
+  subjects:
+    stars:
+    - 太陰
+    palaces:
+    - 交友宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.交友宮.main_stars
+    op: contains
+    value: 太陰
+  related_entries: []
+  line_spans:
+  - line_start: 106
+    line_end: 106
+  quote: 太陰在交友宮時，可把「內在、照顧與細膩觀察」放到「朋友、社群與合作網絡」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-107
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 貪狼在交友宮
+  subjects:
+    stars:
+    - 貪狼
+    palaces:
+    - 交友宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.交友宮.main_stars
+    op: contains
+    value: 貪狼
+  related_entries: []
+  line_spans:
+  - line_start: 107
+    line_end: 107
+  quote: 貪狼在交友宮時，可把「欲望、社交與多樣探索」放到「朋友、社群與合作網絡」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-108
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 巨門在交友宮
+  subjects:
+    stars:
+    - 巨門
+    palaces:
+    - 交友宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.交友宮.main_stars
+    op: contains
+    value: 巨門
+  related_entries: []
+  line_spans:
+  - line_start: 108
+    line_end: 108
+  quote: 巨門在交友宮時，可把「言語、辨識與爭議」放到「朋友、社群與合作網絡」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-109
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天相在交友宮
+  subjects:
+    stars:
+    - 天相
+    palaces:
+    - 交友宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.交友宮.main_stars
+    op: contains
+    value: 天相
+  related_entries: []
+  line_spans:
+  - line_start: 109
+    line_end: 109
+  quote: 天相在交友宮時，可把「協調、制度與介面」放到「朋友、社群與合作網絡」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-110
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天梁在交友宮
+  subjects:
+    stars:
+    - 天梁
+    palaces:
+    - 交友宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.交友宮.main_stars
+    op: contains
+    value: 天梁
+  related_entries: []
+  line_spans:
+  - line_start: 110
+    line_end: 110
+  quote: 天梁在交友宮時，可把「保護、原則與長輩或制度資源」放到「朋友、社群與合作網絡」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-111
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 七殺在交友宮
+  subjects:
+    stars:
+    - 七殺
+    palaces:
+    - 交友宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.交友宮.main_stars
+    op: contains
+    value: 七殺
+  related_entries: []
+  line_spans:
+  - line_start: 111
+    line_end: 111
+  quote: 七殺在交友宮時，可把「突破、壓力與重整」放到「朋友、社群與合作網絡」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-112
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 破軍在交友宮
+  subjects:
+    stars:
+    - 破軍
+    palaces:
+    - 交友宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.交友宮.main_stars
+    op: contains
+    value: 破軍
+  related_entries: []
+  line_spans:
+  - line_start: 112
+    line_end: 112
+  quote: 破軍在交友宮時，可把「變革、破舊與重建」放到「朋友、社群與合作網絡」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-113
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 紫微在事業宮
+  subjects:
+    stars:
+    - 紫微
+    palaces:
+    - 事業宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.事業宮.main_stars
+    op: contains
+    value: 紫微
+  related_entries: []
+  line_spans:
+  - line_start: 113
+    line_end: 113
+  quote: 紫微在事業宮時，可把「核心、統籌與標準」放到「工作角色與專業方向」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-114
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天機在事業宮
+  subjects:
+    stars:
+    - 天機
+    palaces:
+    - 事業宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.事業宮.main_stars
+    op: contains
+    value: 天機
+  related_entries: []
+  line_spans:
+  - line_start: 114
+    line_end: 114
+  quote: 天機在事業宮時，可把「思考、規劃與變動」放到「工作角色與專業方向」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-115
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陽在事業宮
+  subjects:
+    stars:
+    - 太陽
+    palaces:
+    - 事業宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.事業宮.main_stars
+    op: contains
+    value: 太陽
+  related_entries: []
+  line_spans:
+  - line_start: 115
+    line_end: 115
+  quote: 太陽在事業宮時，可把「外顯、付出與公共面向」放到「工作角色與專業方向」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-116
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 武曲在事業宮
+  subjects:
+    stars:
+    - 武曲
+    palaces:
+    - 事業宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.事業宮.main_stars
+    op: contains
+    value: 武曲
+  related_entries: []
+  line_spans:
+  - line_start: 116
+    line_end: 116
+  quote: 武曲在事業宮時，可把「執行、資源與決斷」放到「工作角色與專業方向」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-117
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天同在事業宮
+  subjects:
+    stars:
+    - 天同
+    palaces:
+    - 事業宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.事業宮.main_stars
+    op: contains
+    value: 天同
+  related_entries: []
+  line_spans:
+  - line_start: 117
+    line_end: 117
+  quote: 天同在事業宮時，可把「和緩、適應與享受」放到「工作角色與專業方向」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-118
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 廉貞在事業宮
+  subjects:
+    stars:
+    - 廉貞
+    palaces:
+    - 事業宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.事業宮.main_stars
+    op: contains
+    value: 廉貞
+  related_entries: []
+  line_spans:
+  - line_start: 118
+    line_end: 118
+  quote: 廉貞在事業宮時，可把「界線、規範與情緒張力」放到「工作角色與專業方向」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-119
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天府在事業宮
+  subjects:
+    stars:
+    - 天府
+    palaces:
+    - 事業宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.事業宮.main_stars
+    op: contains
+    value: 天府
+  related_entries: []
+  line_spans:
+  - line_start: 119
+    line_end: 119
+  quote: 天府在事業宮時，可把「儲備、管理與穩定」放到「工作角色與專業方向」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-120
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陰在事業宮
+  subjects:
+    stars:
+    - 太陰
+    palaces:
+    - 事業宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.事業宮.main_stars
+    op: contains
+    value: 太陰
+  related_entries: []
+  line_spans:
+  - line_start: 120
+    line_end: 120
+  quote: 太陰在事業宮時，可把「內在、照顧與細膩觀察」放到「工作角色與專業方向」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-121
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 貪狼在事業宮
+  subjects:
+    stars:
+    - 貪狼
+    palaces:
+    - 事業宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.事業宮.main_stars
+    op: contains
+    value: 貪狼
+  related_entries: []
+  line_spans:
+  - line_start: 121
+    line_end: 121
+  quote: 貪狼在事業宮時，可把「欲望、社交與多樣探索」放到「工作角色與專業方向」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-122
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 巨門在事業宮
+  subjects:
+    stars:
+    - 巨門
+    palaces:
+    - 事業宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.事業宮.main_stars
+    op: contains
+    value: 巨門
+  related_entries: []
+  line_spans:
+  - line_start: 122
+    line_end: 122
+  quote: 巨門在事業宮時，可把「言語、辨識與爭議」放到「工作角色與專業方向」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-123
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天相在事業宮
+  subjects:
+    stars:
+    - 天相
+    palaces:
+    - 事業宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.事業宮.main_stars
+    op: contains
+    value: 天相
+  related_entries: []
+  line_spans:
+  - line_start: 123
+    line_end: 123
+  quote: 天相在事業宮時，可把「協調、制度與介面」放到「工作角色與專業方向」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-124
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天梁在事業宮
+  subjects:
+    stars:
+    - 天梁
+    palaces:
+    - 事業宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.事業宮.main_stars
+    op: contains
+    value: 天梁
+  related_entries: []
+  line_spans:
+  - line_start: 124
+    line_end: 124
+  quote: 天梁在事業宮時，可把「保護、原則與長輩或制度資源」放到「工作角色與專業方向」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-125
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 七殺在事業宮
+  subjects:
+    stars:
+    - 七殺
+    palaces:
+    - 事業宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.事業宮.main_stars
+    op: contains
+    value: 七殺
+  related_entries: []
+  line_spans:
+  - line_start: 125
+    line_end: 125
+  quote: 七殺在事業宮時，可把「突破、壓力與重整」放到「工作角色與專業方向」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-126
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 破軍在事業宮
+  subjects:
+    stars:
+    - 破軍
+    palaces:
+    - 事業宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.事業宮.main_stars
+    op: contains
+    value: 破軍
+  related_entries: []
+  line_spans:
+  - line_start: 126
+    line_end: 126
+  quote: 破軍在事業宮時，可把「變革、破舊與重建」放到「工作角色與專業方向」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-127
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 紫微在田宅宮
+  subjects:
+    stars:
+    - 紫微
+    palaces:
+    - 田宅宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.田宅宮.main_stars
+    op: contains
+    value: 紫微
+  related_entries: []
+  line_spans:
+  - line_start: 127
+    line_end: 127
+  quote: 紫微在田宅宮時，可把「核心、統籌與標準」放到「居住、家庭資源與內在安全感」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-128
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天機在田宅宮
+  subjects:
+    stars:
+    - 天機
+    palaces:
+    - 田宅宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.田宅宮.main_stars
+    op: contains
+    value: 天機
+  related_entries: []
+  line_spans:
+  - line_start: 128
+    line_end: 128
+  quote: 天機在田宅宮時，可把「思考、規劃與變動」放到「居住、家庭資源與內在安全感」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-129
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陽在田宅宮
+  subjects:
+    stars:
+    - 太陽
+    palaces:
+    - 田宅宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.田宅宮.main_stars
+    op: contains
+    value: 太陽
+  related_entries: []
+  line_spans:
+  - line_start: 129
+    line_end: 129
+  quote: 太陽在田宅宮時，可把「外顯、付出與公共面向」放到「居住、家庭資源與內在安全感」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-130
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 武曲在田宅宮
+  subjects:
+    stars:
+    - 武曲
+    palaces:
+    - 田宅宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.田宅宮.main_stars
+    op: contains
+    value: 武曲
+  related_entries: []
+  line_spans:
+  - line_start: 130
+    line_end: 130
+  quote: 武曲在田宅宮時，可把「執行、資源與決斷」放到「居住、家庭資源與內在安全感」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-131
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天同在田宅宮
+  subjects:
+    stars:
+    - 天同
+    palaces:
+    - 田宅宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.田宅宮.main_stars
+    op: contains
+    value: 天同
+  related_entries: []
+  line_spans:
+  - line_start: 131
+    line_end: 131
+  quote: 天同在田宅宮時，可把「和緩、適應與享受」放到「居住、家庭資源與內在安全感」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-132
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 廉貞在田宅宮
+  subjects:
+    stars:
+    - 廉貞
+    palaces:
+    - 田宅宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.田宅宮.main_stars
+    op: contains
+    value: 廉貞
+  related_entries: []
+  line_spans:
+  - line_start: 132
+    line_end: 132
+  quote: 廉貞在田宅宮時，可把「界線、規範與情緒張力」放到「居住、家庭資源與內在安全感」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-133
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天府在田宅宮
+  subjects:
+    stars:
+    - 天府
+    palaces:
+    - 田宅宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.田宅宮.main_stars
+    op: contains
+    value: 天府
+  related_entries: []
+  line_spans:
+  - line_start: 133
+    line_end: 133
+  quote: 天府在田宅宮時，可把「儲備、管理與穩定」放到「居住、家庭資源與內在安全感」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-134
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陰在田宅宮
+  subjects:
+    stars:
+    - 太陰
+    palaces:
+    - 田宅宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.田宅宮.main_stars
+    op: contains
+    value: 太陰
+  related_entries: []
+  line_spans:
+  - line_start: 134
+    line_end: 134
+  quote: 太陰在田宅宮時，可把「內在、照顧與細膩觀察」放到「居住、家庭資源與內在安全感」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-135
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 貪狼在田宅宮
+  subjects:
+    stars:
+    - 貪狼
+    palaces:
+    - 田宅宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.田宅宮.main_stars
+    op: contains
+    value: 貪狼
+  related_entries: []
+  line_spans:
+  - line_start: 135
+    line_end: 135
+  quote: 貪狼在田宅宮時，可把「欲望、社交與多樣探索」放到「居住、家庭資源與內在安全感」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-136
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 巨門在田宅宮
+  subjects:
+    stars:
+    - 巨門
+    palaces:
+    - 田宅宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.田宅宮.main_stars
+    op: contains
+    value: 巨門
+  related_entries: []
+  line_spans:
+  - line_start: 136
+    line_end: 136
+  quote: 巨門在田宅宮時，可把「言語、辨識與爭議」放到「居住、家庭資源與內在安全感」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-137
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天相在田宅宮
+  subjects:
+    stars:
+    - 天相
+    palaces:
+    - 田宅宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.田宅宮.main_stars
+    op: contains
+    value: 天相
+  related_entries: []
+  line_spans:
+  - line_start: 137
+    line_end: 137
+  quote: 天相在田宅宮時，可把「協調、制度與介面」放到「居住、家庭資源與內在安全感」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-138
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天梁在田宅宮
+  subjects:
+    stars:
+    - 天梁
+    palaces:
+    - 田宅宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.田宅宮.main_stars
+    op: contains
+    value: 天梁
+  related_entries: []
+  line_spans:
+  - line_start: 138
+    line_end: 138
+  quote: 天梁在田宅宮時，可把「保護、原則與長輩或制度資源」放到「居住、家庭資源與內在安全感」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-139
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 七殺在田宅宮
+  subjects:
+    stars:
+    - 七殺
+    palaces:
+    - 田宅宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.田宅宮.main_stars
+    op: contains
+    value: 七殺
+  related_entries: []
+  line_spans:
+  - line_start: 139
+    line_end: 139
+  quote: 七殺在田宅宮時，可把「突破、壓力與重整」放到「居住、家庭資源與內在安全感」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-140
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 破軍在田宅宮
+  subjects:
+    stars:
+    - 破軍
+    palaces:
+    - 田宅宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.田宅宮.main_stars
+    op: contains
+    value: 破軍
+  related_entries: []
+  line_spans:
+  - line_start: 140
+    line_end: 140
+  quote: 破軍在田宅宮時，可把「變革、破舊與重建」放到「居住、家庭資源與內在安全感」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-141
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 紫微在福德宮
+  subjects:
+    stars:
+    - 紫微
+    palaces:
+    - 福德宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.福德宮.main_stars
+    op: contains
+    value: 紫微
+  related_entries: []
+  line_spans:
+  - line_start: 141
+    line_end: 141
+  quote: 紫微在福德宮時，可把「核心、統籌與標準」放到「精神狀態與內在滿足」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-142
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天機在福德宮
+  subjects:
+    stars:
+    - 天機
+    palaces:
+    - 福德宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.福德宮.main_stars
+    op: contains
+    value: 天機
+  related_entries: []
+  line_spans:
+  - line_start: 142
+    line_end: 142
+  quote: 天機在福德宮時，可把「思考、規劃與變動」放到「精神狀態與內在滿足」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-143
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陽在福德宮
+  subjects:
+    stars:
+    - 太陽
+    palaces:
+    - 福德宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.福德宮.main_stars
+    op: contains
+    value: 太陽
+  related_entries: []
+  line_spans:
+  - line_start: 143
+    line_end: 143
+  quote: 太陽在福德宮時，可把「外顯、付出與公共面向」放到「精神狀態與內在滿足」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-144
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 武曲在福德宮
+  subjects:
+    stars:
+    - 武曲
+    palaces:
+    - 福德宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.福德宮.main_stars
+    op: contains
+    value: 武曲
+  related_entries: []
+  line_spans:
+  - line_start: 144
+    line_end: 144
+  quote: 武曲在福德宮時，可把「執行、資源與決斷」放到「精神狀態與內在滿足」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-145
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天同在福德宮
+  subjects:
+    stars:
+    - 天同
+    palaces:
+    - 福德宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.福德宮.main_stars
+    op: contains
+    value: 天同
+  related_entries: []
+  line_spans:
+  - line_start: 145
+    line_end: 145
+  quote: 天同在福德宮時，可把「和緩、適應與享受」放到「精神狀態與內在滿足」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-146
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 廉貞在福德宮
+  subjects:
+    stars:
+    - 廉貞
+    palaces:
+    - 福德宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.福德宮.main_stars
+    op: contains
+    value: 廉貞
+  related_entries: []
+  line_spans:
+  - line_start: 146
+    line_end: 146
+  quote: 廉貞在福德宮時，可把「界線、規範與情緒張力」放到「精神狀態與內在滿足」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-147
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天府在福德宮
+  subjects:
+    stars:
+    - 天府
+    palaces:
+    - 福德宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.福德宮.main_stars
+    op: contains
+    value: 天府
+  related_entries: []
+  line_spans:
+  - line_start: 147
+    line_end: 147
+  quote: 天府在福德宮時，可把「儲備、管理與穩定」放到「精神狀態與內在滿足」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-148
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陰在福德宮
+  subjects:
+    stars:
+    - 太陰
+    palaces:
+    - 福德宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.福德宮.main_stars
+    op: contains
+    value: 太陰
+  related_entries: []
+  line_spans:
+  - line_start: 148
+    line_end: 148
+  quote: 太陰在福德宮時，可把「內在、照顧與細膩觀察」放到「精神狀態與內在滿足」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-149
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 貪狼在福德宮
+  subjects:
+    stars:
+    - 貪狼
+    palaces:
+    - 福德宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.福德宮.main_stars
+    op: contains
+    value: 貪狼
+  related_entries: []
+  line_spans:
+  - line_start: 149
+    line_end: 149
+  quote: 貪狼在福德宮時，可把「欲望、社交與多樣探索」放到「精神狀態與內在滿足」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-150
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 巨門在福德宮
+  subjects:
+    stars:
+    - 巨門
+    palaces:
+    - 福德宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.福德宮.main_stars
+    op: contains
+    value: 巨門
+  related_entries: []
+  line_spans:
+  - line_start: 150
+    line_end: 150
+  quote: 巨門在福德宮時，可把「言語、辨識與爭議」放到「精神狀態與內在滿足」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-151
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天相在福德宮
+  subjects:
+    stars:
+    - 天相
+    palaces:
+    - 福德宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.福德宮.main_stars
+    op: contains
+    value: 天相
+  related_entries: []
+  line_spans:
+  - line_start: 151
+    line_end: 151
+  quote: 天相在福德宮時，可把「協調、制度與介面」放到「精神狀態與內在滿足」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-152
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天梁在福德宮
+  subjects:
+    stars:
+    - 天梁
+    palaces:
+    - 福德宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.福德宮.main_stars
+    op: contains
+    value: 天梁
+  related_entries: []
+  line_spans:
+  - line_start: 152
+    line_end: 152
+  quote: 天梁在福德宮時，可把「保護、原則與長輩或制度資源」放到「精神狀態與內在滿足」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-153
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 七殺在福德宮
+  subjects:
+    stars:
+    - 七殺
+    palaces:
+    - 福德宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.福德宮.main_stars
+    op: contains
+    value: 七殺
+  related_entries: []
+  line_spans:
+  - line_start: 153
+    line_end: 153
+  quote: 七殺在福德宮時，可把「突破、壓力與重整」放到「精神狀態與內在滿足」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-154
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 破軍在福德宮
+  subjects:
+    stars:
+    - 破軍
+    palaces:
+    - 福德宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.福德宮.main_stars
+    op: contains
+    value: 破軍
+  related_entries: []
+  line_spans:
+  - line_start: 154
+    line_end: 154
+  quote: 破軍在福德宮時，可把「變革、破舊與重建」放到「精神狀態與內在滿足」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-155
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 紫微在父母宮
+  subjects:
+    stars:
+    - 紫微
+    palaces:
+    - 父母宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.父母宮.main_stars
+    op: contains
+    value: 紫微
+  related_entries: []
+  line_spans:
+  - line_start: 155
+    line_end: 155
+  quote: 紫微在父母宮時，可把「核心、統籌與標準」放到「長輩、教育與制度關係」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-156
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天機在父母宮
+  subjects:
+    stars:
+    - 天機
+    palaces:
+    - 父母宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.父母宮.main_stars
+    op: contains
+    value: 天機
+  related_entries: []
+  line_spans:
+  - line_start: 156
+    line_end: 156
+  quote: 天機在父母宮時，可把「思考、規劃與變動」放到「長輩、教育與制度關係」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-157
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陽在父母宮
+  subjects:
+    stars:
+    - 太陽
+    palaces:
+    - 父母宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.父母宮.main_stars
+    op: contains
+    value: 太陽
+  related_entries: []
+  line_spans:
+  - line_start: 157
+    line_end: 157
+  quote: 太陽在父母宮時，可把「外顯、付出與公共面向」放到「長輩、教育與制度關係」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-158
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 武曲在父母宮
+  subjects:
+    stars:
+    - 武曲
+    palaces:
+    - 父母宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.父母宮.main_stars
+    op: contains
+    value: 武曲
+  related_entries: []
+  line_spans:
+  - line_start: 158
+    line_end: 158
+  quote: 武曲在父母宮時，可把「執行、資源與決斷」放到「長輩、教育與制度關係」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-159
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天同在父母宮
+  subjects:
+    stars:
+    - 天同
+    palaces:
+    - 父母宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.父母宮.main_stars
+    op: contains
+    value: 天同
+  related_entries: []
+  line_spans:
+  - line_start: 159
+    line_end: 159
+  quote: 天同在父母宮時，可把「和緩、適應與享受」放到「長輩、教育與制度關係」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-160
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 廉貞在父母宮
+  subjects:
+    stars:
+    - 廉貞
+    palaces:
+    - 父母宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.父母宮.main_stars
+    op: contains
+    value: 廉貞
+  related_entries: []
+  line_spans:
+  - line_start: 160
+    line_end: 160
+  quote: 廉貞在父母宮時，可把「界線、規範與情緒張力」放到「長輩、教育與制度關係」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-161
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天府在父母宮
+  subjects:
+    stars:
+    - 天府
+    palaces:
+    - 父母宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.父母宮.main_stars
+    op: contains
+    value: 天府
+  related_entries: []
+  line_spans:
+  - line_start: 161
+    line_end: 161
+  quote: 天府在父母宮時，可把「儲備、管理與穩定」放到「長輩、教育與制度關係」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-162
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 太陰在父母宮
+  subjects:
+    stars:
+    - 太陰
+    palaces:
+    - 父母宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.父母宮.main_stars
+    op: contains
+    value: 太陰
+  related_entries: []
+  line_spans:
+  - line_start: 162
+    line_end: 162
+  quote: 太陰在父母宮時，可把「內在、照顧與細膩觀察」放到「長輩、教育與制度關係」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-163
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 貪狼在父母宮
+  subjects:
+    stars:
+    - 貪狼
+    palaces:
+    - 父母宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.父母宮.main_stars
+    op: contains
+    value: 貪狼
+  related_entries: []
+  line_spans:
+  - line_start: 163
+    line_end: 163
+  quote: 貪狼在父母宮時，可把「欲望、社交與多樣探索」放到「長輩、教育與制度關係」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-164
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 巨門在父母宮
+  subjects:
+    stars:
+    - 巨門
+    palaces:
+    - 父母宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.父母宮.main_stars
+    op: contains
+    value: 巨門
+  related_entries: []
+  line_spans:
+  - line_start: 164
+    line_end: 164
+  quote: 巨門在父母宮時，可把「言語、辨識與爭議」放到「長輩、教育與制度關係」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-165
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天相在父母宮
+  subjects:
+    stars:
+    - 天相
+    palaces:
+    - 父母宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.父母宮.main_stars
+    op: contains
+    value: 天相
+  related_entries: []
+  line_spans:
+  - line_start: 165
+    line_end: 165
+  quote: 天相在父母宮時，可把「協調、制度與介面」放到「長輩、教育與制度關係」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-166
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 天梁在父母宮
+  subjects:
+    stars:
+    - 天梁
+    palaces:
+    - 父母宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.父母宮.main_stars
+    op: contains
+    value: 天梁
+  related_entries: []
+  line_spans:
+  - line_start: 166
+    line_end: 166
+  quote: 天梁在父母宮時，可把「保護、原則與長輩或制度資源」放到「長輩、教育與制度關係」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-167
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 七殺在父母宮
+  subjects:
+    stars:
+    - 七殺
+    palaces:
+    - 父母宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.父母宮.main_stars
+    op: contains
+    value: 七殺
+  related_entries: []
+  line_spans:
+  - line_start: 167
+    line_end: 167
+  quote: 七殺在父母宮時，可把「突破、壓力與重整」放到「長輩、教育與制度關係」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。
+- entry_id: KN-COMBO-168
+  work: COMBOS
+  section_id: MATRIX
+  domain: palace_star
+  title: 破軍在父母宮
+  subjects:
+    stars:
+    - 破軍
+    palaces:
+    - 父母宮
+    branches: []
+    galaxy_group: null
+  modality: 可能
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  review_status: draft
+  chart_facts:
+  - fact: palace.父母宮.main_stars
+    op: contains
+    value: 破軍
+  related_entries: []
+  line_spans:
+  - line_start: 168
+    line_end: 168
+  quote: 破軍在父母宮時，可把「變革、破舊與重建」放到「長輩、教育與制度關係」的脈絡觀察；這只是結構性提示，仍需合看亮度、四化、三方四正與時間層，不作固定吉凶或事件判斷。

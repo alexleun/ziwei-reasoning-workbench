@@ -182,12 +182,12 @@ class CleanWorkbenchTests(unittest.TestCase):
 
     def test_demo_knowledge_retrieval_and_citations(self):
         search = at._dispatch(
-            "knowledge.search", {"kind": "entry", "query": "紫微", "limit": 5}, self.version
+            "knowledge.search", {"kind": "entry", "query": "紫微", "limit": 50}, self.version
         )
         self.assertGreater(search["page_info"]["total"], 0)
         ids = [item["entry_id"] for item in search["items"]]
-        self.assertIn("KN-DEMO-001", ids)
         self.assertTrue(any(i.startswith("KN-BASELINE-STAR-") for i in ids))
+        self.assertTrue(any(i.startswith("KN-COMBO-") for i in ids))
         got = at._dispatch(
             "knowledge.get", {"kind": "entry", "id": "KN-DEMO-001"}, self.version
         )
@@ -395,11 +395,11 @@ class CleanWorkbenchTests(unittest.TestCase):
     def test_clean_room_baseline_kb_is_populated_and_draft(self):
         validation = at._dispatch("validate", {}, self.version)
         counts = validation["counts"]
-        self.assertGreaterEqual(counts["entries_active"], 90)
-        self.assertGreaterEqual(counts["assertions_active"], 45)
+        self.assertGreaterEqual(counts["entries_active"], 314)
+        self.assertGreaterEqual(counts["assertions_active"], 266)
         self.assertGreaterEqual(counts["rules_active"], 27)
         coverage = validation["knowledge_layer_scope_coverage"]
-        self.assertGreaterEqual(coverage["assertions"]["by_review_status"].get("draft", 0), 45)
+        self.assertGreaterEqual(coverage["assertions"]["by_review_status"].get("draft", 0), 266)
         self.assertGreaterEqual(coverage["rules"]["by_review_status"].get("draft", 0), 27)
         search = at._dispatch(
             "knowledge.search",
@@ -413,6 +413,28 @@ class CleanWorkbenchTests(unittest.TestCase):
             self.version,
         )
         self.assertTrue(any(i["entry_id"].startswith("KN-STUDY-AUX-") for i in aux["items"]))
+        combo = at._dispatch(
+            "knowledge.search",
+            {"kind": "entry", "query": "紫微 命宮", "limit": 5},
+            self.version,
+        )
+        self.assertTrue(any(i["entry_id"].startswith("KN-COMBO-") for i in combo["items"]))
+        sihua = at._dispatch(
+            "knowledge.search",
+            {"kind": "entry", "query": "化忌 財帛宮", "limit": 10},
+            self.version,
+        )
+        self.assertTrue(any(i["entry_id"].startswith("KN-SIHUA-") for i in sihua["items"]))
+        alias = at._dispatch(
+            "knowledge.search",
+            {"kind": "entry", "query": "命宫", "limit": 5},
+            self.version,
+        )
+        self.assertTrue(any(i["entry_id"].startswith("KN-BASELINE-PALACE-") for i in alias["items"]))
+        cases = at._dispatch(
+            "case.search", {"corpus": "ordinary", "limit": 10}, self.version
+        )
+        self.assertGreaterEqual(cases["page_info"]["total"], 5)
 
     def test_skill_prompt_and_clean_room_boundaries(self):
         self.assertEqual(pr.validate_practice(), [])

@@ -1,0 +1,866 @@
+version: 1
+assertions:
+- assertion_id: SIHUA-AS-001
+  entry_id: KN-SIHUA-001
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0001
+  quote: 化祿落命宮時，可觀察「資源投入、機會與順暢感」如何落在「個人氣質與人生主題」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.命宮.direct_sihua.化祿
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化祿入命宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-002
+  entry_id: KN-SIHUA-002
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0002
+  quote: 化權落命宮時，可觀察「主導、承擔與控制感」如何落在「個人氣質與人生主題」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.命宮.direct_sihua.化權
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化權入命宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-003
+  entry_id: KN-SIHUA-003
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0003
+  quote: 化科落命宮時，可觀察「表達、名聲、學習與可被看見」如何落在「個人氣質與人生主題」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.命宮.direct_sihua.化科
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化科入命宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-004
+  entry_id: KN-SIHUA-004
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0004
+  quote: 化忌落命宮時，可觀察「壓力、牽掛、缺口與反覆調整」如何落在「個人氣質與人生主題」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.命宮.direct_sihua.化忌
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化忌入命宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-005
+  entry_id: KN-SIHUA-005
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0005
+  quote: 化祿落兄弟宮時，可觀察「資源投入、機會與順暢感」如何落在「同輩、合作與資源互動」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.兄弟宮.direct_sihua.化祿
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化祿入兄弟宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-006
+  entry_id: KN-SIHUA-006
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0006
+  quote: 化權落兄弟宮時，可觀察「主導、承擔與控制感」如何落在「同輩、合作與資源互動」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.兄弟宮.direct_sihua.化權
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化權入兄弟宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-007
+  entry_id: KN-SIHUA-007
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0007
+  quote: 化科落兄弟宮時，可觀察「表達、名聲、學習與可被看見」如何落在「同輩、合作與資源互動」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.兄弟宮.direct_sihua.化科
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化科入兄弟宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-008
+  entry_id: KN-SIHUA-008
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0008
+  quote: 化忌落兄弟宮時，可觀察「壓力、牽掛、缺口與反覆調整」如何落在「同輩、合作與資源互動」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.兄弟宮.direct_sihua.化忌
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化忌入兄弟宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-009
+  entry_id: KN-SIHUA-009
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0009
+  quote: 化祿落夫妻宮時，可觀察「資源投入、機會與順暢感」如何落在「親密關係與合作模式」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.夫妻宮.direct_sihua.化祿
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化祿入夫妻宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-010
+  entry_id: KN-SIHUA-010
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0010
+  quote: 化權落夫妻宮時，可觀察「主導、承擔與控制感」如何落在「親密關係與合作模式」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.夫妻宮.direct_sihua.化權
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化權入夫妻宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-011
+  entry_id: KN-SIHUA-011
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0011
+  quote: 化科落夫妻宮時，可觀察「表達、名聲、學習與可被看見」如何落在「親密關係與合作模式」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.夫妻宮.direct_sihua.化科
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化科入夫妻宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-012
+  entry_id: KN-SIHUA-012
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0012
+  quote: 化忌落夫妻宮時，可觀察「壓力、牽掛、缺口與反覆調整」如何落在「親密關係與合作模式」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.夫妻宮.direct_sihua.化忌
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化忌入夫妻宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-013
+  entry_id: KN-SIHUA-013
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0013
+  quote: 化祿落子女宮時，可觀察「資源投入、機會與順暢感」如何落在「子女、創作與成果管理」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.子女宮.direct_sihua.化祿
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化祿入子女宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-014
+  entry_id: KN-SIHUA-014
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0014
+  quote: 化權落子女宮時，可觀察「主導、承擔與控制感」如何落在「子女、創作與成果管理」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.子女宮.direct_sihua.化權
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化權入子女宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-015
+  entry_id: KN-SIHUA-015
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0015
+  quote: 化科落子女宮時，可觀察「表達、名聲、學習與可被看見」如何落在「子女、創作與成果管理」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.子女宮.direct_sihua.化科
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化科入子女宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-016
+  entry_id: KN-SIHUA-016
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0016
+  quote: 化忌落子女宮時，可觀察「壓力、牽掛、缺口與反覆調整」如何落在「子女、創作與成果管理」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.子女宮.direct_sihua.化忌
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化忌入子女宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-017
+  entry_id: KN-SIHUA-017
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0017
+  quote: 化祿落財帛宮時，可觀察「資源投入、機會與順暢感」如何落在「資源使用與財務習慣」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.財帛宮.direct_sihua.化祿
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化祿入財帛宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-018
+  entry_id: KN-SIHUA-018
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0018
+  quote: 化權落財帛宮時，可觀察「主導、承擔與控制感」如何落在「資源使用與財務習慣」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.財帛宮.direct_sihua.化權
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化權入財帛宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-019
+  entry_id: KN-SIHUA-019
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0019
+  quote: 化科落財帛宮時，可觀察「表達、名聲、學習與可被看見」如何落在「資源使用與財務習慣」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.財帛宮.direct_sihua.化科
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化科入財帛宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-020
+  entry_id: KN-SIHUA-020
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0020
+  quote: 化忌落財帛宮時，可觀察「壓力、牽掛、缺口與反覆調整」如何落在「資源使用與財務習慣」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.財帛宮.direct_sihua.化忌
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化忌入財帛宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-021
+  entry_id: KN-SIHUA-021
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0021
+  quote: 化祿落疾厄宮時，可觀察「資源投入、機會與順暢感」如何落在「身心負荷與健康習慣」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.疾厄宮.direct_sihua.化祿
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化祿入疾厄宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-022
+  entry_id: KN-SIHUA-022
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0022
+  quote: 化權落疾厄宮時，可觀察「主導、承擔與控制感」如何落在「身心負荷與健康習慣」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.疾厄宮.direct_sihua.化權
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化權入疾厄宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-023
+  entry_id: KN-SIHUA-023
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0023
+  quote: 化科落疾厄宮時，可觀察「表達、名聲、學習與可被看見」如何落在「身心負荷與健康習慣」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.疾厄宮.direct_sihua.化科
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化科入疾厄宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-024
+  entry_id: KN-SIHUA-024
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0024
+  quote: 化忌落疾厄宮時，可觀察「壓力、牽掛、缺口與反覆調整」如何落在「身心負荷與健康習慣」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.疾厄宮.direct_sihua.化忌
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化忌入疾厄宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-025
+  entry_id: KN-SIHUA-025
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0025
+  quote: 化祿落遷移宮時，可觀察「資源投入、機會與順暢感」如何落在「外出、移動與環境轉換」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.遷移宮.direct_sihua.化祿
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化祿入遷移宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-026
+  entry_id: KN-SIHUA-026
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0026
+  quote: 化權落遷移宮時，可觀察「主導、承擔與控制感」如何落在「外出、移動與環境轉換」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.遷移宮.direct_sihua.化權
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化權入遷移宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-027
+  entry_id: KN-SIHUA-027
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0027
+  quote: 化科落遷移宮時，可觀察「表達、名聲、學習與可被看見」如何落在「外出、移動與環境轉換」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.遷移宮.direct_sihua.化科
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化科入遷移宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-028
+  entry_id: KN-SIHUA-028
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0028
+  quote: 化忌落遷移宮時，可觀察「壓力、牽掛、缺口與反覆調整」如何落在「外出、移動與環境轉換」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.遷移宮.direct_sihua.化忌
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化忌入遷移宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-029
+  entry_id: KN-SIHUA-029
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0029
+  quote: 化祿落交友宮時，可觀察「資源投入、機會與順暢感」如何落在「朋友、社群與合作網絡」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.交友宮.direct_sihua.化祿
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化祿入交友宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-030
+  entry_id: KN-SIHUA-030
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0030
+  quote: 化權落交友宮時，可觀察「主導、承擔與控制感」如何落在「朋友、社群與合作網絡」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.交友宮.direct_sihua.化權
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化權入交友宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-031
+  entry_id: KN-SIHUA-031
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0031
+  quote: 化科落交友宮時，可觀察「表達、名聲、學習與可被看見」如何落在「朋友、社群與合作網絡」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.交友宮.direct_sihua.化科
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化科入交友宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-032
+  entry_id: KN-SIHUA-032
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0032
+  quote: 化忌落交友宮時，可觀察「壓力、牽掛、缺口與反覆調整」如何落在「朋友、社群與合作網絡」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.交友宮.direct_sihua.化忌
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化忌入交友宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-033
+  entry_id: KN-SIHUA-033
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0033
+  quote: 化祿落事業宮時，可觀察「資源投入、機會與順暢感」如何落在「工作角色與專業方向」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.事業宮.direct_sihua.化祿
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化祿入事業宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-034
+  entry_id: KN-SIHUA-034
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0034
+  quote: 化權落事業宮時，可觀察「主導、承擔與控制感」如何落在「工作角色與專業方向」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.事業宮.direct_sihua.化權
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化權入事業宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-035
+  entry_id: KN-SIHUA-035
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0035
+  quote: 化科落事業宮時，可觀察「表達、名聲、學習與可被看見」如何落在「工作角色與專業方向」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.事業宮.direct_sihua.化科
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化科入事業宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-036
+  entry_id: KN-SIHUA-036
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0036
+  quote: 化忌落事業宮時，可觀察「壓力、牽掛、缺口與反覆調整」如何落在「工作角色與專業方向」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.事業宮.direct_sihua.化忌
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化忌入事業宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-037
+  entry_id: KN-SIHUA-037
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0037
+  quote: 化祿落田宅宮時，可觀察「資源投入、機會與順暢感」如何落在「居住、家庭資源與內在安全感」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.田宅宮.direct_sihua.化祿
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化祿入田宅宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-038
+  entry_id: KN-SIHUA-038
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0038
+  quote: 化權落田宅宮時，可觀察「主導、承擔與控制感」如何落在「居住、家庭資源與內在安全感」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.田宅宮.direct_sihua.化權
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化權入田宅宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-039
+  entry_id: KN-SIHUA-039
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0039
+  quote: 化科落田宅宮時，可觀察「表達、名聲、學習與可被看見」如何落在「居住、家庭資源與內在安全感」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.田宅宮.direct_sihua.化科
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化科入田宅宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-040
+  entry_id: KN-SIHUA-040
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0040
+  quote: 化忌落田宅宮時，可觀察「壓力、牽掛、缺口與反覆調整」如何落在「居住、家庭資源與內在安全感」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.田宅宮.direct_sihua.化忌
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化忌入田宅宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-041
+  entry_id: KN-SIHUA-041
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0041
+  quote: 化祿落福德宮時，可觀察「資源投入、機會與順暢感」如何落在「精神狀態與內在滿足」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.福德宮.direct_sihua.化祿
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化祿入福德宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-042
+  entry_id: KN-SIHUA-042
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0042
+  quote: 化權落福德宮時，可觀察「主導、承擔與控制感」如何落在「精神狀態與內在滿足」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.福德宮.direct_sihua.化權
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化權入福德宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-043
+  entry_id: KN-SIHUA-043
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0043
+  quote: 化科落福德宮時，可觀察「表達、名聲、學習與可被看見」如何落在「精神狀態與內在滿足」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.福德宮.direct_sihua.化科
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化科入福德宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-044
+  entry_id: KN-SIHUA-044
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0044
+  quote: 化忌落福德宮時，可觀察「壓力、牽掛、缺口與反覆調整」如何落在「精神狀態與內在滿足」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.福德宮.direct_sihua.化忌
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化忌入福德宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-045
+  entry_id: KN-SIHUA-045
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0045
+  quote: 化祿落父母宮時，可觀察「資源投入、機會與順暢感」如何落在「長輩、教育與制度關係」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.父母宮.direct_sihua.化祿
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化祿入父母宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-046
+  entry_id: KN-SIHUA-046
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0046
+  quote: 化權落父母宮時，可觀察「主導、承擔與控制感」如何落在「長輩、教育與制度關係」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.父母宮.direct_sihua.化權
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化權入父母宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-047
+  entry_id: KN-SIHUA-047
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0047
+  quote: 化科落父母宮時，可觀察「表達、名聲、學習與可被看見」如何落在「長輩、教育與制度關係」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.父母宮.direct_sihua.化科
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化科入父母宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: SIHUA-AS-048
+  entry_id: KN-SIHUA-048
+  claim_ids:
+  - SIHUA_HINTS-HINTS-0048
+  quote: 化忌落父母宮時，可觀察「壓力、牽掛、缺口與反覆調整」如何落在「長輩、教育與制度關係」的脈絡；需配合星曜、亮度、時間層與三方四正，只作條件性提示，不作固定吉凶或事件保證。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.父母宮.direct_sihua.化忌
+      op: not_empty
+      value: null
+  outcome:
+    summary: 化忌入父母宮只作條件性四化提示；需看星曜、亮度、時間層與三方四正，不作固定吉凶或事件判斷。
+    tags:
+    - transformation_profile
+  modality: 原則
+  review_status: draft
