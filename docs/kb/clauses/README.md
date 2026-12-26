@@ -155,8 +155,8 @@ checks:
   **27** link to existing draft QUANSHU assertions; all 190 remain `draft` and
   `needs_review` pending owner/human review. The 134 executable clauses are compiled
   into draft `docs/kb/rules/inference/classical_rules.yaml` (no quote copy as outcome);
-  alongside `assertion_rules.yaml`, `method_rules.yaml` and `quanshu_claim_rules.yaml`
-  the clean-room ruleset totals 2,767 draft rules. Coverage gaps are listed in
+  alongside `assertion_rules.yaml`, `method_rules.yaml`, `quanshu_claim_rules.yaml` and
+  `quanshu_refined_rules.yaml` the clean-room ruleset totals 3,430 draft rules. Coverage gaps are listed in
   `coverage.json`; uncovered sections are source-curation gaps, not absence of
   classical relevance.
 

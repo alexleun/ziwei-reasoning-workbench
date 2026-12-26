@@ -153,11 +153,12 @@ The loop may call tools many times. A single call must not be required to retrie
 ### FR-3 Knowledge corpus and retrieval
 
 - Preserve the curated clean-room corpus with source anchors and provenance: current
-  committed state has 846 entries, 2,472 claims, 366 assertions and 2,767 rules (all
+  committed state has 846 entries, 2,472 claims, 366 assertions and 3,430 rules (all
   project-authored/imported draft unless explicitly reviewed), plus 5 synthetic demo
   cases. `METHOD` adds 73 original clean-room method notes/entries/assertions covering
   whole-chart method, temporal/pan layers and reasoning boundaries; `quanshu_claim_rules.yaml`
-  adds 1,768 broad claim-level public-domain draft rules. The public-domain 《紫微斗數全書》 (Wikisource 卷一至卷三) originally imported
+  adds 1,768 broad claim-level public-domain draft rules; `quanshu_refined_rules.yaml`
+  adds 663 sentence-level refined semantic draft rules. The public-domain 《紫微斗數全書》 (Wikisource 卷一至卷三) originally imported
   has 89 sections / 2,085 claims / 459 chunked entries / 27 draft assertions with
   source URLs, revision IDs and licence metadata preserved. Do not claim expert
   validation or prediction accuracy.
@@ -188,10 +189,12 @@ The loop may call tools many times. A single call must not be required to retrie
     QUANSHU), expanding `{palace}` placeholders to 12 concrete palace rules with
     source anchors and assertion/entry/claim refs; broad claim-rule compilation adds
     1,768 draft rules (`quanshu_claim_rules.yaml`) from structurally mapped public-domain
-    claims with exact quote/line/claim anchors and section-context conditions. Total
-    **2,767** draft rules with `big_limit`/`annual`/`monthly`/`daily`/`hourly`/
-    `pan_variant` coverage; broad claim rules are draft source-indexed anchors, not
-    expert-reviewed Zhongzhou-school precision.
+    claims with exact quote/line/claim anchors and section-context conditions;
+    deterministic sentence-level refinement adds 663 draft rules
+    (`quanshu_refined_rules.yaml`) with star+branch, star+palace, brightness, sihua
+    and combo conditions. Total **3,430** draft rules with `big_limit`/`annual`/
+    `monthly`/`daily`/`hourly`/`pan_variant` coverage; broad/refined rules remain
+    draft machine extraction, not human/expert-reviewed Zhongzhou-school precision.
 - Provide search over:
   - entries/claims/passages by text, palace, star, sihua, relation, domain, work, section_id, entry_id, claim_id;
   - assertions and rules independently by ID, condition fields, palace/star, or text (not only as a side-effect of selected entries);

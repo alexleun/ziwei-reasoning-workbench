@@ -1,6 +1,6 @@
 version: 1
 name: clean-room-inference-ruleset
-ruleset_version: 0.3.0
+ruleset_version: 0.4.0
 files:
 - sources.yaml
 - rules.yaml
@@ -9,3 +9,4 @@ files:
 - method_rules.yaml
 - assertion_rules.yaml
 - quanshu_claim_rules.yaml
+- quanshu_refined_rules.yaml

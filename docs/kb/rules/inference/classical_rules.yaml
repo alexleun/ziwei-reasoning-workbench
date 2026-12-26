@@ -1,5 +1,5 @@
 schema_version: 2
-ruleset_version: 0.3.0
+ruleset_version: 0.4.0
 rules:
 - rule_id: CLS-RULE-QUANSHU-V1-010-01
   description: 古典條件規則 CL-QUANSHU-V1-010-01（QUANSHU/V1-010）：只作 draft 原文條件檢索與假設提示，須合看全盤、時間層與反證，不作固定斷語。

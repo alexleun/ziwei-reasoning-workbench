@@ -1,5 +1,5 @@
 schema_version: 2
-ruleset_version: 0.3.0
+ruleset_version: 0.4.0
 rules:
 - rule_id: METHOD-RULE-001
   description: 方法流程提示 METHOD-AS-001（METHOD-CORE）：方法筆記 01：全盤觀察次序：先看父母田宅與背景，再看命宮、福德；只作 draft 流程檢查，不作固定預測。

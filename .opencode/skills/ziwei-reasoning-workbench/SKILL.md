@@ -55,9 +55,11 @@ Use the JSON CLI tools in `scripts.kb.agent_tools` (see `docs/TOOL_CONTRACT.md`)
   procedure rules; `METHOD` entries/assertions are draft too) and clean-room assertion
   works (`COMBOS`/`SIHUA_HINTS`/`BASELINE`/`STUDYNOTES`/`PLAYBOOK`; `assertion_rules.yaml`
   expands `{palace}` to concrete palace rules) and broad `QUANSHU` claim-level rules
-  (`quanshu_claim_rules.yaml`; source `claim_id`/line/quote preserved); total 2,767
-  draft rules. Coverage now includes monthly/daily/hourly/pan palace matrices, but
-  broad claim rules are source-indexed draft anchors, not expert semantic precision. Temporal/pan coverage
+  (`quanshu_claim_rules.yaml`; source `claim_id`/line/quote preserved) and refined
+  sentence rules (`quanshu_refined_rules.yaml`; star/branch/palace/brightness/sihua/
+  combo conditions, tagged `refined_semantic_rule`); total 3,430 draft rules.
+  Coverage includes monthly/daily/hourly/pan palace matrices; broad/refined rules are
+  draft machine extraction, not human/expert semantic precision. Temporal/pan coverage
   (`big_limit`/`annual`/`monthly`/`daily`/`hourly`/`pan_variant`) is thin draft
   coverage, not expert-reviewed Zhongzhou parity; never present it as complete rules.
   Multi-term search tries strict all-terms first; if zero results it returns a

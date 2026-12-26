@@ -1,5 +1,5 @@
 schema_version: 2
-ruleset_version: 0.3.0
+ruleset_version: 0.4.0
 rules:
 - rule_id: QUANSHU-CLAIM-RULE-V1-002-0001
   description: 古典原文 claim 規則 QUANSHU-V1-002-0001（QUANSHU/V1-002 太微賦）：broad draft 原文條件線索，非固定斷語。

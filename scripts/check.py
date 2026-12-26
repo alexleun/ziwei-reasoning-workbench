@@ -15,6 +15,7 @@ FAST_COMMANDS = [
     ("classical clauses validate", ["scripts.kb.clauses", "validate"]),
     ("derived classical/method rules check", ["scripts.kb.compile_classical_rules", "--check"]),
     ("quanshu claim rules check", ["scripts.kb.compile_quanshu_claim_rules", "--check"]),
+    ("quanshu refined rules check", ["scripts.kb.compile_quanshu_refined_rules", "--check"]),
     ("agent tools validate", ["scripts.kb.agent_tools", "validate"]),
     ("practice loop validate", ["scripts.kb.practice", "validate"]),
 ]
