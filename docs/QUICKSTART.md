@@ -52,7 +52,7 @@ python3 -m scripts.kb.agent_tools knowledge.get --input-json '{
 
 1. 先閱讀 `.opencode/skills/ziwei-reasoning-workbench/SKILL.md`。
 2. 所有盤面事實均透過 `scripts.kb.agent_tools` 的確定性工具取得。
-3. 來源前提須引用知識庫中存在的條目、claim、規則或條文識別碼，並保留審核狀態。
+3. 來源前提須引用知識庫中存在的條目、來源主張、規則或條文識別碼，並保留審核狀態。
 4. 推理須提出至少兩個可區分的競爭假設，列明支持、反證、可證偽條件、未知與下一步查證方向。
 5. 最後以 `evidence.validate` 檢查結構化輸出；使用工作階段時，先以 `session.call` 執行 `evidence.validate`，再以 `validated_output_ref` 記錄 `final_analysis`，並可用 `session.verify` 與 `session.replay` 檢查完整性與重現性。
 
