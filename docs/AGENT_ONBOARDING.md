@@ -62,3 +62,12 @@ missing. Do not pretend the bundled baseline is a complete expert corpus.
 - Do not invent knowledge entries from model memory and mark them reviewed.
 - Do not upload/commit real birth data or personal events.
 - Do not present baseline/demo content as expert-validated.
+
+## Optional classical clause decomposition
+
+After importing a lawful source, you may add an additive draft clause layer under
+`docs/kb/clauses/` (see `docs/kb/clauses/README.md`) with exact quotes and claim/line
+anchors. Validate with `python3 -m scripts.kb.clauses validate`, rebuild with
+`python3 -m scripts.kb.index build`, and keep clauses `draft`/`needs_review` unless a
+hash-bound human/owner review record approves them. Never bulk-convert a source into
+rules or claim expert review/accuracy.

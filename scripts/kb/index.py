@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import copy
 import hashlib
 import json
 import os
@@ -17,8 +18,8 @@ ROOT = Path(__file__).resolve().parents[2]
 INDEX_DIR = ROOT / "docs/kb/index"
 DB_PATH = INDEX_DIR / "knowledge.sqlite"
 SUMMARY_PATH = INDEX_DIR / "summary.json"
-SCHEMA_VERSION = 2
-INDEX_VERSION = "2.0.0"
+SCHEMA_VERSION = 3
+INDEX_VERSION = "2.1.0"
 RETIRED_JSONL_BYTES = {
     "knowledge/catalog.jsonl": 6061599,
     "knowledge/assertions/catalog.jsonl": 267544,
@@ -62,6 +63,17 @@ TABLE_COLUMNS: dict[str, tuple[str, ...]] = {
         "source_json", "knowledge_refs_json", "review_status",
     ),
     "rule_assertions": ("rule_id", "assertion_id"),
+    "clauses": (
+        "clause_id", "work", "section_id", "claim_id", "quote", "line_start",
+        "line_end", "source_url", "source_revision", "subject_json",
+        "condition_text", "condition_expr_json", "outcome_text",
+        "outcome_tags_json", "modality", "polarity", "caveats_json", "notes",
+        "review_status", "semantic_review_json", "assertion_ids_json",
+        "rule_ids_json", "review_record_id",
+    ),
+    "clause_claims": ("clause_id", "claim_id"),
+    "clause_assertions": ("clause_id", "assertion_id"),
+    "clause_rules": ("clause_id", "rule_id"),
     "review_records": (
         "review_id", "reviewer", "reviewed_at", "decision", "notes",
         "checks_json",
@@ -79,6 +91,17 @@ PRIMARY_ORDER: dict[str, tuple[str, ...]] = {
     "assertion_claims": ("assertion_id", "claim_id"),
     "rules": ("rule_id",),
     "rule_assertions": ("rule_id", "assertion_id"),
+    "clauses": (
+        "clause_id", "work", "section_id", "claim_id", "quote", "line_start",
+        "line_end", "source_url", "source_revision", "subject_json",
+        "condition_text", "condition_expr_json", "outcome_text",
+        "outcome_tags_json", "modality", "polarity", "caveats_json", "notes",
+        "review_status", "semantic_review_json", "assertion_ids_json",
+        "rule_ids_json", "review_record_id",
+    ),
+    "clause_claims": ("clause_id", "claim_id"),
+    "clause_assertions": ("clause_id", "assertion_id"),
+    "clause_rules": ("clause_id", "rule_id"),
     "review_records": ("review_id",),
     "review_targets": ("review_id", "kind", "target_id"),
 }
@@ -177,6 +200,46 @@ CREATE TABLE rule_assertions (
     assertion_id TEXT NOT NULL REFERENCES assertions(assertion_id) ON DELETE CASCADE,
     PRIMARY KEY (rule_id, assertion_id)
 ) WITHOUT ROWID;
+CREATE TABLE clauses (
+    clause_id TEXT PRIMARY KEY,
+    work TEXT NOT NULL,
+    section_id TEXT NOT NULL,
+    claim_id TEXT NOT NULL REFERENCES claims(claim_id) ON DELETE CASCADE,
+    quote TEXT NOT NULL,
+    line_start INTEGER,
+    line_end INTEGER,
+    source_url TEXT,
+    source_revision TEXT,
+    subject_json TEXT NOT NULL,
+    condition_text TEXT,
+    condition_expr_json TEXT,
+    outcome_text TEXT NOT NULL,
+    outcome_tags_json TEXT NOT NULL,
+    modality TEXT,
+    polarity TEXT,
+    caveats_json TEXT NOT NULL,
+    notes TEXT,
+    review_status TEXT NOT NULL,
+    semantic_review_json TEXT NOT NULL,
+    assertion_ids_json TEXT NOT NULL,
+    rule_ids_json TEXT NOT NULL,
+    review_record_id TEXT
+);
+CREATE TABLE clause_claims (
+    clause_id TEXT NOT NULL REFERENCES clauses(clause_id) ON DELETE CASCADE,
+    claim_id TEXT NOT NULL REFERENCES claims(claim_id) ON DELETE CASCADE,
+    PRIMARY KEY (clause_id, claim_id)
+) WITHOUT ROWID;
+CREATE TABLE clause_assertions (
+    clause_id TEXT NOT NULL REFERENCES clauses(clause_id) ON DELETE CASCADE,
+    assertion_id TEXT NOT NULL REFERENCES assertions(assertion_id) ON DELETE CASCADE,
+    PRIMARY KEY (clause_id, assertion_id)
+) WITHOUT ROWID;
+CREATE TABLE clause_rules (
+    clause_id TEXT NOT NULL REFERENCES clauses(clause_id) ON DELETE CASCADE,
+    rule_id TEXT NOT NULL REFERENCES rules(rule_id) ON DELETE CASCADE,
+    PRIMARY KEY (clause_id, rule_id)
+) WITHOUT ROWID;
 CREATE TABLE review_records (
     review_id TEXT PRIMARY KEY,
     reviewer TEXT NOT NULL,
@@ -199,6 +262,11 @@ CREATE INDEX idx_entry_subjects_kind_value ON entry_subjects(kind, value);
 CREATE INDEX idx_assertions_entry ON assertions(entry_id);
 CREATE INDEX idx_rule_assertions_assertion ON rule_assertions(assertion_id);
 CREATE INDEX idx_review_targets_target ON review_targets(kind, target_id);
+CREATE INDEX idx_clauses_work ON clauses(work);
+CREATE INDEX idx_clauses_section ON clauses(section_id);
+CREATE INDEX idx_clauses_claim ON clauses(claim_id);
+CREATE INDEX idx_clause_assertions_assertion ON clause_assertions(assertion_id);
+CREATE INDEX idx_clause_rules_rule ON clause_rules(rule_id);
 CREATE VIEW related_entries AS
 SELECT entry_id, related_entry_id FROM entry_relations;
 """
@@ -206,6 +274,8 @@ REQUIRED_INDEXES = {
     "idx_entries_work", "idx_entries_section", "idx_entries_domain",
     "idx_entry_subjects_kind_value", "idx_assertions_entry",
     "idx_rule_assertions_assertion", "idx_review_targets_target",
+    "idx_clauses_work", "idx_clauses_section", "idx_clauses_claim",
+    "idx_clause_assertions_assertion", "idx_clause_rules_rule",
 }
 
 
@@ -251,16 +321,19 @@ def _source_file_groups(
     assertions_dir: Path | str | None = None,
     ruleset_dir: Path | str | None = None,
     reviews_dir: Path | str | None = None,
+    clauses_dir: Path | str | None = None,
 ) -> dict[str, list[Path]]:
     kdir = Path(knowledge_dir) if knowledge_dir is not None else ROOT / "docs/kb/knowledge"
     adir = Path(assertions_dir) if assertions_dir is not None else ROOT / "docs/kb/knowledge/assertions"
     rdir = Path(ruleset_dir) if ruleset_dir is not None else ROOT / "docs/kb/rules/inference"
     vdir = Path(reviews_dir) if reviews_dir is not None else ROOT / "docs/kb/reviews"
+    cdir = Path(clauses_dir) if clauses_dir is not None else ROOT / "docs/kb/clauses"
     claims_paths = sorted((ROOT / "docs/kb/claims").glob("*.jsonl"))
     section_paths = [ROOT / "docs/kb/section_tree.yaml"]
     entry_paths = _manifest_files(kdir, "manifest.yaml", "files")
     assertion_paths = _manifest_files(adir, "manifest.yaml", "files")
     rules_paths = _manifest_files(rdir, "manifest.yaml", "files")
+    clause_paths = _manifest_files(cdir, "manifest.yaml", "files")
     rules_paths.append(rdir / "manifest.yaml")
     review_manifest = vdir / "manifest.yaml"
     review_paths = [review_manifest]
@@ -281,6 +354,7 @@ def _source_file_groups(
         "entries": entry_paths,
         "assertions": assertion_paths,
         "rules": rules_paths,
+        "clauses": clause_paths,
         "reviews": review_paths,
     }
 
@@ -291,10 +365,11 @@ def compute_source_hashes(
     assertions_dir: Path | str | None = None,
     ruleset_dir: Path | str | None = None,
     reviews_dir: Path | str | None = None,
+    clauses_dir: Path | str | None = None,
 ) -> dict[str, str]:
     groups = _source_file_groups(
         knowledge_dir=knowledge_dir, assertions_dir=assertions_dir,
-        ruleset_dir=ruleset_dir, reviews_dir=reviews_dir,
+        ruleset_dir=ruleset_dir, reviews_dir=reviews_dir, clauses_dir=clauses_dir,
     )
     return {name: _hash_files(paths) for name, paths in groups.items()}
 
@@ -305,9 +380,11 @@ def _collect_data(
     assertions_dir: Path | str | None = None,
     reviews_dir: Path | str | None = None,
     ruleset_dir: Path | str | None = None,
+    clauses_dir: Path | str | None = None,
 ) -> dict[str, Any]:
     from scripts.inference import ruleset as ruleset_mod
     from scripts.kb import assertions as assertions_mod
+    from scripts.kb import clauses as clauses_mod
     from scripts.kb import entries as entries_mod
     from scripts.kb import review as review_mod
 
@@ -364,6 +441,10 @@ def _collect_data(
         else:
             raise
     records = review_mod.load_review_records(reviews_dir)
+    clause_records = clauses_mod.load_clauses(clauses_dir)
+    clause_errors = clauses_mod.validate_clauses(clause_records)
+    if clause_errors:
+        raise KnowledgeIndexError("classical clause validation failed: " + "; ".join(clause_errors[:5]))
 
     rows: dict[str, list[tuple[Any, ...]]] = {name: [] for name in TABLE_ORDER}
     for cid in sorted(claims_by_id):
@@ -423,6 +504,28 @@ def _collect_data(
         for ref in rule.get("knowledge_refs") or []:
             if isinstance(ref, dict) and ref.get("assertion_id"):
                 rows["rule_assertions"].append((rid, str(ref["assertion_id"])))
+    for clause in sorted(clause_records, key=lambda c: str(c.get("clause_id"))):
+        cid = str(clause.get("clause_id"))
+        rows["clauses"].append((
+            cid, str(clause.get("work") or ""), str(clause.get("section_id") or ""),
+            str(clause.get("claim_id") or ""), str(clause.get("quote") or ""),
+            clause.get("line_start"), clause.get("line_end"),
+            clause.get("source_url"), str(clause.get("source_revision")),
+            _j(clause.get("subject") or {}), clause.get("condition_text"),
+            _j(clause["condition_expr"]) if clause.get("condition_expr") is not None else None,
+            str(clause.get("outcome_text") or ""), _j(clause.get("outcome_tags") or []),
+            clause.get("modality"), clause.get("polarity"),
+            _j(clause.get("caveats") or []), clause.get("notes"),
+            str(clause.get("review_status") or "draft"),
+            _j(clause.get("semantic_review") or {}),
+            _j(clause.get("assertion_ids") or []), _j(clause.get("rule_ids") or []),
+            clause.get("review_record_id"),
+        ))
+        rows["clause_claims"].append((cid, str(clause.get("claim_id") or "")))
+        for aid in sorted({str(x) for x in (clause.get("assertion_ids") or []) if str(x)}):
+            rows["clause_assertions"].append((cid, aid))
+        for rid in sorted({str(x) for x in (clause.get("rule_ids") or []) if str(x)}):
+            rows["clause_rules"].append((cid, rid))
     for rec in sorted(records, key=lambda r: str(r.get("review_id"))):
         rid = str(rec.get("review_id"))
         rows["review_records"].append((
@@ -445,6 +548,9 @@ def _collect_data(
     rows["entry_claims"].sort(key=lambda r: (r[0], r[2]))
     rows["assertion_claims"].sort(key=lambda r: (r[0], r[2]))
     rows["rule_assertions"] = sorted(set(rows["rule_assertions"]))
+    rows["clause_claims"].sort()
+    rows["clause_assertions"] = sorted(set(rows["clause_assertions"]))
+    rows["clause_rules"] = sorted(set(rows["clause_rules"]))
     meta = {
         "schema_version": str(SCHEMA_VERSION),
         "index_version": INDEX_VERSION,
@@ -532,6 +638,10 @@ def _summary_from_parts(meta: dict[str, str], counts: dict[str, int], db_path: P
             "assertion_claims": int(counts.get("assertion_claims", 0)),
             "rules": int(counts.get("rules", 0)),
             "rule_assertions": int(counts.get("rule_assertions", 0)),
+            "clauses": int(counts.get("clauses", 0)),
+            "clause_claims": int(counts.get("clause_claims", 0)),
+            "clause_assertions": int(counts.get("clause_assertions", 0)),
+            "clause_rules": int(counts.get("clause_rules", 0)),
             "review_records": int(counts.get("review_records", 0)),
             "review_targets": int(counts.get("review_targets", 0)),
         },
@@ -546,6 +656,7 @@ def build_index(
     assertions_dir: Path | str | None = None,
     reviews_dir: Path | str | None = None,
     ruleset_dir: Path | str | None = None,
+    clauses_dir: Path | str | None = None,
 ) -> dict[str, Any]:
     default_db = db_path is None
     db = Path(db_path) if db_path is not None else DB_PATH
@@ -554,13 +665,13 @@ def build_index(
     summary_file.parent.mkdir(parents=True, exist_ok=True)
     data = _collect_data(
         knowledge_dir=knowledge_dir, assertions_dir=assertions_dir,
-        reviews_dir=reviews_dir, ruleset_dir=ruleset_dir,
+        reviews_dir=reviews_dir, ruleset_dir=ruleset_dir, clauses_dir=clauses_dir,
     )
     rows = data["rows"]
     meta = dict(data["meta"])
     source_hashes = compute_source_hashes(
         knowledge_dir=knowledge_dir, assertions_dir=assertions_dir,
-        ruleset_dir=ruleset_dir, reviews_dir=reviews_dir,
+        ruleset_dir=ruleset_dir, reviews_dir=reviews_dir, clauses_dir=clauses_dir,
     )
     for key, value in source_hashes.items():
         meta[f"source_hash:{key}"] = value
@@ -613,6 +724,7 @@ def validate_index(
     assertions_dir: Path | str | None = None,
     reviews_dir: Path | str | None = None,
     ruleset_dir: Path | str | None = None,
+    clauses_dir: Path | str | None = None,
 ) -> list[str]:
     default_db = db_path is None
     db = Path(db_path) if db_path is not None else DB_PATH
@@ -682,7 +794,7 @@ def validate_index(
         if check_sources:
             current = compute_source_hashes(
                 knowledge_dir=knowledge_dir, assertions_dir=assertions_dir,
-                ruleset_dir=ruleset_dir, reviews_dir=reviews_dir,
+                ruleset_dir=ruleset_dir, reviews_dir=reviews_dir, clauses_dir=clauses_dir,
             )
             for key, expected in current.items():
                 stored = meta.get(f"source_hash:{key}")
@@ -746,7 +858,7 @@ def ensure_index_ready(db_path: Path | str | None = None) -> Path:
 
 def _clear_loader_caches() -> None:
     _READY_CACHE.clear()
-    for attr in ("_INDEX_ENTRIES_CACHE", "_INDEX_ASSERTIONS_CACHE", "_INDEX_RULES_CACHE"):
+    for attr in ("_INDEX_ENTRIES_CACHE", "_INDEX_ASSERTIONS_CACHE", "_INDEX_RULES_CACHE", "_INDEX_CLAUSES_CACHE"):
         globals().pop(attr, None)
     engine_mod = sys.modules.get("scripts.inference.engine")
     if engine_mod is not None:
@@ -980,6 +1092,72 @@ def load_rules_catalog(db_path: Path | str | None = None) -> list[dict[str, Any]
         db = ensure_index_ready(db_path)
         return _load_rules(db)
     return _cached_load("rules", _load_rules)
+
+
+def _load_clauses(db: Path) -> list[dict[str, Any]]:
+    con = _connect_readonly(db)
+    try:
+        records: list[dict[str, Any]] = []
+        rows = con.execute(
+            "SELECT cl.clause_id, cl.work, cl.section_id, cl.claim_id, cl.quote, cl.line_start, "
+            "cl.line_end, cl.source_url, cl.source_revision, cl.subject_json, cl.condition_text, "
+            "cl.condition_expr_json, cl.outcome_text, cl.outcome_tags_json, cl.modality, cl.polarity, "
+            "cl.caveats_json, cl.notes, cl.review_status, cl.semantic_review_json, "
+            "cl.assertion_ids_json, cl.rule_ids_json, cl.review_record_id, "
+            "c.claim_id, c.raw_text, c.block_type, c.page_start, c.page_end, c.line_start, "
+            "c.line_end, c.source_lines_json, c.source_status, c.review_status, "
+            "c.transcription_file, c.transcription_line_start, c.transcription_line_end, "
+            "c.printed_page_start, c.printed_page_end "
+            "FROM clauses cl JOIN claims c ON c.claim_id = cl.claim_id ORDER BY cl.clause_id"
+        ).fetchall()
+        for row in rows:
+            (cid, work, section_id, claim_id, quote, line_start, line_end, source_url,
+             source_revision, subject_json, condition_text, condition_expr_json,
+             outcome_text, outcome_tags_json, modality, polarity, caveats_json, notes,
+             review_status, semantic_review_json, assertion_ids_json, rule_ids_json,
+             review_record_id) = row[:23]
+            passage = _claim_passage(row[23:])
+            passage["work"] = work
+            passage["section_id"] = section_id
+            records.append({
+                "schema_version": 1,
+                "clause_schema_version": 1,
+                "clause_id": cid,
+                "work": work,
+                "section_id": section_id,
+                "claim_id": claim_id,
+                "quote": quote,
+                "line_start": line_start,
+                "line_end": line_end,
+                "source_url": source_url,
+                "source_revision": source_revision,
+                "subject": json.loads(subject_json),
+                "condition_text": condition_text,
+                "condition_expr": json.loads(condition_expr_json) if condition_expr_json is not None else None,
+                "outcome_text": outcome_text,
+                "outcome_tags": json.loads(outcome_tags_json),
+                "modality": modality,
+                "polarity": polarity,
+                "caveats": json.loads(caveats_json),
+                "notes": notes,
+                "review_status": review_status,
+                "semantic_review": json.loads(semantic_review_json),
+                "assertion_ids": json.loads(assertion_ids_json),
+                "rule_ids": json.loads(rule_ids_json),
+                "review_record_id": review_record_id,
+                "passage": copy.deepcopy(passage),
+                "passages": [copy.deepcopy(passage)],
+            })
+        return records
+    finally:
+        con.close()
+
+
+def load_clauses_catalog(db_path: Path | str | None = None) -> list[dict[str, Any]]:
+    if db_path is not None:
+        db = ensure_index_ready(db_path)
+        return _load_clauses(db)
+    return _cached_load("clauses", _load_clauses)
 
 
 def _load_reviews(db: Path) -> list[dict[str, Any]]:

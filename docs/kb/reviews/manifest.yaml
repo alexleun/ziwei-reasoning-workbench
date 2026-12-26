@@ -1,4 +1,6 @@
 version: 1
 name: clean-room-demo-reviews
 records_dir: records
-notes: 'Demo scaffold: add reviewed records only after human review.'
+notes: 'Demo scaffold: add reviewed records only after human review. Clause reviews use kind=clause and reviewer_type human/owner; agent review alone cannot mark a clause reviewed.'
+clause_packet: clause-packet.json
+clause_summary: clause-summary.json

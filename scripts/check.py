@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 FAST_COMMANDS = [
     ("anshing rules validate", ["zwds.rules", "validate"]),
     ("knowledge index validate", ["scripts.kb.index", "validate"]),
+    ("classical clauses validate", ["scripts.kb.clauses", "validate"]),
     ("agent tools validate", ["scripts.kb.agent_tools", "validate"]),
     ("practice loop validate", ["scripts.kb.practice", "validate"]),
 ]

@@ -20,14 +20,16 @@ import sys
 import time
 import unicodedata
 import uuid
+from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 from scripts.inference import engine as inference_engine
 from scripts.inference.facts import get_fact_providers
-from scripts.inference.schema import ALLOWED_LAYER_SCOPES, collect_predicates
+from scripts.inference.schema import ALLOWED_LAYER_SCOPES, ALLOWED_MODALITIES, collect_predicates
 from scripts.kb import assertions as assertions_mod
+from scripts.kb import clauses as clauses_mod
 from scripts.kb import case_practice as case_practice_mod
 from scripts.kb import change_analysis as change_analysis_mod
 from scripts.kb import entries as entries_mod
@@ -744,6 +746,7 @@ def _knowledge_context() -> dict[str, Any]:
         entries_all = index_mod.load_entries_catalog()
         assertions_all = index_mod.load_assertions_catalog()
         rules_all = index_mod.load_rules_catalog()
+        clauses_all = index_mod.load_clauses_catalog()
     except Exception as exc:  # noqa: BLE001
         raise ToolError("index_unavailable", f"knowledge catalog load failed: {exc}") from exc
     quarantined_entry_ids = {
@@ -796,6 +799,18 @@ def _knowledge_context() -> dict[str, Any]:
             active_rules.append(rule)
     rules_by_id = {str(r.get("rule_id")): r for r in active_rules}
     rules_all_by_id = {str(r.get("rule_id")): r for r in rules_all}
+    section_titles: dict[str, str] = {}
+    try:
+        for work_doc in entries_mod.load_section_works().values():
+            for node in work_doc.get("nodes") or []:
+                if isinstance(node, dict) and node.get("section_id"):
+                    section_titles[str(node["section_id"])] = str(node.get("title") or "")
+    except Exception:  # noqa: BLE001
+        section_titles = {}
+    for clause in clauses_all:
+        if isinstance(clause, dict):
+            clause["section_title"] = section_titles.get(str(clause.get("section_id")))
+    clauses_by_id = {str(c.get("clause_id")): c for c in clauses_all}
     return {
         "entries_all": entries_all,
         "entries": active_entries,
@@ -807,6 +822,9 @@ def _knowledge_context() -> dict[str, Any]:
         "rules": active_rules,
         "rules_by_id": rules_by_id,
         "rules_all_by_id": rules_all_by_id,
+        "clauses": clauses_all,
+        "clauses_by_id": clauses_by_id,
+        "clause_ids": set(clauses_by_id),
         "claims": claims,
         "claims_by_id": claims_by_id,
         "all_claims_by_id": all_claims_by_id,
@@ -928,6 +946,11 @@ def _rule_citations(rule: dict[str, Any]) -> list[str]:
     return [f"[{rid}]"] if rid else []
 
 
+def _clause_citations(clause: dict[str, Any]) -> list[str]:
+    cid = str(clause.get("clause_id") or "")
+    return [f"[{cid}]"] if cid else []
+
+
 def _source_anchor(provenance: Any, passage: dict[str, Any] | None = None) -> dict[str, Any]:
     prov = provenance if isinstance(provenance, dict) else {}
     anchor: dict[str, Any] = {
@@ -1010,6 +1033,19 @@ def _status_fields(review_status: Any, kind: str) -> dict[str, Any]:
             "Reviewed computational assertion reference; not verified truth, not prediction."
             if reviewed else "Draft assertion; not reviewed evidence, not verified truth."
         )
+    elif kind == "clause":
+        if status == "reviewed":
+            group = "reviewed_clause"
+            note = "Reviewed clause decomposition with exact source quote; analytical fields remain interpretation, not verified truth or prediction."
+        elif status == "rejected":
+            group = "rejected_clause"
+            note = "Rejected clause; not positive support and not verified truth."
+        elif status == "needs_review":
+            group = "needs_review_clause"
+            note = "Clause needs semantic review; quote is source text, analytical fields are not verified truth."
+        else:
+            group = "draft_clause"
+            note = "Draft clause decomposition; exact source quote preserved, derived condition/outcome fields are not reviewed evidence or prediction."
     else:
         group = "reviewed_rule" if reviewed else "draft_rule"
         note = (
@@ -1195,6 +1231,82 @@ def _rule_card(rule: dict[str, Any], version: dict[str, Any], matched_fields: li
         ),
         "version_hash": version_hash(version),
     }
+
+
+def _clause_card(
+    clause: dict[str, Any], version: dict[str, Any], matched_fields: list[str]
+) -> dict[str, Any]:
+    status_fields = _status_fields(clause.get("review_status"), "clause")
+    passages = [p for p in (clause.get("passages") or []) if isinstance(p, dict)]
+    source_anchor = _source_anchor(
+        {
+            "work": clause.get("work"),
+            "section_id": clause.get("section_id"),
+            "section_title": clause.get("section_title"),
+        },
+        passages[0] if passages else None,
+    )
+    for key in ("source_url", "source_revision"):
+        if clause.get(key) is not None:
+            source_anchor[key] = clause.get(key)
+    return {
+        "kind": "clause",
+        "id": clause["clause_id"],
+        "clause_id": clause["clause_id"],
+        "work": clause.get("work"),
+        "section_id": clause.get("section_id"),
+        "section_title": clause.get("section_title"),
+        "claim_id": clause.get("claim_id"),
+        "quote": clause.get("quote"),
+        "line_start": clause.get("line_start"),
+        "line_end": clause.get("line_end"),
+        "source_url": clause.get("source_url"),
+        "source_revision": clause.get("source_revision"),
+        "subject": copy.deepcopy(clause.get("subject") or {}),
+        "condition_text": clause.get("condition_text"),
+        "condition_expr": copy.deepcopy(clause.get("condition_expr")),
+        "outcome_text": clause.get("outcome_text"),
+        "outcome_tags": copy.deepcopy(clause.get("outcome_tags") or []),
+        "modality": clause.get("modality"),
+        "polarity": clause.get("polarity"),
+        "caveats": copy.deepcopy(clause.get("caveats") or []),
+        "notes": clause.get("notes"),
+        "review_status": clause.get("review_status"),
+        "status_label": str(clause.get("review_status") or "draft"),
+        **status_fields,
+        "semantic_review": copy.deepcopy(clause.get("semantic_review") or {}),
+        "assertion_ids": copy.deepcopy(clause.get("assertion_ids") or []),
+        "rule_ids": copy.deepcopy(clause.get("rule_ids") or []),
+        "review_record_id": clause.get("review_record_id"),
+        "citations": _clause_citations(clause),
+        "passage_count": len(passages),
+        "source_anchor": source_anchor,
+        "provenance": {
+            "work": clause.get("work"),
+            "section_id": clause.get("section_id"),
+            "claim_id": clause.get("claim_id"),
+            "source_url": clause.get("source_url"),
+            "source_revision": clause.get("source_revision"),
+            "line_range": [clause.get("line_start"), clause.get("line_end")],
+        },
+        "matched_fields": matched_fields,
+        "evidence_id": make_evidence_id(
+            "clause",
+            {"clause_id": clause["clause_id"], "content_hash": sha256_domain("clause-content", clause)},
+            version,
+        ),
+        "version_hash": version_hash(version),
+    }
+
+
+def _clause_full(clause: dict[str, Any], version: dict[str, Any]) -> dict[str, Any]:
+    item = _clause_card(clause, version, [])
+    item.update({
+        "record": copy.deepcopy(clause),
+        "passages": copy.deepcopy(clause.get("passages") or []),
+        "source_passage": copy.deepcopy(clause.get("passage") or {}),
+    })
+    return item
 
 
 def _candidate_from_entry(entry: dict[str, Any]) -> dict[str, Any]:
@@ -1427,11 +1539,71 @@ def _candidate_from_rule(rule: dict[str, Any], ctx: dict[str, Any]) -> dict[str,
     }
 
 
+def _candidate_from_clause(clause: dict[str, Any], ctx: dict[str, Any]) -> dict[str, Any]:
+    subjects = clause.get("subject") if isinstance(clause.get("subject"), dict) else {}
+    passages_text = " ".join(
+        str(p.get("raw_text") or "") for p in (clause.get("passages") or []) if isinstance(p, dict)
+    )
+    condition_text = _json_text({
+        "condition_text": clause.get("condition_text"),
+        "condition_expr": clause.get("condition_expr"),
+        "outcome_text": clause.get("outcome_text"),
+        "caveats": clause.get("caveats"),
+        "modality": clause.get("modality"),
+        "polarity": clause.get("polarity"),
+    })
+    metadata = " ".join(str(x) for x in (
+        clause.get("clause_id"), clause.get("work"), clause.get("section_id"),
+        clause.get("section_title"), clause.get("claim_id"),
+        clause.get("review_status"), clause.get("notes"),
+        _json_text(clause.get("outcome_tags") or []),
+        _json_text(clause.get("assertion_ids") or []),
+        _json_text(clause.get("rule_ids") or []),
+        _json_text(clause.get("semantic_review") or {}),
+    ) if x)
+    haystack = _norm_text(" ".join([
+        clause.get("quote") or "", condition_text, passages_text,
+        clause.get("section_title") or "", _json_text(subjects), metadata,
+    ]))
+    facts = [
+        _norm_text(str(p.get("fact") or ""))
+        for p in collect_predicates(clause.get("condition_expr"))
+        if isinstance(p, dict)
+    ]
+    layer_scope = [str(x) for x in (subjects.get("layer_scope") or [])]
+    return {
+        "kind": "clause",
+        "id": str(clause["clause_id"]),
+        "record": clause,
+        "title_text": _norm_text(str(clause.get("section_title") or "") + " " + str(clause.get("quote") or "")),
+        "subjects_text": _norm_text(subjects),
+        "condition_text": _norm_text(condition_text),
+        "passages_text": _norm_text(passages_text or (clause.get("quote") or "")),
+        "metadata_text": _norm_text(metadata),
+        "haystack": haystack,
+        "fact_strings": facts,
+        "entry_id": None,
+        "claim_ids": {str(clause.get("claim_id"))} if clause.get("claim_id") else set(),
+        "assertion_ids": {str(x) for x in (clause.get("assertion_ids") or [])},
+        "rule_ids": {str(x) for x in (clause.get("rule_ids") or [])},
+        "clause_ids": {str(clause["clause_id"])},
+        "entry_ids": set(),
+        "sections": {str(clause.get("section_id"))} if clause.get("section_id") else set(),
+        "subject_stars": {_norm_text(s) for s in (subjects.get("stars") or [])},
+        "subject_palaces": {_norm_text(p) for p in (subjects.get("palaces") or [])},
+        "subject_sihua": {_norm_text(s) for s in (subjects.get("sihua") or [])},
+        "layer_scope": layer_scope,
+        "works": {str(clause.get("work"))} if clause.get("work") else set(),
+        "domains": set(),
+        "review_status": clause.get("review_status"),
+    }
+
+
 def _normalize_kind(raw: Any) -> str:
     if raw is None:
         return "entry"
     if not isinstance(raw, str) or not raw.strip():
-        raise ToolError("invalid_input", "kind must be one of entry/claim/passage/assertion/rule")
+        raise ToolError("invalid_input", "kind must be one of entry/claim/passage/assertion/rule/clause")
     val = raw.strip().lower()
     aliases = {
         "entry": "entry", "entries": "entry",
@@ -1439,11 +1611,12 @@ def _normalize_kind(raw: Any) -> str:
         "passage": "passage", "passages": "passage",
         "assertion": "assertion", "assertions": "assertion",
         "rule": "rule", "rules": "rule",
+        "clause": "clause", "clauses": "clause",
     }
     if val not in aliases:
         raise ToolError(
             "invalid_input",
-            f"kind must be one of entry/claim/passage/assertion/rule: {raw!r}",
+            f"kind must be one of entry/claim/passage/assertion/rule/clause: {raw!r}",
         )
     return aliases[val]
 
@@ -1612,8 +1785,13 @@ def _condition_match_hint(
     layer: str,
     palace: str | None,
 ) -> dict[str, Any]:
-    condition = record.get("conditions") if kind == "assertion" else record.get("condition")
-    layer_scope = [str(x) for x in (record.get("layer_scope") or [])]
+    if kind == "clause":
+        condition = record.get("condition_expr")
+        subject = record.get("subject") if isinstance(record.get("subject"), dict) else {}
+        layer_scope = [str(x) for x in (subject.get("layer_scope") or [])]
+    else:
+        condition = record.get("conditions") if kind == "assertion" else record.get("condition")
+        layer_scope = [str(x) for x in (record.get("layer_scope") or [])]
     layer_in_scope = (layer in layer_scope) if layer_scope else True
     base: dict[str, Any] = {
         "layer": layer,
@@ -1622,6 +1800,13 @@ def _condition_match_hint(
         "semantic_review_required": True,
         "semantic_caveat": CONDITION_SEMANTIC_CAVEAT,
     }
+    if kind == "clause" and condition is None:
+        return {
+            **base,
+            "status": "not_evaluable",
+            "matched": None,
+            "reason": "clause has no executable condition_expr; use condition_text and quote for semantic review",
+        }
     if not layer_in_scope:
         return {
             **base,
@@ -1680,10 +1865,38 @@ def _condition_match_hint(
 
 KNOWLEDGE_SEARCH_ALLOWED = {
     "kind", "query", "q", "palace", "star", "sihua", "relation", "domain", "work",
-    "entry_id", "claim_id", "assertion_id", "rule_id", "condition_field", "fact",
-    "layer", "layer_scope", "review_status", "limit", "cursor", "max_bytes",
-    "chart", "chart_file", "chart_layer", "allow_partial", "min_matched_terms",
+    "section_id", "entry_id", "claim_id", "assertion_id", "rule_id", "clause_id",
+    "condition_field", "fact", "layer", "layer_scope", "modality", "polarity",
+    "review_status", "limit", "cursor", "max_bytes", "chart", "chart_file",
+    "chart_layer", "allow_partial", "min_matched_terms",
 }
+
+
+def _record_layer_scope(record: dict[str, Any], kind: str) -> list[str]:
+    if kind == "clause":
+        subject = record.get("subject") if isinstance(record.get("subject"), dict) else {}
+        return [str(x) for x in (subject.get("layer_scope") or [])]
+    raw = record.get("layer_scope")
+    if isinstance(raw, str):
+        return [raw]
+    if isinstance(raw, list):
+        return [str(x) for x in raw]
+    return []
+
+
+def _parse_section_id_filter(raw: Any) -> str | None:
+    if raw is None:
+        return None
+    val = _require_str({"section_id": raw}, "section_id")
+    valid_sections = {
+        str(node.get("section_id"))
+        for work_doc in entries_mod.load_section_works().values()
+        for node in (work_doc.get("nodes") or [])
+        if isinstance(node, dict) and node.get("section_id")
+    }
+    if val not in valid_sections:
+        raise ToolError("invalid_input", f"invalid section_id filter: {val!r}")
+    return val
 
 
 def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[str, Any]:
@@ -1745,6 +1958,18 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
             raise ToolError("invalid_input", f"invalid work filter: {work!r}")
     else:
         work = None
+    section_id = _parse_section_id_filter(req.get("section_id"))
+    clause_id = _require_str(req, "clause_id") if req.get("clause_id") is not None else None
+    modality = None
+    if req.get("modality") is not None:
+        modality = _require_str(req, "modality")
+        if modality not in ALLOWED_MODALITIES:
+            raise ToolError("invalid_input", f"invalid modality filter: {modality!r}")
+    polarity = None
+    if req.get("polarity") is not None:
+        polarity = _require_str(req, "polarity")
+        if polarity not in clauses_mod.ALLOWED_POLARITIES:
+            raise ToolError("invalid_input", f"invalid polarity filter: {polarity!r}")
     sihua = None
     if req.get("sihua") is not None:
         raw_sihua = _require_str(req, "sihua")
@@ -1761,14 +1986,14 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
     raw_condition = req.get("condition_field", req.get("fact"))
     if raw_condition is not None:
         condition_field = _norm_text(_require_str(req, "condition_field" if "condition_field" in req else "fact"))
-        if kind not in {"assertion", "rule"}:
-            raise ToolError("invalid_input", "condition_field filter applies to kind=assertion or rule")
+        if kind not in {"assertion", "rule", "clause"}:
+            raise ToolError("invalid_input", "condition_field filter applies to kind=assertion, rule or clause")
     layer_filter = req.get("layer", req.get("layer_scope"))
     if layer_filter is not None:
         if not isinstance(layer_filter, str) or layer_filter not in ALLOWED_LAYER_SCOPES:
             raise ToolError("invalid_input", f"invalid layer filter: {layer_filter!r}")
-        if kind not in {"assertion", "rule"}:
-            raise ToolError("invalid_input", "layer filter applies to kind=assertion or rule")
+        if kind not in {"assertion", "rule", "clause"}:
+            raise ToolError("invalid_input", "layer filter applies to kind=assertion, rule or clause")
     review_status = None
     if req.get("review_status") is not None:
         review_status = _require_str(req, "review_status")
@@ -1785,6 +2010,8 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
         candidates = [_candidate_from_claim(c, kind, ctx) for c in ctx["claims"]]
     elif kind == "assertion":
         candidates = [_candidate_from_assertion(a, ctx) for a in ctx["assertions"]]
+    elif kind == "clause":
+        candidates = [_candidate_from_clause(c, ctx) for c in ctx["clauses"]]
     else:
         candidates = [_candidate_from_rule(r, ctx) for r in ctx["rules"]]
 
@@ -1795,11 +2022,13 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
     layer_cmp = str(layer_filter) if layer_filter else None
 
     layer_filter_coverage: dict[str, Any] | None = None
-    if layer_cmp is not None and kind in {"assertion", "rule"}:
-        source_records = ctx["assertions"] if kind == "assertion" else ctx["rules"]
+    if layer_cmp is not None and kind in {"assertion", "rule", "clause"}:
+        source_records = {
+            "assertion": ctx["assertions"], "rule": ctx["rules"], "clause": ctx["clauses"],
+        }[kind]
         matching_layer = sum(
             1 for rec in source_records
-            if layer_cmp in [str(x) for x in (rec.get("layer_scope") or [])]
+            if layer_cmp in _record_layer_scope(rec, kind)
         )
         layer_filter_coverage = {
             "layer": layer_cmp,
@@ -1838,17 +2067,39 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
                 if rule_id not in cand["rule_ids"]:
                     continue
                 matched_fields.add("rule_id")
+            if clause_id is not None:
+                if clause_id not in (cand.get("clause_ids") or set()):
+                    continue
+                matched_fields.add("clause_id")
             if domain is not None and domain not in cand["domains"]:
                 continue
             if work is not None and work not in cand["works"]:
                 continue
+            if section_id is not None:
+                cand_sections = cand.get("sections") or set()
+                if section_id not in cand_sections:
+                    continue
+                matched_fields.add("section_id")
+            if modality is not None:
+                if str(record.get("modality")) != modality:
+                    continue
+                matched_fields.add("modality")
+            if polarity is not None:
+                if str(record.get("polarity")) != polarity:
+                    continue
+                matched_fields.add("polarity")
             if review_status is not None and str(record.get("review_status")) != review_status:
                 continue
             if palace_norm is not None:
                 placeholder_condition = False
-                if kind in {"assertion", "rule"}:
+                if kind in {"assertion", "rule", "clause"}:
                     try:
-                        condition_obj = record.get("conditions") if kind == "assertion" else record.get("condition")
+                        if kind == "assertion":
+                            condition_obj = record.get("conditions")
+                        elif kind == "clause":
+                            condition_obj = record.get("condition_expr")
+                        else:
+                            condition_obj = record.get("condition")
                         placeholder_condition = "{palace}" in json.dumps(condition_obj, ensure_ascii=False)
                     except Exception:  # noqa: BLE001
                         placeholder_condition = False
@@ -1876,7 +2127,7 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
                     continue
                 matched_fields.add("condition_field")
             if layer_cmp is not None:
-                layer_scope = [str(x) for x in (record.get("layer_scope") or [])]
+                layer_scope = _record_layer_scope(record, kind)
                 if layer_cmp not in layer_scope:
                     continue
                 matched_fields.add("layer")
@@ -1888,7 +2139,7 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
             matched_fields.update(query_fields)
             if terms:
                 matched_fields.add("text")
-            if chart_obj is not None and kind in {"assertion", "rule"}:
+            if chart_obj is not None and kind in {"assertion", "rule", "clause"}:
                 hint = _condition_match_hint(record, kind, chart_obj, str(chart_layer), palace)
                 cand["condition_match"] = hint
                 if hint.get("status") == "matched":
@@ -1920,8 +2171,10 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
     filters_echo = {
         k: v for k, v in {
             "palace": palace, "star": star, "sihua": sihua, "relation": relation,
-            "domain": domain, "work": work, "entry_id": entry_id, "claim_id": claim_id,
-            "assertion_id": assertion_id, "rule_id": rule_id,
+            "domain": domain, "work": work, "section_id": section_id,
+            "entry_id": entry_id, "claim_id": claim_id,
+            "assertion_id": assertion_id, "rule_id": rule_id, "clause_id": clause_id,
+            "modality": modality, "polarity": polarity,
             "condition_field": condition_field, "layer": layer_cmp, "review_status": review_status,
         }.items() if v is not None
     }
@@ -1962,6 +2215,8 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
                 card = _claim_card(cand["record"], cand["kind"], version, matched_fields)
             elif cand["kind"] == "assertion":
                 card = _assertion_card(cand["record"], version, matched_fields)
+            elif cand["kind"] == "clause":
+                card = _clause_card(cand["record"], version, matched_fields)
             else:
                 card = _rule_card(cand["record"], version, matched_fields)
             if cand.get("condition_match") is not None:
@@ -2036,7 +2291,8 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
                 "draft": "Draft/curated source premise; not reviewed evidence and not verified truth.",
                 "reviewed": "Reviewed computational reference; not verified truth and not prediction.",
                 "quarantined": "Excluded from search/counts by default; direct get returns quarantined error.",
-                "condition_match": "Optional structural chart/state condition hint (matched/unmatched/unknown/requires_palace/out_of_layer_scope); matched is structural-only, not a semantic verdict — still review rule text, star/subject, gender applicability and layer scope.",
+                "condition_match": "Optional structural chart/state condition hint (matched/unmatched/unknown/requires_palace/out_of_layer_scope/not_evaluable); matched is structural-only, not a semantic verdict — still review rule text, star/subject, gender applicability and layer scope.",
+                "clause_policy": "Clause quote is exact source text; condition_text/outcome_text/notes/caveats are draft analytical fields and require human/owner semantic review; not verified truth or prediction.",
             },
             "page_info": page_info,
             "evidence_ids": [item["evidence_id"] for item in items],
@@ -2089,7 +2345,7 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
 
 
 KNOWLEDGE_GET_ALLOWED = {
-    "kind", "id", "entry_id", "claim_id", "assertion_id", "rule_id", "max_bytes",
+    "kind", "id", "entry_id", "claim_id", "assertion_id", "rule_id", "clause_id", "max_bytes",
 }
 
 
@@ -2103,6 +2359,7 @@ def tool_knowledge_get(req: dict[str, Any], version: dict[str, Any]) -> dict[str
         "passage": "claim_id",
         "assertion": "assertion_id",
         "rule": "rule_id",
+        "clause": "clause_id",
     }
     kind_field = id_fields[kind]
     provided = []
@@ -2155,6 +2412,11 @@ def tool_knowledge_get(req: dict[str, Any], version: dict[str, Any]) -> dict[str
         if assertion is None:
             raise ToolError("not_found", f"knowledge assertion not found: {target_id}")
         item = _assertion_full(assertion, version)
+    elif kind == "clause":
+        clause = ctx["clauses_by_id"].get(target_id)
+        if clause is None:
+            raise ToolError("not_found", f"knowledge clause not found: {target_id}")
+        item = _clause_full(clause, version)
     else:
         if target_id in ctx["quarantined_rule_ids"]:
             raise ToolError(
@@ -2178,6 +2440,7 @@ def tool_knowledge_get(req: dict[str, Any], version: dict[str, Any]) -> dict[str
             "draft": "Draft/curated source premise; not reviewed evidence and not verified truth.",
             "reviewed": "Reviewed computational reference; not verified truth and not prediction.",
             "quarantined": "Quarantined material is unavailable and excluded by default.",
+            "clause_policy": "Clause quote is exact source text; derived analytical fields require human/owner semantic review and are not verified truth or prediction.",
         },
         "machine_note": "Knowledge items are source/reference premises, not conclusions; preserve draft/reviewed status.",
     }
@@ -3263,6 +3526,8 @@ def _validate_citation(
         return None
     if item in ctx["quarantined_rule_ids"]:
         return f"citation references quarantined rule {item}"
+    if item in ctx["clause_ids"]:
+        return None
     return f"unknown citation id: {item}"
 
 
@@ -4135,6 +4400,122 @@ def _temporal_layer_coverage(
     }
 
 
+def _clause_coverage(ctx: dict[str, Any]) -> dict[str, Any]:
+    clauses = ctx.get("clauses") or []
+    all_claims = ctx.get("all_claims_by_id") or {}
+    works_doc = entries_mod.load_section_works()
+    work_sections: dict[str, list[str]] = {}
+    section_titles: dict[str, str] = {}
+    for wid, wd in works_doc.items():
+        nodes = wd.get("nodes") if isinstance(wd, dict) else []
+        work_sections[str(wid)] = [
+            str(node.get("section_id")) for node in (nodes or [])
+            if isinstance(node, dict) and node.get("section_id")
+        ]
+        for node in (nodes or []):
+            if isinstance(node, dict) and node.get("section_id"):
+                section_titles[str(node["section_id"])] = str(node.get("title") or "")
+    claims_by_work: Counter[str] = Counter()
+    claims_by_section: Counter[str] = Counter()
+    for claim in all_claims.values():
+        if not isinstance(claim, dict):
+            continue
+        claims_by_work[str(claim.get("work") or "")] += 1
+        claims_by_section[str(claim.get("section_id") or "")] += 1
+    clauses_by_work: Counter[str] = Counter()
+    clauses_by_section: Counter[str] = Counter()
+    status_by_work: dict[str, Counter[str]] = {}
+    status_by_section: dict[str, Counter[str]] = {}
+    semantic_status: Counter[str] = Counter()
+    linked_assertions_by_work: dict[str, set[str]] = {}
+    linked_rules_by_work: dict[str, set[str]] = {}
+    linked_assertions_by_section: dict[str, set[str]] = {}
+    linked_rules_by_section: dict[str, set[str]] = {}
+    orphan_links: list[dict[str, str]] = []
+    condition_expr_count = 0
+    linked_clause_count = 0
+    for clause in clauses:
+        if not isinstance(clause, dict):
+            continue
+        wid = str(clause.get("work") or "")
+        sid = str(clause.get("section_id") or "")
+        cid = str(clause.get("clause_id") or "")
+        status = str(clause.get("review_status") or "draft")
+        clauses_by_work[wid] += 1
+        clauses_by_section[sid] += 1
+        status_by_work.setdefault(wid, Counter())[status] += 1
+        status_by_section.setdefault(sid, Counter())[status] += 1
+        sr = clause.get("semantic_review") if isinstance(clause.get("semantic_review"), dict) else {}
+        semantic_status[str(sr.get("status") or "unknown")] += 1
+        if clause.get("condition_expr") is not None:
+            condition_expr_count += 1
+        a_ids = [str(x) for x in (clause.get("assertion_ids") or [])]
+        r_ids = [str(x) for x in (clause.get("rule_ids") or [])]
+        if a_ids or r_ids:
+            linked_clause_count += 1
+        if str(clause.get("claim_id") or "") not in all_claims:
+            orphan_links.append({"clause_id": cid, "kind": "claim", "id": str(clause.get("claim_id") or "")})
+        for aid in a_ids:
+            linked_assertions_by_work.setdefault(wid, set()).add(aid)
+            linked_assertions_by_section.setdefault(sid, set()).add(aid)
+            if aid not in ctx.get("assertions_by_id", {}):
+                orphan_links.append({"clause_id": cid, "kind": "assertion", "id": aid})
+        for rid in r_ids:
+            linked_rules_by_work.setdefault(wid, set()).add(rid)
+            linked_rules_by_section.setdefault(sid, set()).add(rid)
+            if rid not in ctx.get("rules_by_id", {}):
+                orphan_links.append({"clause_id": cid, "kind": "rule", "id": rid})
+    by_work: dict[str, Any] = {}
+    for wid in sorted(set(work_sections) | set(claims_by_work) | set(clauses_by_work)):
+        sec_ids = work_sections.get(wid, [])
+        by_work[wid] = {
+            "claims_total": int(claims_by_work.get(wid, 0)),
+            "clauses": int(clauses_by_work.get(wid, 0)),
+            "sections_total": len(sec_ids),
+            "sections_covered": sum(1 for sid in sec_ids if clauses_by_section.get(sid, 0) > 0),
+            "by_review_status": {k: int(v) for k, v in sorted(status_by_work.get(wid, Counter()).items())},
+            "linked_assertion_count": len(linked_assertions_by_work.get(wid, set())),
+            "linked_rule_count": len(linked_rules_by_work.get(wid, set())),
+        }
+    sections_covered: list[dict[str, Any]] = []
+    for sid in sorted(sid for sid, count in clauses_by_section.items() if count > 0):
+        sections_covered.append({
+            "section_id": sid,
+            "section_title": section_titles.get(sid),
+            "work": next(
+                (wid for wid, sec_ids in work_sections.items() if sid in sec_ids),
+                next((str(c.get("work")) for c in clauses if str(c.get("section_id")) == sid), ""),
+            ),
+            "claims_total": int(claims_by_section.get(sid, 0)),
+            "clauses": int(clauses_by_section.get(sid, 0)),
+            "by_review_status": {k: int(v) for k, v in sorted(status_by_section.get(sid, Counter()).items())},
+            "linked_assertion_ids": sorted(linked_assertions_by_section.get(sid, set())),
+            "linked_rule_ids": sorted(linked_rules_by_section.get(sid, set())),
+        })
+    covered_sections = {item["section_id"] for item in sections_covered}
+    all_sections = {sid for sec_ids in work_sections.values() for sid in sec_ids}
+    return {
+        "total": len(clauses),
+        "by_review_status": {
+            k: int(v) for k, v in sorted(Counter(
+                str(c.get("review_status") or "draft") for c in clauses if isinstance(c, dict)
+            ).items())
+        },
+        "by_semantic_review_status": {k: int(v) for k, v in sorted(semantic_status.items())},
+        "by_work": by_work,
+        "sections_covered": sections_covered,
+        "uncovered_section_count": len(all_sections - covered_sections),
+        "condition_expr_count": condition_expr_count,
+        "linked_clause_count": linked_clause_count,
+        "unlinked_clause_count": len(clauses) - linked_clause_count,
+        "orphan_links": sorted(orphan_links, key=lambda x: (x["clause_id"], x["kind"], x["id"])),
+        "coverage_note": (
+            "Coverage visibility only; draft clauses are not reviewed evidence or expert truth, "
+            "and uncovered sections are source gaps rather than absence of classical relevance."
+        ),
+    }
+
+
 def tool_validate(req: dict[str, Any], version: dict[str, Any]) -> dict[str, Any]:
     _check_keys(req, set())
     ctx = _knowledge_context()
@@ -4154,12 +4535,15 @@ def tool_validate(req: dict[str, Any], version: dict[str, Any]) -> dict[str, Any
             "assertions_quarantined": len(ctx["quarantined_assertion_ids"]),
             "rules_active": len(ctx["rules"]),
             "rules_quarantined": len(ctx["quarantined_rule_ids"]),
+            "clauses_active": len(ctx["clauses"]),
+            "clauses_total": len(ctx["clauses"]),
         },
         "knowledge_layer_scope_coverage": {
             "assertions": _layer_scope_coverage(ctx["assertions"]),
             "rules": _layer_scope_coverage(ctx["rules"]),
             "temporal_layers": _temporal_layer_coverage(ctx["assertions"], ctx["rules"]),
         },
+        "clause_coverage": _clause_coverage(ctx),
         "checks": [
             "canonical provenance helpers loaded",
             "source commit/content provenance present",
@@ -4168,6 +4552,7 @@ def tool_validate(req: dict[str, Any], version: dict[str, Any]) -> dict[str, Any
             "M2 change analysis tools available (chart.transform, chart.diff)",
             "M3 case practice tools available (case.search, case.get, case.reveal)",
             "M4 practice rubric and review available (practice.rubric/exercise/review)",
+            "classical clause layer available (exact quotes anchored to claims; draft status explicit)",
             "v0 agent tool contract available",
         ],
     }

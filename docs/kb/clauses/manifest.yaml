@@ -1,0 +1,6 @@
+version: 1
+name: clean-room-classical-clauses
+schema_version: 1
+files:
+- quanshu.yaml
+notes: Project-agent draft clause decomposition layer over exact public-domain source claims; not expert-reviewed.

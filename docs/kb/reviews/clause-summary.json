@@ -1,0 +1,16 @@
+{
+  "approved_record_count": 0,
+  "approved_target_count": 0,
+  "packet_hash": "96f14c3710adf5d40b8e2d23d67eb9ef457572db9e7fe6878cd23141c9115f0d",
+  "packet_version": "0.1.0",
+  "pending_target_count": 190,
+  "record_count": 0,
+  "rejected_record_count": 0,
+  "rejected_target_count": 0,
+  "review_status_counts": {
+    "draft": 190
+  },
+  "reviewed_target_count": 0,
+  "schema_version": 1,
+  "target_count": 190
+}

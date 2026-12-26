@@ -13,11 +13,15 @@ derived passages are included.
 - `claims/demo_claims.jsonl` — line-based source claims (demo only).
 - `knowledge/` — curated entries (`manifest.yaml`, `entries/*.yaml`) and assertions
   (`assertions/manifest.yaml`, `assertions/entries/*.yaml`), plus generated summaries.
+- `clauses/` — classical clause decomposition layer (`manifest.yaml`, `quanshu.yaml`,
+  `coverage.json`, `README.md`): exact quote + claim/line anchors + subject/condition/
+  outcome/caveats/review fields; all current clauses are draft/needs_review.
 - `rules/anshing/` — structured traditional calculation parameters (clean-room).
 - `rules/inference/` — minimal clean-room inference ruleset and sources.
 - `reviews/` — human/model review records (none in scaffold; add only after review).
 - `cases/ordinary/` — synthetic demo case; no real person or scraped personal data.
-- `index/` — generated SQLite index and `summary.json` (rebuild with `scripts.kb.index`).
+- `index/` — generated SQLite index and `summary.json` (rebuild with `scripts.kb.index`);
+  additive clause tables `clauses`, `clause_claims`, `clause_assertions`, `clause_rules`.
 - `sources/` — place project-authored or properly licensed source files here.
 
 ## BYO source import
@@ -60,13 +64,17 @@ The scaffold includes project-authored **draft** study material:
 - `PLAYBOOK` (`docs/kb/playbook_import.json`): 8 practical checklists (layer/pan/
   birth-time/semantic-review) + 5 assertions;
 - `QUANSHU` (`docs/kb/quanshu_import.json`): public-domain 《紫微斗數全書》卷一至卷三 imported from zh.wikisource.org — 89 sections / 2,085 lines / 459 chunked entries / 27 star-palace assertions; mixed traditional/simplified source, all draft; source URLs/revisions/license preserved in `docs/kb/sources/QUANSHU.meta.yaml`;
+- `clauses` (`docs/kb/clauses/quanshu.yaml`): additive classical clause layer — 190 project-agent draft clauses across 66 sections (57 star-Q&A/四化/輔佐煞曜, 56 十二宮, 27 大限/流年/太歲, 50 星垣/賦文/方法); 38 executable `condition_expr`, 27 linked to draft QUANSHU assertions, all `draft` + `semantic_review: needs_review`; exact quotes and line/claim anchors validated; review packet in `docs/kb/reviews/clause-packet.json`;
 - plus 5 synthetic demo cases and demo `KN-DEMO-001` / `DEMO-AS-001` / `DEMO-RULE-001`.
 
 All baseline/study-note entries, assertions and rules are `review_status: draft` and
 are **not** human-expert reviewed. Project-authored material is original generic
 structural summary; the `QUANSHU` work preserves a public-domain classical source text
 from Wikisource with attribution/revisions and remains draft pending human semantic
-curation. The material is intentionally conditional; it is a starting point, not a
+curation. Clause decomposition is an additive draft analysis layer: exact quotes are
+source text, while condition/outcome/caveats are derived draft fields; reviewed
+clauses require an approved hash-bound human/owner review record and cannot be
+self-approved by `reviewer_type: agent`. The material is intentionally conditional; it is a starting point, not a
 complete or expert-verified system. Verify edition/jurisdiction/license before public
 release; do not import modern annotated editions or translations without permission.
 

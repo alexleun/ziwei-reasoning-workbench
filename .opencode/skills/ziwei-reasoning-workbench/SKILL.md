@@ -17,7 +17,8 @@ other professional advice; redirect high-stakes decisions to qualified professio
 ## Corpus onboarding (no bundled full corpus)
 
 This clean-room repo does **not** bundle a complete Zi Wei Dou Shu corpus; only a
-generic draft baseline and synthetic demo are included. Before giving substantive
+generic draft baseline, synthetic demo and a public-domain 《紫微斗數全書》 import (plus
+its draft classical clause layer) are included. Before giving substantive
 knowledge-based readings, check `agent_tools validate` counts and `knowledge.search`
 results. If only `BASELINE`/`DEMO` content exists, tell the user that a real corpus is
 missing and follow `docs/AGENT_ONBOARDING.md`: ask for lawful public-domain,
@@ -34,8 +35,20 @@ Use the JSON CLI tools in `scripts.kb.agent_tools` (see `docs/TOOL_CONTRACT.md`)
 - `chart.transform` / `chart.diff` — 立極/四化/流曜/借星/relations/pairs/interactions and
   temporal or pan before/after deltas; missing layers return `layer_unavailable` (never
   silently fall back to natal).
-- `knowledge.search` / `knowledge.get` — entries/claims/passages and independent
-  assertions/rules with citations, pagination/cursors and quarantine exclusion.
+- `knowledge.search` / `knowledge.get` — entries/claims/passages, independent
+  assertions/rules and the additive classical `clause` kind with citations,
+  pagination/cursors and quarantine exclusion. Clause kind supports `work`,
+  `section_id`, `star`, `palace`, `sihua`, `layer`/`layer_scope`, `modality`,
+  `polarity`, `review_status`, `claim_id`/`assertion_id`/`rule_id`/`clause_id`, text
+  query and optional chart condition hints. Clause `quote` is exact source text;
+  `condition_text`/`outcome_text`/`notes`/`caveats` are derived draft fields that
+  still need human/owner semantic review; cite `[clause_id]` only for existing
+  clauses. Clause `condition_match` is structural-only (`not_evaluable` when there is
+  no `condition_expr`), never semantic support. Preserve Wikisource source URL/
+  revision/public-domain attribution and caveats; do not treat archaic/fatalistic
+  source wording as fixed prediction or modern advice. `knowledge.search` kind=clause
+  filters include `modality`/`polarity`/`section_id`; `knowledge.get kind=clause`
+  returns the full clause, exact source claim passage, source anchor and linked IDs.
   Multi-term search tries strict all-terms first; if zero results it returns a
   deterministic partial-match fallback with `page_info.match_mode="any_terms_fallback"`,
   `partial_match=true`, `query_terms`, per-item `matched_terms` and a no-results hint
@@ -70,7 +83,8 @@ Use the JSON CLI tools in `scripts.kb.agent_tools` (see `docs/TOOL_CONTRACT.md`)
   objects with one of `id`/`description`/`text`/`unknown`; `insufficient` hypotheses
   need a non-empty `missing_evidence` list; `inferences` use non-empty
   `premise_ids`/`evidence_ids`/`references` to declared evidence IDs; citations are
-  `[entry_id/claim_id]` or `[rule_id]` strings/lists. `source_premises` require
+  `[entry_id/claim_id]`, `[rule_id]` or `[clause_id]` strings/lists (IDs must exist;
+  clause citations validate only existing clauses). `source_premises` require
   non-empty `review_status` and premise/statement/quotation/caveat text. For every
   source premise with a structural `condition_match=matched`, record an explicit
   `semantic_review` object (`status` accepted/rejected/needs_review plus non-empty

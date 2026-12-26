@@ -17,7 +17,7 @@ until the owner explicitly approves the release.
 - [ ] Safety policy (`docs/SAFETY.md`) and privacy policy (`docs/PRIVACY.md`) reviewed;
       public disclaimer visible in README/UI ("research/learning/self-reflection,
       not professional advice, not expert system, no accuracy claim").
-- [ ] Human/owner qualitative review of a small representative sample; no claim of
+- [ ] Human/owner qualitative review of a small representative sample (including classical clause quotes/fields and source attribution); no claim of
       expert-level accuracy or independent validation.
 - [ ] Tests/validators pass: `python3 -m scripts.check full`.
 - [ ] BYO import tested with a synthetic source and rights/license checks.
@@ -30,6 +30,7 @@ until the owner explicitly approves the release.
 
 - Clean-room engine/tools/skill/docs/tests.
 - Synthetic demo KB and case.
+- Public-domain 《紫微斗數全書》 import (Wikisource attribution/revisions/licence metadata) plus 190 draft classical clauses and coverage/review packet; all clauses remain draft/needs_review pending human/owner review.
 - BYO source importer requiring `rights_confirmed: true` and non-empty `license`.
 - Safety/privacy/public-preview docs.
 - No public remote, deployment, telemetry or public announcement.

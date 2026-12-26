@@ -44,8 +44,8 @@ cat request.json | python3 -m scripts.kb.agent_tools chart.state
     "knowledge_version": "0.1.0",
     "assertion_version": "0.1.0",
     "inference_ruleset_version": "0.3.0",
-    "knowledge_index_schema_version": 2,
-    "knowledge_index_version": "2.0.0",
+    "knowledge_index_schema_version": 3,
+    "knowledge_index_version": "2.1.0",
     "index_hash": "2566..."
   },
   "provenance": {
@@ -235,28 +235,37 @@ relation/borrow lists (same `delta_hash`/`evidence_id`). Missing layer returns
 
 ### `knowledge.search`
 
-Kind: `entry` (default), `claim`, `passage`, `assertion`, `rule`. Filters:
+Kind: `entry` (default), `claim`, `passage`, `assertion`, `rule`, `clause`. Filters:
 `query`/`q` (≤1,000 chars), `palace`, `star`, `sihua`, `relation`, `domain`,
-`work`, `entry_id`, `claim_id`, `assertion_id`, `rule_id`, `condition_field`/`fact`
-(assertion/rule only), `layer`/`layer_scope` (assertion/rule only),
+`work`, `section_id`, `entry_id`, `claim_id`, `assertion_id`, `rule_id`,
+`clause_id`, `condition_field`/`fact` (assertion/rule/clause), `layer`/
+`layer_scope` (assertion/rule/clause), `modality`, `polarity` (clause),
 `review_status`, `limit`, `cursor`, `max_bytes`, plus optional `chart`/
 absolute `chart_file` path and `chart_layer` (default `layer` or `natal`) for
 condition-aware matching hints.
 
-Assertions and rules are searched independently by ID, condition fields,
-palace/star/sihua/relation or text. When `chart` is supplied, assertion/rule items
-include `condition_match` (`status`: `matched`/`unmatched`/`unknown`/
-`requires_palace`/`out_of_layer_scope`, `layer_in_scope`, `layer`, `palace_used`,
-compact `evidence`, plus `semantic_review_required:true` and a deterministic
-`semantic_caveat`); matched in-scope items rank higher; `{palace}` conditions
-return `requires_palace` unless `palace` is supplied. `matched` is structural
-condition evaluation only — it does not verify the rule's textual star/subject,
-gender applicability, layer scope or semantic support, and the status legend says
-so. Quarantined entries and claims/assertions/rules linked only to them are
-excluded from results/counts; direct `knowledge.get` returns `quarantined`.
+Assertions, rules and clauses are searched independently by ID, condition fields,
+palace/star/sihua/relation/section or text. Clause search adds filters `section_id`,
+`clause_id`, `modality`, `polarity`; clause items carry exact `quote` + `claim_id`/
+line/source anchors, `subject` (stars/palaces/sihua/layer_scope), `condition_text`,
+optional executable `condition_expr`, `outcome_text`/`outcome_tags`, `caveats`,
+`notes`, `semantic_review`, `review_status`, linked `assertion_ids`/`rule_ids`,
+`source_anchor`, `provenance` and citation `[clause_id]`. Clause `condition_expr` is
+optional: qualitative clauses keep `condition_text` only and return
+`condition_match.status="not_evaluable"` when a chart is supplied. When `chart` is
+supplied, assertion/rule/clause items include `condition_match` (`status`:
+`matched`/`unmatched`/`unknown`/`requires_palace`/`out_of_layer_scope`/
+`not_evaluable`, `layer_in_scope`, `layer`, `palace_used`, compact `evidence`, plus
+`semantic_review_required:true` and a deterministic `semantic_caveat`); matched
+in-scope items rank higher; `{palace}` conditions return `requires_palace` unless
+`palace` is supplied. `matched` is structural condition evaluation only — it does
+not verify the rule/clause textual star/subject, gender applicability, layer scope
+or semantic support, and the status legend says so. Quarantined entries and
+claims/assertions/rules linked only to them are excluded from results/counts;
+direct `knowledge.get` returns `quarantined`.
 
 Results include deterministic ranking/tie-break, `matched_fields`, citations
-(`[entry_id/claim_id]` or `[rule_id]`), `review_status`/`status_label`, clearer
+(`[entry_id/claim_id]`, `[rule_id]` or `[clause_id]`), `review_status`/`status_label`, clearer
 `reviewed`/`draft`/`status_group`/`status_note` labels plus top-level
 `status_legend`, source anchor, provenance, `evidence_id` and `version_hash`.
 Entry cards include `relevant_passages` (fuller query-scored passages; up to 4
@@ -278,10 +287,14 @@ An item/response that cannot fit `max_bytes` fails `budget_exceeded` with
 
 ### `knowledge.get`
 
-Request: `kind` (`entry`/`claim`/`passage`/`assertion`/`rule`), `id` (or
-kind-specific ID field), optional `max_bytes` (default **131,072**). Returns
-complete record/passages/citations/provenance/evidence ID. Missing → `not_found`;
-quarantined material → `quarantined`. If the response exceeds `max_bytes`,
+Request: `kind` (`entry`/`claim`/`passage`/`assertion`/`rule`/`clause`), `id` (or
+kind-specific ID field, including `clause_id`), optional `max_bytes` (default
+**131,072**). Returns complete record/passages/citations/provenance/evidence ID.
+For `kind="clause"` it returns the full clause record, exact source claim passage
+(`passages`/`source_passage`), claim/line/source anchors plus `source_url`/
+`source_revision`, linked `assertion_ids`/`rule_ids`, semantic review state and
+`[clause_id]` citation. Exact quote text and derived draft condition/outcome fields
+remain separate. Missing → `not_found`; quarantined material → `quarantined`. If the response exceeds `max_bytes`,
 returns `budget_exceeded` with `scope="per_response_max_bytes"`,
 `not_session_budget=true`, `required_bytes`, `max_bytes`, `suggested_max_bytes`,
 `retryable`, `max_allowed_max_bytes` and `retry_hint`; retry with the suggested
@@ -470,7 +483,7 @@ Request `{"output": {...}}` with required layers:
 - `chart_facts`: `{evidence_id, fact|statement, provenance}`
 - `source_premises`: `{evidence_id, citation|citations, review_status, premise|statement|quotation|caveat text, provenance}`; citations
   checked against index (`[entry_id/claim_id]` must exist/belong; `[rule_id]`/
-  assertion/claim IDs must exist and not be quarantined). Optional `semantic_review`
+  `[clause_id]`/assertion/claim IDs must exist and not be quarantined). Optional `semantic_review`
   is a non-empty string or object with non-empty `status` (recommended
   `accepted`/`rejected`/`needs_review`) plus `note`/`reason`/`rejection_reason` text;
   per-premise `condition_match_review`/`application_note` text also counts as a
@@ -532,6 +545,11 @@ not a replacement for the Agent CLI contract.
   review status, plus `temporal_layers` per-layer assertion/rule counts,
   layers without assertions/rules and deterministic warnings) so temporal source
   gaps are visible without claiming semantic verification or layer inactivity.
+  It also reports `counts.clauses_active`/`clauses_total` and `clause_coverage`
+  (total, review/semantic-review breakdowns, per-work claims/sections/clauses
+  coverage, covered sections with linked assertion/rule IDs, uncovered section
+  count, `condition_expr_count`, linked/unlinked counts and deterministic
+  `orphan_links` diagnostics) — coverage visibility only, not expert review.
 - `benchmark` — measures representative chart/state/render/transform/diff/knowledge/
   case calls (`iterations`, `warmup`) and returns latency/result-byte metrics;
   latency is diagnostic and not a deterministic tool output.

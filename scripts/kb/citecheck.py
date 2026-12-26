@@ -13,7 +13,7 @@ class CitationError(RuntimeError):
     pass
 
 
-def _packet_index(packet: dict[str, Any]) -> tuple[dict[str, set[str]], set[str]]:
+def _packet_index(packet: dict[str, Any]) -> tuple[dict[str, set[str]], set[str], set[str]]:
     entry_claims: dict[str, set[str]] = {}
     for entry in packet.get("entries") or []:
         if not isinstance(entry, dict):
@@ -30,7 +30,12 @@ def _packet_index(packet: dict[str, Any]) -> tuple[dict[str, set[str]], set[str]
         for r in (packet.get("rules") or [])
         if isinstance(r, dict) and r.get("rule_id")
     }
-    return entry_claims, rule_ids
+    clause_ids = {
+        str(c.get("clause_id"))
+        for c in (packet.get("clauses") or [])
+        if isinstance(c, dict) and c.get("clause_id")
+    }
+    return entry_claims, rule_ids, clause_ids
 
 
 HYPOTHESIS_HEADING_KEYWORDS = (
@@ -47,7 +52,7 @@ def _is_hypothesis_heading(title: str) -> bool:
 
 
 def check_response(packet: dict[str, Any], response_text: str) -> list[str]:
-    entry_claims, rule_ids = _packet_index(packet)
+    entry_claims, rule_ids, clause_ids = _packet_index(packet)
     errors: list[str] = []
     in_hypothesis = False
     hypothesis_level: int | None = None
@@ -95,10 +100,10 @@ def check_response(packet: dict[str, Any], response_text: str) -> list[str]:
                     else:
                         valid_count += 1
                 else:
-                    if item in rule_ids:
+                    if item in rule_ids or item in clause_ids:
                         valid_count += 1
                     else:
-                        errors.append(f"line {lineno}: unknown or packet-external rule_id {item}")
+                        errors.append(f"line {lineno}: unknown or packet-external rule_id/clause_id {item}")
         if in_hypothesis:
             if hypothesis_tag_count == 0 and valid_count == 0:
                 errors.append(

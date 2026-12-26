@@ -24,7 +24,8 @@ RULE_SUMMARY_PATH = REVIEWS_DIR / "rule-summary.json"
 SEED_RULES_PATH = ROOT / "docs/kb/rules/inference/rules.yaml"
 RECORDS_DIR = REVIEWS_DIR / "records"
 ALLOWED_DECISIONS = {"approved", "rejected"}
-ALLOWED_TARGET_KINDS = {"assertion", "rule"}
+ALLOWED_TARGET_KINDS = {"assertion", "rule", "clause"}
+ALLOWED_REVIEWER_TYPES = {"agent", "human", "owner"}
 ALLOWED_RECORD_KEYS = {
     "schema_version",
     "review_id",
@@ -34,6 +35,7 @@ ALLOWED_RECORD_KEYS = {
     "targets",
     "notes",
     "checks",
+    "reviewer_type",
 }
 CORE_ASSERTION_FIELDS = (
     "assertion_id",
@@ -166,6 +168,8 @@ def validate_record_format(record: Any, idx: int = 0) -> list[str]:
         errors.append(f"{rid}: reviewed_at must be YYYY-MM-DD string")
     if record.get("decision") not in ALLOWED_DECISIONS:
         errors.append(f"{rid}: invalid decision {record.get('decision')!r}")
+    if "reviewer_type" in record and record.get("reviewer_type") not in ALLOWED_REVIEWER_TYPES:
+        errors.append(f"{rid}: invalid reviewer_type {record.get('reviewer_type')!r}")
     if not isinstance(record.get("notes"), str) or not record.get("notes", "").strip():
         errors.append(f"{rid}: notes must be non-empty string")
     checks = record.get("checks")
@@ -176,6 +180,14 @@ def validate_record_format(record: Any, idx: int = 0) -> list[str]:
         errors.append(f"{rid}: targets must be non-empty list")
         return errors
     seen: set[tuple[str, str]] = set()
+    has_clause_target = any(
+        isinstance(target, dict) and target.get("kind") == "clause"
+        for target in targets
+    )
+    if has_clause_target and record.get("reviewer_type") not in ALLOWED_REVIEWER_TYPES:
+        errors.append(
+            f"{rid}: clause review records require reviewer_type in {sorted(ALLOWED_REVIEWER_TYPES)}"
+        )
     for tidx, target in enumerate(targets):
         label = f"{rid}: targets[{tidx}]"
         if not isinstance(target, dict):
@@ -206,6 +218,7 @@ def _is_default_reviews_dir(directory: Path | str | None = None) -> bool:
 
 
 def target_hash_index() -> dict[tuple[str, str], str]:
+    from scripts.kb import clauses as clauses_mod
     from scripts.kb import index as index_mod
 
     assertions = index_mod.load_assertions_catalog()
@@ -217,6 +230,16 @@ def target_hash_index() -> dict[tuple[str, str], str]:
     for rule in rules:
         if isinstance(rule, dict) and rule.get("rule_id"):
             index[("rule", str(rule["rule_id"]))] = rule_content_hash(rule)
+    try:
+        clause_records = index_mod.load_clauses_catalog()
+    except Exception:  # noqa: BLE001
+        try:
+            clause_records = clauses_mod.load_clauses()
+        except Exception:  # noqa: BLE001
+            clause_records = []
+    for clause in clause_records:
+        if isinstance(clause, dict) and clause.get("clause_id"):
+            index[("clause", str(clause["clause_id"]))] = clauses_mod.clause_content_hash(clause)
     return index
 
 
@@ -283,6 +306,7 @@ def build_review_lookup(
                 "decision": rec.get("decision"),
                 "content_hash": target.get("content_hash"),
                 "reviewer": rec.get("reviewer"),
+                "reviewer_type": rec.get("reviewer_type"),
             })
     return lookup
 
@@ -296,10 +320,17 @@ def validate_reviewed_item(
 ) -> list[str]:
     if kind not in ALLOWED_TARGET_KINDS:
         return [f"invalid reviewed target kind {kind!r}"]
-    item_id = item.get("assertion_id") if kind == "assertion" else item.get("rule_id")
-    content_hash = (
-        assertion_content_hash(item) if kind == "assertion" else rule_content_hash(item)
-    )
+    if kind == "assertion":
+        item_id = item.get("assertion_id")
+        content_hash = assertion_content_hash(item)
+    elif kind == "rule":
+        item_id = item.get("rule_id")
+        content_hash = rule_content_hash(item)
+    else:
+        from scripts.kb import clauses as clauses_mod
+
+        item_id = item.get("clause_id")
+        content_hash = clauses_mod.clause_content_hash(item)
     if review_lookup is None:
         try:
             records = review_records if review_records is not None else load_review_records()
@@ -314,6 +345,10 @@ def validate_reviewed_item(
                 errors.append(f"{item_id}: review {rid} content_hash mismatch")
             elif not isinstance(entry.get("reviewer"), str) or not entry.get("reviewer", "").strip():
                 errors.append(f"{item_id}: review {rid} missing reviewer")
+            elif kind == "clause" and entry.get("reviewer_type") not in {"human", "owner"}:
+                errors.append(
+                    f"{item_id}: review {rid} reviewer_type must be human or owner to mark a clause reviewed"
+                )
             else:
                 return []
         else:
@@ -734,6 +769,19 @@ def validate_reviews(
         if isinstance(rule, dict) and rule.get("review_status") == "reviewed":
             errors.extend(
                 validate_reviewed_item("rule", rule, review_records=records, review_lookup=review_lookup)
+            )
+    try:
+        from scripts.kb import clauses as clauses_mod
+
+        clause_items = (
+            index_mod.load_clauses_catalog() if load_index else clauses_mod.load_clauses()
+        )
+    except Exception:  # noqa: BLE001
+        clause_items = []
+    for clause in clause_items:
+        if isinstance(clause, dict) and clause.get("review_status") == "reviewed":
+            errors.extend(
+                validate_reviewed_item("clause", clause, review_records=records, review_lookup=review_lookup)
             )
     if formal and load_index:
         if summary.get("approved_target_count", 0) < 20:

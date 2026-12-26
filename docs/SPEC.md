@@ -23,7 +23,7 @@ Project 2.0 starts fresh from this specification. Project 1.0 research artefacts
 ### 2.1 Goals
 
 1. Provide a reliable deterministic chart engine supporting 天盤 / 地盤 / 人盤 and natal and temporal layers.
-2. Make the curated source corpus searchable at entry/claim/assertion/rule/passage level with provenance.
+2. Make the curated source corpus searchable at entry/claim/assertion/rule/passage/clause level with provenance.
 3. Expose a stable, agent-callable tool interface for repeated querying during one reasoning session.
 4. Make the case corpus available as **practice and analogy material** for reasoning, not as a prediction-label training set.
 5. Define a traditional whole-chart reasoning skill: whole-chart observation, 立極, layer/pan change analysis, competing hypotheses, falsifiers and conditional direction conclusions.
@@ -76,7 +76,7 @@ The system is currently built and run locally for the project owner's research a
 | Human owner / master | Defines questions, selects case practice, reviews and interprets results, decides how to use them |
 | AI Agent | Calls tools iteratively, observes chart/source/case evidence, forms/revises hypotheses and writes structured analysis |
 | Deterministic engine | Computes chart/state/transform/diff/SVG and returns reproducible facts |
-| Knowledge layer | Supplies source passages, claims, assertions and rules with provenance/status |
+| Knowledge layer | Supplies source passages, claims, clause decompositions, assertions and rules with provenance/status |
 | Case layer | Supplies reference/practice cases with metadata and limitations |
 | Workbench | Gives the owner a visual/debug view of the same deterministic outputs |
 
@@ -125,7 +125,7 @@ The loop may call tools many times. A single call must not be required to retrie
 ### 5.1 Components
 
 1. **Engine (`zwds/`)**: chart casting (`zwds.chart`), state snapshots (`zwds.state`), transformation operators (`zwds.transform`), SVG rendering (`zwds.render`).
-2. **Knowledge layer (`docs/kb/`, `scripts.kb.*`)**: curated source entries, claims, assertions, rules, SQLite derived index and retrieval/consultation modules.
+2. **Knowledge layer (`docs/kb/`, `scripts.kb.*`)**: curated source entries, claims, assertions, rules, an additive classical clause decomposition layer (`docs/kb/clauses/`, `scripts.kb.clauses`), SQLite derived index and retrieval/consultation modules.
 3. **Case layer (`docs/kb/cases/`)**: ordinary case corpus and biography case corpus, with source/provenance/quality metadata.
 4. **Tool layer**: Agent-callable JSON/CLI interfaces for chart, knowledge, case practice and session evidence.
 5. **Skill layer (`.opencode/skills/` and prompts)**: reasoning protocol and output contract for the Agent.
@@ -152,14 +152,48 @@ The loop may call tools many times. A single call must not be required to retrie
 
 ### FR-3 Knowledge corpus and retrieval
 
-- Preserve the curated source corpus: 575 knowledge entries (draft), 10,994 claims (zero unclassified), 549 active reviewed assertions, 2,259 reviewed computational rules and 35 quarantined entries, with source anchors and provenance.
+- Preserve the curated clean-room corpus with source anchors and provenance: current
+  committed state has 773 entries, 2,399 claims, 293 assertions and 27 rules (all
+  project-authored/imported draft unless explicitly reviewed), plus 5 synthetic demo
+  cases. The public-domain 《紫微斗數全書》 (Wikisource 卷一至卷三) originally imported
+  has 89 sections / 2,085 claims / 459 chunked entries / 27 draft assertions with
+  source URLs, revision IDs and licence metadata preserved. Do not claim expert
+  validation or prediction accuracy.
+- Provide an additive **classical clause decomposition layer** over exact source
+  claims (`docs/kb/clauses/`; `scripts.kb.clauses`):
+  - each clause carries `clause_id`, `work`, `section_id`, `claim_id`, exact `quote`
+    substring of the claim, line anchors, `source_url`/`source_revision`, `subject`
+    (stars/palaces/sihua/layer_scope), `condition_text`, optional executable
+    `condition_expr`, `outcome_text`, `outcome_tags`, `modality`, `polarity`,
+    `caveats`, `notes`, draft/reviewed/rejected status, `semantic_review` and
+    optional assertion/rule links;
+  - validation rejects fabricated/misanchored quotes, bad claim/section/source
+    metadata, invalid conditions, duplicate IDs, orphan links, rejected clauses
+    linked as support and forbidden fixed-prediction/accuracy fields; `reviewed`
+    requires an approved hash-bound human/owner review record (agent reviewer type
+    alone cannot mark reviewed); raw source/claims/entries/assertions/rules are never
+    overwritten;
+  - current QUANSHU batch: 190 draft clauses across 66 sections (57 star Q&A/四化/
+    輔佐煞曜, 56 十二宮, 27 大限/流年/太歲, 50 星垣/賦文/方法), 38 with executable
+    `condition_expr`; all `draft` + `needs_review`, review packet generated, gaps
+    visible in `docs/kb/clauses/coverage.json`; do not bulk-convert every claim into a
+    rule.
 - Provide search over:
-  - entries/claims/passages by text, palace, star, sihua, relation, domain, work, entry_id, claim_id;
-  - assertions and rules independently by ID, condition fields, palace/star, or text (not only as a side-effect of selected entries).
-- Distinguish entry draft, reviewed assertion/rule and quarantined status in output metadata; quarantined entries and linked assertions/rules must be excluded by default.
+  - entries/claims/passages by text, palace, star, sihua, relation, domain, work, section_id, entry_id, claim_id;
+  - assertions and rules independently by ID, condition fields, palace/star, or text (not only as a side-effect of selected entries);
+  - clauses by `work`, `section_id`, `star`, `palace`, `sihua`, `layer`/
+    `layer_scope`, `modality`, `polarity`, `review_status`, `claim_id`/`assertion_id`/
+    `rule_id`/`clause_id`, text query and optional chart `condition_match`
+    (`not_evaluable` when no `condition_expr`; structural-only, never semantic).
+- Distinguish entry/clause draft, reviewed assertion/rule/clause, rejected clause and
+  quarantined status in output metadata; quarantined entries and linked
+  assertions/rules must be excluded by default.
 - Paginate results with explicit cursor, limits, `truncated` state and total/remaining metadata.
-- Preserve source citations (`[entry_id/claim_id]`, `[rule_id]`) for every returned evidence item.
-- Expose a `knowledge.get`-style lookup for complete passages/records.
+- Preserve source citations (`[entry_id/claim_id]`, `[rule_id]`, `[clause_id]`) for
+  every returned evidence item; clause quotes stay separate from derived draft
+  analysis and public-domain attribution/revision metadata remains visible.
+- Expose a `knowledge.get`-style lookup for complete passages/records/clauses
+  (including source passage, source anchor, provenance and linked IDs).
 
 ### FR-4 Case corpus and practice retrieval
 
@@ -211,7 +245,7 @@ The loop may call tools many times. A single call must not be required to retrie
 - Use the case corpus to create reasoning exercises: cast the case chart, ask neutral direction/possibility questions, let the Agent produce structured analysis, then compare with source principles and case facts for error analysis.
 - Error taxonomy should cover missed palaces, wrong layer/pan handling, single-signal judgement, citation/source mismatch, overclaim, ignored counter-evidence, insufficient hypotheses, semantic-review/birth-time guardrail gaps and duplicate/validation diagnostics.
 - Practice diagnostics distinguish structural friction from semantic/qualitative review; they never become accuracy, hit-rate or quality scores.
-- Knowledge layer-scope/temporal coverage gaps are reported explicitly (`agent_tools validate` and search `layer_filter_coverage`); absence of curated temporal records is a source gap, not evidence that a layer has no effect.
+- Knowledge layer-scope/temporal and clause coverage gaps are reported explicitly (`agent_tools validate` `knowledge_layer_scope_coverage`/`clause_coverage`, clause `coverage.json` and search `layer_filter_coverage`); absence of curated records/clauses is a source gap, not evidence that a layer has no effect or that a classical statement is irrelevant.
 - Improvements feed back into skill instructions, retrieval/ranking configuration, case metadata and tool usability.
 - No neural weight training/fine-tuning is part of this process.
 
@@ -219,9 +253,11 @@ The loop may call tools many times. A single call must not be required to retrie
 
 | Component | Source/status | Treatment |
 |---|---|---|
-| Knowledge entries | Curated from source books; currently `draft` | Source premise with citations; not "verified truth" |
-| Active assertions | `reviewed` (AI-assisted campaign) | Computational reference with provenance |
-| Computational rules | `reviewed` | Rule evidence / reference; not prediction |
+| Knowledge entries | Project-authored or clean-room imported source; currently `draft` | Source premise with citations; not "verified truth" |
+| Public-domain source (QUANSHU) | Wikisource Qing-dynasty text; attribution/revision/licence metadata preserved | Raw source/claims/entries; mixed-script draft; verify edition/jurisdiction before public release |
+| Classical clauses | Project-agent decomposition over exact source quotes; currently `draft`/`needs_review` | Exact quote + draft analytical fields; reviewed requires hash-bound human/owner record; no expert/accuracy claim |
+| Assertions | Project-authored/imported; currently `draft` | Computational reference with provenance |
+| Computational rules | Project-authored; currently `draft` | Rule evidence / reference; not prediction |
 | Quarantined entries | Excluded | Not searchable/citable; linked assertions/rules excluded |
 | Ordinary cases | Public self-reported cases | Practice/analogy only; provenance/limitations recorded |
 | Biography cases | Non-astrology historical sources | Separate provenance partition; small reference set |

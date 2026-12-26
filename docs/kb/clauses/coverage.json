@@ -1,0 +1,1392 @@
+{
+  "by_section": {
+    "AUXILIARY": {
+      "by_review_status": {},
+      "claims_total": 14,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "輔佐煞曜實用觀察筆記",
+      "work": "STUDYNOTES"
+    },
+    "CHECKLIST": {
+      "by_review_status": {},
+      "claims_total": 8,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "實用檢查清單",
+      "work": "PLAYBOOK"
+    },
+    "CONCEPTS": {
+      "by_review_status": {},
+      "claims_total": 6,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "推理概念與界線",
+      "work": "BASELINE"
+    },
+    "DEMO-001": {
+      "by_review_status": {},
+      "claims_total": 1,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "Demo structural note",
+      "work": "DEMO"
+    },
+    "HINTS": {
+      "by_review_status": {},
+      "claims_total": 48,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "四化落宮條件提示",
+      "work": "SIHUA_HINTS"
+    },
+    "LAYERS": {
+      "by_review_status": {},
+      "claims_total": 7,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "時間層與盤別實用筆記",
+      "work": "STUDYNOTES"
+    },
+    "MATRIX": {
+      "by_review_status": {},
+      "claims_total": 168,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "十二宮主星組合筆記",
+      "work": "COMBOS"
+    },
+    "METHOD": {
+      "by_review_status": {},
+      "claims_total": 6,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "推理方法與界線筆記",
+      "work": "STUDYNOTES"
+    },
+    "PALACES": {
+      "by_review_status": {},
+      "claims_total": 12,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "十二宮基本觀察位",
+      "work": "BASELINE"
+    },
+    "PALACE_DETAIL": {
+      "by_review_status": {},
+      "claims_total": 12,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "十二宮實用觀察筆記",
+      "work": "STUDYNOTES"
+    },
+    "STARS": {
+      "by_review_status": {},
+      "claims_total": 14,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "十四主星基本象徵",
+      "work": "BASELINE"
+    },
+    "STAR_DETAIL": {
+      "by_review_status": {},
+      "claims_total": 14,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "十四主星實用觀察筆記",
+      "work": "STUDYNOTES"
+    },
+    "TRANSFORMS": {
+      "by_review_status": {},
+      "claims_total": 4,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "四化實用觀察筆記",
+      "work": "STUDYNOTES"
+    },
+    "V1-001": {
+      "by_review_status": {},
+      "claims_total": 2,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "羅序",
+      "work": "QUANSHU"
+    },
+    "V1-002": {
+      "by_review_status": {
+        "draft": 10
+      },
+      "claims_total": 46,
+      "clauses": 10,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "太微賦",
+      "work": "QUANSHU"
+    },
+    "V1-003": {
+      "by_review_status": {
+        "draft": 5
+      },
+      "claims_total": 32,
+      "clauses": 5,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "形性賦",
+      "work": "QUANSHU"
+    },
+    "V1-004": {
+      "by_review_status": {
+        "draft": 3
+      },
+      "claims_total": 8,
+      "clauses": 3,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "星垣論",
+      "work": "QUANSHU"
+    },
+    "V1-005": {
+      "by_review_status": {
+        "draft": 5
+      },
+      "claims_total": 13,
+      "clauses": 5,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "斗數準繩",
+      "work": "QUANSHU"
+    },
+    "V1-006": {
+      "by_review_status": {
+        "draft": 5
+      },
+      "claims_total": 20,
+      "clauses": 5,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "斗數發微論",
+      "work": "QUANSHU"
+    },
+    "V1-007": {
+      "by_review_status": {
+        "draft": 4
+      },
+      "claims_total": 20,
+      "clauses": 4,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "重補斗數彀率",
+      "work": "QUANSHU"
+    },
+    "V1-008": {
+      "by_review_status": {
+        "draft": 5
+      },
+      "claims_total": 34,
+      "clauses": 5,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "增補太微賦",
+      "work": "QUANSHU"
+    },
+    "V1-010": {
+      "by_review_status": {
+        "draft": 4
+      },
+      "claims_total": 27,
+      "clauses": 4,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V1-010"
+      ],
+      "linked_rule_ids": [],
+      "title": "問紫微所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-011": {
+      "by_review_status": {
+        "draft": 3
+      },
+      "claims_total": 9,
+      "clauses": 3,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V1-011"
+      ],
+      "linked_rule_ids": [],
+      "title": "問天機所主如何？",
+      "work": "QUANSHU"
+    },
+    "V1-012": {
+      "by_review_status": {
+        "draft": 3
+      },
+      "claims_total": 9,
+      "clauses": 3,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V1-012"
+      ],
+      "linked_rule_ids": [],
+      "title": "問太陽所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-013": {
+      "by_review_status": {
+        "draft": 3
+      },
+      "claims_total": 2,
+      "clauses": 3,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V1-013"
+      ],
+      "linked_rule_ids": [],
+      "title": "問武曲星所主為何？",
+      "work": "QUANSHU"
+    },
+    "V1-014": {
+      "by_review_status": {
+        "draft": 2
+      },
+      "claims_total": 2,
+      "clauses": 2,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V1-014"
+      ],
+      "linked_rule_ids": [],
+      "title": "問天同星所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-015": {
+      "by_review_status": {
+        "draft": 2
+      },
+      "claims_total": 3,
+      "clauses": 2,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V1-015"
+      ],
+      "linked_rule_ids": [],
+      "title": "問廉貞所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-016": {
+      "by_review_status": {
+        "draft": 2
+      },
+      "claims_total": 5,
+      "clauses": 2,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V1-016"
+      ],
+      "linked_rule_ids": [],
+      "title": "問天府所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-017": {
+      "by_review_status": {
+        "draft": 2
+      },
+      "claims_total": 2,
+      "clauses": 2,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V1-017"
+      ],
+      "linked_rule_ids": [],
+      "title": "問太陰星所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-018": {
+      "by_review_status": {
+        "draft": 2
+      },
+      "claims_total": 3,
+      "clauses": 2,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V1-018"
+      ],
+      "linked_rule_ids": [],
+      "title": "問貪狼所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-019": {
+      "by_review_status": {
+        "draft": 2
+      },
+      "claims_total": 2,
+      "clauses": 2,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V1-019"
+      ],
+      "linked_rule_ids": [],
+      "title": "問巨門所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-020": {
+      "by_review_status": {
+        "draft": 2
+      },
+      "claims_total": 5,
+      "clauses": 2,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V1-020"
+      ],
+      "linked_rule_ids": [],
+      "title": "問天相星所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-021": {
+      "by_review_status": {
+        "draft": 2
+      },
+      "claims_total": 6,
+      "clauses": 2,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V1-021"
+      ],
+      "linked_rule_ids": [],
+      "title": "問天梁星所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-022": {
+      "by_review_status": {
+        "draft": 2
+      },
+      "claims_total": 5,
+      "clauses": 2,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V1-022"
+      ],
+      "linked_rule_ids": [],
+      "title": "問七殺星所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-023": {
+      "by_review_status": {
+        "draft": 2
+      },
+      "claims_total": 2,
+      "clauses": 2,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V1-023"
+      ],
+      "linked_rule_ids": [],
+      "title": "問破軍所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-024": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 4,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "問文昌星所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-025": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 3,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "问文曲星所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-026": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 5,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "问流年昌曲若何？",
+      "work": "QUANSHU"
+    },
+    "V1-027": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 1,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "问左辅所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-028": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 6,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "问右弼所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-029": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 4,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "问天魁天钺星所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-030": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 7,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "问禄存星所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-031": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 1,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "问天马星所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-032": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 1,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "问化禄星所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-033": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 1,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "问化权星所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-034": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 1,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "问化科星所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-035": {
+      "by_review_status": {
+        "draft": 2
+      },
+      "claims_total": 2,
+      "clauses": 2,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "问化忌星所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-036": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 1,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "问擎羊星所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-037": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 1,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "问陀罗星所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-038": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 6,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "羊陀二星总论",
+      "work": "QUANSHU"
+    },
+    "V1-039": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 7,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "问火星所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-040": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 8,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "问铃星所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-041": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 4,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "羊陀火铃四星总论",
+      "work": "QUANSHU"
+    },
+    "V1-042": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 3,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "问天空地劫所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-043": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 2,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "问天伤天使所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-044": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 5,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "问天刑星所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-045": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 5,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "问天姚星所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-046": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 1,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "问天哭天虚二星所主若何？",
+      "work": "QUANSHU"
+    },
+    "V1-047": {
+      "by_review_status": {
+        "draft": 8
+      },
+      "claims_total": 84,
+      "clauses": 8,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "斗数骨髓赋",
+      "work": "QUANSHU"
+    },
+    "V1-048": {
+      "by_review_status": {
+        "draft": 5
+      },
+      "claims_total": 67,
+      "clauses": 5,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "女命骨髓赋",
+      "work": "QUANSHU"
+    },
+    "V1-049": {
+      "by_review_status": {},
+      "claims_total": 10,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "定富贵贫贱十等论",
+      "work": "QUANSHU"
+    },
+    "V1-050": {
+      "by_review_status": {},
+      "claims_total": 12,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "十二宫诸星得地合格诀",
+      "work": "QUANSHU"
+    },
+    "V1-051": {
+      "by_review_status": {},
+      "claims_total": 9,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "十二宫诸星失陷破格诀",
+      "work": "QUANSHU"
+    },
+    "V1-052": {
+      "by_review_status": {},
+      "claims_total": 10,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "十二宫诸星得地富贵论",
+      "work": "QUANSHU"
+    },
+    "V1-053": {
+      "by_review_status": {},
+      "claims_total": 6,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "十二宫诸星失陷贫贱论",
+      "work": "QUANSHU"
+    },
+    "V1-054": {
+      "by_review_status": {},
+      "claims_total": 6,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "定富局",
+      "work": "QUANSHU"
+    },
+    "V1-055": {
+      "by_review_status": {},
+      "claims_total": 27,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "定贵局",
+      "work": "QUANSHU"
+    },
+    "V1-056": {
+      "by_review_status": {},
+      "claims_total": 8,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "定贫贱局",
+      "work": "QUANSHU"
+    },
+    "V1-057": {
+      "by_review_status": {},
+      "claims_total": 8,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "定杂局",
+      "work": "QUANSHU"
+    },
+    "V2-058": {
+      "by_review_status": {},
+      "claims_total": 240,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "安身命例",
+      "work": "QUANSHU"
+    },
+    "V2-059": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 518,
+      "clauses": 1,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V2-059"
+      ],
+      "linked_rule_ids": [],
+      "title": "一 命宫",
+      "work": "QUANSHU"
+    },
+    "V2-060": {
+      "by_review_status": {
+        "draft": 5
+      },
+      "claims_total": 22,
+      "clauses": 5,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V2-060"
+      ],
+      "linked_rule_ids": [],
+      "title": "二兄弟",
+      "work": "QUANSHU"
+    },
+    "V2-061": {
+      "by_review_status": {
+        "draft": 5
+      },
+      "claims_total": 23,
+      "clauses": 5,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V2-061"
+      ],
+      "linked_rule_ids": [],
+      "title": "三妻妾",
+      "work": "QUANSHU"
+    },
+    "V2-062": {
+      "by_review_status": {
+        "draft": 5
+      },
+      "claims_total": 32,
+      "clauses": 5,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V2-062"
+      ],
+      "linked_rule_ids": [],
+      "title": "四子女",
+      "work": "QUANSHU"
+    },
+    "V2-063": {
+      "by_review_status": {
+        "draft": 5
+      },
+      "claims_total": 29,
+      "clauses": 5,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V2-063"
+      ],
+      "linked_rule_ids": [],
+      "title": "五财帛",
+      "work": "QUANSHU"
+    },
+    "V2-064": {
+      "by_review_status": {
+        "draft": 5
+      },
+      "claims_total": 23,
+      "clauses": 5,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V2-064"
+      ],
+      "linked_rule_ids": [],
+      "title": "六疾厄",
+      "work": "QUANSHU"
+    },
+    "V2-065": {
+      "by_review_status": {
+        "draft": 5
+      },
+      "claims_total": 24,
+      "clauses": 5,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V2-065"
+      ],
+      "linked_rule_ids": [],
+      "title": "七迁移",
+      "work": "QUANSHU"
+    },
+    "V2-066": {
+      "by_review_status": {
+        "draft": 5
+      },
+      "claims_total": 24,
+      "clauses": 5,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V2-066"
+      ],
+      "linked_rule_ids": [],
+      "title": "八奴仆",
+      "work": "QUANSHU"
+    },
+    "V2-067": {
+      "by_review_status": {
+        "draft": 5
+      },
+      "claims_total": 37,
+      "clauses": 5,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V2-067"
+      ],
+      "linked_rule_ids": [],
+      "title": "九官禄",
+      "work": "QUANSHU"
+    },
+    "V2-068": {
+      "by_review_status": {
+        "draft": 5
+      },
+      "claims_total": 23,
+      "clauses": 5,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V2-068"
+      ],
+      "linked_rule_ids": [],
+      "title": "十田宅",
+      "work": "QUANSHU"
+    },
+    "V2-069": {
+      "by_review_status": {
+        "draft": 5
+      },
+      "claims_total": 27,
+      "clauses": 5,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V2-069"
+      ],
+      "linked_rule_ids": [],
+      "title": "十一福德",
+      "work": "QUANSHU"
+    },
+    "V2-070": {
+      "by_review_status": {
+        "draft": 5
+      },
+      "claims_total": 32,
+      "clauses": 5,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V2-070"
+      ],
+      "linked_rule_ids": [],
+      "title": "十二父母",
+      "work": "QUANSHU"
+    },
+    "V3-071": {
+      "by_review_status": {},
+      "claims_total": 18,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "谈星要论",
+      "work": "QUANSHU"
+    },
+    "V3-072": {
+      "by_review_status": {},
+      "claims_total": 6,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "论人命入格",
+      "work": "QUANSHU"
+    },
+    "V3-073": {
+      "by_review_status": {},
+      "claims_total": 17,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "论格星数高下",
+      "work": "QUANSHU"
+    },
+    "V3-074": {
+      "by_review_status": {},
+      "claims_total": 2,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "论男女命同异",
+      "work": "QUANSHU"
+    },
+    "V3-075": {
+      "by_review_status": {},
+      "claims_total": 3,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "论小儿命",
+      "work": "QUANSHU"
+    },
+    "V3-076": {
+      "by_review_status": {},
+      "claims_total": 3,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "定小儿生时诀",
+      "work": "QUANSHU"
+    },
+    "V3-077": {
+      "by_review_status": {},
+      "claims_total": 1,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "论人生时安命吉凶",
+      "work": "QUANSHU"
+    },
+    "V3-078": {
+      "by_review_status": {},
+      "claims_total": 1,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "论人生时要审的确",
+      "work": "QUANSHU"
+    },
+    "V3-079": {
+      "by_review_status": {},
+      "claims_total": 1,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "论小儿克亲",
+      "work": "QUANSHU"
+    },
+    "V3-080": {
+      "by_review_status": {},
+      "claims_total": 2,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "论命先贫后富",
+      "work": "QUANSHU"
+    },
+    "V3-081": {
+      "by_review_status": {
+        "draft": 8
+      },
+      "claims_total": 2,
+      "clauses": 8,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "论大限十年祸福何如",
+      "work": "QUANSHU"
+    },
+    "V3-082": {
+      "by_review_status": {
+        "draft": 2
+      },
+      "claims_total": 1,
+      "clauses": 2,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "论二限太岁吉凶",
+      "work": "QUANSHU"
+    },
+    "V3-083": {
+      "by_review_status": {
+        "draft": 3
+      },
+      "claims_total": 3,
+      "clauses": 3,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "论行限分南北斗",
+      "work": "QUANSHU"
+    },
+    "V3-084": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 1,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "论流年太岁吉凶星杀",
+      "work": "QUANSHU"
+    },
+    "V3-085": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 1,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "论阴骘延寿",
+      "work": "QUANSHU"
+    },
+    "V3-086": {
+      "by_review_status": {
+        "draft": 1
+      },
+      "claims_total": 1,
+      "clauses": 1,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "论羊陀迭并",
+      "work": "QUANSHU"
+    },
+    "V3-087": {
+      "by_review_status": {
+        "draft": 2
+      },
+      "claims_total": 2,
+      "clauses": 2,
+      "linked_assertion_ids": [
+        "QUANSHU-AS-V3-087"
+      ],
+      "linked_rule_ids": [],
+      "title": "论七杀重逢",
+      "work": "QUANSHU"
+    },
+    "V3-088": {
+      "by_review_status": {
+        "draft": 9
+      },
+      "claims_total": 9,
+      "clauses": 9,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "论大小限星辰过十二宫遇十二支所忌诀",
+      "work": "QUANSHU"
+    },
+    "V3-089": {
+      "by_review_status": {},
+      "claims_total": 75,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "论立命行限宫歌",
+      "work": "QUANSHU"
+    },
+    "V3-090": {
+      "by_review_status": {},
+      "claims_total": 299,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+      "work": "QUANSHU"
+    }
+  },
+  "by_work": {
+    "BASELINE": {
+      "by_review_status": {},
+      "claims_total": 32,
+      "clauses": 0,
+      "sections_covered": 0,
+      "sections_total": 3
+    },
+    "COMBOS": {
+      "by_review_status": {},
+      "claims_total": 168,
+      "clauses": 0,
+      "sections_covered": 0,
+      "sections_total": 1
+    },
+    "DEMO": {
+      "by_review_status": {},
+      "claims_total": 1,
+      "clauses": 0,
+      "sections_covered": 0,
+      "sections_total": 1
+    },
+    "PLAYBOOK": {
+      "by_review_status": {},
+      "claims_total": 8,
+      "clauses": 0,
+      "sections_covered": 0,
+      "sections_total": 1
+    },
+    "QUANSHU": {
+      "by_review_status": {
+        "draft": 190
+      },
+      "claims_total": 2085,
+      "clauses": 190,
+      "sections_covered": 66,
+      "sections_total": 89
+    },
+    "SIHUA_HINTS": {
+      "by_review_status": {},
+      "claims_total": 48,
+      "clauses": 0,
+      "sections_covered": 0,
+      "sections_total": 1
+    },
+    "STUDYNOTES": {
+      "by_review_status": {},
+      "claims_total": 57,
+      "clauses": 0,
+      "sections_covered": 0,
+      "sections_total": 6
+    }
+  },
+  "condition_expr_count": 38,
+  "linked_clause_count": 27,
+  "orphan_links": [],
+  "policy": "Coverage visibility only; draft clauses are not reviewed evidence or expert truth, and unlinked/uncovered sections are source gaps rather than absence of classical relevance.",
+  "review_status_counts": {
+    "draft": 190
+  },
+  "schema_version": 1,
+  "sections_without_clauses": [
+    {
+      "claims_total": 14,
+      "section_id": "AUXILIARY",
+      "title": "輔佐煞曜實用觀察筆記",
+      "work": "STUDYNOTES"
+    },
+    {
+      "claims_total": 8,
+      "section_id": "CHECKLIST",
+      "title": "實用檢查清單",
+      "work": "PLAYBOOK"
+    },
+    {
+      "claims_total": 6,
+      "section_id": "CONCEPTS",
+      "title": "推理概念與界線",
+      "work": "BASELINE"
+    },
+    {
+      "claims_total": 1,
+      "section_id": "DEMO-001",
+      "title": "Demo structural note",
+      "work": "DEMO"
+    },
+    {
+      "claims_total": 48,
+      "section_id": "HINTS",
+      "title": "四化落宮條件提示",
+      "work": "SIHUA_HINTS"
+    },
+    {
+      "claims_total": 7,
+      "section_id": "LAYERS",
+      "title": "時間層與盤別實用筆記",
+      "work": "STUDYNOTES"
+    },
+    {
+      "claims_total": 168,
+      "section_id": "MATRIX",
+      "title": "十二宮主星組合筆記",
+      "work": "COMBOS"
+    },
+    {
+      "claims_total": 6,
+      "section_id": "METHOD",
+      "title": "推理方法與界線筆記",
+      "work": "STUDYNOTES"
+    },
+    {
+      "claims_total": 12,
+      "section_id": "PALACES",
+      "title": "十二宮基本觀察位",
+      "work": "BASELINE"
+    },
+    {
+      "claims_total": 12,
+      "section_id": "PALACE_DETAIL",
+      "title": "十二宮實用觀察筆記",
+      "work": "STUDYNOTES"
+    },
+    {
+      "claims_total": 14,
+      "section_id": "STARS",
+      "title": "十四主星基本象徵",
+      "work": "BASELINE"
+    },
+    {
+      "claims_total": 14,
+      "section_id": "STAR_DETAIL",
+      "title": "十四主星實用觀察筆記",
+      "work": "STUDYNOTES"
+    },
+    {
+      "claims_total": 4,
+      "section_id": "TRANSFORMS",
+      "title": "四化實用觀察筆記",
+      "work": "STUDYNOTES"
+    },
+    {
+      "claims_total": 2,
+      "section_id": "V1-001",
+      "title": "羅序",
+      "work": "QUANSHU"
+    },
+    {
+      "claims_total": 10,
+      "section_id": "V1-049",
+      "title": "定富贵贫贱十等论",
+      "work": "QUANSHU"
+    },
+    {
+      "claims_total": 12,
+      "section_id": "V1-050",
+      "title": "十二宫诸星得地合格诀",
+      "work": "QUANSHU"
+    },
+    {
+      "claims_total": 9,
+      "section_id": "V1-051",
+      "title": "十二宫诸星失陷破格诀",
+      "work": "QUANSHU"
+    },
+    {
+      "claims_total": 10,
+      "section_id": "V1-052",
+      "title": "十二宫诸星得地富贵论",
+      "work": "QUANSHU"
+    },
+    {
+      "claims_total": 6,
+      "section_id": "V1-053",
+      "title": "十二宫诸星失陷贫贱论",
+      "work": "QUANSHU"
+    },
+    {
+      "claims_total": 6,
+      "section_id": "V1-054",
+      "title": "定富局",
+      "work": "QUANSHU"
+    },
+    {
+      "claims_total": 27,
+      "section_id": "V1-055",
+      "title": "定贵局",
+      "work": "QUANSHU"
+    },
+    {
+      "claims_total": 8,
+      "section_id": "V1-056",
+      "title": "定贫贱局",
+      "work": "QUANSHU"
+    },
+    {
+      "claims_total": 8,
+      "section_id": "V1-057",
+      "title": "定杂局",
+      "work": "QUANSHU"
+    },
+    {
+      "claims_total": 240,
+      "section_id": "V2-058",
+      "title": "安身命例",
+      "work": "QUANSHU"
+    },
+    {
+      "claims_total": 18,
+      "section_id": "V3-071",
+      "title": "谈星要论",
+      "work": "QUANSHU"
+    },
+    {
+      "claims_total": 6,
+      "section_id": "V3-072",
+      "title": "论人命入格",
+      "work": "QUANSHU"
+    },
+    {
+      "claims_total": 17,
+      "section_id": "V3-073",
+      "title": "论格星数高下",
+      "work": "QUANSHU"
+    },
+    {
+      "claims_total": 2,
+      "section_id": "V3-074",
+      "title": "论男女命同异",
+      "work": "QUANSHU"
+    },
+    {
+      "claims_total": 3,
+      "section_id": "V3-075",
+      "title": "论小儿命",
+      "work": "QUANSHU"
+    },
+    {
+      "claims_total": 3,
+      "section_id": "V3-076",
+      "title": "定小儿生时诀",
+      "work": "QUANSHU"
+    },
+    {
+      "claims_total": 1,
+      "section_id": "V3-077",
+      "title": "论人生时安命吉凶",
+      "work": "QUANSHU"
+    },
+    {
+      "claims_total": 1,
+      "section_id": "V3-078",
+      "title": "论人生时要审的确",
+      "work": "QUANSHU"
+    },
+    {
+      "claims_total": 1,
+      "section_id": "V3-079",
+      "title": "论小儿克亲",
+      "work": "QUANSHU"
+    },
+    {
+      "claims_total": 2,
+      "section_id": "V3-080",
+      "title": "论命先贫后富",
+      "work": "QUANSHU"
+    },
+    {
+      "claims_total": 75,
+      "section_id": "V3-089",
+      "title": "论立命行限宫歌",
+      "work": "QUANSHU"
+    },
+    {
+      "claims_total": 299,
+      "section_id": "V3-090",
+      "title": "论诸星同垣各司所宜分别富贵贫贱夭寿",
+      "work": "QUANSHU"
+    }
+  ],
+  "semantic_review_status_counts": {
+    "needs_review": 190
+  },
+  "total_clauses": 190,
+  "unlinked_clause_count": 163
+}
