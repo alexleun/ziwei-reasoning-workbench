@@ -71,7 +71,9 @@ python3 -m scripts.kb.agent_tools knowledge.search --input-file request.json
 
 ### `knowledge.get`
 
-請求欄位：`kind`、`id`（或對應的識別欄位）、可選 `max_bytes`（預設 131,072）。回傳完整記錄、來源段落、引用、來源資訊、審核狀態與證據識別碼。缺少項目回傳 `not_found`；隔離項目回傳 `quarantined`。
+請求欄位：`kind`、`id`（或對應的識別欄位）、可選 `max_bytes`（預設 131,072）、可選 `compact`。回傳完整記錄、來源段落、引用、來源資訊、審核狀態與證據識別碼。缺少項目回傳 `not_found`；隔離項目回傳 `quarantined`。
+
+使用 `compact: true` 時，回傳有界的條目／assertion／claim／clause／規則卡片、`citations` 與條目的 `section_pointers`；`record_omitted` 與 `truncated` 為 `true`，表示未回傳完整記錄。若回應超過 `max_bytes`，錯誤詳情包含 `suggested_mode: "compact"` 與部分 `section_pointers`，可改用 compact 模式重試。
 
 ## 案例與練習工具
 
@@ -80,7 +82,7 @@ python3 -m scripts.kb.agent_tools knowledge.search --input-file request.json
 - `case.reveal`：以 `handle` 與 `session_id` 明確揭露指定欄位，並記錄於工作階段。
 - `practice.rubric`：回傳題目評分面向與錯誤分類。
 - `practice.exercise`：建立盲化練習題。
-- `practice.review`：檢視結構化分析、重複使用證據、時間層深度、驗證紀錄、語意檢視摘要與出生時間警示；僅作流程與品質診斷，不計算準確率。
+- `practice.review`：檢視結構化分析、重複使用證據、時間層深度、驗證紀錄、語意檢視摘要、出生時間警示與 `discriminability` 診斷；後者包含 `generic_hypothesis`、`missing_chart_condition`、`generic_falsifier`、`insufficient_rival_distinction` 及 `matched_tokens`／`falsifier_basis`。提供工作階段時另包含 `external_tool_calls_declared` 與 `validated_output_ref` 重驗欄位。僅作流程與品質診斷，不計算準確率。
 
 ## 工作階段工具
 
@@ -97,7 +99,7 @@ python3 -m scripts.kb.agent_tools knowledge.search --input-file request.json
 
 主要規則：
 
-- `chart_facts`：每一項須有唯一 `evidence_id`、`fact` 或 `statement`，以及非空 `provenance` 物件。
+- `chart_facts`：每一項須有唯一 `evidence_id`、`fact` 或 `statement`，以及非空 `provenance` 物件。即使 `provenance.state_hash`／`chart_hash` 重複，每個項目仍須使用獨立 `evidence_id`；重複時會回傳專屬 `duplicate evidence_id` 提示與 `schema_hints`。
 - `source_premises`：每一項須有唯一 `evidence_id`、非空 `review_status`、前提文字、`provenance` 與有效引用。引用格式為 `[entry_id/claim_id]`、`[rule_id]`、`[clause_id]` 或 assertion 識別碼。
 - 若來源前提具有 `condition_match.status="matched"`，須記錄 `semantic_review`（包含 `status` 與 `note` 等文字）或 `condition_match_review` 文字。`semantic_review=rejected` 的前提不得作為推論前提或假設的支持證據。
 - 高歧義或 `background_only` 規則的引用須有語意檢視紀錄，並提供 `broad_rule_acknowledgement` 文字或 `acknowledges_broad_ambiguity=true`。若來源前提僅引用背景限定規則，不得作為推論前提或假設的支持證據，除非另有具體來源引用。

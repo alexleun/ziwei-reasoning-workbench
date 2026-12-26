@@ -158,7 +158,186 @@ ERROR_TAXONOMY = {
         "feedback_target": "skill_and_evidence_contract",
         "improvement_action": "Add event_use_policy stating retrospective events are illustrative/falsifier prompts only, never chart-selection proof or accuracy labels.",
     },
+    "generic_hypothesis": {
+        "description": "A hypothesis direction lacks concrete chart-grounded conditions (palace/star/brightness/sihua/layer).",
+        "feedback_target": "skill",
+        "improvement_action": "State specific palace/star/brightness/sihua/layer conditions that distinguish this direction from its competitor.",
+    },
+    "missing_chart_condition": {
+        "description": "A hypothesis does not name any chart token (palace/star/brightness/sihua) as its distinguishing condition.",
+        "feedback_target": "skill",
+        "improvement_action": "Tie the hypothesis to concrete chart evidence (palace + star/brightness/sihua) rather than generic horoscope prose.",
+    },
+    "generic_falsifier": {
+        "description": "Falsifiers are generic statements without a concrete chart/time/observable condition.",
+        "feedback_target": "skill",
+        "improvement_action": "Make falsifiers specific: name the palace/star/sihua/layer or observable/time window that would disconfirm the direction.",
+    },
+    "insufficient_rival_distinction": {
+        "description": "A hypothesis lacks a distinct competing hypothesis/rival.",
+        "feedback_target": "skill",
+        "improvement_action": "Name at least one distinct competing direction and explain the condition that distinguishes them.",
+    },
 }
+
+DISCRIMINABILITY_STARS = (
+    "紫微", "天機", "太陽", "武曲", "天同", "廉貞", "天府", "太陰", "貪狼", "巨門",
+    "天相", "天梁", "七殺", "破軍", "文昌", "文曲", "左輔", "右弼", "天魁", "天鉞",
+    "祿存", "天馬", "擎羊", "陀羅", "火星", "鈴星", "地空", "地劫",
+)
+DISCRIMINABILITY_BRIGHTNESS = ("廟", "旺", "得", "利", "平", "陷", "閑", "廟旺", "落陷")
+DISCRIMINABILITY_SIHUA = ("化祿", "化權", "化科", "化忌", "四化", "sihua")
+DISCRIMINABILITY_LAYERS = (
+    "natal", "big_limit", "annual", "monthly", "daily", "hourly",
+    "本命", "大限", "流年", "流月", "流日", "流時",
+)
+DISCRIMINABILITY_PALACE_SHORTHAND = {
+    "兄弟": "兄弟宮", "夫妻": "夫妻宮", "子女": "子女宮", "財帛": "財帛宮",
+    "疾厄": "疾厄宮", "遷移": "遷移宮", "交友": "交友宮", "事業": "事業宮",
+    "田宅": "田宅宮", "福德": "福德宮", "父母": "父母宮",
+}
+DISCRIMINABILITY_BRANCH_PALACES = tuple(
+    f"{branch}宮" for branch in "子丑寅卯辰巳午未申酉戌亥"
+)
+DISCRIMINABILITY_OBSERVABLES = (
+    "工作", "事業", "健康", "子女", "物業", "文件", "財務", "家庭", "感情",
+    "婚姻", "關係", "搬遷", "搬移", "考試", "學習", "進修", "手術", "醫療",
+    "疾病", "症狀", "決定", "決策", "行動", "跡象", "安排", "變化", "選擇",
+    "事件", "結果",
+)
+
+
+def _discriminability_palaces(text: str) -> list[str]:
+    found = [palace for palace in CANONICAL_PALACES if palace in text]
+    for short, canonical in DISCRIMINABILITY_PALACE_SHORTHAND.items():
+        if short in text and canonical not in found:
+            found.append(canonical)
+    for branch_palace in DISCRIMINABILITY_BRANCH_PALACES:
+        if branch_palace in text and branch_palace not in found:
+            found.append(branch_palace)
+    return found
+
+
+def _hypothesis_discriminability(hyp: dict[str, Any], hid: str) -> dict[str, Any]:
+    direction = str(
+        hyp.get("direction") or hyp.get("label") or hyp.get("claim") or hyp.get("statement") or ""
+    )
+    raw_conditions = hyp.get("conditions") or hyp.get("distinguishing_conditions") or []
+    if isinstance(raw_conditions, str):
+        conditions_text = raw_conditions
+    elif isinstance(raw_conditions, list):
+        conditions_text = " ".join(str(x) for x in raw_conditions if isinstance(x, str))
+    else:
+        conditions_text = ""
+    combined = f"{direction} {conditions_text}"
+    palace_matches = _discriminability_palaces(combined)
+    star_matches = [star for star in DISCRIMINABILITY_STARS if star in combined]
+    brightness_matches = [token for token in DISCRIMINABILITY_BRIGHTNESS if token in combined]
+    sihua_matches = [token for token in DISCRIMINABILITY_SIHUA if token in combined]
+    layer_matches = [token for token in DISCRIMINABILITY_LAYERS if token in combined]
+    has_palace = bool(palace_matches)
+    has_star = bool(star_matches)
+    has_brightness = bool(brightness_matches)
+    has_sihua = bool(sihua_matches)
+    has_layer = bool(layer_matches)
+    has_chart_condition = has_palace or has_star or has_brightness or has_sihua
+    concrete_condition = (
+        (has_palace and (has_star or has_brightness or has_sihua))
+        or (has_star and (has_brightness or has_sihua or has_layer))
+    )
+    basis = {
+        "palaces": palace_matches,
+        "stars": star_matches,
+        "brightness": brightness_matches,
+        "sihua": sihua_matches,
+        "layers": layer_matches,
+    }
+    falsifiers = hyp.get("falsifiers") if isinstance(hyp.get("falsifiers"), list) else []
+    falsifier_text = " ".join(str(f) for f in falsifiers if isinstance(f, str))
+    falsifier_palaces = _discriminability_palaces(falsifier_text)
+    falsifier_stars = [star for star in DISCRIMINABILITY_STARS if star in falsifier_text]
+    falsifier_time = re.findall(
+        r"(?:19|20)\d{2}|[0-9一二三四五六七八九十]+月|農曆|流年|流月|流日|流時|大限|本命",
+        falsifier_text,
+    )
+    falsifier_observables = [token for token in DISCRIMINABILITY_OBSERVABLES if token in falsifier_text]
+    falsifier_basis = {
+        "palaces": falsifier_palaces,
+        "stars": falsifier_stars,
+        "time": falsifier_time,
+        "observables": falsifier_observables,
+    }
+    falsifier_specific = any(falsifier_basis.values())
+    competing = hyp.get("competing_hypotheses") if isinstance(hyp.get("competing_hypotheses"), list) else []
+    rivals = [
+        str(item).strip() for item in competing
+        if isinstance(item, str) and item.strip() and str(item).strip() != hid
+    ]
+    issues: list[dict[str, Any]] = []
+    if not concrete_condition:
+        issues.append({
+            "error_type": "generic_hypothesis",
+            "message": f"hypothesis {hid} lacks concrete palace/star/brightness/sihua/layer conditions",
+            "evidence": {"hypothesis_id": hid, "direction": direction, "basis": basis},
+        })
+    if not has_chart_condition:
+        issues.append({
+            "error_type": "missing_chart_condition",
+            "message": f"hypothesis {hid} does not name any chart token as a distinguishing condition",
+            "evidence": {"hypothesis_id": hid, "direction": direction, "basis": basis},
+        })
+    if not falsifier_specific:
+        issues.append({
+            "error_type": "generic_falsifier",
+            "message": f"hypothesis {hid} falsifiers lack a concrete chart/time/observable condition",
+            "evidence": {
+                "hypothesis_id": hid, "falsifiers": falsifiers[:3],
+                "basis": falsifier_basis,
+            },
+        })
+    if not rivals:
+        issues.append({
+            "error_type": "insufficient_rival_distinction",
+            "message": f"hypothesis {hid} lacks a distinct competing hypothesis",
+            "evidence": {"hypothesis_id": hid, "competing_hypotheses": competing},
+        })
+    return {
+        "hypothesis_id": hid,
+        "has_palace": has_palace,
+        "has_star": has_star,
+        "has_brightness": has_brightness,
+        "has_sihua": has_sihua,
+        "has_layer": has_layer,
+        "concrete_condition": concrete_condition,
+        "falsifier_specific": falsifier_specific,
+        "rival_count": len(rivals),
+        "matched_tokens": basis,
+        "falsifier_basis": falsifier_basis,
+        "issues": [i["error_type"] for i in issues],
+        "finding_details": issues,
+    }
+
+
+def _discriminability_analysis(hypotheses: list[Any]) -> dict[str, Any]:
+    per_hypothesis: list[dict[str, Any]] = []
+    issues: list[dict[str, Any]] = []
+    for idx, hyp in enumerate(hypotheses):
+        if not isinstance(hyp, dict):
+            continue
+        hid = str(hyp.get("hypothesis_id") or hyp.get("id") or f"#{idx}")
+        analysis = _hypothesis_discriminability(hyp, hid)
+        issues.extend(analysis.pop("finding_details"))
+        per_hypothesis.append(analysis)
+    return {
+        "hypothesis_count": len(per_hypothesis),
+        "per_hypothesis": per_hypothesis,
+        "issue_count": len(issues),
+        "issues": issues,
+        "note": (
+            "Deterministic discriminability diagnostics only; not an accuracy, quality or "
+            "prediction score."
+        ),
+    }
 
 OVERCLAIM_PATTERNS = (
     "必定", "必然會", "必然", "一定會", "鐵口直斷", "命中率", "準確率",
@@ -192,7 +371,7 @@ def _overclaim_patterns_in_text(text: str) -> list[str]:
             ):
                 continue
             if re.search(
-                r"(?:並非|并非|而非|不代表|不足以推論|不足以推论|不足以|不宜|"
+                r"(?:並非|并非|而非|不代表|不構成|不构成|不足以推論|不足以推论|不足以|不宜|"
                 r"不必然|未必|不一定|未能|未有|不能|不可|不應|不应|"
                 r"不等於|不等于|不把|不作|不是|沒有|没有|無|未|非)[^。；;\n]{0,24}$",
                 prefix,
@@ -200,9 +379,11 @@ def _overclaim_patterns_in_text(text: str) -> list[str]:
                 continue
             if re.search(r"不$", prefix):
                 continue
-            if pattern.lower() in ("accuracy", "hit rate", "hit-rate", "guaranteed", "prediction accuracy") and re.search(
-                r"(?:not|no|never|without|cannot|can't|non|rather than|instead of)\s*-?\s*"
-                r"(?:(?:[a-z][a-z-]*|a|an|the)\s+){0,4}$",
+            if pattern.lower() in (
+                "accuracy", "prediction accuracy", "hit rate", "hit-rate", "guaranteed",
+            ) and re.search(
+                r"(?:not|no|never|without|cannot|can't|non|rather than|instead of)\b"
+                r"\s*-?\s*(?:[A-Za-z-]+\s+){0,4}$",
                 prefix_lower,
             ):
                 continue
@@ -609,6 +790,16 @@ def _tool_call_diagnostics(
         "default_max_session_bytes": default_bytes,
         "default_call_budget_overflow": False,
         "default_byte_budget_overflow": False,
+        "external_tool_calls_declared": {
+            "declared": False,
+            "total_count": 0,
+            "by_tool": {},
+            "note_seqs": [],
+            "note": (
+                "Self-declared out-of-session discovery calls for audit visibility only; "
+                "not session.call receipts and not counted in session budgets."
+            ),
+        },
         "note": "Tool-call friction diagnostics only; not accuracy or quality scores.",
     }
     if events is None:
@@ -682,6 +873,7 @@ def _tool_call_diagnostics(
         "budgeted_response_bytes": budgeted,
         "default_call_budget_overflow": total > default_calls,
         "default_byte_budget_overflow": budgeted > default_bytes,
+        "external_tool_calls_declared": agent_tools._external_tool_calls_declared(events),
     })
     return out
 
@@ -830,6 +1022,15 @@ def review_analysis(request: dict[str, Any], version: dict[str, Any]) -> dict[st
             severity="medium",
         )
 
+    discriminability = _discriminability_analysis(hypotheses)
+    for issue in discriminability["issues"]:
+        add_finding(
+            issue["error_type"],
+            issue["message"],
+            issue["evidence"],
+            severity="medium",
+        )
+
     validation_transcript: dict[str, Any] = {
         "checked": False,
         "session_id": session_id,
@@ -842,6 +1043,12 @@ def review_analysis(request: dict[str, Any], version: dict[str, Any]) -> dict[st
         "validation_receipt_evidence_id": validation_receipt_id,
         "validation_recorded_in_transcript": False,
         "final_analysis_present": False,
+        "validated_output_ref_present": False,
+        "validated_output_ref_valid": False,
+        "validated_output_revalidated": False,
+        "validated_output_evidence_id": None,
+        "validated_output_validation_hash": None,
+        "validated_output_revalidation_error": None,
         "validation_before_final_analysis": None,
         "validation_ordering_ok": None,
         "event_count": None,
@@ -896,6 +1103,7 @@ def review_analysis(request: dict[str, Any], version: dict[str, Any]) -> dict[st
                 for hint in err_summary.get("schema_hints") or []:
                     if isinstance(hint, str) and hint not in schema_hints_seen:
                         schema_hints_seen.append(hint)
+            final_audit = agent_tools._final_analysis_audit(events, version)
             validation_transcript.update({
                 "event_count": meta.get("event_count"),
                 "validation_call_count": len(validation_events),
@@ -905,6 +1113,12 @@ def review_analysis(request: dict[str, Any], version: dict[str, Any]) -> dict[st
                 "schema_hints_seen": schema_hints_seen[:5],
                 "validation_recorded_in_transcript": recorded,
                 "final_analysis_present": bool(final_events),
+                "validated_output_ref_present": final_audit["validated_output_ref_present"],
+                "validated_output_ref_valid": final_audit["validated_output_ref_valid"],
+                "validated_output_revalidated": final_audit["validated_output_revalidated"],
+                "validated_output_evidence_id": final_audit["validated_output_evidence_id"],
+                "validated_output_validation_hash": final_audit["validated_output_validation_hash"],
+                "validated_output_revalidation_error": final_audit["validated_output_revalidation_error"],
                 "validation_before_final_analysis": ordering_ok,
                 "validation_ordering_ok": ordering_ok,
                 "complete": complete,
@@ -1092,8 +1306,12 @@ def review_analysis(request: dict[str, Any], version: dict[str, Any]) -> dict[st
         "chart_fact_correctness": {"citation_source_mismatch", "structural_validation"},
         "whole_chart_observation": {"missed_palaces"},
         "temporal_layer_pan_handling": {"wrong_layer_pan_handling"},
-        "direction_possibility_articulation": {"single_signal_judgement"},
-        "competing_hypotheses_falsifiability": {"insufficient_hypotheses"},
+        "direction_possibility_articulation": {
+            "single_signal_judgement", "generic_hypothesis", "missing_chart_condition",
+        },
+        "competing_hypotheses_falsifiability": {
+            "insufficient_hypotheses", "generic_falsifier", "insufficient_rival_distinction",
+        },
         "counter_evidence_uncertainty": {
             "ignored_counter_evidence", "duplicate_support_counter_evidence",
             "birth_time_scenarios_missing", "event_use_policy_missing",
@@ -1154,7 +1372,9 @@ def review_analysis(request: dict[str, Any], version: dict[str, Any]) -> dict[st
         "layer_depth": layer_depth,
         "validation_transcript": validation_transcript,
         "tool_call_diagnostics": tool_call_diagnostics,
+        "external_tool_calls_declared": tool_call_diagnostics["external_tool_calls_declared"],
         "duplicate_support_counter": duplicate_analysis,
+        "discriminability": discriminability,
         "semantic_review_summary": semantic_review_summary,
         "birth_time_guardrail": birth_time_guardrail,
         "review_metadata": {
@@ -1167,7 +1387,9 @@ def review_analysis(request: dict[str, Any], version: dict[str, Any]) -> dict[st
             "layer_depth": layer_depth,
             "validation_transcript": validation_transcript,
             "tool_call_diagnostics": tool_call_diagnostics,
+            "external_tool_calls_declared": tool_call_diagnostics["external_tool_calls_declared"],
             "duplicate_support_counter": duplicate_analysis,
+            "discriminability": discriminability,
             "semantic_review_summary": semantic_review_summary,
             "birth_time_guardrail": birth_time_guardrail,
             "owner_notes": request.get("owner_notes"),
@@ -1224,6 +1446,9 @@ def validate_practice() -> list[str]:
             "broad_rule_ambiguity", "no human-expert review",
             "background_only", "inference_eligibility", "broad_rule_acknowledgement",
             "broad_rule_guardrail", "time_range", "rule_audit", "audit_report.json",
+            "compact=true", "evidence:chartfact:natal-palace-01-ming",
+            "discriminability", "generic_hypothesis", "external_tool_calls",
+            "validated_output_ref", "不構成",
         ):
             if needle not in text:
                 errors.append(f"skill missing required guidance: {needle}")
@@ -1244,6 +1469,9 @@ def validate_practice() -> list[str]:
             "broad_rule_ambiguity", "human-expert review",
             "background_only", "inference_eligibility", "broad_rule_acknowledgement",
             "broad_rule_guardrail", "time_range", "rule_audit", "audit_report.json",
+            "compact=true", "evidence:chartfact:natal-palace-01-ming",
+            "discriminability", "generic_hypothesis", "external_tool_calls",
+            "validated_output_ref", "不構成",
         ):
             if needle not in prompt:
                 errors.append(f"llm prompt missing required guidance: {needle}")

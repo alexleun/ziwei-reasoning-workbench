@@ -65,15 +65,15 @@ description: 紫微斗數推理工作台 Agent Skill。說明這個 Skill 是什
 ### 5. 驗證與記錄
 
 1. 以 `session.init` 建立本機工作階段，預設上限為 `2,000,000` bytes 與 `100 tool calls`。
-2. 透過 `session.call` 執行探索工具，保留工具呼叫、回應雜湊與證據識別碼。`knowledge.get` 預設單次回應上限為 `131,072` bytes；可使用 `compact` 摘要減少輸出大小。單次回應超過上限時，依 `budget_exceeded` 的 `suggested_max_bytes` 重試；這不是工作階段預算錯誤。
+2. 透過 `session.call` 執行探索工具，保留工具呼叫、回應雜湊與證據識別碼。`knowledge.get` 預設單次回應上限為 `131,072` bytes；完整記錄可省略 `max_bytes` 或依 `suggested_max_bytes` 重試。大型條目可使用 `compact=true` 取得有界的 metadata、citations 與 `section_pointers`；此時 `item.record_omitted=true`、`truncated=true`，不可假設已讀取完整記錄；若錯誤詳情提供 `suggested_mode="compact"`，可改用 compact 模式重試。單次回應超過上限的 `budget_exceeded` 不是工作階段預算錯誤。
 3. 使用 `chart_file` 時必須提供 `absolute` 路徑；相對路徑會以 `invalid_input` 失敗。盤別比較使用 `chart.diff` 的 `from_pan` 與 `to_pan`。
 4. 先以 `session.call` 執行 `evidence.validate`，成功後再以 `validated_output_ref` 指向該紀錄來記錄 `final_analysis`；驗證順序（validation ordering）必須正確。
-5. 使用 `session.verify` 與 `session.replay` 檢查事件鏈、版本、預算、完整性與重現性。若在 session 外直接呼叫探索工具，應於 `session.record` 的 `note` 事件中，以 `external_tool_calls` 如實申報。
+5. 使用 `session.verify` 與 `session.replay` 檢查事件鏈、版本、預算、完整性與重現性。若在 session 外直接呼叫探索工具，應於 `session.record` 的 `note` 事件中，以 `external_tool_calls` 如實申報（非空清單或工具對次數映射，次數為非負整數）；此申報僅供稽核可見性，不計入工作階段預算，也不等於實際 `session.call` 紀錄。
 6. 失敗時依 `error.details.schema_hints` 修正輸出；`evidence.validate` 成功時會回傳 `semantic_review_summary`、`birth_time_guardrail` 與 `broad_rule_guardrail`。
 
 ### 6. 練習模式（可選）
 
-使用 `case.search` 尋找盲化案例，經 `case.reveal` 並記錄於工作階段後才揭露資料；案例僅作類比、對照與錯誤分析材料，不是真實基準或預測標籤。使用 `practice.exercise` 建立練習，再以 `practice.review` 檢視結構化分析。若提供工作階段紀錄，`practice.review` 會回傳 `tool_call_diagnostics`、實際時間層深度、驗證順序、語意檢視摘要與出生時間警示，僅作流程與品質診斷，不是準確率或分數。
+使用 `case.search` 尋找盲化案例，經 `case.reveal` 並記錄於工作階段後才揭露資料；案例僅作類比、對照與錯誤分析材料，不是真實基準或預測標籤。使用 `practice.exercise` 建立練習，再以 `practice.review` 檢視結構化分析。若提供工作階段紀錄，`practice.review` 會回傳 `tool_call_diagnostics`、`external_tool_calls_declared`、實際時間層深度、驗證順序與 `validated_output_ref` 重驗欄位、`semantic_review_summary`、`birth_time_guardrail` 及 `discriminability` 診斷，僅作流程與品質診斷，不是準確率或分數。`discriminability` 會指出 `generic_hypothesis`、`missing_chart_condition`、`generic_falsifier` 與 `insufficient_rival_distinction`，並提供 `matched_tokens`、`falsifier_basis` 及判斷依據；過度宣稱掃描已將 `不構成`／`不构成` 視為否定語境。
 
 ## 工具摘要
 
@@ -89,7 +89,7 @@ description: 紫微斗數推理工作台 Agent Skill。說明這個 Skill 是什
 
 結構化輸出須包含 `chart_facts`、`source_premises`、`inferences`、`hypotheses`、`timing_windows` 與 `unknowns`：
 
-1. **Chart facts**：每項包含唯一 `evidence_id`、`fact` 或 `statement`，以及非空 `provenance` 物件；須包含精簡的 `12-palace` 命盤摘要，涵蓋全部十二個本命宮位、主星、亮度、四化、主要輔助與煞曜、借星與對宮說明。
+1. **Chart facts**：每項包含唯一 `evidence_id`、`fact` 或 `statement`，以及非空 `provenance` 物件；即使 `provenance.state_hash`／`chart_hash` 重複，每個條目仍須使用獨立 `evidence_id`（例如 `evidence:chartfact:natal-palace-01-ming`），不可重用同一 state 識別碼，否則 `duplicate evidence id` 驗證失敗並回傳專屬 `schema_hints`。須包含精簡的 `12-palace` 命盤摘要，涵蓋全部十二個本命宮位、主星、亮度、四化、主要輔助與煞曜、借星與對宮說明。
 2. **Source premises**：每項包含唯一 `evidence_id`、有效引用、`review_status`、前提或引文文字與 `provenance`。引用格式為 `[entry_id/claim_id]`、`[rule_id]`、`[clause_id]` 或 assertion 識別碼。結構條件成立時須記錄 `semantic_review`；`semantic_review=rejected` 的前提不得作為推論前提或支持證據。
 3. **Inferences**：每項包含唯一 `evidence_id`、陳述文字，以及指向已宣告證據識別碼的非空 `premise_ids`、`evidence_ids` 或 `references`。
 4. **Hypotheses**：至少兩個可區分假設，包含支持、反證、可證偽條件、競爭假設、下一步查詢、合理狀態與子特徵說明。

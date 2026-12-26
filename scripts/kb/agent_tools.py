@@ -2385,6 +2385,7 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
 
 KNOWLEDGE_GET_ALLOWED = {
     "kind", "id", "entry_id", "claim_id", "assertion_id", "rule_id", "clause_id", "max_bytes",
+    "compact",
 }
 
 
@@ -2392,6 +2393,9 @@ def tool_knowledge_get(req: dict[str, Any], version: dict[str, Any]) -> dict[str
     _check_keys(req, KNOWLEDGE_GET_ALLOWED)
     kind = _normalize_kind(req.get("kind"))
     max_bytes = _parse_max_bytes(req, GET_DEFAULT_BYTES)
+    compact = req.get("compact", False)
+    if not isinstance(compact, bool):
+        raise ToolError("invalid_input", "compact must be a boolean")
     id_fields = {
         "entry": "entry_id",
         "claim": "claim_id",
@@ -2469,6 +2473,45 @@ def tool_knowledge_get(req: dict[str, Any], version: dict[str, Any]) -> dict[str
         item = _rule_card(rule, version, [])
         item["record"] = copy.deepcopy(rule)
 
+    section_pointers: list[dict[str, Any]] = []
+    if kind == "entry":
+        entry = ctx["entries_by_id"].get(target_id) or {}
+        passages = [p for p in (entry.get("passages") or []) if isinstance(p, dict)]
+        section_pointers = [
+            {
+                "claim_id": p.get("claim_id"),
+                "citation": f"[{target_id}/{p.get('claim_id')}]" if p.get("claim_id") else f"[{target_id}]",
+                "raw_text_preview": str(p.get("raw_text") or "")[:120],
+            }
+            for p in passages[:20]
+        ]
+    if compact:
+        if kind == "entry":
+            entry = ctx["entries_by_id"].get(target_id) or {}
+            item = _entry_card(entry, version, [])
+            passages = [p for p in (entry.get("passages") or []) if isinstance(p, dict)]
+            item["passage_count"] = len(passages)
+            item["passage_pointers"] = section_pointers
+            item["passages_truncated"] = len(passages) > len(section_pointers)
+        elif kind == "assertion":
+            assertion = ctx["assertions_by_id"].get(target_id) or {}
+            item = _assertion_card(assertion, version, [])
+            item["passage_count"] = len(assertion.get("passages") or [])
+        elif kind in {"claim", "passage"}:
+            raw_claim = ctx["all_claims_by_id"].get(target_id) or {}
+            public = {k: v for k, v in raw_claim.items() if not k.startswith("_")}
+            item = _claim_card(public, kind, version, [])
+        elif kind == "clause":
+            clause = ctx["clauses_by_id"].get(target_id) or {}
+            item = _clause_card(clause, version, [])
+            item["passage_count"] = len(clause.get("passages") or [])
+        else:
+            rule = ctx["rules_by_id"].get(target_id) or {}
+            item = _rule_card(rule, version, [])
+        item["record_omitted"] = True
+        item["truncated"] = True
+        item["compact"] = True
+
     result = {
         "kind": kind,
         "id": target_id,
@@ -2484,19 +2527,29 @@ def tool_knowledge_get(req: dict[str, Any], version: dict[str, Any]) -> dict[str
         },
         "machine_note": "Knowledge items are source/reference premises, not conclusions; preserve draft/reviewed status.",
     }
+    if compact:
+        result["mode"] = "compact"
+        result["record_omitted"] = True
+        result["truncated"] = True
+        result["section_pointers"] = section_pointers[:20]
     env = build_envelope("knowledge.get", result, request=req, version=version)
     size = len(_dump_envelope(env).encode("utf-8")) + 1
     if size > max_bytes:
+        details = _per_response_size_details(
+            "knowledge.get", size, max_bytes, kind=kind, id=target_id
+        )
+        details["suggested_mode"] = "compact"
+        details["section_pointers"] = section_pointers[:10]
+        message = details["retry_hint"]
+        if not details.get("retryable"):
+            message += " Use compact=true for bounded metadata/citations and section pointers."
         raise ToolError(
             "budget_exceeded",
             (
                 f"per-response size limit (scope=per_response_max_bytes, not session budget): "
-                f"response requires {size} bytes, exceeding max_bytes {max_bytes}; "
-                f"increase max_bytes or omit it (default {GET_DEFAULT_BYTES})"
+                f"{message}"
             ),
-            details=_per_response_size_details(
-                "knowledge.get", size, max_bytes, kind=kind, id=target_id
-            ),
+            details=details,
         )
     return result
 
@@ -3916,6 +3969,13 @@ def _validation_schema_hints(errors: list[str]) -> list[str]:
             "semantic_review.acknowledges_broad_ambiguity=true; a premise citing only "
             "background-only broad rule(s) cannot be an inference premise or hypothesis "
             "supporting_evidence without a specific rule/entry/clause/assertion citation.",
+        ),
+        (
+            lambda e: "duplicate evidence id" in e,
+            "duplicate evidence_id: each chart_facts/source_premises/inferences item needs "
+            "its own unique `evidence_id`; provenance.state_hash/chart_hash may repeat. Use "
+            "distinct derived IDs such as evidence:chartfact:natal-palace-01-ming for each "
+            "palace fact instead of reusing the state evidence_id.",
         ),
         (
             lambda e: any(token in e for token in (
