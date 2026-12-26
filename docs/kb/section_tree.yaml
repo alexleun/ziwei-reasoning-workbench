@@ -570,3 +570,23 @@ works:
     title: 推理邊界
     line_start: 22
     line_end: 25
+  - section_id: METHOD-MONTHLY
+    parent_id: null
+    title: 流月十二宮觀察
+    line_start: 26
+    line_end: 37
+  - section_id: METHOD-DAILY
+    parent_id: null
+    title: 流日十二宮觀察
+    line_start: 38
+    line_end: 49
+  - section_id: METHOD-HOURLY
+    parent_id: null
+    title: 流時十二宮觀察
+    line_start: 50
+    line_end: 61
+  - section_id: METHOD-PAN-PALACE
+    parent_id: null
+    title: 天地人盤十二宮對照
+    line_start: 62
+    line_end: 73

@@ -39,14 +39,17 @@ real use requires BYO source import by you/your Agent.
 - `scripts/kb/clauses.py` — classical clause schema/validator/coverage/review packet
   over exact public-domain source quotes (`knowledge.search kind="clause"`).
 - `scripts/kb/compile_classical_rules.py` — deterministic compiler for draft
-  `classical_rules.yaml` (QUANSHU clauses) and `method_rules.yaml` (METHOD notes).
+  `classical_rules.yaml` (QUANSHU clauses), `method_rules.yaml` (METHOD notes) and
+  `assertion_rules.yaml` (clean-room assertion expansion).
+- `scripts/kb/compile_quanshu_claim_rules.py` — deterministic broad claim-level rule
+  compiler for public-domain QUANSHU claims (`quanshu_claim_rules.yaml`).
 - `scripts/kb/practice.py` — qualitative practice rubric and friction diagnostics
   (no accuracy/hit-rate/learned weights).
 - `scripts/inference/` — deterministic inference schema/facts/engine/traces.
 - `.opencode/skills/ziwei-reasoning-workbench/SKILL.md` — reasoning skill contract.
 - `scripts/kb/llm_consult.py` — LLM prompt mirroring the skill contract.
 - `docs/SPEC.md`, `docs/TOOL_CONTRACT.md` — clean-room specification and contract.
-- `docs/kb/` — clean schema + **project-authored draft baseline and expansions** + imported public-domain 《紫微斗數全書》 (89 sections / 2,085 claims / 459 chunked entries / 27 assertions from Wikisource; mixed-script source, public-domain notice preserved) + **classical clause decomposition layer** (190 draft clauses, 134 with executable conditions, exact quote/line anchors, condition/outcome/caveats and hash-bound review packet; all draft/needs_review) + original **METHOD** notes (25 draft entries/assertions) + **951 draft rules** (27 seed + 134 classical clause-derived + 25 method procedure + 765 clean-room assertion-derived palace-expanded rules; includes temporal/pan layer coverage) + synthetic demo cases; **BYO source import** (`python3 -m scripts.kb.import_source --input-file docs/kb/import.example.json`) for your own public-domain, own-authored or properly licensed material.
+- `docs/kb/` — clean schema + **project-authored draft baseline and expansions** + imported public-domain 《紫微斗數全書》 (89 sections / 2,085 claims / 459 chunked entries / 27 assertions from Wikisource; mixed-script source, public-domain notice preserved) + **classical clause decomposition layer** (190 draft clauses, 134 with executable conditions, exact quote/line anchors, condition/outcome/caveats and hash-bound review packet; all draft/needs_review) + original **METHOD** notes (73 draft entries/assertions) + **2,767 draft rules** (27 seed + 134 classical clause-derived + 73 method procedure + 765 clean-room assertion-derived palace-expanded + 1,768 QUANSHU claim-level rules; includes temporal/pan layer coverage) + synthetic demo cases; **BYO source import** (`python3 -m scripts.kb.import_source --input-file docs/kb/import.example.json`) for your own public-domain, own-authored or properly licensed material.
 - `docs/SAFETY.md`, `docs/PRIVACY.md`, `docs/PUBLIC_PREVIEW_CHECKLIST.md` — private review readiness docs (not a public deployment).
 - `docs/AGENT_ONBOARDING.md` — public-user/Agent workflow for BYO corpus import when no full corpus is bundled.
 - `tests/test_clean_workbench.py` — synthetic regression tests (no third-party corpus).

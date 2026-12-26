@@ -21,9 +21,10 @@ derived passages are included.
   rule compilations from QUANSHU clauses and original METHOD notes.
 - `rules/anshing/` — structured traditional calculation parameters (clean-room).
 - `rules/inference/` — clean-room draft ruleset: 27 seed rules (`rules.yaml`),
-  134 classical clause-derived rules (`classical_rules.yaml`), 25 METHOD procedure
+  134 classical clause-derived rules (`classical_rules.yaml`), 73 METHOD procedure
   rules (`method_rules.yaml`), 765 assertion-derived concrete/palace-expanded rules
-  (`assertion_rules.yaml`), and source metadata (`sources.yaml`).
+  (`assertion_rules.yaml`), 1,768 QUANSHU claim-level broad rules
+  (`quanshu_claim_rules.yaml`), and source metadata (`sources.yaml`).
 - `reviews/` — human/model review records (none in scaffold; add only after review).
 - `cases/ordinary/` — synthetic demo case; no real person or scraped personal data.
 - `index/` — generated SQLite index and `summary.json` (rebuild with `scripts.kb.index`);
@@ -71,11 +72,11 @@ The scaffold includes project-authored **draft** study material:
   birth-time/semantic-review) + 5 assertions;
 - `QUANSHU` (`docs/kb/quanshu_import.json`): public-domain 《紫微斗數全書》卷一至卷三 imported from zh.wikisource.org — 89 sections / 2,085 lines / 459 chunked entries / 27 star-palace assertions; mixed traditional/simplified source, all draft; source URLs/revisions/license preserved in `docs/kb/sources/QUANSHU.meta.yaml`;
 - `clauses` (`docs/kb/clauses/quanshu.yaml`): additive classical clause layer — 190 project-agent draft clauses across 66 sections (57 star-Q&A/四化/輔佐煞曜, 56 十二宮, 27 大限/流年/太歲, 50 星垣/賦文/方法); 134 executable `condition_expr`, 27 linked to draft QUANSHU assertions, all `draft` + `semantic_review: needs_review`; exact quotes and line/claim anchors validated; review packet in `docs/kb/reviews/clause-packet.json`;
-- `METHOD` (`docs/kb/method_import.json`): 25 project-authored original clean-room method notes/entries/assertions covering whole-chart method, temporal layers (`big_limit`/`annual`/`monthly`/`daily`/`hourly`), `pan_variant` and reasoning boundaries; all draft; no third-party text;
-- derived rules: `classical_rules.yaml` (134 draft rules from QUANSHU clauses with executable conditions, source quotes/line ranges/clause IDs), `method_rules.yaml` (25 draft procedure rules linked to METHOD assertions) and `assertion_rules.yaml` (765 draft rules compiled from existing COMBOS/SIHUA_HINTS/BASELINE/STUDYNOTES/PLAYBOOK/QUANSHU assertions; `{palace}` placeholders expand across 12 canonical palaces with concrete fact paths); total rules **951** with 27 seed rules, all draft;
+- `METHOD` (`docs/kb/method_import.json`): 73 project-authored original clean-room method notes/entries/assertions covering whole-chart method, temporal layers (`big_limit`/`annual`/`monthly`/`daily`/`hourly`), 12-palace matrices, `pan_variant` and reasoning boundaries; all draft; no third-party text;
+- derived rules: `classical_rules.yaml` (134 draft rules from QUANSHU clauses with executable conditions, source quotes/line ranges/clause IDs), `method_rules.yaml` (73 draft procedure rules linked to METHOD assertions), `assertion_rules.yaml` (765 draft rules compiled from existing COMBOS/SIHUA_HINTS/BASELINE/STUDYNOTES/PLAYBOOK/QUANSHU assertions; `{palace}` placeholders expand across 12 canonical palaces with concrete fact paths) and `quanshu_claim_rules.yaml` (1,768 broad draft rules from structurally mapped public-domain QUANSHU claims with exact line/quote/claim anchors); total rules **2,767** with 27 seed rules, all draft;
 - plus 5 synthetic demo cases and demo `KN-DEMO-001` / `DEMO-AS-001` / `DEMO-RULE-001`.
 
-Current clean-room totals: 798 entries, 2,424 claims, 318 assertions, 951 rules, 190
+Current clean-room totals: 846 entries, 2,472 claims, 366 assertions, 2,767 rules, 190
 clauses. All baseline/study-note/method entries, assertions, clauses and rules are
 `review_status: draft` and are **not** human-expert reviewed. Project-authored material is original generic
 structural summary; the `QUANSHU` work preserves a public-domain classical source text

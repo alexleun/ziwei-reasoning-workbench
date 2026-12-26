@@ -249,7 +249,9 @@ palace/star/sihua/relation/section or text. Rules include seed rules plus draft
 `classical_rules.yaml` (QUANSHU clause-derived; `source[].clause_id` records the exact
 clause), draft `method_rules.yaml` (original `METHOD` procedure rules) and draft
 `assertion_rules.yaml` (765 concrete/palace-expanded rules from existing clean-room
-assertions; `knowledge_refs` and source anchors preserved); work/layer
+assertions; `knowledge_refs` and source anchors preserved) and `quanshu_claim_rules.yaml`
+(1,768 broad claim-level rules from structurally mapped QUANSHU claims with exact
+quote/line/claim anchors); work/layer
 filters surface `QUANSHU`/`METHOD` and temporal/pan layer coverage. Clause search adds filters `section_id`,
 `clause_id`, `modality`, `polarity`; clause items carry exact `quote` + `claim_id`/
 line/source anchors, `subject` (stars/palaces/sihua/layer_scope), `condition_text`,

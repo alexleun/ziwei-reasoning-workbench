@@ -38,7 +38,7 @@ class RuleExpansionTests(unittest.TestCase):
         self.assertEqual(cr.check_documents(), [])
         classical_doc, method_doc, assertion_doc = cr.build_documents()
         self.assertEqual(len(classical_doc["rules"]), 134)
-        self.assertEqual(len(method_doc["rules"]), 25)
+        self.assertEqual(len(method_doc["rules"]), 73)
         self.assertEqual(len(assertion_doc["rules"]), 765)
         self.assertTrue(all(
             r["review_status"] == "draft"
@@ -59,17 +59,21 @@ class RuleExpansionTests(unittest.TestCase):
     def test_rule_and_method_coverage_visible(self):
         validation = at._dispatch("validate", {}, self.version)
         counts = validation["counts"]
-        self.assertGreaterEqual(counts["entries_active"], 798)
-        self.assertGreaterEqual(counts["assertions_active"], 318)
-        self.assertGreaterEqual(counts["rules_active"], 951)
+        self.assertGreaterEqual(counts["entries_active"], 846)
+        self.assertGreaterEqual(counts["assertions_active"], 366)
+        self.assertGreaterEqual(counts["rules_active"], 2767)
         self.assertEqual(counts["clauses_active"], 190)
         rules_coverage = validation["knowledge_layer_scope_coverage"]["rules"]
         by_layer = rules_coverage["by_layer_scope"]
         for layer in ("natal", "big_limit", "annual", "monthly", "daily", "hourly", "pan_variant"):
             self.assertGreater(by_layer.get(layer, 0), 0, layer)
-        self.assertGreaterEqual(by_layer["big_limit"], 29)
-        self.assertGreaterEqual(by_layer["annual"], 26)
-        self.assertEqual(rules_coverage["by_review_status"], {"draft": 951})
+        self.assertGreaterEqual(by_layer["big_limit"], 120)
+        self.assertGreaterEqual(by_layer["annual"], 122)
+        self.assertGreaterEqual(by_layer["monthly"], 17)
+        self.assertGreaterEqual(by_layer["daily"], 14)
+        self.assertGreaterEqual(by_layer["hourly"], 14)
+        self.assertGreaterEqual(by_layer["pan_variant"], 16)
+        self.assertEqual(rules_coverage["by_review_status"], {"draft": 2767})
         self.assertEqual(validation["clause_coverage"]["total"], 190)
         self.assertEqual(validation["clause_coverage"]["condition_expr_count"], 134)
         self.assertEqual(validation["clause_coverage"]["orphan_links"], [])
@@ -80,7 +84,7 @@ class RuleExpansionTests(unittest.TestCase):
             {"kind": "entry", "work": "METHOD", "limit": 50},
             self.version,
         )
-        self.assertEqual(method_entries["page_info"]["total"], 25)
+        self.assertEqual(method_entries["page_info"]["total"], 73)
         self.assertTrue(all(i["review_status"] == "draft" for i in method_entries["items"]))
 
         method_assertions = at._dispatch(
@@ -88,7 +92,7 @@ class RuleExpansionTests(unittest.TestCase):
             {"kind": "assertion", "work": "METHOD", "layer": "pan_variant", "limit": 10},
             self.version,
         )
-        self.assertEqual(method_assertions["page_info"]["total"], 3)
+        self.assertEqual(method_assertions["page_info"]["total"], 15)
 
         temporal_rules = at._dispatch(
             "knowledge.search",
@@ -101,10 +105,10 @@ class RuleExpansionTests(unittest.TestCase):
 
         monthly = at._dispatch(
             "knowledge.search",
-            {"kind": "rule", "work": "METHOD", "layer": "monthly", "limit": 10},
+            {"kind": "rule", "work": "METHOD", "layer": "monthly", "limit": 20},
             self.version,
         )
-        self.assertGreaterEqual(monthly["page_info"]["total"], 4)
+        self.assertGreaterEqual(monthly["page_info"]["total"], 16)
         self.assertTrue(any(i["rule_id"].startswith("METHOD-RULE-") for i in monthly["items"]))
 
         lift = at._dispatch(
@@ -194,6 +198,47 @@ class RuleExpansionTests(unittest.TestCase):
         self.assertEqual(combo_rule["item"]["source"][0]["work"], "COMBOS")
         self.assertEqual(combo_rule["item"]["knowledge_refs"][0]["assertion_id"], "COMBO-AS-001")
         self.assertEqual(combo_rule["item"]["review_status"], "draft")
+
+    def test_quanshu_claim_rules_and_method_matrix(self):
+        from scripts.kb import compile_quanshu_claim_rules as qcr
+
+        self.assertEqual(qcr.check_document(), [])
+        doc = qcr.build_document()
+        self.assertEqual(len(doc["rules"]), 1768)
+        self.assertTrue(all(r["review_status"] == "draft" for r in doc["rules"]))
+
+        temporal = at._dispatch(
+            "knowledge.search",
+            {"kind": "rule", "work": "QUANSHU", "layer": "big_limit", "limit": 20},
+            self.version,
+        )
+        self.assertGreaterEqual(temporal["page_info"]["total"], 100)
+        claim_search = at._dispatch(
+            "knowledge.search",
+            {"kind": "rule", "work": "QUANSHU", "layer": "big_limit", "query": "broad", "limit": 20},
+            self.version,
+        )
+        self.assertGreater(claim_search["page_info"]["total"], 0)
+        self.assertTrue(any(i["rule_id"].startswith("QUANSHU-CLAIM-RULE-") for i in claim_search["items"]))
+
+        claim_rule = at._dispatch(
+            "knowledge.get",
+            {"kind": "rule", "id": "QUANSHU-CLAIM-RULE-V1-010-0001"},
+            self.version,
+        )
+        self.assertEqual(claim_rule["item"]["source"][0]["work"], "QUANSHU")
+        self.assertEqual(claim_rule["item"]["source"][0]["claim_id"], "QUANSHU-V1-010-0001")
+        self.assertEqual(claim_rule["item"]["layer_scope"], ["natal"])
+        self.assertEqual(claim_rule["item"]["review_status"], "draft")
+
+        for layer, minimum in (("monthly", 16), ("daily", 13), ("hourly", 13), ("pan_variant", 15)):
+            result = at._dispatch(
+                "knowledge.search",
+                {"kind": "rule", "work": "METHOD", "layer": layer, "limit": 50},
+                self.version,
+            )
+            self.assertGreaterEqual(result["page_info"]["total"], minimum, layer)
+            self.assertTrue(all(i["review_status"] == "draft" for i in result["items"]), layer)
 
 
 if __name__ == "__main__":

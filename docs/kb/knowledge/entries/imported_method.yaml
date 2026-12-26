@@ -599,3 +599,1203 @@ entries:
   - line_start: 25
     line_end: 25
   quote: 公開邊界：所有新規則與方法筆記維持 draft，不作 expert-reviewed、accuracy、固定宿命或公開部署聲明。
+- entry_id: KN-METHOD-026
+  work: METHOD
+  section_id: METHOD-MONTHLY
+  domain: auxiliary_profile
+  title: 方法筆記 26：流月觀察—命宮：以流年作背景，檢查命宮的流月立極
+  subjects:
+    stars: []
+    palaces:
+    - 命宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: monthly
+  related_entries: []
+  line_spans:
+  - line_start: 26
+    line_end: 26
+  quote: 流月觀察—命宮：以流年作背景，檢查命宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+- entry_id: KN-METHOD-027
+  work: METHOD
+  section_id: METHOD-MONTHLY
+  domain: auxiliary_profile
+  title: 方法筆記 27：流月觀察—兄弟宮：以流年作背景，檢查兄弟宮的流月
+  subjects:
+    stars: []
+    palaces:
+    - 兄弟宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: monthly
+  related_entries: []
+  line_spans:
+  - line_start: 27
+    line_end: 27
+  quote: 流月觀察—兄弟宮：以流年作背景，檢查兄弟宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+- entry_id: KN-METHOD-028
+  work: METHOD
+  section_id: METHOD-MONTHLY
+  domain: auxiliary_profile
+  title: 方法筆記 28：流月觀察—夫妻宮：以流年作背景，檢查夫妻宮的流月
+  subjects:
+    stars: []
+    palaces:
+    - 夫妻宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: monthly
+  related_entries: []
+  line_spans:
+  - line_start: 28
+    line_end: 28
+  quote: 流月觀察—夫妻宮：以流年作背景，檢查夫妻宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+- entry_id: KN-METHOD-029
+  work: METHOD
+  section_id: METHOD-MONTHLY
+  domain: auxiliary_profile
+  title: 方法筆記 29：流月觀察—子女宮：以流年作背景，檢查子女宮的流月
+  subjects:
+    stars: []
+    palaces:
+    - 子女宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: monthly
+  related_entries: []
+  line_spans:
+  - line_start: 29
+    line_end: 29
+  quote: 流月觀察—子女宮：以流年作背景，檢查子女宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+- entry_id: KN-METHOD-030
+  work: METHOD
+  section_id: METHOD-MONTHLY
+  domain: auxiliary_profile
+  title: 方法筆記 30：流月觀察—財帛宮：以流年作背景，檢查財帛宮的流月
+  subjects:
+    stars: []
+    palaces:
+    - 財帛宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: monthly
+  related_entries: []
+  line_spans:
+  - line_start: 30
+    line_end: 30
+  quote: 流月觀察—財帛宮：以流年作背景，檢查財帛宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+- entry_id: KN-METHOD-031
+  work: METHOD
+  section_id: METHOD-MONTHLY
+  domain: auxiliary_profile
+  title: 方法筆記 31：流月觀察—疾厄宮：以流年作背景，檢查疾厄宮的流月
+  subjects:
+    stars: []
+    palaces:
+    - 疾厄宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: monthly
+  related_entries: []
+  line_spans:
+  - line_start: 31
+    line_end: 31
+  quote: 流月觀察—疾厄宮：以流年作背景，檢查疾厄宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+- entry_id: KN-METHOD-032
+  work: METHOD
+  section_id: METHOD-MONTHLY
+  domain: auxiliary_profile
+  title: 方法筆記 32：流月觀察—遷移宮：以流年作背景，檢查遷移宮的流月
+  subjects:
+    stars: []
+    palaces:
+    - 遷移宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: monthly
+  related_entries: []
+  line_spans:
+  - line_start: 32
+    line_end: 32
+  quote: 流月觀察—遷移宮：以流年作背景，檢查遷移宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+- entry_id: KN-METHOD-033
+  work: METHOD
+  section_id: METHOD-MONTHLY
+  domain: auxiliary_profile
+  title: 方法筆記 33：流月觀察—交友宮：以流年作背景，檢查交友宮的流月
+  subjects:
+    stars: []
+    palaces:
+    - 交友宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: monthly
+  related_entries: []
+  line_spans:
+  - line_start: 33
+    line_end: 33
+  quote: 流月觀察—交友宮：以流年作背景，檢查交友宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+- entry_id: KN-METHOD-034
+  work: METHOD
+  section_id: METHOD-MONTHLY
+  domain: auxiliary_profile
+  title: 方法筆記 34：流月觀察—事業宮：以流年作背景，檢查事業宮的流月
+  subjects:
+    stars: []
+    palaces:
+    - 事業宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: monthly
+  related_entries: []
+  line_spans:
+  - line_start: 34
+    line_end: 34
+  quote: 流月觀察—事業宮：以流年作背景，檢查事業宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+- entry_id: KN-METHOD-035
+  work: METHOD
+  section_id: METHOD-MONTHLY
+  domain: auxiliary_profile
+  title: 方法筆記 35：流月觀察—田宅宮：以流年作背景，檢查田宅宮的流月
+  subjects:
+    stars: []
+    palaces:
+    - 田宅宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: monthly
+  related_entries: []
+  line_spans:
+  - line_start: 35
+    line_end: 35
+  quote: 流月觀察—田宅宮：以流年作背景，檢查田宅宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+- entry_id: KN-METHOD-036
+  work: METHOD
+  section_id: METHOD-MONTHLY
+  domain: auxiliary_profile
+  title: 方法筆記 36：流月觀察—福德宮：以流年作背景，檢查福德宮的流月
+  subjects:
+    stars: []
+    palaces:
+    - 福德宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: monthly
+  related_entries: []
+  line_spans:
+  - line_start: 36
+    line_end: 36
+  quote: 流月觀察—福德宮：以流年作背景，檢查福德宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+- entry_id: KN-METHOD-037
+  work: METHOD
+  section_id: METHOD-MONTHLY
+  domain: auxiliary_profile
+  title: 方法筆記 37：流月觀察—父母宮：以流年作背景，檢查父母宮的流月
+  subjects:
+    stars: []
+    palaces:
+    - 父母宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: monthly
+  related_entries: []
+  line_spans:
+  - line_start: 37
+    line_end: 37
+  quote: 流月觀察—父母宮：以流年作背景，檢查父母宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+- entry_id: KN-METHOD-038
+  work: METHOD
+  section_id: METHOD-DAILY
+  domain: auxiliary_profile
+  title: 方法筆記 38：流日觀察—命宮：以流月方向作背景，檢查命宮的流日
+  subjects:
+    stars: []
+    palaces:
+    - 命宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: daily
+  related_entries: []
+  line_spans:
+  - line_start: 38
+    line_end: 38
+  quote: 流日觀察—命宮：以流月方向作背景，檢查命宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+- entry_id: KN-METHOD-039
+  work: METHOD
+  section_id: METHOD-DAILY
+  domain: auxiliary_profile
+  title: 方法筆記 39：流日觀察—兄弟宮：以流月方向作背景，檢查兄弟宮的
+  subjects:
+    stars: []
+    palaces:
+    - 兄弟宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: daily
+  related_entries: []
+  line_spans:
+  - line_start: 39
+    line_end: 39
+  quote: 流日觀察—兄弟宮：以流月方向作背景，檢查兄弟宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+- entry_id: KN-METHOD-040
+  work: METHOD
+  section_id: METHOD-DAILY
+  domain: auxiliary_profile
+  title: 方法筆記 40：流日觀察—夫妻宮：以流月方向作背景，檢查夫妻宮的
+  subjects:
+    stars: []
+    palaces:
+    - 夫妻宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: daily
+  related_entries: []
+  line_spans:
+  - line_start: 40
+    line_end: 40
+  quote: 流日觀察—夫妻宮：以流月方向作背景，檢查夫妻宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+- entry_id: KN-METHOD-041
+  work: METHOD
+  section_id: METHOD-DAILY
+  domain: auxiliary_profile
+  title: 方法筆記 41：流日觀察—子女宮：以流月方向作背景，檢查子女宮的
+  subjects:
+    stars: []
+    palaces:
+    - 子女宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: daily
+  related_entries: []
+  line_spans:
+  - line_start: 41
+    line_end: 41
+  quote: 流日觀察—子女宮：以流月方向作背景，檢查子女宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+- entry_id: KN-METHOD-042
+  work: METHOD
+  section_id: METHOD-DAILY
+  domain: auxiliary_profile
+  title: 方法筆記 42：流日觀察—財帛宮：以流月方向作背景，檢查財帛宮的
+  subjects:
+    stars: []
+    palaces:
+    - 財帛宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: daily
+  related_entries: []
+  line_spans:
+  - line_start: 42
+    line_end: 42
+  quote: 流日觀察—財帛宮：以流月方向作背景，檢查財帛宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+- entry_id: KN-METHOD-043
+  work: METHOD
+  section_id: METHOD-DAILY
+  domain: auxiliary_profile
+  title: 方法筆記 43：流日觀察—疾厄宮：以流月方向作背景，檢查疾厄宮的
+  subjects:
+    stars: []
+    palaces:
+    - 疾厄宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: daily
+  related_entries: []
+  line_spans:
+  - line_start: 43
+    line_end: 43
+  quote: 流日觀察—疾厄宮：以流月方向作背景，檢查疾厄宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+- entry_id: KN-METHOD-044
+  work: METHOD
+  section_id: METHOD-DAILY
+  domain: auxiliary_profile
+  title: 方法筆記 44：流日觀察—遷移宮：以流月方向作背景，檢查遷移宮的
+  subjects:
+    stars: []
+    palaces:
+    - 遷移宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: daily
+  related_entries: []
+  line_spans:
+  - line_start: 44
+    line_end: 44
+  quote: 流日觀察—遷移宮：以流月方向作背景，檢查遷移宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+- entry_id: KN-METHOD-045
+  work: METHOD
+  section_id: METHOD-DAILY
+  domain: auxiliary_profile
+  title: 方法筆記 45：流日觀察—交友宮：以流月方向作背景，檢查交友宮的
+  subjects:
+    stars: []
+    palaces:
+    - 交友宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: daily
+  related_entries: []
+  line_spans:
+  - line_start: 45
+    line_end: 45
+  quote: 流日觀察—交友宮：以流月方向作背景，檢查交友宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+- entry_id: KN-METHOD-046
+  work: METHOD
+  section_id: METHOD-DAILY
+  domain: auxiliary_profile
+  title: 方法筆記 46：流日觀察—事業宮：以流月方向作背景，檢查事業宮的
+  subjects:
+    stars: []
+    palaces:
+    - 事業宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: daily
+  related_entries: []
+  line_spans:
+  - line_start: 46
+    line_end: 46
+  quote: 流日觀察—事業宮：以流月方向作背景，檢查事業宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+- entry_id: KN-METHOD-047
+  work: METHOD
+  section_id: METHOD-DAILY
+  domain: auxiliary_profile
+  title: 方法筆記 47：流日觀察—田宅宮：以流月方向作背景，檢查田宅宮的
+  subjects:
+    stars: []
+    palaces:
+    - 田宅宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: daily
+  related_entries: []
+  line_spans:
+  - line_start: 47
+    line_end: 47
+  quote: 流日觀察—田宅宮：以流月方向作背景，檢查田宅宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+- entry_id: KN-METHOD-048
+  work: METHOD
+  section_id: METHOD-DAILY
+  domain: auxiliary_profile
+  title: 方法筆記 48：流日觀察—福德宮：以流月方向作背景，檢查福德宮的
+  subjects:
+    stars: []
+    palaces:
+    - 福德宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: daily
+  related_entries: []
+  line_spans:
+  - line_start: 48
+    line_end: 48
+  quote: 流日觀察—福德宮：以流月方向作背景，檢查福德宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+- entry_id: KN-METHOD-049
+  work: METHOD
+  section_id: METHOD-DAILY
+  domain: auxiliary_profile
+  title: 方法筆記 49：流日觀察—父母宮：以流月方向作背景，檢查父母宮的
+  subjects:
+    stars: []
+    palaces:
+    - 父母宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: daily
+  related_entries: []
+  line_spans:
+  - line_start: 49
+    line_end: 49
+  quote: 流日觀察—父母宮：以流月方向作背景，檢查父母宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+- entry_id: KN-METHOD-050
+  work: METHOD
+  section_id: METHOD-HOURLY
+  domain: auxiliary_profile
+  title: 方法筆記 50：流時觀察—命宮：以流日方向作背景，檢查命宮的流時
+  subjects:
+    stars: []
+    palaces:
+    - 命宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: hourly
+  related_entries: []
+  line_spans:
+  - line_start: 50
+    line_end: 50
+  quote: 流時觀察—命宮：以流日方向作背景，檢查命宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+- entry_id: KN-METHOD-051
+  work: METHOD
+  section_id: METHOD-HOURLY
+  domain: auxiliary_profile
+  title: 方法筆記 51：流時觀察—兄弟宮：以流日方向作背景，檢查兄弟宮的
+  subjects:
+    stars: []
+    palaces:
+    - 兄弟宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: hourly
+  related_entries: []
+  line_spans:
+  - line_start: 51
+    line_end: 51
+  quote: 流時觀察—兄弟宮：以流日方向作背景，檢查兄弟宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+- entry_id: KN-METHOD-052
+  work: METHOD
+  section_id: METHOD-HOURLY
+  domain: auxiliary_profile
+  title: 方法筆記 52：流時觀察—夫妻宮：以流日方向作背景，檢查夫妻宮的
+  subjects:
+    stars: []
+    palaces:
+    - 夫妻宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: hourly
+  related_entries: []
+  line_spans:
+  - line_start: 52
+    line_end: 52
+  quote: 流時觀察—夫妻宮：以流日方向作背景，檢查夫妻宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+- entry_id: KN-METHOD-053
+  work: METHOD
+  section_id: METHOD-HOURLY
+  domain: auxiliary_profile
+  title: 方法筆記 53：流時觀察—子女宮：以流日方向作背景，檢查子女宮的
+  subjects:
+    stars: []
+    palaces:
+    - 子女宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: hourly
+  related_entries: []
+  line_spans:
+  - line_start: 53
+    line_end: 53
+  quote: 流時觀察—子女宮：以流日方向作背景，檢查子女宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+- entry_id: KN-METHOD-054
+  work: METHOD
+  section_id: METHOD-HOURLY
+  domain: auxiliary_profile
+  title: 方法筆記 54：流時觀察—財帛宮：以流日方向作背景，檢查財帛宮的
+  subjects:
+    stars: []
+    palaces:
+    - 財帛宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: hourly
+  related_entries: []
+  line_spans:
+  - line_start: 54
+    line_end: 54
+  quote: 流時觀察—財帛宮：以流日方向作背景，檢查財帛宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+- entry_id: KN-METHOD-055
+  work: METHOD
+  section_id: METHOD-HOURLY
+  domain: auxiliary_profile
+  title: 方法筆記 55：流時觀察—疾厄宮：以流日方向作背景，檢查疾厄宮的
+  subjects:
+    stars: []
+    palaces:
+    - 疾厄宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: hourly
+  related_entries: []
+  line_spans:
+  - line_start: 55
+    line_end: 55
+  quote: 流時觀察—疾厄宮：以流日方向作背景，檢查疾厄宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+- entry_id: KN-METHOD-056
+  work: METHOD
+  section_id: METHOD-HOURLY
+  domain: auxiliary_profile
+  title: 方法筆記 56：流時觀察—遷移宮：以流日方向作背景，檢查遷移宮的
+  subjects:
+    stars: []
+    palaces:
+    - 遷移宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: hourly
+  related_entries: []
+  line_spans:
+  - line_start: 56
+    line_end: 56
+  quote: 流時觀察—遷移宮：以流日方向作背景，檢查遷移宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+- entry_id: KN-METHOD-057
+  work: METHOD
+  section_id: METHOD-HOURLY
+  domain: auxiliary_profile
+  title: 方法筆記 57：流時觀察—交友宮：以流日方向作背景，檢查交友宮的
+  subjects:
+    stars: []
+    palaces:
+    - 交友宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: hourly
+  related_entries: []
+  line_spans:
+  - line_start: 57
+    line_end: 57
+  quote: 流時觀察—交友宮：以流日方向作背景，檢查交友宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+- entry_id: KN-METHOD-058
+  work: METHOD
+  section_id: METHOD-HOURLY
+  domain: auxiliary_profile
+  title: 方法筆記 58：流時觀察—事業宮：以流日方向作背景，檢查事業宮的
+  subjects:
+    stars: []
+    palaces:
+    - 事業宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: hourly
+  related_entries: []
+  line_spans:
+  - line_start: 58
+    line_end: 58
+  quote: 流時觀察—事業宮：以流日方向作背景，檢查事業宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+- entry_id: KN-METHOD-059
+  work: METHOD
+  section_id: METHOD-HOURLY
+  domain: auxiliary_profile
+  title: 方法筆記 59：流時觀察—田宅宮：以流日方向作背景，檢查田宅宮的
+  subjects:
+    stars: []
+    palaces:
+    - 田宅宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: hourly
+  related_entries: []
+  line_spans:
+  - line_start: 59
+    line_end: 59
+  quote: 流時觀察—田宅宮：以流日方向作背景，檢查田宅宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+- entry_id: KN-METHOD-060
+  work: METHOD
+  section_id: METHOD-HOURLY
+  domain: auxiliary_profile
+  title: 方法筆記 60：流時觀察—福德宮：以流日方向作背景，檢查福德宮的
+  subjects:
+    stars: []
+    palaces:
+    - 福德宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: hourly
+  related_entries: []
+  line_spans:
+  - line_start: 60
+    line_end: 60
+  quote: 流時觀察—福德宮：以流日方向作背景，檢查福德宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+- entry_id: KN-METHOD-061
+  work: METHOD
+  section_id: METHOD-HOURLY
+  domain: auxiliary_profile
+  title: 方法筆記 61：流時觀察—父母宮：以流日方向作背景，檢查父母宮的
+  subjects:
+    stars: []
+    palaces:
+    - 父母宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: hourly
+  related_entries: []
+  line_spans:
+  - line_start: 61
+    line_end: 61
+  quote: 流時觀察—父母宮：以流日方向作背景，檢查父母宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+- entry_id: KN-METHOD-062
+  work: METHOD
+  section_id: METHOD-PAN-PALACE
+  domain: auxiliary_profile
+  title: 方法筆記 62：命宮盤別對照：比較天盤、地盤與人盤時，重新核對命
+  subjects:
+    stars: []
+    palaces:
+    - 命宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 對比排除
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: pan_variant
+  related_entries: []
+  line_spans:
+  - line_start: 62
+    line_end: 62
+  quote: 命宮盤別對照：比較天盤、地盤與人盤時，重新核對命宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+- entry_id: KN-METHOD-063
+  work: METHOD
+  section_id: METHOD-PAN-PALACE
+  domain: auxiliary_profile
+  title: 方法筆記 63：兄弟宮盤別對照：比較天盤、地盤與人盤時，重新核對
+  subjects:
+    stars: []
+    palaces:
+    - 兄弟宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 對比排除
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: pan_variant
+  related_entries: []
+  line_spans:
+  - line_start: 63
+    line_end: 63
+  quote: 兄弟宮盤別對照：比較天盤、地盤與人盤時，重新核對兄弟宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+- entry_id: KN-METHOD-064
+  work: METHOD
+  section_id: METHOD-PAN-PALACE
+  domain: auxiliary_profile
+  title: 方法筆記 64：夫妻宮盤別對照：比較天盤、地盤與人盤時，重新核對
+  subjects:
+    stars: []
+    palaces:
+    - 夫妻宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 對比排除
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: pan_variant
+  related_entries: []
+  line_spans:
+  - line_start: 64
+    line_end: 64
+  quote: 夫妻宮盤別對照：比較天盤、地盤與人盤時，重新核對夫妻宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+- entry_id: KN-METHOD-065
+  work: METHOD
+  section_id: METHOD-PAN-PALACE
+  domain: auxiliary_profile
+  title: 方法筆記 65：子女宮盤別對照：比較天盤、地盤與人盤時，重新核對
+  subjects:
+    stars: []
+    palaces:
+    - 子女宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 對比排除
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: pan_variant
+  related_entries: []
+  line_spans:
+  - line_start: 65
+    line_end: 65
+  quote: 子女宮盤別對照：比較天盤、地盤與人盤時，重新核對子女宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+- entry_id: KN-METHOD-066
+  work: METHOD
+  section_id: METHOD-PAN-PALACE
+  domain: auxiliary_profile
+  title: 方法筆記 66：財帛宮盤別對照：比較天盤、地盤與人盤時，重新核對
+  subjects:
+    stars: []
+    palaces:
+    - 財帛宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 對比排除
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: pan_variant
+  related_entries: []
+  line_spans:
+  - line_start: 66
+    line_end: 66
+  quote: 財帛宮盤別對照：比較天盤、地盤與人盤時，重新核對財帛宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+- entry_id: KN-METHOD-067
+  work: METHOD
+  section_id: METHOD-PAN-PALACE
+  domain: auxiliary_profile
+  title: 方法筆記 67：疾厄宮盤別對照：比較天盤、地盤與人盤時，重新核對
+  subjects:
+    stars: []
+    palaces:
+    - 疾厄宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 對比排除
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: pan_variant
+  related_entries: []
+  line_spans:
+  - line_start: 67
+    line_end: 67
+  quote: 疾厄宮盤別對照：比較天盤、地盤與人盤時，重新核對疾厄宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+- entry_id: KN-METHOD-068
+  work: METHOD
+  section_id: METHOD-PAN-PALACE
+  domain: auxiliary_profile
+  title: 方法筆記 68：遷移宮盤別對照：比較天盤、地盤與人盤時，重新核對
+  subjects:
+    stars: []
+    palaces:
+    - 遷移宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 對比排除
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: pan_variant
+  related_entries: []
+  line_spans:
+  - line_start: 68
+    line_end: 68
+  quote: 遷移宮盤別對照：比較天盤、地盤與人盤時，重新核對遷移宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+- entry_id: KN-METHOD-069
+  work: METHOD
+  section_id: METHOD-PAN-PALACE
+  domain: auxiliary_profile
+  title: 方法筆記 69：交友宮盤別對照：比較天盤、地盤與人盤時，重新核對
+  subjects:
+    stars: []
+    palaces:
+    - 交友宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 對比排除
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: pan_variant
+  related_entries: []
+  line_spans:
+  - line_start: 69
+    line_end: 69
+  quote: 交友宮盤別對照：比較天盤、地盤與人盤時，重新核對交友宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+- entry_id: KN-METHOD-070
+  work: METHOD
+  section_id: METHOD-PAN-PALACE
+  domain: auxiliary_profile
+  title: 方法筆記 70：事業宮盤別對照：比較天盤、地盤與人盤時，重新核對
+  subjects:
+    stars: []
+    palaces:
+    - 事業宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 對比排除
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: pan_variant
+  related_entries: []
+  line_spans:
+  - line_start: 70
+    line_end: 70
+  quote: 事業宮盤別對照：比較天盤、地盤與人盤時，重新核對事業宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+- entry_id: KN-METHOD-071
+  work: METHOD
+  section_id: METHOD-PAN-PALACE
+  domain: auxiliary_profile
+  title: 方法筆記 71：田宅宮盤別對照：比較天盤、地盤與人盤時，重新核對
+  subjects:
+    stars: []
+    palaces:
+    - 田宅宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 對比排除
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: pan_variant
+  related_entries: []
+  line_spans:
+  - line_start: 71
+    line_end: 71
+  quote: 田宅宮盤別對照：比較天盤、地盤與人盤時，重新核對田宅宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+- entry_id: KN-METHOD-072
+  work: METHOD
+  section_id: METHOD-PAN-PALACE
+  domain: auxiliary_profile
+  title: 方法筆記 72：福德宮盤別對照：比較天盤、地盤與人盤時，重新核對
+  subjects:
+    stars: []
+    palaces:
+    - 福德宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 對比排除
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: pan_variant
+  related_entries: []
+  line_spans:
+  - line_start: 72
+    line_end: 72
+  quote: 福德宮盤別對照：比較天盤、地盤與人盤時，重新核對福德宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+- entry_id: KN-METHOD-073
+  work: METHOD
+  section_id: METHOD-PAN-PALACE
+  domain: auxiliary_profile
+  title: 方法筆記 73：父母宮盤別對照：比較天盤、地盤與人盤時，重新核對
+  subjects:
+    stars: []
+    palaces:
+    - 父母宮
+    branches: []
+    galaxy_group: null
+  modality: 原則
+  reasoning_moves:
+  - 立極
+  - 對比排除
+  review_status: draft
+  chart_facts:
+  - fact: context.layer
+    op: equals
+    value: pan_variant
+  related_entries: []
+  line_spans:
+  - line_start: 73
+    line_end: 73
+  quote: 父母宮盤別對照：比較天盤、地盤與人盤時，重新核對父母宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。

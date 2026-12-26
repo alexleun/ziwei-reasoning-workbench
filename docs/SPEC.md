@@ -153,10 +153,11 @@ The loop may call tools many times. A single call must not be required to retrie
 ### FR-3 Knowledge corpus and retrieval
 
 - Preserve the curated clean-room corpus with source anchors and provenance: current
-  committed state has 798 entries, 2,424 claims, 318 assertions and 951 rules (all
+  committed state has 846 entries, 2,472 claims, 366 assertions and 2,767 rules (all
   project-authored/imported draft unless explicitly reviewed), plus 5 synthetic demo
-  cases. `METHOD` adds 25 original clean-room method notes/entries/assertions covering
-  whole-chart method, temporal/pan layers and reasoning boundaries. The public-domain 《紫微斗數全書》 (Wikisource 卷一至卷三) originally imported
+  cases. `METHOD` adds 73 original clean-room method notes/entries/assertions covering
+  whole-chart method, temporal/pan layers and reasoning boundaries; `quanshu_claim_rules.yaml`
+  adds 1,768 broad claim-level public-domain draft rules. The public-domain 《紫微斗數全書》 (Wikisource 卷一至卷三) originally imported
   has 89 sections / 2,085 claims / 459 chunked entries / 27 draft assertions with
   source URLs, revision IDs and licence metadata preserved. Do not claim expert
   validation or prediction accuracy.
@@ -180,14 +181,17 @@ The loop may call tools many times. A single call must not be required to retrie
     visible in `docs/kb/clauses/coverage.json`; do not bulk-convert every claim into a
     rule;
   - deterministic clause→rule compilation adds 134 draft classical rules
-    (`classical_rules.yaml`, exact QUANSHU source/line/clause_id anchors) and 25
+    (`classical_rules.yaml`, exact QUANSHU source/line/clause_id anchors) and 73
     draft METHOD procedure rules (`method_rules.yaml`, linked to METHOD assertions);
     assertion→rule compilation adds 765 draft rules (`assertion_rules.yaml`) from
     existing clean-room assertions (COMBOS/SIHUA_HINTS/BASELINE/STUDYNOTES/PLAYBOOK/
     QUANSHU), expanding `{palace}` placeholders to 12 concrete palace rules with
-    source anchors and assertion/entry/claim refs. Total **951** draft rules with
-    `big_limit`/`annual`/`monthly`/`daily`/`hourly`/`pan_variant` coverage; daily/
-    hourly/pan remain thin and this is not expert-reviewed Zhongzhou-school parity.
+    source anchors and assertion/entry/claim refs; broad claim-rule compilation adds
+    1,768 draft rules (`quanshu_claim_rules.yaml`) from structurally mapped public-domain
+    claims with exact quote/line/claim anchors and section-context conditions. Total
+    **2,767** draft rules with `big_limit`/`annual`/`monthly`/`daily`/`hourly`/
+    `pan_variant` coverage; broad claim rules are draft source-indexed anchors, not
+    expert-reviewed Zhongzhou-school precision.
 - Provide search over:
   - entries/claims/passages by text, palace, star, sihua, relation, domain, work, section_id, entry_id, claim_id;
   - assertions and rules independently by ID, condition fields, palace/star, or text (not only as a side-effect of selected entries);

@@ -1,5 +1,5 @@
 schema_version: 2
-ruleset_version: 0.2.0
+ruleset_version: 0.3.0
 rules:
 - rule_id: DEMO-RULE-001
   description: 'Demo clean-room rule: a palace containing 紫微 may be reviewed as a structural signal.'

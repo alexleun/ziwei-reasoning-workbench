@@ -567,3 +567,1107 @@ assertions:
     - method_procedure
   modality: 原則
   review_status: draft
+- assertion_id: METHOD-AS-026
+  entry_id: KN-METHOD-026
+  claim_ids:
+  - METHOD-METHOD-MONTHLY-0001
+  quote: 流月觀察—命宮：以流年作背景，檢查命宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+  layer_scope:
+  - monthly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: monthly
+    - fact: palace.命宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流月十二宮觀察—命宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - monthly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-027
+  entry_id: KN-METHOD-027
+  claim_ids:
+  - METHOD-METHOD-MONTHLY-0002
+  quote: 流月觀察—兄弟宮：以流年作背景，檢查兄弟宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+  layer_scope:
+  - monthly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: monthly
+    - fact: palace.兄弟宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流月十二宮觀察—兄弟宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - monthly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-028
+  entry_id: KN-METHOD-028
+  claim_ids:
+  - METHOD-METHOD-MONTHLY-0003
+  quote: 流月觀察—夫妻宮：以流年作背景，檢查夫妻宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+  layer_scope:
+  - monthly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: monthly
+    - fact: palace.夫妻宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流月十二宮觀察—夫妻宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - monthly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-029
+  entry_id: KN-METHOD-029
+  claim_ids:
+  - METHOD-METHOD-MONTHLY-0004
+  quote: 流月觀察—子女宮：以流年作背景，檢查子女宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+  layer_scope:
+  - monthly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: monthly
+    - fact: palace.子女宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流月十二宮觀察—子女宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - monthly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-030
+  entry_id: KN-METHOD-030
+  claim_ids:
+  - METHOD-METHOD-MONTHLY-0005
+  quote: 流月觀察—財帛宮：以流年作背景，檢查財帛宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+  layer_scope:
+  - monthly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: monthly
+    - fact: palace.財帛宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流月十二宮觀察—財帛宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - monthly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-031
+  entry_id: KN-METHOD-031
+  claim_ids:
+  - METHOD-METHOD-MONTHLY-0006
+  quote: 流月觀察—疾厄宮：以流年作背景，檢查疾厄宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+  layer_scope:
+  - monthly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: monthly
+    - fact: palace.疾厄宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流月十二宮觀察—疾厄宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - monthly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-032
+  entry_id: KN-METHOD-032
+  claim_ids:
+  - METHOD-METHOD-MONTHLY-0007
+  quote: 流月觀察—遷移宮：以流年作背景，檢查遷移宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+  layer_scope:
+  - monthly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: monthly
+    - fact: palace.遷移宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流月十二宮觀察—遷移宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - monthly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-033
+  entry_id: KN-METHOD-033
+  claim_ids:
+  - METHOD-METHOD-MONTHLY-0008
+  quote: 流月觀察—交友宮：以流年作背景，檢查交友宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+  layer_scope:
+  - monthly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: monthly
+    - fact: palace.交友宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流月十二宮觀察—交友宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - monthly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-034
+  entry_id: KN-METHOD-034
+  claim_ids:
+  - METHOD-METHOD-MONTHLY-0009
+  quote: 流月觀察—事業宮：以流年作背景，檢查事業宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+  layer_scope:
+  - monthly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: monthly
+    - fact: palace.事業宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流月十二宮觀察—事業宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - monthly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-035
+  entry_id: KN-METHOD-035
+  claim_ids:
+  - METHOD-METHOD-MONTHLY-0010
+  quote: 流月觀察—田宅宮：以流年作背景，檢查田宅宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+  layer_scope:
+  - monthly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: monthly
+    - fact: palace.田宅宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流月十二宮觀察—田宅宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - monthly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-036
+  entry_id: KN-METHOD-036
+  claim_ids:
+  - METHOD-METHOD-MONTHLY-0011
+  quote: 流月觀察—福德宮：以流年作背景，檢查福德宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+  layer_scope:
+  - monthly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: monthly
+    - fact: palace.福德宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流月十二宮觀察—福德宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - monthly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-037
+  entry_id: KN-METHOD-037
+  claim_ids:
+  - METHOD-METHOD-MONTHLY-0012
+  quote: 流月觀察—父母宮：以流年作背景，檢查父母宮的流月立極、流月四化、流月流曜與三方四正；列明條件、反例與未知，不作必然應期。
+  layer_scope:
+  - monthly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: monthly
+    - fact: palace.父母宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流月十二宮觀察—父母宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - monthly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-038
+  entry_id: KN-METHOD-038
+  claim_ids:
+  - METHOD-METHOD-DAILY-0001
+  quote: 流日觀察—命宮：以流月方向作背景，檢查命宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+  layer_scope:
+  - daily
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: daily
+    - fact: palace.命宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流日十二宮觀察—命宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - daily_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-039
+  entry_id: KN-METHOD-039
+  claim_ids:
+  - METHOD-METHOD-DAILY-0002
+  quote: 流日觀察—兄弟宮：以流月方向作背景，檢查兄弟宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+  layer_scope:
+  - daily
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: daily
+    - fact: palace.兄弟宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流日十二宮觀察—兄弟宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - daily_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-040
+  entry_id: KN-METHOD-040
+  claim_ids:
+  - METHOD-METHOD-DAILY-0003
+  quote: 流日觀察—夫妻宮：以流月方向作背景，檢查夫妻宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+  layer_scope:
+  - daily
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: daily
+    - fact: palace.夫妻宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流日十二宮觀察—夫妻宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - daily_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-041
+  entry_id: KN-METHOD-041
+  claim_ids:
+  - METHOD-METHOD-DAILY-0004
+  quote: 流日觀察—子女宮：以流月方向作背景，檢查子女宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+  layer_scope:
+  - daily
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: daily
+    - fact: palace.子女宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流日十二宮觀察—子女宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - daily_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-042
+  entry_id: KN-METHOD-042
+  claim_ids:
+  - METHOD-METHOD-DAILY-0005
+  quote: 流日觀察—財帛宮：以流月方向作背景，檢查財帛宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+  layer_scope:
+  - daily
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: daily
+    - fact: palace.財帛宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流日十二宮觀察—財帛宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - daily_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-043
+  entry_id: KN-METHOD-043
+  claim_ids:
+  - METHOD-METHOD-DAILY-0006
+  quote: 流日觀察—疾厄宮：以流月方向作背景，檢查疾厄宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+  layer_scope:
+  - daily
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: daily
+    - fact: palace.疾厄宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流日十二宮觀察—疾厄宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - daily_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-044
+  entry_id: KN-METHOD-044
+  claim_ids:
+  - METHOD-METHOD-DAILY-0007
+  quote: 流日觀察—遷移宮：以流月方向作背景，檢查遷移宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+  layer_scope:
+  - daily
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: daily
+    - fact: palace.遷移宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流日十二宮觀察—遷移宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - daily_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-045
+  entry_id: KN-METHOD-045
+  claim_ids:
+  - METHOD-METHOD-DAILY-0008
+  quote: 流日觀察—交友宮：以流月方向作背景，檢查交友宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+  layer_scope:
+  - daily
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: daily
+    - fact: palace.交友宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流日十二宮觀察—交友宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - daily_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-046
+  entry_id: KN-METHOD-046
+  claim_ids:
+  - METHOD-METHOD-DAILY-0009
+  quote: 流日觀察—事業宮：以流月方向作背景，檢查事業宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+  layer_scope:
+  - daily
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: daily
+    - fact: palace.事業宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流日十二宮觀察—事業宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - daily_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-047
+  entry_id: KN-METHOD-047
+  claim_ids:
+  - METHOD-METHOD-DAILY-0010
+  quote: 流日觀察—田宅宮：以流月方向作背景，檢查田宅宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+  layer_scope:
+  - daily
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: daily
+    - fact: palace.田宅宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流日十二宮觀察—田宅宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - daily_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-048
+  entry_id: KN-METHOD-048
+  claim_ids:
+  - METHOD-METHOD-DAILY-0011
+  quote: 流日觀察—福德宮：以流月方向作背景，檢查福德宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+  layer_scope:
+  - daily
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: daily
+    - fact: palace.福德宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流日十二宮觀察—福德宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - daily_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-049
+  entry_id: KN-METHOD-049
+  claim_ids:
+  - METHOD-METHOD-DAILY-0012
+  quote: 流日觀察—父母宮：以流月方向作背景，檢查父母宮的流日宮位、四化與當日觸發條件；只作短期條件提示，不當長期結論。
+  layer_scope:
+  - daily
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: daily
+    - fact: palace.父母宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流日十二宮觀察—父母宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - daily_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-050
+  entry_id: KN-METHOD-050
+  claim_ids:
+  - METHOD-METHOD-HOURLY-0001
+  quote: 流時觀察—命宮：以流日方向作背景，檢查命宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+  layer_scope:
+  - hourly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: hourly
+    - fact: palace.命宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流時十二宮觀察—命宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - hourly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-051
+  entry_id: KN-METHOD-051
+  claim_ids:
+  - METHOD-METHOD-HOURLY-0002
+  quote: 流時觀察—兄弟宮：以流日方向作背景，檢查兄弟宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+  layer_scope:
+  - hourly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: hourly
+    - fact: palace.兄弟宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流時十二宮觀察—兄弟宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - hourly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-052
+  entry_id: KN-METHOD-052
+  claim_ids:
+  - METHOD-METHOD-HOURLY-0003
+  quote: 流時觀察—夫妻宮：以流日方向作背景，檢查夫妻宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+  layer_scope:
+  - hourly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: hourly
+    - fact: palace.夫妻宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流時十二宮觀察—夫妻宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - hourly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-053
+  entry_id: KN-METHOD-053
+  claim_ids:
+  - METHOD-METHOD-HOURLY-0004
+  quote: 流時觀察—子女宮：以流日方向作背景，檢查子女宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+  layer_scope:
+  - hourly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: hourly
+    - fact: palace.子女宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流時十二宮觀察—子女宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - hourly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-054
+  entry_id: KN-METHOD-054
+  claim_ids:
+  - METHOD-METHOD-HOURLY-0005
+  quote: 流時觀察—財帛宮：以流日方向作背景，檢查財帛宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+  layer_scope:
+  - hourly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: hourly
+    - fact: palace.財帛宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流時十二宮觀察—財帛宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - hourly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-055
+  entry_id: KN-METHOD-055
+  claim_ids:
+  - METHOD-METHOD-HOURLY-0006
+  quote: 流時觀察—疾厄宮：以流日方向作背景，檢查疾厄宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+  layer_scope:
+  - hourly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: hourly
+    - fact: palace.疾厄宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流時十二宮觀察—疾厄宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - hourly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-056
+  entry_id: KN-METHOD-056
+  claim_ids:
+  - METHOD-METHOD-HOURLY-0007
+  quote: 流時觀察—遷移宮：以流日方向作背景，檢查遷移宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+  layer_scope:
+  - hourly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: hourly
+    - fact: palace.遷移宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流時十二宮觀察—遷移宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - hourly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-057
+  entry_id: KN-METHOD-057
+  claim_ids:
+  - METHOD-METHOD-HOURLY-0008
+  quote: 流時觀察—交友宮：以流日方向作背景，檢查交友宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+  layer_scope:
+  - hourly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: hourly
+    - fact: palace.交友宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流時十二宮觀察—交友宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - hourly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-058
+  entry_id: KN-METHOD-058
+  claim_ids:
+  - METHOD-METHOD-HOURLY-0009
+  quote: 流時觀察—事業宮：以流日方向作背景，檢查事業宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+  layer_scope:
+  - hourly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: hourly
+    - fact: palace.事業宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流時十二宮觀察—事業宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - hourly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-059
+  entry_id: KN-METHOD-059
+  claim_ids:
+  - METHOD-METHOD-HOURLY-0010
+  quote: 流時觀察—田宅宮：以流日方向作背景，檢查田宅宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+  layer_scope:
+  - hourly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: hourly
+    - fact: palace.田宅宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流時十二宮觀察—田宅宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - hourly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-060
+  entry_id: KN-METHOD-060
+  claim_ids:
+  - METHOD-METHOD-HOURLY-0011
+  quote: 流時觀察—福德宮：以流日方向作背景，檢查福德宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+  layer_scope:
+  - hourly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: hourly
+    - fact: palace.福德宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流時十二宮觀察—福德宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - hourly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-061
+  entry_id: KN-METHOD-061
+  claim_ids:
+  - METHOD-METHOD-HOURLY-0012
+  quote: 流時觀察—父母宮：以流日方向作背景，檢查父母宮的流時宮位、四化與時段條件；只作時段級提示，不作重大決策依據。
+  layer_scope:
+  - hourly
+  conditions:
+    all:
+    - fact: context.layer
+      op: equals
+      value: hourly
+    - fact: palace.父母宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 流時十二宮觀察—父母宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - hourly_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-062
+  entry_id: KN-METHOD-062
+  claim_ids:
+  - METHOD-METHOD-PAN-PALACE-0001
+  quote: 命宮盤別對照：比較天盤、地盤與人盤時，重新核對命宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+  layer_scope:
+  - pan_variant
+  conditions:
+    all:
+    - fact: pan.type
+      op: exists
+      value: null
+    - fact: palace.命宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 天地人盤十二宮對照—命宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - pan_variant_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-063
+  entry_id: KN-METHOD-063
+  claim_ids:
+  - METHOD-METHOD-PAN-PALACE-0002
+  quote: 兄弟宮盤別對照：比較天盤、地盤與人盤時，重新核對兄弟宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+  layer_scope:
+  - pan_variant
+  conditions:
+    all:
+    - fact: pan.type
+      op: exists
+      value: null
+    - fact: palace.兄弟宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 天地人盤十二宮對照—兄弟宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - pan_variant_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-064
+  entry_id: KN-METHOD-064
+  claim_ids:
+  - METHOD-METHOD-PAN-PALACE-0003
+  quote: 夫妻宮盤別對照：比較天盤、地盤與人盤時，重新核對夫妻宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+  layer_scope:
+  - pan_variant
+  conditions:
+    all:
+    - fact: pan.type
+      op: exists
+      value: null
+    - fact: palace.夫妻宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 天地人盤十二宮對照—夫妻宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - pan_variant_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-065
+  entry_id: KN-METHOD-065
+  claim_ids:
+  - METHOD-METHOD-PAN-PALACE-0004
+  quote: 子女宮盤別對照：比較天盤、地盤與人盤時，重新核對子女宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+  layer_scope:
+  - pan_variant
+  conditions:
+    all:
+    - fact: pan.type
+      op: exists
+      value: null
+    - fact: palace.子女宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 天地人盤十二宮對照—子女宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - pan_variant_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-066
+  entry_id: KN-METHOD-066
+  claim_ids:
+  - METHOD-METHOD-PAN-PALACE-0005
+  quote: 財帛宮盤別對照：比較天盤、地盤與人盤時，重新核對財帛宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+  layer_scope:
+  - pan_variant
+  conditions:
+    all:
+    - fact: pan.type
+      op: exists
+      value: null
+    - fact: palace.財帛宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 天地人盤十二宮對照—財帛宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - pan_variant_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-067
+  entry_id: KN-METHOD-067
+  claim_ids:
+  - METHOD-METHOD-PAN-PALACE-0006
+  quote: 疾厄宮盤別對照：比較天盤、地盤與人盤時，重新核對疾厄宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+  layer_scope:
+  - pan_variant
+  conditions:
+    all:
+    - fact: pan.type
+      op: exists
+      value: null
+    - fact: palace.疾厄宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 天地人盤十二宮對照—疾厄宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - pan_variant_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-068
+  entry_id: KN-METHOD-068
+  claim_ids:
+  - METHOD-METHOD-PAN-PALACE-0007
+  quote: 遷移宮盤別對照：比較天盤、地盤與人盤時，重新核對遷移宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+  layer_scope:
+  - pan_variant
+  conditions:
+    all:
+    - fact: pan.type
+      op: exists
+      value: null
+    - fact: palace.遷移宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 天地人盤十二宮對照—遷移宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - pan_variant_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-069
+  entry_id: KN-METHOD-069
+  claim_ids:
+  - METHOD-METHOD-PAN-PALACE-0008
+  quote: 交友宮盤別對照：比較天盤、地盤與人盤時，重新核對交友宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+  layer_scope:
+  - pan_variant
+  conditions:
+    all:
+    - fact: pan.type
+      op: exists
+      value: null
+    - fact: palace.交友宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 天地人盤十二宮對照—交友宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - pan_variant_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-070
+  entry_id: KN-METHOD-070
+  claim_ids:
+  - METHOD-METHOD-PAN-PALACE-0009
+  quote: 事業宮盤別對照：比較天盤、地盤與人盤時，重新核對事業宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+  layer_scope:
+  - pan_variant
+  conditions:
+    all:
+    - fact: pan.type
+      op: exists
+      value: null
+    - fact: palace.事業宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 天地人盤十二宮對照—事業宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - pan_variant_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-071
+  entry_id: KN-METHOD-071
+  claim_ids:
+  - METHOD-METHOD-PAN-PALACE-0010
+  quote: 田宅宮盤別對照：比較天盤、地盤與人盤時，重新核對田宅宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+  layer_scope:
+  - pan_variant
+  conditions:
+    all:
+    - fact: pan.type
+      op: exists
+      value: null
+    - fact: palace.田宅宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 天地人盤十二宮對照—田宅宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - pan_variant_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-072
+  entry_id: KN-METHOD-072
+  claim_ids:
+  - METHOD-METHOD-PAN-PALACE-0011
+  quote: 福德宮盤別對照：比較天盤、地盤與人盤時，重新核對福德宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+  layer_scope:
+  - pan_variant
+  conditions:
+    all:
+    - fact: pan.type
+      op: exists
+      value: null
+    - fact: palace.福德宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 天地人盤十二宮對照—福德宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - pan_variant_coverage
+  modality: 原則
+  review_status: draft
+- assertion_id: METHOD-AS-073
+  entry_id: KN-METHOD-073
+  claim_ids:
+  - METHOD-METHOD-PAN-PALACE-0012
+  quote: 父母宮盤別對照：比較天盤、地盤與人盤時，重新核對父母宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。
+  layer_scope:
+  - pan_variant
+  conditions:
+    all:
+    - fact: pan.type
+      op: exists
+      value: null
+    - fact: palace.父母宮.stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 天地人盤十二宮對照—父母宮：只作 draft 方法流程與條件提示，需合看全盤、時間層與反證，不作固定斷語。
+    tags:
+    - clean_room_method
+    - method_procedure
+    - pan_variant_coverage
+  modality: 原則
+  review_status: draft
