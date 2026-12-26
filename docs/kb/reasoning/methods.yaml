@@ -5,7 +5,90 @@ methods:
 - id: WM-DEMO-01
   name: Whole-chart observation order
   stage: chart-review
-  reasoning_moves: [立極, 三方四正]
+  reasoning_moves:
+  - 立極
+  - 三方四正
   instruction: Observe background/parents/property first, then life palace, mental palace, topic palace, star combinations, brightness, transformations, borrowed stars and temporal layers; state uncertainty and competing directions.
   entry_id: KN-DEMO-001
-  claim_ids: [DEMO-CLAIM-001]
+  claim_ids:
+  - DEMO-CLAIM-001
+- id: WM-YI-01
+  name: 易變為體與條件性方向
+  stage: foundation
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  instruction: 以易之變易理解時間、位置、氣勢與條件；本命為體，大限流年流月流日流時為用；只輸出條件性方向與可能變化，不作固定宿命或精確預測。
+  entry_id: KN-METHOD-099
+  claim_ids:
+  - METHOD-METHOD-FOUNDATION-0001
+- id: WM-YI-02
+  name: 氣理為用與五行生剋制化
+  stage: foundation
+  reasoning_moves:
+  - 取象語境
+  - 三方四正
+  instruction: 星曜取象為氣勢與關係符號，宮位為位置場域，廟旺平陷為相對權重，四化為氣機轉換；五行生剋制化只作關係模型與權重語言，不作現代科學元素論。
+  entry_id: KN-METHOD-100
+  claim_ids:
+  - METHOD-METHOD-FOUNDATION-0002
+- id: WM-YI-03
+  name: 五行生剋制化為模型關係
+  stage: foundation
+  reasoning_moves:
+  - 取象語境
+  - 對比排除
+  instruction: 以木火土金水的生剋制化描述約束、承載、轉化與失衡；不可把五行局或宮干直接當命運等級、體質診斷或單一決定論。
+  entry_id: KN-METHOD-101
+  claim_ids:
+  - METHOD-METHOD-FOUNDATION-0003
+- id: WM-YI-04
+  name: 代數統計與星象為型而上
+  stage: foundation
+  reasoning_moves:
+  - 取象語境
+  - 對比排除
+  instruction: 把多星、多宮、多層、多化視為多因素符號代數與條件統計；星象為型用來組織經驗與反思，不是天體決定論、高精度科學或宿命論。
+  entry_id: KN-METHOD-102
+  claim_ids:
+  - METHOD-METHOD-FOUNDATION-0004
+- id: WM-YI-05
+  name: 星象為型而上
+  stage: foundation
+  reasoning_moves:
+  - 取象語境
+  - 三方四正
+  instruction: 由星象抽取類型與模式，再放回全盤、宮位、亮度、四化與時間層條件；不可單星、單宮或單句直斷。
+  entry_id: KN-METHOD-103
+  claim_ids:
+  - METHOD-METHOD-FOUNDATION-0005
+- id: WM-YI-06
+  name: 非科學非宿命非專家
+  stage: foundation
+  reasoning_moves:
+  - 對比排除
+  instruction: 本專案不設 human-expert review；紫微斗數不是高精度科學、不是自然科學、不是宿命論；所有內容維持 draft，不作 expert validation、accuracy、hit-rate、learned weights 或 fixed destiny 宣稱。
+  entry_id: KN-METHOD-104
+  claim_ids:
+  - METHOD-METHOD-FOUNDATION-0006
+- id: WM-TRES-01
+  name: 流月流日疊宮
+  stage: temporal-high-resolution
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  instruction: 先以流月命宮與四化作背景，再以流日命宮與四化重疊；流日不得取代流月；引用 tool 的 solar_date_range 及 leap_rule，不捏造日期。
+  entry_id: KN-METHOD-153
+  claim_ids:
+  - METHOD-METHOD-TEMPORAL-RES-0037
+- id: WM-TRES-02
+  name: 高解析度不提高確定性
+  stage: temporal-high-resolution
+  reasoning_moves:
+  - 層級交叉
+  - 對比排除
+  instruction: 流月流日流時只增加條件窗口與觸發層次；更高解析度不代表更高精確度；仍要保留 unknowns、反證及出生時間不確定性。
+  entry_id: KN-METHOD-156
+  claim_ids:
+  - METHOD-METHOD-TEMPORAL-RES-0040

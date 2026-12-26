@@ -28,6 +28,7 @@ from scripts.inference.schema import (
 )
 from scripts.kb.common import normalize_text
 from scripts.kb.entries import CANONICAL_PALACES
+from scripts.kb.rule_ambiguity import classify_rule
 
 ROOT = Path(__file__).resolve().parents[2]
 RULES_DIR = ROOT / "docs/kb/rules/inference"
@@ -247,7 +248,7 @@ def build_claim_rules(claims: list[dict[str, Any]] | None = None) -> list[dict[s
             modality = "原則"
         rule_id = "QUANSHU-CLAIM-RULE-" + claim_id.removeprefix("QUANSHU-")
         condition = _condition_for(sid, category, layers)
-        rules.append({
+        rule = {
             "rule_id": rule_id,
             "description": (
                 f"古典原文 claim 規則 {claim_id}（QUANSHU/{sid} {title}）："
@@ -279,7 +280,14 @@ def build_claim_rules(claims: list[dict[str, Any]] | None = None) -> list[dict[s
                 "source_revision": source_revision,
             }],
             "review_status": "draft",
+        }
+        disambiguation = classify_rule(rule)
+        rule["conclusion"]["disambiguation"] = disambiguation
+        rule["conclusion"]["tags"] = sorted({
+            *rule["conclusion"]["tags"],
+            f"broad_ambiguity_{disambiguation['ambiguity_level']}",
         })
+        rules.append(rule)
     return rules
 
 
@@ -324,6 +332,20 @@ def _validate_claim_rules(rules: list[dict[str, Any]], lines: list[str]) -> list
             errors.append(f"{rid}: empty description")
         if not str((rule.get("conclusion") or {}).get("summary") or "").strip():
             errors.append(f"{rid}: empty conclusion summary")
+        dis = (rule.get("conclusion") or {}).get("disambiguation")
+        if not isinstance(dis, dict) or dis.get("ambiguity_level") not in {"low", "medium", "high"}:
+            errors.append(f"{rid}: missing broad-rule disambiguation metadata")
+        else:
+            expected_dis = classify_rule(rule)
+            if dis.get("ambiguity_level") != expected_dis.get("ambiguity_level"):
+                errors.append(f"{rid}: disambiguation ambiguity_level out of date")
+            if not isinstance(dis.get("reasons"), list) or not dis.get("reasons"):
+                errors.append(f"{rid}: disambiguation reasons must be non-empty")
+            if not str(dis.get("usage_note") or "").strip():
+                errors.append(f"{rid}: disambiguation usage_note missing")
+            tags = set((rule.get("conclusion") or {}).get("tags") or [])
+            if f"broad_ambiguity_{dis.get('ambiguity_level')}" not in tags:
+                errors.append(f"{rid}: missing broad_ambiguity tag")
     return errors
 
 
@@ -383,6 +405,13 @@ def main(argv: list[str] | None = None) -> int:
             "claim_rules": len(doc["rules"]),
             "ruleset_version": doc["ruleset_version"],
             "by_work": dict(sorted(counts.items())),
+            "by_ambiguity": {
+                level: sum(
+                    1 for r in doc["rules"]
+                    if ((r.get("conclusion") or {}).get("disambiguation") or {}).get("ambiguity_level") == level
+                )
+                for level in ("low", "medium", "high")
+            },
         }, ensure_ascii=False, sort_keys=True))
         return 0
     except Exception as exc:  # noqa: BLE001

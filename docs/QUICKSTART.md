@@ -21,7 +21,7 @@ python3 -m scripts.kb.compile_quanshu_refined_rules --check
 python3 -m unittest discover -s tests -q
 ```
 
-預期 `validate` 會顯示目前約 **871 entries／2,497 claims／391 assertions／4,008 rules／190 clauses**，全部新內容仍然係 draft。
+預期 `validate` 會顯示目前 **929 entries／2,555 claims／449 assertions／4,066 rules／190 clauses**，全部新內容仍然係 draft。`validate` 亦會顯示 `knowledge_layer_scope_coverage.temporal_layers` 同 `broad_rule_ambiguity`。
 
 ## 3. 第一次排盤
 
@@ -55,7 +55,7 @@ python3 -m scripts.kb.agent_tools knowledge.get --input-json '{
 1. 先讓 Agent 閱讀 `.opencode/skills/ziwei-reasoning-workbench/SKILL.md`。
 2. 所有盤面事實用 `scripts.kb.agent_tools` deterministic tools 取得。
 3. source premises 要引用現有 `[entry_id/claim_id]`、`[rule_id]` 或 `[clause_id]`，保留 `review_status`（大多為 draft）。
-4. 推斷要提出至少兩個競爭 hypothesis，列支持、反證、falsifier、unknowns；不可宣稱 accuracy、命中率或 fixed destiny。
+4. 推斷要提出至少兩個競爭 hypothesis，列支持、反證、falsifier、unknowns；不可宣稱 accuracy、命中率或 fixed destiny。引用 broad QUANSHU rule 前先看 `disambiguation`；high／medium ambiguity 規則要先核對 exact quote，優先使用 refined／assertion／METHOD 規則。
 5. 最後用 `evidence.validate` 檢查 structured output；如使用 session，重點係：
    - `session.call` 執行 `evidence.validate`；
    - `session.record` 的 `final_analysis` 必須帶 `validated_output_ref` 指向該 validation receipt；

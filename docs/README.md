@@ -2,6 +2,7 @@
 
 本專案係 **Agent Skill + Clean-room KB 平台**，主要文件以繁體中文編寫；工具、schema 及 code identifiers 保留英文。
 
+- [`FOUNDATIONS.md`](FOUNDATIONS.md) — 底層原則：易變、氣理、五行、代數統計、星象為型而上、非科學非宿命、無人類專家與開發規則。
 - [`QUICKSTART.md`](QUICKSTART.md) — 公眾 clone 後快速開始、第一次排盤、Agent 使用流程及 BYO import。
 - [`AGENT_ONBOARDING.md`](AGENT_ONBOARDING.md) — 無完整 corpus 時的 Agent BYO onboarding 流程。
 - [`SAFETY.md`](SAFETY.md) — 使用範圍、安全界線及必守行為。

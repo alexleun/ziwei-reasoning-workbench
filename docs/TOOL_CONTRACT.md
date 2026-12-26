@@ -128,7 +128,9 @@ the relevant source files so replay/version checks detect code changes.
   return `page_info.layer_filter_coverage`; zero/low coverage is a source gap, not
   absence of layer effect. `agent_tools validate` reports
   `knowledge_layer_scope_coverage` for active assertions/rules by layer scope,
-  review status and `temporal_layers` gaps (coverage visibility only).
+  review status and `temporal_layers` gaps (including `rules_with_specific_condition`
+  counts; coverage visibility only), and `broad_rule_ambiguity` (broad-rule counts by
+  `none`/`low`/`medium`/`high`, high-ambiguity ratio and usage note).
 - `evidence.validate` also returns `semantic_review_summary` (human-review status,
   all recorded reviews via `recorded_review_count`/`semantic_review_status_counts`,
   `reviewed_structural_match_count`, and unreviewed/rejected structural matches) and
@@ -242,9 +244,9 @@ Kind: `entry` (default), `claim`, `passage`, `assertion`, `rule`, `clause`. Filt
 `work`, `section_id`, `entry_id`, `claim_id`, `assertion_id`, `rule_id`,
 `clause_id`, `condition_field`/`fact` (assertion/rule/clause), `layer`/
 `layer_scope` (assertion/rule/clause), `modality`, `polarity` (clause),
-`review_status`, `limit`, `cursor`, `max_bytes`, plus optional `chart`/
-absolute `chart_file` path and `chart_layer` (default `layer` or `natal`) for
-condition-aware matching hints.
+`review_status`, `ambiguity` (`none`/`low`/`medium`/`high`, kind=rule only),
+`limit`, `cursor`, `max_bytes`, plus optional `chart`/absolute `chart_file` path and
+`chart_layer` (default `layer` or `natal`) for condition-aware matching hints.
 
 Assertions, rules and clauses are searched independently by ID, condition fields,
 palace/star/sihua/relation/section or text. Rules include seed rules plus draft
@@ -253,9 +255,11 @@ clause), draft `method_rules.yaml` (original `METHOD` procedure rules) and draft
 `assertion_rules.yaml` (765 concrete/palace-expanded rules from existing clean-room
 assertions; `knowledge_refs` and source anchors preserved), `quanshu_claim_rules.yaml`
 (1,768 broad claim-level rules from structurally mapped QUANSHU claims with exact
-quote/line/claim anchors) and `quanshu_refined_rules.yaml` (1,216 refined semantic
-sentence rules with relation-aware combos, shorthand stars, stacked sihua and
-palace/branch/brightness conditions); work/layer
+quote/line/claim anchors and deterministic `conclusion.disambiguation` metadata:
+`ambiguity_level` none/low/medium/high, `specificity`, `reasons`,
+`requires_explicit_source_review`, `usage_note`) and `quanshu_refined_rules.yaml`
+(1,216 refined semantic sentence rules with relation-aware combos, shorthand stars,
+stacked sihua and palace/branch/brightness conditions); work/layer
 filters surface `QUANSHU`/`METHOD` and temporal/pan layer coverage. Clause search adds filters `section_id`,
 `clause_id`, `modality`, `polarity`; clause items carry exact `quote` + `claim_id`/
 line/source anchors, `subject` (stars/palaces/sihua/layer_scope), `condition_text`,
@@ -267,11 +271,14 @@ optional: qualitative clauses keep `condition_text` only and return
 supplied, assertion/rule/clause items include `condition_match` (`status`:
 `matched`/`unmatched`/`unknown`/`requires_palace`/`out_of_layer_scope`/
 `not_evaluable`, `layer_in_scope`, `layer`, `palace_used`, compact `evidence`, plus
-`semantic_review_required:true` and a deterministic `semantic_caveat`); matched
-in-scope items rank higher; `{palace}` conditions return `requires_palace` unless
+`semantic_review_required:true` and a deterministic `semantic_caveat`; rule hints also
+carry `rule_ambiguity`); matched in-scope items rank higher, and for rule kind matched
+specific/non-broad rules outrank matched high-ambiguity broad rules; `{palace}`
+conditions return `requires_palace` unless
 `palace` is supplied. `matched` is structural condition evaluation only — it does
 not verify the rule/clause textual star/subject, gender applicability, layer scope
-or semantic support, and the status legend says so. Quarantined entries and
+or semantic support, and the status legend says so. Rule cards include `disambiguation`; `ambiguity` filter returns
+only matching levels and `validate` reports `broad_rule_ambiguity` coverage. Quarantined entries and
 claims/assertions/rules linked only to them are excluded from results/counts;
 direct `knowledge.get` returns `quarantined`.
 

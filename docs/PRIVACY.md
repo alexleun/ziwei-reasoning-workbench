@@ -1,6 +1,6 @@
 # 私隱與出生資料政策
 
-出生日期／時間／地點、性別、人生事件及 session transcripts 屬敏感個人資料。本 scaffold 以 **local-first** 為預設，不會主動連網、發送 telemetry 或上傳資料。
+出生日期／時間／地點、性別、人生事件及 session transcripts 屬敏感個人資料。本 scaffold 以 **local-first** 為預設，不會主動連網、發送 telemetry 或上傳資料。所有推理只作條件性研究方向與自我反思，不作宿命或專業判斷（見 `docs/FOUNDATIONS.md`）。
 
 ## 本機優先預設
 

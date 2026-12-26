@@ -115,7 +115,7 @@ checks:
 - Batch 2 十二宮：**56** clauses（target 30–60）。
 - Batch 3 大限／二限／流年／太歲：**27** clauses（target 25–50）。
 - Batch 4 星垣論／斗數準繩／發微論／賦文：**50** clauses（target 30–60）。
-- Total：**190** clauses across **66/89** sections；**134** 有 executable `condition_expr`（主／輔星、宮位、temporal layer context）；**27** 條 link 到現有 draft QUANSHU assertions；全部仍 `draft`／`needs_review`。134 條 executable clauses 會編譯成 `docs/kb/rules/inference/classical_rules.yaml`；連同 `assertion_rules.yaml`、`method_rules.yaml`、`quanshu_claim_rules.yaml` 及 `quanshu_refined_rules.yaml`，ruleset 合共 **4,008 draft rules**。Coverage gaps 見 `coverage.json`；未覆蓋 sections 是 curation gaps，不是古典內容無關。
+- Total：**190** clauses across **66/89** sections；**134** 有 executable `condition_expr`（主／輔星、宮位、temporal layer context）；**27** 條 link 到現有 draft QUANSHU assertions；全部仍 `draft`／`needs_review`。134 條 executable clauses 會編譯成 `docs/kb/rules/inference/classical_rules.yaml`；連同 `assertion_rules.yaml`、`method_rules.yaml`（156）、`quanshu_claim_rules.yaml`（1,768，附 ambiguity metadata）及 `quanshu_refined_rules.yaml`（1,216），ruleset 合共 **4,066 draft rules**。Coverage gaps 見 `coverage.json`；未覆蓋 sections 是 curation gaps，不是古典內容無關。
 
 ## Search／get 用法
 

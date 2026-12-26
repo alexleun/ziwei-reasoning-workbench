@@ -22,11 +22,11 @@ sources:
     line_end: 2085
     notes: Public-domain Qing-dynasty text from zh.wikisource.org (卷一至卷三); attribution/revisions preserved in docs/kb/sources/QUANSHU.meta.yaml; mixed traditional/simplified draft source.
   METHOD:
-    work: 中州派方法啟發的原創推理筆記（clean-room draft）
+    work: 易理五行與中州方法啟發的原創推理筆記（clean-room draft）
     format: clean_text
     file: docs/kb/sources/METHOD.txt
     line_start: 1
-    line_end: 98
+    line_end: 156
     notes: Project-authored original clean-room method notes; no third-party source text; all draft.
   STUDYNOTES:
     work: Project-authored practical study notes (draft)

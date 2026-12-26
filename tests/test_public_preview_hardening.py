@@ -119,7 +119,7 @@ class PublicPreviewHardeningTests(unittest.TestCase):
         self.assertGreater(rules["page_info"]["total"], 0)
         self.assertIn("METHOD-RULE-", rules["items"][0]["rule_id"])
         doc_classical, doc_method, _doc_assert = cr.build_documents()
-        self.assertEqual(len(doc_method["rules"]), 98)
+        self.assertEqual(len(doc_method["rules"]), 156)
         self.assertTrue(all(r["review_status"] == "draft" for r in doc_method["rules"]))
         self.assertEqual(cr.check_documents(), [])
 

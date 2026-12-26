@@ -3744,3 +3744,2473 @@ rules:
     claim_ids:
     - METHOD-METHOD-ZHONGZHOU-0025
   review_status: draft
+- rule_id: METHOD-RULE-099
+  description: 方法流程提示 METHOD-AS-099（METHOD-FOUNDATION）：原則筆記 01：易變為體；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  - big_limit
+  - annual
+  - monthly
+  - daily
+  - hourly
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - natal
+      - big_limit
+      - annual
+      - monthly
+      - daily
+      - hourly
+  conclusion:
+    summary: 原創方法提示（draft）；只作條件性推理、查證與反證檢查，不作固定斷語或預測。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - yi_change
+    - yi_foundation
+  source:
+  - work: METHOD
+    line_start: 99
+    line_end: 99
+    quote: 易變為體：紫微斗數以易之變易為體，時間、位置、氣勢與條件互相推移；任何盤面只是一個時點的條件模型，不是固定命運。
+    assertion_id: METHOD-AS-099
+  knowledge_refs:
+  - assertion_id: METHOD-AS-099
+    entry_id: KN-METHOD-099
+    claim_ids:
+    - METHOD-METHOD-FOUNDATION-0001
+  review_status: draft
+- rule_id: METHOD-RULE-100
+  description: 方法流程提示 METHOD-AS-100（METHOD-FOUNDATION）：原則筆記 02：氣理為用；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  - big_limit
+  - annual
+  - monthly
+  - daily
+  - hourly
+  reasoning_moves:
+  - 取象語境
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - natal
+      - big_limit
+      - annual
+      - monthly
+      - daily
+      - hourly
+  conclusion:
+    summary: 原創方法提示（draft）；只作條件性推理、查證與反證檢查，不作固定斷語或預測。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - qili
+    - yi_foundation
+  source:
+  - work: METHOD
+    line_start: 100
+    line_end: 100
+    quote: 氣理為用：星曜取象以氣類相從，宮位是場域與位置，廟旺平陷表示相對氣勢強弱；呢啲只係模型語言，不是物理天體的直接因果。
+    assertion_id: METHOD-AS-100
+  knowledge_refs:
+  - assertion_id: METHOD-AS-100
+    entry_id: KN-METHOD-100
+    claim_ids:
+    - METHOD-METHOD-FOUNDATION-0002
+  review_status: draft
+- rule_id: METHOD-RULE-101
+  description: 方法流程提示 METHOD-AS-101（METHOD-FOUNDATION）：原則筆記 03：五行生剋制化；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  - big_limit
+  - annual
+  - monthly
+  - daily
+  - hourly
+  reasoning_moves:
+  - 取象語境
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - natal
+      - big_limit
+      - annual
+      - monthly
+      - daily
+      - hourly
+  conclusion:
+    summary: 原創方法提示（draft）；只作條件性推理、查證與反證檢查，不作固定斷語或預測。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - wuxing
+    - yi_foundation
+  source:
+  - work: METHOD
+    line_start: 101
+    line_end: 101
+    quote: 五行生剋制化：以木火土金水的生、剋、制、化描述約束、承載、轉化與失衡；五行只作關係模型與權重語言，不作現代科學元素論。
+    assertion_id: METHOD-AS-101
+  knowledge_refs:
+  - assertion_id: METHOD-AS-101
+    entry_id: KN-METHOD-101
+    claim_ids:
+    - METHOD-METHOD-FOUNDATION-0003
+  review_status: draft
+- rule_id: METHOD-RULE-102
+  description: 方法流程提示 METHOD-AS-102（METHOD-FOUNDATION）：原則筆記 04：代數統計隱喻；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  - big_limit
+  - annual
+  - monthly
+  - daily
+  - hourly
+  reasoning_moves:
+  - 取象語境
+  - 對比排除
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - natal
+      - big_limit
+      - annual
+      - monthly
+      - daily
+      - hourly
+  conclusion:
+    summary: 原創方法提示（draft）；只作條件性推理、查證與反證檢查，不作固定斷語或預測。
+    tags:
+    - algebraic_statistics
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - yi_foundation
+  source:
+  - work: METHOD
+    line_start: 102
+    line_end: 102
+    quote: 代數統計隱喻：把多星、多宮、多層、多化視為多因素組合的符號代數與條件統計；不作精確因果、概率校準、命中率或固定宿命預測。
+    assertion_id: METHOD-AS-102
+  knowledge_refs:
+  - assertion_id: METHOD-AS-102
+    entry_id: KN-METHOD-102
+    claim_ids:
+    - METHOD-METHOD-FOUNDATION-0004
+  review_status: draft
+- rule_id: METHOD-RULE-103
+  description: 方法流程提示 METHOD-AS-103（METHOD-FOUNDATION）：原則筆記 05：星象為型而上；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  - big_limit
+  - annual
+  - monthly
+  - daily
+  - hourly
+  reasoning_moves:
+  - 取象語境
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - natal
+      - big_limit
+      - annual
+      - monthly
+      - daily
+      - hourly
+  conclusion:
+    summary: 原創方法提示（draft）；只作條件性推理、查證與反證檢查，不作固定斷語或預測。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - typological_model
+    - yi_foundation
+  source:
+  - work: METHOD
+    line_start: 103
+    line_end: 103
+    quote: 星象為型而上：星象是「型」與象徵分類，用來組織經驗、理解傾向與自我反思；不是天體決定論，也不是高精度科學。
+    assertion_id: METHOD-AS-103
+  knowledge_refs:
+  - assertion_id: METHOD-AS-103
+    entry_id: KN-METHOD-103
+    claim_ids:
+    - METHOD-METHOD-FOUNDATION-0005
+  review_status: draft
+- rule_id: METHOD-RULE-104
+  description: 方法流程提示 METHOD-AS-104（METHOD-FOUNDATION）：原則筆記 06：非科學非宿命；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  - big_limit
+  - annual
+  - monthly
+  - daily
+  - hourly
+  reasoning_moves:
+  - 對比排除
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - natal
+      - big_limit
+      - annual
+      - monthly
+      - daily
+      - hourly
+  conclusion:
+    summary: 原創方法提示（draft）；只作條件性推理、查證與反證檢查，不作固定斷語或預測。
+    tags:
+    - clean_room_method
+    - draft
+    - epistemic_boundary
+    - method_procedure
+    - method_rule
+    - yi_foundation
+  source:
+  - work: METHOD
+    line_start: 104
+    line_end: 104
+    quote: 非科學非宿命：紫微斗數本身不是高精度科學，也不是宿命論；本專案只輸出條件性方向、可能變化、條件、時間窗口、反證與未知。
+    assertion_id: METHOD-AS-104
+  knowledge_refs:
+  - assertion_id: METHOD-AS-104
+    entry_id: KN-METHOD-104
+    claim_ids:
+    - METHOD-METHOD-FOUNDATION-0006
+  review_status: draft
+- rule_id: METHOD-RULE-105
+  description: 方法流程提示 METHOD-AS-105（METHOD-FOUNDATION）：原則筆記 07：無人類專家認證；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  - big_limit
+  - annual
+  - monthly
+  - daily
+  - hourly
+  reasoning_moves:
+  - 對比排除
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - natal
+      - big_limit
+      - annual
+      - monthly
+      - daily
+      - hourly
+  conclusion:
+    summary: 原創方法提示（draft）；只作條件性推理、查證與反證檢查，不作固定斷語或預測。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - no_human_expert
+    - yi_foundation
+  source:
+  - work: METHOD
+    line_start: 105
+    line_end: 105
+    quote: 無人類專家認證：本專案不設人類專家審核關卡；所有筆記、條目、clause、assertion 與 rule 維持 draft／machine-checked，不聲稱 expert validation。
+    assertion_id: METHOD-AS-105
+  knowledge_refs:
+  - assertion_id: METHOD-AS-105
+    entry_id: KN-METHOD-105
+    claim_ids:
+    - METHOD-METHOD-FOUNDATION-0007
+  review_status: draft
+- rule_id: METHOD-RULE-106
+  description: 方法流程提示 METHOD-AS-106（METHOD-FOUNDATION）：原則筆記 08：本命為體時層為用；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  - big_limit
+  - annual
+  - monthly
+  - daily
+  - hourly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - natal
+      - big_limit
+      - annual
+      - monthly
+      - daily
+      - hourly
+  conclusion:
+    summary: 原創方法提示（draft）；只作條件性推理、查證與反證檢查，不作固定斷語或預測。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_body_use
+    - yi_foundation
+  source:
+  - work: METHOD
+    line_start: 106
+    line_end: 106
+    quote: 本命為體、時層為用：本命盤描述長期結構，大限、流年、流月、流日、流時是不同解析度的「用」；必須逐層立極、疊化與比對，不可把本命直接當事件。
+    assertion_id: METHOD-AS-106
+  knowledge_refs:
+  - assertion_id: METHOD-AS-106
+    entry_id: KN-METHOD-106
+    claim_ids:
+    - METHOD-METHOD-FOUNDATION-0008
+  review_status: draft
+- rule_id: METHOD-RULE-107
+  description: 方法流程提示 METHOD-AS-107（METHOD-FOUNDATION）：原則筆記 09：四化為氣機轉換；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  - big_limit
+  - annual
+  - monthly
+  - daily
+  - hourly
+  reasoning_moves:
+  - 四化疊加
+  - 層級交叉
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - natal
+      - big_limit
+      - annual
+      - monthly
+      - daily
+      - hourly
+  conclusion:
+    summary: 原創方法提示（draft）；只作條件性推理、查證與反證檢查，不作固定斷語或預測。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - sihua
+    - yi_foundation
+  source:
+  - work: METHOD
+    line_start: 107
+    line_end: 107
+    quote: 四化為氣機轉換：化祿、化權、化科、化忌表示資源、推動、顯化與張力／阻滯的符號轉換；分層疊化要分開列示，不把化忌直接等同災禍。
+    assertion_id: METHOD-AS-107
+  knowledge_refs:
+  - assertion_id: METHOD-AS-107
+    entry_id: KN-METHOD-107
+    claim_ids:
+    - METHOD-METHOD-FOUNDATION-0009
+  review_status: draft
+- rule_id: METHOD-RULE-108
+  description: 方法流程提示 METHOD-AS-108（METHOD-FOUNDATION）：原則筆記 10：廟旺平陷為權重；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  - big_limit
+  - annual
+  - monthly
+  - daily
+  - hourly
+  reasoning_moves:
+  - 三方四正
+  - 取象語境
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - natal
+      - big_limit
+      - annual
+      - monthly
+      - daily
+      - hourly
+  conclusion:
+    summary: 原創方法提示（draft）；只作條件性推理、查證與反證檢查，不作固定斷語或預測。
+    tags:
+    - brightness_weight
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - yi_foundation
+  source:
+  - work: METHOD
+    line_start: 108
+    line_end: 108
+    quote: 廟旺平陷為權重：亮度是相對強弱與條件權重，需合看對宮、三方四正、輔佐煞曜與四化，不作單星固定吉凶。
+    assertion_id: METHOD-AS-108
+  knowledge_refs:
+  - assertion_id: METHOD-AS-108
+    entry_id: KN-METHOD-108
+    claim_ids:
+    - METHOD-METHOD-FOUNDATION-0010
+  review_status: draft
+- rule_id: METHOD-RULE-109
+  description: 方法流程提示 METHOD-AS-109（METHOD-FOUNDATION）：原則筆記 11：空宮與借星；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  - big_limit
+  - annual
+  - monthly
+  - daily
+  - hourly
+  reasoning_moves:
+  - 借星安宮
+  - 對沖
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - natal
+      - big_limit
+      - annual
+      - monthly
+      - daily
+      - hourly
+  conclusion:
+    summary: 原創方法提示（draft）；只作條件性推理、查證與反證檢查，不作固定斷語或預測。
+    tags:
+    - borrowed_stars
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - yi_foundation
+  source:
+  - work: METHOD
+    line_start: 109
+    line_end: 109
+    quote: 空宮與借星：空宮是場域缺主星，借對宮星曜只作條件性映射與參考；保留「借星非正坐」與不確定性，不把借星當成本宮主星。
+    assertion_id: METHOD-AS-109
+  knowledge_refs:
+  - assertion_id: METHOD-AS-109
+    entry_id: KN-METHOD-109
+    claim_ids:
+    - METHOD-METHOD-FOUNDATION-0011
+  review_status: draft
+- rule_id: METHOD-RULE-110
+  description: 方法流程提示 METHOD-AS-110（METHOD-FOUNDATION）：原則筆記 12：宮位為位置情境；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  - big_limit
+  - annual
+  - monthly
+  - daily
+  - hourly
+  reasoning_moves:
+  - 立極
+  - 取象語境
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - natal
+      - big_limit
+      - annual
+      - monthly
+      - daily
+      - hourly
+  conclusion:
+    summary: 原創方法提示（draft）；只作條件性推理、查證與反證檢查，不作固定斷語或預測。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - palace_context
+    - yi_foundation
+  source:
+  - work: METHOD
+    line_start: 110
+    line_end: 110
+    quote: 宮位為位置與情境：十二宮是問題場域與位置關係，不是機械式人生區塊；同一星象在不同宮位、不同層級只作條件性觀察。
+    assertion_id: METHOD-AS-110
+  knowledge_refs:
+  - assertion_id: METHOD-AS-110
+    entry_id: KN-METHOD-110
+    claim_ids:
+    - METHOD-METHOD-FOUNDATION-0012
+  review_status: draft
+- rule_id: METHOD-RULE-111
+  description: 方法流程提示 METHOD-AS-111（METHOD-FOUNDATION）：原則筆記 13：反證與可證偽；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  - big_limit
+  - annual
+  - monthly
+  - daily
+  - hourly
+  reasoning_moves:
+  - 對比排除
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - natal
+      - big_limit
+      - annual
+      - monthly
+      - daily
+      - hourly
+  conclusion:
+    summary: 原創方法提示（draft）；只作條件性推理、查證與反證檢查，不作固定斷語或預測。
+    tags:
+    - clean_room_method
+    - draft
+    - falsifier
+    - method_procedure
+    - method_rule
+    - yi_foundation
+  source:
+  - work: METHOD
+    line_start: 111
+    line_end: 111
+    quote: 反證與可證偽：每個方向要列支持、反證、可觀察 falsifier、競爭可能與下一步查證；不能被 falsify 的斷語不採用。
+    assertion_id: METHOD-AS-111
+  knowledge_refs:
+  - assertion_id: METHOD-AS-111
+    entry_id: KN-METHOD-111
+    claim_ids:
+    - METHOD-METHOD-FOUNDATION-0013
+  review_status: draft
+- rule_id: METHOD-RULE-112
+  description: 方法流程提示 METHOD-AS-112（METHOD-FOUNDATION）：原則筆記 14：事件只作事後說明；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  - big_limit
+  - annual
+  - monthly
+  - daily
+  - hourly
+  reasoning_moves:
+  - 對比排除
+  - 校盤驗證
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - natal
+      - big_limit
+      - annual
+      - monthly
+      - daily
+      - hourly
+  conclusion:
+    summary: 原創方法提示（draft）；只作條件性推理、查證與反證檢查，不作固定斷語或預測。
+    tags:
+    - clean_room_method
+    - draft
+    - event_use_boundary
+    - method_procedure
+    - method_rule
+    - yi_foundation
+  source:
+  - work: METHOD
+    line_start: 112
+    line_end: 112
+    quote: 事件只作事後說明：歷史事件只可作事後 consistency check 與 falsifier 問題，不可用來選盤、證明盤、作 prediction label 或 accuracy 證據。
+    assertion_id: METHOD-AS-112
+  knowledge_refs:
+  - assertion_id: METHOD-AS-112
+    entry_id: KN-METHOD-112
+    claim_ids:
+    - METHOD-METHOD-FOUNDATION-0014
+  review_status: draft
+- rule_id: METHOD-RULE-113
+  description: 方法流程提示 METHOD-AS-113（METHOD-FOUNDATION）：原則筆記 15：出生時間不確定；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  - big_limit
+  - annual
+  - monthly
+  - daily
+  - hourly
+  reasoning_moves:
+  - 校盤驗證
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - natal
+      - big_limit
+      - annual
+      - monthly
+      - daily
+      - hourly
+  conclusion:
+    summary: 原創方法提示（draft）；只作條件性推理、查證與反證檢查，不作固定斷語或預測。
+    tags:
+    - birth_time_guardrail
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - yi_foundation
+  source:
+  - work: METHOD
+    line_start: 113
+    line_end: 113
+    quote: 出生時間不確定：branch-only、早子晚子、時辰邊界、DST-sensitive 時，必須保留 chart_scenarios 與 event_use_policy，要求確認出生記錄。
+    assertion_id: METHOD-AS-113
+  knowledge_refs:
+  - assertion_id: METHOD-AS-113
+    entry_id: KN-METHOD-113
+    claim_ids:
+    - METHOD-METHOD-FOUNDATION-0015
+  review_status: draft
+- rule_id: METHOD-RULE-114
+  description: 方法流程提示 METHOD-AS-114（METHOD-FOUNDATION）：原則筆記 16：高解析度不等於高確定性；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - big_limit
+  - annual
+  - monthly
+  - daily
+  - hourly
+  reasoning_moves:
+  - 層級交叉
+  - 應期觸發
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+      - annual
+      - monthly
+      - daily
+      - hourly
+  conclusion:
+    summary: 原創方法提示（draft）；只作條件性推理、查證與反證檢查，不作固定斷語或預測。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_resolution
+    - yi_foundation
+  source:
+  - work: METHOD
+    line_start: 114
+    line_end: 114
+    quote: 高解析度不等於高確定性：流月、流日、流時只提供更細的條件窗口，不表示更高精確度；閏月、時區、DST 與日期範圍必須由 deterministic tools 取得。
+    assertion_id: METHOD-AS-114
+  knowledge_refs:
+  - assertion_id: METHOD-AS-114
+    entry_id: KN-METHOD-114
+    claim_ids:
+    - METHOD-METHOD-FOUNDATION-0016
+  review_status: draft
+- rule_id: METHOD-RULE-115
+  description: 方法流程提示 METHOD-AS-115（METHOD-FOUNDATION）：原則筆記 17：五行局與宮干為參數；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - natal
+  conclusion:
+    summary: 原創方法提示（draft）；只作條件性推理、查證與反證檢查，不作固定斷語或預測。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - wuxing_ju
+    - yi_foundation
+  source:
+  - work: METHOD
+    line_start: 115
+    line_end: 115
+    quote: 五行局與宮干為參數：五行局、宮干、星曜分類只作排盤與條件參數；不可把局數直接當成命運等級、體質診斷或現代科學分類。
+    assertion_id: METHOD-AS-115
+  knowledge_refs:
+  - assertion_id: METHOD-AS-115
+    entry_id: KN-METHOD-115
+    claim_ids:
+    - METHOD-METHOD-FOUNDATION-0017
+  review_status: draft
+- rule_id: METHOD-RULE-116
+  description: 方法流程提示 METHOD-AS-116（METHOD-FOUNDATION）：原則筆記 18：知識分層與draft；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  - big_limit
+  - annual
+  - monthly
+  - daily
+  - hourly
+  reasoning_moves:
+  - 對比排除
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - natal
+      - big_limit
+      - annual
+      - monthly
+      - daily
+      - hourly
+  conclusion:
+    summary: 原創方法提示（draft）；只作條件性推理、查證與反證檢查，不作固定斷語或預測。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - provenance_draft
+    - yi_foundation
+  source:
+  - work: METHOD
+    line_start: 116
+    line_end: 116
+    quote: 知識分層與 draft：公有領域古籍、原創方法、clause、refined 與 broad rules 要分層標示 provenance 與 review_status；broad 規則語義寬泛時先看原文與 refined 規則，不可當成確定結論。
+    assertion_id: METHOD-AS-116
+  knowledge_refs:
+  - assertion_id: METHOD-AS-116
+    entry_id: KN-METHOD-116
+    claim_ids:
+    - METHOD-METHOD-FOUNDATION-0018
+  review_status: draft
+- rule_id: METHOD-RULE-117
+  description: 方法流程提示 METHOD-AS-117（METHOD-TEMPORAL-RES）：流月高解析規則 01：命宮祿忌並見；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - monthly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - monthly
+    - fact: palace.命宮.visible_sihua.化祿
+      op: not_empty
+      value: null
+    - fact: palace.命宮.visible_sihua.化忌
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流月條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_high_resolution
+    - temporal_monthly_specific
+  source:
+  - work: METHOD
+    line_start: 117
+    line_end: 117
+    quote: 流月命宮 visible_sihua 同時見化祿與化忌時，資源與張力並存；先分主星、對宮與三方，不作單一吉凶定論。
+    assertion_id: METHOD-AS-117
+  knowledge_refs:
+  - assertion_id: METHOD-AS-117
+    entry_id: KN-METHOD-117
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0001
+  review_status: draft
+- rule_id: METHOD-RULE-118
+  description: 方法流程提示 METHOD-AS-118（METHOD-TEMPORAL-RES）：流月高解析規則 02：命宮化權同主星；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - monthly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - monthly
+    - fact: palace.命宮.direct_sihua.化權
+      op: not_empty
+      value: null
+    - fact: palace.命宮.visible_main_stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流月條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_high_resolution
+    - temporal_monthly_specific
+  source:
+  - work: METHOD
+    line_start: 118
+    line_end: 118
+    quote: 流月命宮 direct_sihua 見化權而 visible_main_stars 非空時，觀察月內行動、責任與推動主題，並核對三方四正。
+    assertion_id: METHOD-AS-118
+  knowledge_refs:
+  - assertion_id: METHOD-AS-118
+    entry_id: KN-METHOD-118
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0002
+  review_status: draft
+- rule_id: METHOD-RULE-119
+  description: 方法流程提示 METHOD-AS-119（METHOD-TEMPORAL-RES）：流月高解析規則 03：命宮文昌化科；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - monthly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - monthly
+    - fact: palace.命宮.visible_stars
+      op: contains
+      value: 文昌
+    - fact: palace.命宮.visible_sihua.化科
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流月條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_high_resolution
+    - temporal_monthly_specific
+  source:
+  - work: METHOD
+    line_start: 119
+    line_end: 119
+    quote: 流月命宮 visible_stars 見文昌而 visible_sihua 見化科時，留意文書、制度、表達與學習訊號；仍需核對實際事務，不直接當成考試結果。
+    assertion_id: METHOD-AS-119
+  knowledge_refs:
+  - assertion_id: METHOD-AS-119
+    entry_id: KN-METHOD-119
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0003
+  review_status: draft
+- rule_id: METHOD-RULE-120
+  description: 方法流程提示 METHOD-AS-120（METHOD-TEMPORAL-RES）：流月高解析規則 04：命宮文曲化忌；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - monthly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - monthly
+    - fact: palace.命宮.visible_stars
+      op: contains
+      value: 文曲
+    - fact: palace.命宮.visible_sihua.化忌
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流月條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_high_resolution
+    - temporal_monthly_specific
+  source:
+  - work: METHOD
+    line_start: 120
+    line_end: 120
+    quote: 流月命宮 visible_stars 見文曲而 visible_sihua 見化忌時，留意口舌、文件反覆或情緒張力；保留對宮與三方反證，不作必然是非。
+    assertion_id: METHOD-AS-120
+  knowledge_refs:
+  - assertion_id: METHOD-AS-120
+    entry_id: KN-METHOD-120
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0004
+  review_status: draft
+- rule_id: METHOD-RULE-121
+  description: 方法流程提示 METHOD-AS-121（METHOD-TEMPORAL-RES）：流月高解析規則 05：財帛宮化祿；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - monthly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - monthly
+    - fact: palace.財帛宮.visible_sihua.化祿
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流月條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_high_resolution
+    - temporal_monthly_specific
+  source:
+  - work: METHOD
+    line_start: 121
+    line_end: 121
+    quote: 流月財帛宮 visible_sihua 見化祿時，現金流、資源安排或財務機會議題被條件性引動；不可只看單宮化祿便斷定收益。
+    assertion_id: METHOD-AS-121
+  knowledge_refs:
+  - assertion_id: METHOD-AS-121
+    entry_id: KN-METHOD-121
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0005
+  review_status: draft
+- rule_id: METHOD-RULE-122
+  description: 方法流程提示 METHOD-AS-122（METHOD-TEMPORAL-RES）：流月高解析規則 06：事業宮化科；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - monthly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - monthly
+    - fact: palace.事業宮.visible_sihua.化科
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流月條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_high_resolution
+    - temporal_monthly_specific
+  source:
+  - work: METHOD
+    line_start: 122
+    line_end: 122
+    quote: 流月事業宮 visible_sihua 見化科時，工作制度、專業文書或可見度可能提高；需合看命宮、遷移宮與實際工作情境。
+    assertion_id: METHOD-AS-122
+  knowledge_refs:
+  - assertion_id: METHOD-AS-122
+    entry_id: KN-METHOD-122
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0006
+  review_status: draft
+- rule_id: METHOD-RULE-123
+  description: 方法流程提示 METHOD-AS-123（METHOD-TEMPORAL-RES）：流月高解析規則 07：夫妻宮化忌；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - monthly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - monthly
+    - fact: palace.夫妻宮.visible_sihua.化忌
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流月條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_high_resolution
+    - temporal_monthly_specific
+  source:
+  - work: METHOD
+    line_start: 123
+    line_end: 123
+    quote: 流月夫妻宮 visible_sihua 見化忌時，關係或合作張力窗口可能出現；需保留對宮、三方與支援星曜，不作關係結局斷語。
+    assertion_id: METHOD-AS-123
+  knowledge_refs:
+  - assertion_id: METHOD-AS-123
+    entry_id: KN-METHOD-123
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0007
+  review_status: draft
+- rule_id: METHOD-RULE-124
+  description: 方法流程提示 METHOD-AS-124（METHOD-TEMPORAL-RES）：流月高解析規則 08：疾厄宮化忌；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - monthly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - monthly
+    - fact: palace.疾厄宮.visible_sihua.化忌
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流月條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_high_resolution
+    - temporal_monthly_specific
+  source:
+  - work: METHOD
+    line_start: 124
+    line_end: 124
+    quote: 流月疾厄宮 visible_sihua 見化忌時，作息、壓力或身體訊號值得留意；只作生活提醒，不作醫療診斷或疾病預測。
+    assertion_id: METHOD-AS-124
+  knowledge_refs:
+  - assertion_id: METHOD-AS-124
+    entry_id: KN-METHOD-124
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0008
+  review_status: draft
+- rule_id: METHOD-RULE-125
+  description: 方法流程提示 METHOD-AS-125（METHOD-TEMPORAL-RES）：流月高解析規則 09：遷移宮對宮化祿；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - monthly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - monthly
+    - fact: palace.遷移宮.relation_visible_sihua.opposite.化祿
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流月條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_high_resolution
+    - temporal_monthly_specific
+  source:
+  - work: METHOD
+    line_start: 125
+    line_end: 125
+    quote: 流月遷移宮 relation_visible_sihua 的對宮見化祿時，外出、外部資源或對宮互動值得觀察；需核對實際日期範圍與本命背景。
+    assertion_id: METHOD-AS-125
+  knowledge_refs:
+  - assertion_id: METHOD-AS-125
+    entry_id: KN-METHOD-125
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0009
+  review_status: draft
+- rule_id: METHOD-RULE-126
+  description: 方法流程提示 METHOD-AS-126（METHOD-TEMPORAL-RES）：流月高解析規則 10：福德宮化權；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - monthly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - monthly
+    - fact: palace.福德宮.visible_main_stars
+      op: not_empty
+      value: null
+    - fact: palace.福德宮.visible_sihua.化權
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流月條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_high_resolution
+    - temporal_monthly_specific
+  source:
+  - work: METHOD
+    line_start: 126
+    line_end: 126
+    quote: 流月福德宮 visible_main_stars 非空而 visible_sihua 見化權時，內在推動、思慮與行動傾向可能增強；留意過度用力或反覆思考。
+    assertion_id: METHOD-AS-126
+  knowledge_refs:
+  - assertion_id: METHOD-AS-126
+    entry_id: KN-METHOD-126
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0010
+  review_status: draft
+- rule_id: METHOD-RULE-127
+  description: 方法流程提示 METHOD-AS-127（METHOD-TEMPORAL-RES）：流月高解析規則 11：父母宮化忌；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - monthly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - monthly
+    - fact: palace.父母宮.visible_sihua.化忌
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流月條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_high_resolution
+    - temporal_monthly_specific
+  source:
+  - work: METHOD
+    line_start: 127
+    line_end: 127
+    quote: 流月父母宮 visible_sihua 見化忌時，長輩、制度或文書壓力議題可能被引動；需看對宮與實際互動，不作必然衝突。
+    assertion_id: METHOD-AS-127
+  knowledge_refs:
+  - assertion_id: METHOD-AS-127
+    entry_id: KN-METHOD-127
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0011
+  review_status: draft
+- rule_id: METHOD-RULE-128
+  description: 方法流程提示 METHOD-AS-128（METHOD-TEMPORAL-RES）：流月高解析規則 12：田宅宮化祿；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - monthly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - monthly
+    - fact: palace.田宅宮.visible_sihua.化祿
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流月條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_high_resolution
+    - temporal_monthly_specific
+  source:
+  - work: METHOD
+    line_start: 128
+    line_end: 128
+    quote: 流月田宅宮 visible_sihua 見化祿時，居所、家庭資源或安排可能出現條件性機會；必須配合 tool 提供的 solar_date_range。
+    assertion_id: METHOD-AS-128
+  knowledge_refs:
+  - assertion_id: METHOD-AS-128
+    entry_id: KN-METHOD-128
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0012
+  review_status: draft
+- rule_id: METHOD-RULE-129
+  description: 方法流程提示 METHOD-AS-129（METHOD-TEMPORAL-RES）：流日高解析規則 13：命宮化祿；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - daily
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - daily
+    - fact: palace.命宮.visible_sihua.化祿
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流日條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_daily_specific
+    - temporal_high_resolution
+  source:
+  - work: METHOD
+    line_start: 129
+    line_end: 129
+    quote: 流日命宮 visible_sihua 見化祿時，日內可能出現資源、機會或較順利的安排；只作當日條件窗口，不作事件必然。
+    assertion_id: METHOD-AS-129
+  knowledge_refs:
+  - assertion_id: METHOD-AS-129
+    entry_id: KN-METHOD-129
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0013
+  review_status: draft
+- rule_id: METHOD-RULE-130
+  description: 方法流程提示 METHOD-AS-130（METHOD-TEMPORAL-RES）：流日高解析規則 14：命宮化忌；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - daily
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - daily
+    - fact: palace.命宮.visible_sihua.化忌
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流日條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_daily_specific
+    - temporal_high_resolution
+  source:
+  - work: METHOD
+    line_start: 130
+    line_end: 130
+    quote: 流日命宮 visible_sihua 見化忌時，日內可能出現張力、阻滯或需反覆處理的事項；需看對宮與流月背景，不作凶事斷語。
+    assertion_id: METHOD-AS-130
+  knowledge_refs:
+  - assertion_id: METHOD-AS-130
+    entry_id: KN-METHOD-130
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0014
+  review_status: draft
+- rule_id: METHOD-RULE-131
+  description: 方法流程提示 METHOD-AS-131（METHOD-TEMPORAL-RES）：流日高解析規則 15：命宮文昌；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - daily
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - daily
+    - fact: palace.命宮.visible_stars
+      op: contains
+      value: 文昌
+  conclusion:
+    summary: 流日條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_daily_specific
+    - temporal_high_resolution
+  source:
+  - work: METHOD
+    line_start: 131
+    line_end: 131
+    quote: 流日命宮 visible_stars 見文昌時，留意文書、溝通、學習或安排細節；仍需配合流月與實際事務，不直接當成成果。
+    assertion_id: METHOD-AS-131
+  knowledge_refs:
+  - assertion_id: METHOD-AS-131
+    entry_id: KN-METHOD-131
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0015
+  review_status: draft
+- rule_id: METHOD-RULE-132
+  description: 方法流程提示 METHOD-AS-132（METHOD-TEMPORAL-RES）：流日高解析規則 16：財帛宮化祿；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - daily
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - daily
+    - fact: palace.財帛宮.direct_sihua.化祿
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流日條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_daily_specific
+    - temporal_high_resolution
+  source:
+  - work: METHOD
+    line_start: 132
+    line_end: 132
+    quote: 流日財帛宮 direct_sihua 見化祿時，日內財務、資源或交易細節值得觀察；不可由單日訊號推斷長期財務結果。
+    assertion_id: METHOD-AS-132
+  knowledge_refs:
+  - assertion_id: METHOD-AS-132
+    entry_id: KN-METHOD-132
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0016
+  review_status: draft
+- rule_id: METHOD-RULE-133
+  description: 方法流程提示 METHOD-AS-133（METHOD-TEMPORAL-RES）：流日高解析規則 17：事業宮化科；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - daily
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - daily
+    - fact: palace.事業宮.visible_sihua.化科
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流日條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_daily_specific
+    - temporal_high_resolution
+  source:
+  - work: METHOD
+    line_start: 133
+    line_end: 133
+    quote: 流日事業宮 visible_sihua 見化科時，日內工作、學習、表達或文書可見度可能提高；需配合流月主題與反證。
+    assertion_id: METHOD-AS-133
+  knowledge_refs:
+  - assertion_id: METHOD-AS-133
+    entry_id: KN-METHOD-133
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0017
+  review_status: draft
+- rule_id: METHOD-RULE-134
+  description: 方法流程提示 METHOD-AS-134（METHOD-TEMPORAL-RES）：流日高解析規則 18：夫妻宮化忌；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - daily
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - daily
+    - fact: palace.夫妻宮.visible_sihua.化忌
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流日條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_daily_specific
+    - temporal_high_resolution
+  source:
+  - work: METHOD
+    line_start: 134
+    line_end: 134
+    quote: 流日夫妻宮 visible_sihua 見化忌時，日內關係、合作或溝通可能出現短暫摩擦；不作關係結局判斷。
+    assertion_id: METHOD-AS-134
+  knowledge_refs:
+  - assertion_id: METHOD-AS-134
+    entry_id: KN-METHOD-134
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0018
+  review_status: draft
+- rule_id: METHOD-RULE-135
+  description: 方法流程提示 METHOD-AS-135（METHOD-TEMPORAL-RES）：流日高解析規則 19：疾厄宮化忌；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - daily
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - daily
+    - fact: palace.疾厄宮.visible_sihua.化忌
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流日條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_daily_specific
+    - temporal_high_resolution
+  source:
+  - work: METHOD
+    line_start: 135
+    line_end: 135
+    quote: 流日疾厄宮 visible_sihua 見化忌時，日內作息、壓力或身體提醒值得留意；只作生活提示，不作醫療診斷。
+    assertion_id: METHOD-AS-135
+  knowledge_refs:
+  - assertion_id: METHOD-AS-135
+    entry_id: KN-METHOD-135
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0019
+  review_status: draft
+- rule_id: METHOD-RULE-136
+  description: 方法流程提示 METHOD-AS-136（METHOD-TEMPORAL-RES）：流日高解析規則 20：遷移宮化權；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - daily
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - daily
+    - fact: palace.遷移宮.visible_main_stars
+      op: not_empty
+      value: null
+    - fact: palace.遷移宮.visible_sihua.化權
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流日條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_daily_specific
+    - temporal_high_resolution
+  source:
+  - work: METHOD
+    line_start: 136
+    line_end: 136
+    quote: 流日遷移宮 visible_main_stars 非空而 visible_sihua 見化權時，外出、移動或外部互動的推動力可能上升；需核對實際行程。
+    assertion_id: METHOD-AS-136
+  knowledge_refs:
+  - assertion_id: METHOD-AS-136
+    entry_id: KN-METHOD-136
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0020
+  review_status: draft
+- rule_id: METHOD-RULE-137
+  description: 方法流程提示 METHOD-AS-137（METHOD-TEMPORAL-RES）：流時高解析規則 21：命宮化祿；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - hourly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - hourly
+    - fact: palace.命宮.visible_sihua.化祿
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流時條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_high_resolution
+    - temporal_hourly_specific
+  source:
+  - work: METHOD
+    line_start: 137
+    line_end: 137
+    quote: 流時命宮 visible_sihua 見化祿時，短時段可能出現資源或順暢互動；只作小時級條件提示，不作長期趨勢。
+    assertion_id: METHOD-AS-137
+  knowledge_refs:
+  - assertion_id: METHOD-AS-137
+    entry_id: KN-METHOD-137
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0021
+  review_status: draft
+- rule_id: METHOD-RULE-138
+  description: 方法流程提示 METHOD-AS-138（METHOD-TEMPORAL-RES）：流時高解析規則 22：命宮化忌；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - hourly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - hourly
+    - fact: palace.命宮.visible_sihua.化忌
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流時條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_high_resolution
+    - temporal_hourly_specific
+  source:
+  - work: METHOD
+    line_start: 138
+    line_end: 138
+    quote: 流時命宮 visible_sihua 見化忌時，短時段可能出現張力或阻滯；需看流日與流月背景，不作單時辰斷語。
+    assertion_id: METHOD-AS-138
+  knowledge_refs:
+  - assertion_id: METHOD-AS-138
+    entry_id: KN-METHOD-138
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0022
+  review_status: draft
+- rule_id: METHOD-RULE-139
+  description: 方法流程提示 METHOD-AS-139（METHOD-TEMPORAL-RES）：流時高解析規則 23：命宮主星可見；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - hourly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - hourly
+    - fact: palace.命宮.visible_main_stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流時條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_high_resolution
+    - temporal_hourly_specific
+  source:
+  - work: METHOD
+    line_start: 139
+    line_end: 139
+    quote: 流時命宮 visible_main_stars 非空時，應以該時辰立極主星配合四化與對宮觀察，不直接套用本命命宮。
+    assertion_id: METHOD-AS-139
+  knowledge_refs:
+  - assertion_id: METHOD-AS-139
+    entry_id: KN-METHOD-139
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0023
+  review_status: draft
+- rule_id: METHOD-RULE-140
+  description: 方法流程提示 METHOD-AS-140（METHOD-TEMPORAL-RES）：流時高解析規則 24：財帛宮化權；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - hourly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - hourly
+    - fact: palace.財帛宮.direct_sihua.化權
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流時條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_high_resolution
+    - temporal_hourly_specific
+  source:
+  - work: METHOD
+    line_start: 140
+    line_end: 140
+    quote: 流時財帛宮 direct_sihua 見化權時，短時段財務或資源安排可能出現推動；只作即時條件提示。
+    assertion_id: METHOD-AS-140
+  knowledge_refs:
+  - assertion_id: METHOD-AS-140
+    entry_id: KN-METHOD-140
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0024
+  review_status: draft
+- rule_id: METHOD-RULE-141
+  description: 方法流程提示 METHOD-AS-141（METHOD-TEMPORAL-RES）：流時高解析規則 25：事業宮化科；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - hourly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - hourly
+    - fact: palace.事業宮.visible_sihua.化科
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流時條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_high_resolution
+    - temporal_hourly_specific
+  source:
+  - work: METHOD
+    line_start: 141
+    line_end: 141
+    quote: 流時事業宮 visible_sihua 見化科時，短時段工作、溝通或文書表達可能較顯；需配合流日主題。
+    assertion_id: METHOD-AS-141
+  knowledge_refs:
+  - assertion_id: METHOD-AS-141
+    entry_id: KN-METHOD-141
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0025
+  review_status: draft
+- rule_id: METHOD-RULE-142
+  description: 方法流程提示 METHOD-AS-142（METHOD-TEMPORAL-RES）：流時高解析規則 26：夫妻宮化忌；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - hourly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - hourly
+    - fact: palace.夫妻宮.visible_sihua.化忌
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流時條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_high_resolution
+    - temporal_hourly_specific
+  source:
+  - work: METHOD
+    line_start: 142
+    line_end: 142
+    quote: 流時夫妻宮 visible_sihua 見化忌時，短時段互動或合作可能出現摩擦；只作即時提醒，不作關係判斷。
+    assertion_id: METHOD-AS-142
+  knowledge_refs:
+  - assertion_id: METHOD-AS-142
+    entry_id: KN-METHOD-142
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0026
+  review_status: draft
+- rule_id: METHOD-RULE-143
+  description: 方法流程提示 METHOD-AS-143（METHOD-TEMPORAL-RES）：流時高解析規則 27：疾厄宮化忌；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - hourly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - hourly
+    - fact: palace.疾厄宮.visible_sihua.化忌
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流時條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_high_resolution
+    - temporal_hourly_specific
+  source:
+  - work: METHOD
+    line_start: 143
+    line_end: 143
+    quote: 流時疾厄宮 visible_sihua 見化忌時，短時段作息或壓力提醒值得留意；不作醫療判斷。
+    assertion_id: METHOD-AS-143
+  knowledge_refs:
+  - assertion_id: METHOD-AS-143
+    entry_id: KN-METHOD-143
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0027
+  review_status: draft
+- rule_id: METHOD-RULE-144
+  description: 方法流程提示 METHOD-AS-144（METHOD-TEMPORAL-RES）：流時高解析規則 28：遷移宮化祿；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - hourly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - hourly
+    - fact: palace.遷移宮.visible_sihua.化祿
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流時條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_high_resolution
+    - temporal_hourly_specific
+  source:
+  - work: METHOD
+    line_start: 144
+    line_end: 144
+    quote: 流時遷移宮 visible_sihua 見化祿時，短時段外出、移動或外部互動可能較順；需核對實際時間與地點。
+    assertion_id: METHOD-AS-144
+  knowledge_refs:
+  - assertion_id: METHOD-AS-144
+    entry_id: KN-METHOD-144
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0028
+  review_status: draft
+- rule_id: METHOD-RULE-145
+  description: 方法流程提示 METHOD-AS-145（METHOD-TEMPORAL-RES）：流年高解析規則 29：命宮化祿；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - annual
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - annual
+    - fact: palace.命宮.visible_sihua.化祿
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流年條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_annual_specific
+    - temporal_high_resolution
+  source:
+  - work: METHOD
+    line_start: 145
+    line_end: 145
+    quote: 流年命宮 visible_sihua 見化祿時，年度資源、機會或順暢主題可能被引動；需合看大限、流月與反證，不作必然發達。
+    assertion_id: METHOD-AS-145
+  knowledge_refs:
+  - assertion_id: METHOD-AS-145
+    entry_id: KN-METHOD-145
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0029
+  review_status: draft
+- rule_id: METHOD-RULE-146
+  description: 方法流程提示 METHOD-AS-146（METHOD-TEMPORAL-RES）：流年高解析規則 30：命宮化忌；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - annual
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - annual
+    - fact: palace.命宮.direct_sihua.化忌
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流年條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_annual_specific
+    - temporal_high_resolution
+  source:
+  - work: METHOD
+    line_start: 146
+    line_end: 146
+    quote: 流年命宮 direct_sihua 見化忌時，年度張力、阻滯或需修正主題值得觀察；需看對宮、三方與大限背景，不作凶年斷語。
+    assertion_id: METHOD-AS-146
+  knowledge_refs:
+  - assertion_id: METHOD-AS-146
+    entry_id: KN-METHOD-146
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0030
+  review_status: draft
+- rule_id: METHOD-RULE-147
+  description: 方法流程提示 METHOD-AS-147（METHOD-TEMPORAL-RES）：流年高解析規則 31：財帛宮化忌；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - annual
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - annual
+    - fact: palace.財帛宮.visible_sihua.化忌
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流年條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_annual_specific
+    - temporal_high_resolution
+  source:
+  - work: METHOD
+    line_start: 147
+    line_end: 147
+    quote: 流年財帛宮 visible_sihua 見化忌時，年度財務壓力或資源反覆議題可能出現；只作條件提醒，不作投資建議。
+    assertion_id: METHOD-AS-147
+  knowledge_refs:
+  - assertion_id: METHOD-AS-147
+    entry_id: KN-METHOD-147
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0031
+  review_status: draft
+- rule_id: METHOD-RULE-148
+  description: 方法流程提示 METHOD-AS-148（METHOD-TEMPORAL-RES）：流年高解析規則 32：事業宮化科；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - annual
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - annual
+    - fact: palace.事業宮.visible_sihua.化科
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流年條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_annual_specific
+    - temporal_high_resolution
+  source:
+  - work: METHOD
+    line_start: 148
+    line_end: 148
+    quote: 流年事業宮 visible_sihua 見化科時，年度工作、專業、制度或文書可見度可能提高；需配合實際行動與流月窗口。
+    assertion_id: METHOD-AS-148
+  knowledge_refs:
+  - assertion_id: METHOD-AS-148
+    entry_id: KN-METHOD-148
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0032
+  review_status: draft
+- rule_id: METHOD-RULE-149
+  description: 方法流程提示 METHOD-AS-149（METHOD-TEMPORAL-RES）：大限高解析規則 33：命宮化權；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - big_limit
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+    - fact: palace.命宮.visible_sihua.化權
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 大限條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_big_limit_specific
+    - temporal_high_resolution
+  source:
+  - work: METHOD
+    line_start: 149
+    line_end: 149
+    quote: 大限命宮 visible_sihua 見化權時，十年階段可能以責任、推動與調整為主軸；需合看流年與本命，不作單一成就斷語。
+    assertion_id: METHOD-AS-149
+  knowledge_refs:
+  - assertion_id: METHOD-AS-149
+    entry_id: KN-METHOD-149
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0033
+  review_status: draft
+- rule_id: METHOD-RULE-150
+  description: 方法流程提示 METHOD-AS-150（METHOD-TEMPORAL-RES）：大限高解析規則 34：命宮化祿；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - big_limit
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+    - fact: palace.命宮.visible_sihua.化祿
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 大限條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_big_limit_specific
+    - temporal_high_resolution
+  source:
+  - work: METHOD
+    line_start: 150
+    line_end: 150
+    quote: 大限命宮 visible_sihua 見化祿時，十年階段可能出現資源、機會或支援主題；需看化忌落宮與流年觸發，不作必然富貴。
+    assertion_id: METHOD-AS-150
+  knowledge_refs:
+  - assertion_id: METHOD-AS-150
+    entry_id: KN-METHOD-150
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0034
+  review_status: draft
+- rule_id: METHOD-RULE-151
+  description: 方法流程提示 METHOD-AS-151（METHOD-TEMPORAL-RES）：大限高解析規則 35：夫妻宮化忌；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - big_limit
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+    - fact: palace.夫妻宮.visible_sihua.化忌
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 大限條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_big_limit_specific
+    - temporal_high_resolution
+  source:
+  - work: METHOD
+    line_start: 151
+    line_end: 151
+    quote: 大限夫妻宮 visible_sihua 見化忌時，長期關係或合作張力議題值得觀察；需保留對宮、三方與流年變化，不作分合定論。
+    assertion_id: METHOD-AS-151
+  knowledge_refs:
+  - assertion_id: METHOD-AS-151
+    entry_id: KN-METHOD-151
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0035
+  review_status: draft
+- rule_id: METHOD-RULE-152
+  description: 方法流程提示 METHOD-AS-152（METHOD-TEMPORAL-RES）：大限高解析規則 36：遷移宮化科；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - big_limit
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  modality: 可能
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+    - fact: palace.遷移宮.visible_main_stars
+      op: not_empty
+      value: null
+    - fact: palace.遷移宮.visible_sihua.化科
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 大限條件性觀察（draft）：只作時間窗口與反證提示，不作事件必然、精確預測或醫療／專業判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_big_limit_specific
+    - temporal_high_resolution
+  source:
+  - work: METHOD
+    line_start: 152
+    line_end: 152
+    quote: 大限遷移宮 visible_main_stars 非空而 visible_sihua 見化科時，外出、外部制度或學習主題可能較顯；需配合實際階段背景。
+    assertion_id: METHOD-AS-152
+  knowledge_refs:
+  - assertion_id: METHOD-AS-152
+    entry_id: KN-METHOD-152
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0036
+  review_status: draft
+- rule_id: METHOD-RULE-153
+  description: 方法流程提示 METHOD-AS-153（METHOD-TEMPORAL-RES）：時層解析規則 01：流月流日疊宮；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - monthly
+  - daily
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - monthly
+      - daily
+    - fact: palace.命宮.visible_main_stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流月與流日的層級分工提示（draft）；不可用較細層級取代背景層級。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_cross_layer
+    - temporal_high_resolution
+  source:
+  - work: METHOD
+    line_start: 153
+    line_end: 153
+    quote: 流月→流日疊宮：先以流月命宮與四化作背景，再以流日命宮與四化重疊觀察；流日不得取代流月，兩層要分開列示與比對。
+    assertion_id: METHOD-AS-153
+  knowledge_refs:
+  - assertion_id: METHOD-AS-153
+    entry_id: KN-METHOD-153
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0037
+  review_status: draft
+- rule_id: METHOD-RULE-154
+  description: 方法流程提示 METHOD-AS-154（METHOD-TEMPORAL-RES）：時層解析規則 02：流日流時觸發；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - daily
+  - hourly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - daily
+      - hourly
+    - fact: palace.命宮.visible_sihua.化忌
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流日與流時的層級分工提示（draft）；流時只作條件性短時窗口。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+    - temporal_cross_layer
+    - temporal_high_resolution
+  source:
+  - work: METHOD
+    line_start: 154
+    line_end: 154
+    quote: 流日→流時觸發：流時是短時段觸發與即時互動窗口，不是長期趨勢；必須先有流日與流月背景，再談流時訊號。
+    assertion_id: METHOD-AS-154
+  knowledge_refs:
+  - assertion_id: METHOD-AS-154
+    entry_id: KN-METHOD-154
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0038
+  review_status: draft
+- rule_id: METHOD-RULE-155
+  description: 方法流程提示 METHOD-AS-155（METHOD-TEMPORAL-RES）：時層解析規則 03：閏月與日期範圍；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - monthly
+  reasoning_moves:
+  - 立極
+  - 應期觸發
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: equals
+      value: monthly
+    - fact: palace.命宮.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 流月閏月與 solar_date_range 使用規則（draft）；日期必須來自 deterministic tool。
+    tags:
+    - clean_room_method
+    - draft
+    - leap_month_boundary
+    - method_procedure
+    - method_rule
+    - temporal_high_resolution
+    - temporal_monthly_specific
+  source:
+  - work: METHOD
+    line_start: 155
+    line_end: 155
+    quote: 閏月與日期範圍：流月規則必須引用 tool 的 solar_date_range（start/end/day_count/lunar_month/leap/basis）及 leap_rule；沒有整數 year query 時不可自行猜測日期。
+    assertion_id: METHOD-AS-155
+  knowledge_refs:
+  - assertion_id: METHOD-AS-155
+    entry_id: KN-METHOD-155
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0039
+  review_status: draft
+- rule_id: METHOD-RULE-156
+  description: 方法流程提示 METHOD-AS-156（METHOD-TEMPORAL-RES）：時層解析規則 04：高解析度不提高確定性；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - monthly
+  - daily
+  - hourly
+  reasoning_moves:
+  - 層級交叉
+  - 對比排除
+  modality: 未必
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - monthly
+      - daily
+      - hourly
+  conclusion:
+    summary: 高解析度時層的認識論邊界提示（draft）；不作更高精度或命中率宣稱。
+    tags:
+    - clean_room_method
+    - draft
+    - epistemic_boundary
+    - method_procedure
+    - method_rule
+    - temporal_high_resolution
+  source:
+  - work: METHOD
+    line_start: 156
+    line_end: 156
+    quote: 高解析度不提高確定性：流月、流日、流時只增加條件窗口與觸發層次；更高解析度不代表更高精確度，仍要保留 unknowns、反證與出生時間不確定性。
+    assertion_id: METHOD-AS-156
+  knowledge_refs:
+  - assertion_id: METHOD-AS-156
+    entry_id: KN-METHOD-156
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-RES-0040
+  review_status: draft

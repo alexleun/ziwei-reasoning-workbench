@@ -1219,6 +1219,9 @@ def validate_practice() -> list[str]:
             "validation ordering", "birth-time", "semantic_review",
             "chart_scenarios", "event_use_policy", "allow_partial",
             "min_matched_terms", "layer_filter_coverage", "coverage gap",
+            "FOUNDATIONS.md", "星象為型而上", "disambiguation", "ambiguity",
+            "METHOD-TEMPORAL-RES", "rules_with_specific_condition",
+            "broad_rule_ambiguity", "no human-expert review",
         ):
             if needle not in text:
                 errors.append(f"skill missing required guidance: {needle}")
@@ -1234,6 +1237,9 @@ def validate_practice() -> list[str]:
             "partial-match", "Birth-time uncertainty", "final_analysis",
             "semantic_review", "chart_scenarios", "event_use_policy",
             "allow_partial", "min_matched_terms", "layer_filter_coverage",
+            "FOUNDATIONS.md", "星象為型而上", "disambiguation", "ambiguity",
+            "METHOD-TEMPORAL-RES", "rules_with_specific_condition",
+            "broad_rule_ambiguity", "human-expert review",
         ):
             if needle not in prompt:
                 errors.append(f"llm prompt missing required guidance: {needle}")

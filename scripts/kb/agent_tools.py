@@ -35,6 +35,12 @@ from scripts.kb import change_analysis as change_analysis_mod
 from scripts.kb import entries as entries_mod
 from scripts.kb import index as index_mod
 from scripts.kb import practice as practice_mod
+from scripts.kb.rule_ambiguity import (
+    AMBIGUITY_LEVELS,
+    ambiguity_summary,
+    get_rule_disambiguation,
+    is_broad_rule,
+)
 from scripts.kb.provenance import (
     EXIT_CODES,
     SPEC_VERSION,
@@ -1219,6 +1225,7 @@ def _rule_card(rule: dict[str, Any], version: dict[str, Any], matched_fields: li
         "conclusion": copy.deepcopy(rule.get("conclusion")),
         "source": copy.deepcopy(rule.get("source") or []),
         "knowledge_refs": copy.deepcopy(rule.get("knowledge_refs") or []),
+        "disambiguation": get_rule_disambiguation(rule),
         "review_status": rule.get("review_status"),
         "status_label": str(rule.get("review_status") or "draft"),
         **status_fields,
@@ -1535,6 +1542,7 @@ def _candidate_from_rule(rule: dict[str, Any], ctx: dict[str, Any]) -> dict[str,
         "subject_palaces": set(),
         "works": works,
         "domains": domains,
+        "disambiguation": get_rule_disambiguation(rule),
         "review_status": rule.get("review_status"),
     }
 
@@ -1800,6 +1808,14 @@ def _condition_match_hint(
         "semantic_review_required": True,
         "semantic_caveat": CONDITION_SEMANTIC_CAVEAT,
     }
+    if kind == "rule":
+        dis = get_rule_disambiguation(record)
+        base["rule_ambiguity"] = {
+            "ambiguity_level": dis.get("ambiguity_level", "none"),
+            "ambiguous": bool(dis.get("ambiguous", False)),
+            "specificity": dis.get("specificity"),
+            "requires_explicit_source_review": bool(dis.get("requires_explicit_source_review", False)),
+        }
     if kind == "clause" and condition is None:
         return {
             **base,
@@ -1867,7 +1883,7 @@ KNOWLEDGE_SEARCH_ALLOWED = {
     "kind", "query", "q", "palace", "star", "sihua", "relation", "domain", "work",
     "section_id", "entry_id", "claim_id", "assertion_id", "rule_id", "clause_id",
     "condition_field", "fact", "layer", "layer_scope", "modality", "polarity",
-    "review_status", "limit", "cursor", "max_bytes", "chart", "chart_file",
+    "review_status", "ambiguity", "limit", "cursor", "max_bytes", "chart", "chart_file",
     "chart_layer", "allow_partial", "min_matched_terms",
 }
 
@@ -1994,6 +2010,17 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
             raise ToolError("invalid_input", f"invalid layer filter: {layer_filter!r}")
         if kind not in {"assertion", "rule", "clause"}:
             raise ToolError("invalid_input", "layer filter applies to kind=assertion, rule or clause")
+    ambiguity_filter = None
+    if req.get("ambiguity") is not None:
+        if not isinstance(req.get("ambiguity"), str) or req.get("ambiguity") not in AMBIGUITY_LEVELS:
+            raise ToolError(
+                "invalid_input",
+                f"invalid ambiguity filter: {req.get('ambiguity')!r}",
+                details={"allowed_ambiguity": list(AMBIGUITY_LEVELS)},
+            )
+        if kind != "rule":
+            raise ToolError("invalid_input", "ambiguity filter applies to kind=rule")
+        ambiguity_filter = str(req.get("ambiguity"))
     review_status = None
     if req.get("review_status") is not None:
         review_status = _require_str(req, "review_status")
@@ -2090,6 +2117,11 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
                 matched_fields.add("polarity")
             if review_status is not None and str(record.get("review_status")) != review_status:
                 continue
+            if ambiguity_filter is not None:
+                rule_dis = cand.get("disambiguation") if isinstance(cand.get("disambiguation"), dict) else get_rule_disambiguation(record)
+                if str(rule_dis.get("ambiguity_level")) != ambiguity_filter:
+                    continue
+                matched_fields.add("ambiguity")
             if palace_norm is not None:
                 placeholder_condition = False
                 if kind in {"assertion", "rule", "clause"}:
@@ -2143,7 +2175,11 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
                 hint = _condition_match_hint(record, kind, chart_obj, str(chart_layer), palace)
                 cand["condition_match"] = hint
                 if hint.get("status") == "matched":
-                    score += 80
+                    if kind == "rule":
+                        level = str((cand.get("disambiguation") or {}).get("ambiguity_level") or "none")
+                        score += {"none": 100, "low": 80, "medium": 40, "high": 15}.get(level, 60)
+                    else:
+                        score += 80
                     matched_fields.add("condition_match")
                 elif hint.get("status") == "requires_palace":
                     score += 15
@@ -2176,6 +2212,7 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
             "assertion_id": assertion_id, "rule_id": rule_id, "clause_id": clause_id,
             "modality": modality, "polarity": polarity,
             "condition_field": condition_field, "layer": layer_cmp, "review_status": review_status,
+            "ambiguity": ambiguity_filter,
         }.items() if v is not None
     }
     query_key = {
@@ -2293,6 +2330,7 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
                 "quarantined": "Excluded from search/counts by default; direct get returns quarantined error.",
                 "condition_match": "Optional structural chart/state condition hint (matched/unmatched/unknown/requires_palace/out_of_layer_scope/not_evaluable); matched is structural-only, not a semantic verdict — still review rule text, star/subject, gender applicability and layer scope.",
                 "clause_policy": "Clause quote is exact source text; condition_text/outcome_text/notes/caveats are draft analytical fields and require human/owner semantic review; not verified truth or prediction.",
+                "broad_ambiguity": "Rule items carry disambiguation metadata (none/low/medium/high). High-ambiguity broad rules use generic section/palace context; prefer refined/assertion/METHOD rules, inspect exact quotes and record semantic_review before citing.",
             },
             "page_info": page_info,
             "evidence_ids": [item["evidence_id"] for item in items],
@@ -2441,6 +2479,7 @@ def tool_knowledge_get(req: dict[str, Any], version: dict[str, Any]) -> dict[str
             "reviewed": "Reviewed computational reference; not verified truth and not prediction.",
             "quarantined": "Quarantined material is unavailable and excluded by default.",
             "clause_policy": "Clause quote is exact source text; derived analytical fields require human/owner semantic review and are not verified truth or prediction.",
+            "broad_ambiguity": "Rule item disambiguation (none/low/medium/high) is structural condition metadata; high-ambiguity broad rules require exact-quote inspection and semantic_review before citation.",
         },
         "machine_note": "Knowledge items are source/reference premises, not conclusions; preserve draft/reviewed status.",
     }
@@ -4726,11 +4765,26 @@ def _layer_scope_list(record: dict[str, Any]) -> list[str]:
 def _temporal_layer_coverage(
     assertions: list[dict[str, Any]], rules: list[dict[str, Any]]
 ) -> dict[str, Any]:
+    def _specific_condition(record: dict[str, Any]) -> bool:
+        for pred in collect_predicates(record.get("condition")):
+            fact = str(pred.get("fact") or "")
+            op = str(pred.get("op") or "")
+            if fact in {"context.layer", "pan.type"}:
+                continue
+            if op == "not_empty" and (fact.endswith(".stars") or fact.endswith(".main_stars")):
+                continue
+            return True
+        return False
+
     per_layer: dict[str, dict[str, int]] = {}
     for layer in sorted(ALLOWED_LAYER_SCOPES):
         per_layer[layer] = {
             "assertions": sum(1 for rec in assertions if layer in _layer_scope_list(rec)),
             "rules": sum(1 for rec in rules if layer in _layer_scope_list(rec)),
+            "rules_with_specific_condition": sum(
+                1 for rec in rules
+                if layer in _layer_scope_list(rec) and _specific_condition(rec)
+            ),
         }
     layers_without_assertions = sorted(
         layer for layer, counts in per_layer.items() if counts["assertions"] == 0
@@ -4906,6 +4960,7 @@ def tool_validate(req: dict[str, Any], version: dict[str, Any]) -> dict[str, Any
             "temporal_layers": _temporal_layer_coverage(ctx["assertions"], ctx["rules"]),
         },
         "clause_coverage": _clause_coverage(ctx),
+        "broad_rule_ambiguity": ambiguity_summary(ctx["rules"]),
         "checks": [
             "canonical provenance helpers loaded",
             "source commit/content provenance present",

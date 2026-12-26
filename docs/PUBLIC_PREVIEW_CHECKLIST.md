@@ -11,19 +11,24 @@
 - [x] **Clean-room scan／tests**：`python3 -m scripts.check full` 通過；repo 不含第三方 PDF／DOCX／全文轉錄、舊王亭之 derived corpus、真實個人 case／session logs。所有新 KB 內容維持 draft。
 - [x] **`LICENSE`／`NOTICE.md` 已檢查**：MIT License 及 clean-room 來源政策保留；BYO importer 要求 `rights_confirmed: true` 及非空 `license`。
 - [x] **安全／私隱政策**：`docs/SAFETY.md`、`docs/PRIVACY.md` 已更新為繁體中文；README、quickstart 及工作台載明研究／學習／自我反思用途，不是 expert system、不提供專業建議、不聲稱 accuracy／fixed destiny。
-- [x] **Human/owner review gate**：owner 已指示不作 human-expert review 或 sub-agent expert review；改以 deterministic validation、source-anchor checks、system tests、draft 狀態及公眾限制披露處理。冇 expert-level accuracy 或 independent validation 宣稱。
+- [x] **No human-expert gate**：本專案不設 human-expert review；owner 已指示不作 human-expert review 或 sub-agent expert review；改以 deterministic validation、source-anchor checks、system tests、draft 狀態及公眾限制披露處理。冇 expert-level accuracy 或 independent validation 宣稱。
 - [x] **Tests／validators**：`python3 -m scripts.check full`、`openspec validate --specs --strict`、系統 smoke checks 全部通過（見 `docs/reports/`）。
 - [x] **BYO import 已用 synthetic source 測試**：rights/license 拒絕、import、index rebuild、search/citation 測試通過。
 - [x] **Session logs／資料路徑 gitignored**：`var/`、session transcripts、個人資料不入 git；`docs/PRIVACY.md` 說明敏感資料處理。
 - [x] **部署決定**：本階段定位為 **local-first 公眾 clean-room preview（GitHub repo 形式）**；唔建立 hosted website／帳戶／telemetry。日後 hosted／公開服務需另做私隱、安全、濫用及成本審查。
+- [x] **底層原則已記錄**：`docs/FOUNDATIONS.md`、`AGENTS.md`、README、skill 及 LLM prompt 已載明中國易變／氣理／五行／代數統計／星象為型而上、非科學非宿命及無人類專家審核；一切開發以這些原則為基礎。
+- [x] **Temporal 高解析度規則**：新增 40 條原創 METHOD draft 規則（流月 12、流日 8、流時 8、流年 4、大限 4、跨層 4），使用 `visible_sihua`／`direct_sihua`／`visible_stars`／`relation_visible_sihua.opposite` 等 layer facts；`validate` 回報 `rules_with_specific_condition`。
+- [x] **Broad-rule ambiguity**：1,768 條 broad QUANSHU rules 全部附 deterministic `disambiguation` metadata；`knowledge.search` 支援 `ambiguity` filter 及 specificity-aware matched ranking；`validate` 回報 `broad_rule_ambiguity`（high 1,628／medium 120／low 20）。
 - [x] **Owner sign-off（release readiness）**：owner 已指示完成公眾使用前高優先項目、繁體中文介面／文件及原創中州派方法規則；**實際更改 repo visibility／公開發佈仍由 owner 另行執行**。
 
 ## 目前已交付
 
 - Clean-room deterministic engine／tools／skill／docs／tests。
 - 公有領域《紫微斗數全書》匯入、190 draft clauses、1,216 refined semantic draft rules、1,768 broad claim rules。
-- 原創 `METHOD` 98 entries／assertions／rules，含 25 條中州派方法啟發原創規則（自己文字，非複製）。
-- 共 4,008 draft rules、871 entries、2,497 claims、391 assertions、190 clauses。
+- 原創 `METHOD` **156 entries／assertions／rules**：18 條易理五行底層原則、40 條高解析度流月／流日／流時與大限流年規則，以及 25 條中州派方法啟發原創規則（自己文字，非複製）。
+- 共 **4,066 draft rules、929 entries、2,555 claims、449 assertions、190 clauses**；全部 `draft`。
 - BYO source importer 及繁體中文 onboarding／quickstart。
 - 高優先 audit hardening：semantic review provenance／hard gate、`validated_output_ref` final-analysis audit、session verify/replay。
+- `docs/FOUNDATIONS.md` 底層原則（易變、氣理、五行、代數統計、星象為型而上、非科學非宿命、無人類專家）。
+- Broad-rule ambiguity metadata／filter／ranking 及 `validate` 的 `broad_rule_ambiguity` 覆蓋報告。
 - `docs/SAFETY.md`、`docs/PRIVACY.md`、`docs/PUBLIC_PREVIEW_CHECKLIST.md`、`docs/QUICKSTART.md`。

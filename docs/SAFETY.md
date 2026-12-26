@@ -1,6 +1,6 @@
 # 安全與使用範圍政策
 
-本工作台係 **研究、學習與自我反思輔助工具**，不是專業建議服務、不是專家系統，也不是預測引擎。
+本工作台係 **研究、學習與自我反思輔助工具**，不是專業建議服務、不是專家系統，也不是預測引擎。紫微斗數底層係中國易變、氣理、五行與星象為型而上的文化模型，不是高精度科學，也不是宿命論；本專案不設人類專家審核。
 
 ## 可以使用的情況
 
@@ -20,8 +20,8 @@
 ## 必須遵守
 
 - 所有 outputs 保持條件性；明列 unknowns、counter-evidence 及限制。
-- 語義審核責任屬人類／owner；machine validation 只檢查結構、citation 身份及 provenance。
+- 本專案不設 human-expert review 關卡；machine validation 只檢查結構、citation 身份及 provenance，semantic support 與使用責任屬使用者／owner，不聲稱 expert validation。
 - 不可移除匯入來源的版權聲明或 attribution。
 - 用戶要求專業意見時，轉介合資格專業人士。
 - 如用戶處於危機或危險，優先建議即時人類／緊急支援。
-- 所有 baseline、METHOD、clause、rule、assertion 仍為 draft；不可當作 human-expert reviewed 或 accuracy 證明。
+- 所有 baseline、METHOD、clause、rule、assertion 仍為 draft；不可當作 human-expert reviewed 或 accuracy 證明；更高 temporal resolution 不代表更高精確度。

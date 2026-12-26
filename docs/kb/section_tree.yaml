@@ -546,7 +546,7 @@ works:
     line_start: 1787
     line_end: 2085
 - work_id: METHOD
-  title: 中州派方法啟發的原創推理筆記（clean-room draft）
+  title: 易理五行與中州方法啟發的原創推理筆記（clean-room draft）
   author: Project contributors
   source_file: docs/kb/sources/METHOD.txt
   nodes:
@@ -595,3 +595,13 @@ works:
     title: 中州派方法啟發的原創星曜組合規則（clean-room draft）
     line_start: 74
     line_end: 98
+  - section_id: METHOD-FOUNDATION
+    parent_id: null
+    title: 易變氣理五行與代數統計底層原則（clean-room draft）
+    line_start: 99
+    line_end: 116
+  - section_id: METHOD-TEMPORAL-RES
+    parent_id: null
+    title: 流月/流日/流時高解析度規則與大限流年觸發（clean-room draft）
+    line_start: 117
+    line_end: 156

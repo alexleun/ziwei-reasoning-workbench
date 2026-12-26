@@ -16,7 +16,7 @@ Project 2.0 is an independent project: a **local, deterministic tool environment
 
 The AI Agent is a tool-using analyst / apprentice / reasoning orchestrator. The project owner / human master sets questions, reviews results, and carries responsibility for use. The system supplies computation, source retrieval, case reference and structured evidence; the Agent uses them iteratively to examine a chart's structure and changes, form competing hypotheses, look for counter-evidence, and produce **directions, possible changes, conditions and timing windows**.
 
-Zi Wei Dou Shu is not treated as an exact-prediction or hit-rate system. Its purpose is to describe structural tendencies, directions and possible transformations, not to predict a fixed outcome or replace human judgement. Project 2.0 therefore does not define prediction accuracy as a goal and does not train or apply neural weights.
+Zi Wei Dou Shu is grounded in Chinese Yi-change / qi-li / five-element thought and is treated as a symbolic-algebraic, typological model with stars as patterns (`以星象為型而上`), not as high-precision science, natural science or fatalism. See `docs/FOUNDATIONS.md`. There is no human-expert review gate in this project; all KB content stays `draft`/`machine-checked` and no expert-validation or accuracy claim is made. Zi Wei Dou Shu is not treated as an exact-prediction or hit-rate system. Its purpose is to describe structural tendencies, directions and possible transformations, not to predict a fixed outcome or replace human judgement. Project 2.0 therefore does not define prediction accuracy as a goal and does not train or apply neural weights.
 
 Project 2.0 starts fresh from this specification. Project 1.0 research artefacts are retained as assets or historical records only where they serve the scope below; event-ledger/calibration/weight-learning work is outside this project.
 
@@ -155,14 +155,17 @@ The loop may call tools many times. A single call must not be required to retrie
 ### FR-3 Knowledge corpus and retrieval
 
 - Preserve the curated clean-room corpus with source anchors and provenance: current
-  committed state has 871 entries, 2,497 claims, 391 assertions and 4,008 rules (all
+  committed state has 929 entries, 2,555 claims, 449 assertions and 4,066 rules (all
   project-authored/imported draft unless explicitly reviewed), plus 5 synthetic demo
-  cases. `METHOD` adds 98 original clean-room method notes/entries/assertions covering
-  whole-chart method, temporal/pan layers and reasoning boundaries; `quanshu_claim_rules.yaml`
-  adds 1,768 broad claim-level public-domain draft rules; `quanshu_refined_rules.yaml`
-  adds 1,216 sentence-level refined semantic draft rules with relation-aware combos,
-  shorthand star expansion, stacked sihua and aliases/section context; METHOD also
-  includes 25 own-words Zhongzhou-inspired combo/principle draft rules. The public-domain 《紫微斗數全書》 (Wikisource 卷一至卷三) originally imported
+  cases. `METHOD` adds 156 original clean-room method notes/entries/assertions covering
+  Yi/五行 foundational principles (18), temporal high-resolution monthly/daily/hourly
+  and big-limit/annual triggers (40), whole-chart method, temporal/pan layers, reasoning
+  boundaries and 25 own-words Zhongzhou-inspired rules; `quanshu_claim_rules.yaml`
+  adds 1,768 broad claim-level public-domain draft rules with deterministic
+  `disambiguation` metadata (`ambiguity_level` none/low/medium/high, specificity,
+  reasons, usage note); `quanshu_refined_rules.yaml` adds 1,216 sentence-level refined
+  semantic draft rules with relation-aware combos, shorthand star expansion, stacked
+  sihua and aliases/section context. The public-domain 《紫微斗數全書》 (Wikisource 卷一至卷三) originally imported
   has 89 sections / 2,085 claims / 459 chunked entries / 27 draft assertions with
   source URLs, revision IDs and licence metadata preserved. Do not claim expert
   validation or prediction accuracy.
@@ -186,7 +189,7 @@ The loop may call tools many times. A single call must not be required to retrie
     visible in `docs/kb/clauses/coverage.json`; do not bulk-convert every claim into a
     rule;
   - deterministic clause→rule compilation adds 134 draft classical rules
-    (`classical_rules.yaml`, exact QUANSHU source/line/clause_id anchors) and 73
+    (`classical_rules.yaml`, exact QUANSHU source/line/clause_id anchors) and 156
     draft METHOD procedure rules (`method_rules.yaml`, linked to METHOD assertions);
     assertion→rule compilation adds 765 draft rules (`assertion_rules.yaml`) from
     existing clean-room assertions (COMBOS/SIHUA_HINTS/BASELINE/STUDYNOTES/PLAYBOOK/
@@ -197,9 +200,14 @@ The loop may call tools many times. A single call must not be required to retrie
     deterministic sentence-level refinement adds 1,216 draft rules
     (`quanshu_refined_rules.yaml`) with star+branch, star+palace, brightness, sihua
     stack, shorthand stars, same-palace/opposite/sanfang combo conditions and section
-    context. Total **4,008** draft rules with `big_limit`/`annual`/
-    `monthly`/`daily`/`hourly`/`pan_variant` coverage; broad/refined rules remain
-    draft machine extraction, not human/expert-reviewed Zhongzhou-school precision.
+    context. Total **4,066** draft rules with `big_limit`/`annual`/`monthly`/`daily`/
+    `hourly`/`pan_variant` coverage; monthly/daily/hourly include concrete high-resolution
+    METHOD rules using visible/direct sihua, visible stars and opposite-relation sihua.
+    Broad rules carry `conclusion.disambiguation` metadata; `knowledge.search kind=rule`
+    supports `ambiguity=low|medium|high` filtering and specificity-aware matched ranking,
+    and `validate` reports `broad_rule_ambiguity` plus temporal per-layer
+    `rules_with_specific_condition` counts. Broad/refined rules remain draft machine
+    extraction, not human/expert-reviewed Zhongzhou-school precision.
 - Provide search over:
   - entries/claims/passages by text, palace, star, sihua, relation, domain, work, section_id, entry_id, claim_id;
   - assertions and rules independently by ID, condition fields, palace/star, or text (not only as a side-effect of selected entries);

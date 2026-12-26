@@ -38,7 +38,7 @@ class RuleExpansionTests(unittest.TestCase):
         self.assertEqual(cr.check_documents(), [])
         classical_doc, method_doc, assertion_doc = cr.build_documents()
         self.assertEqual(len(classical_doc["rules"]), 134)
-        self.assertEqual(len(method_doc["rules"]), 98)
+        self.assertEqual(len(method_doc["rules"]), 156)
         self.assertEqual(len(assertion_doc["rules"]), 765)
         self.assertTrue(all(
             r["review_status"] == "draft"
@@ -59,21 +59,21 @@ class RuleExpansionTests(unittest.TestCase):
     def test_rule_and_method_coverage_visible(self):
         validation = at._dispatch("validate", {}, self.version)
         counts = validation["counts"]
-        self.assertGreaterEqual(counts["entries_active"], 871)
-        self.assertGreaterEqual(counts["assertions_active"], 391)
-        self.assertGreaterEqual(counts["rules_active"], 4008)
+        self.assertGreaterEqual(counts["entries_active"], 929)
+        self.assertGreaterEqual(counts["assertions_active"], 449)
+        self.assertGreaterEqual(counts["rules_active"], 4066)
         self.assertEqual(counts["clauses_active"], 190)
         rules_coverage = validation["knowledge_layer_scope_coverage"]["rules"]
         by_layer = rules_coverage["by_layer_scope"]
         for layer in ("natal", "big_limit", "annual", "monthly", "daily", "hourly", "pan_variant"):
             self.assertGreater(by_layer.get(layer, 0), 0, layer)
-        self.assertGreaterEqual(by_layer["big_limit"], 147)
-        self.assertGreaterEqual(by_layer["annual"], 152)
-        self.assertGreaterEqual(by_layer["monthly"], 17)
-        self.assertGreaterEqual(by_layer["daily"], 14)
-        self.assertGreaterEqual(by_layer["hourly"], 14)
+        self.assertGreaterEqual(by_layer["big_limit"], 168)
+        self.assertGreaterEqual(by_layer["annual"], 173)
+        self.assertGreaterEqual(by_layer["monthly"], 50)
+        self.assertGreaterEqual(by_layer["daily"], 42)
+        self.assertGreaterEqual(by_layer["hourly"], 41)
         self.assertGreaterEqual(by_layer["pan_variant"], 16)
-        self.assertEqual(rules_coverage["by_review_status"], {"draft": 4008})
+        self.assertEqual(rules_coverage["by_review_status"], {"draft": 4066})
         self.assertEqual(validation["clause_coverage"]["total"], 190)
         self.assertEqual(validation["clause_coverage"]["condition_expr_count"], 134)
         self.assertEqual(validation["clause_coverage"]["orphan_links"], [])
@@ -84,7 +84,7 @@ class RuleExpansionTests(unittest.TestCase):
             {"kind": "entry", "work": "METHOD", "limit": 50},
             self.version,
         )
-        self.assertEqual(method_entries["page_info"]["total"], 98)
+        self.assertEqual(method_entries["page_info"]["total"], 156)
         self.assertTrue(all(i["review_status"] == "draft" for i in method_entries["items"]))
 
         method_assertions = at._dispatch(
