@@ -1,3 +1,5 @@
+> 本文件是 deterministic CLI JSON Agent tool contract 的技術參考；tool 名、schema 欄位名保留英文，中文使用說明／快速開始見 `README.md`、`docs/QUICKSTART.md`、`.opencode/skills/ziwei-reasoning-workbench/SKILL.md`。
+
 # Project 2.0 Agent Tool Contract
 
 This document describes the JSON CLI contract implemented by

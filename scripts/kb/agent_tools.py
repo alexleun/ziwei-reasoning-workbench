@@ -2653,6 +2653,199 @@ def _read_jsonl_lines(path: Path) -> list[Any]:
     return records
 
 
+def _validation_receipt_from_event(event: dict[str, Any]) -> dict[str, Any] | None:
+    if not isinstance(event, dict) or event.get("event_type") != "tool_call":
+        return None
+    payload = event.get("payload") if isinstance(event.get("payload"), dict) else {}
+    if payload.get("tool") != "evidence.validate" or payload.get("ok") is not True:
+        return None
+    args = payload.get("args") if isinstance(payload.get("args"), dict) else {}
+    output = args.get("output") if isinstance(args.get("output"), dict) else None
+    recorded = payload.get("validation_receipt")
+    if isinstance(recorded, dict):
+        receipt = copy.deepcopy(recorded)
+    else:
+        ids = payload.get("evidence_ids") if isinstance(payload.get("evidence_ids"), list) else []
+        receipt = {
+            "evidence_id": ids[0] if ids else None,
+            "validation_hash": None,
+            "output_hash": sha256_domain("structured-output", output) if output is not None else None,
+        }
+    receipt.setdefault("evidence_id", None)
+    receipt.setdefault("validation_hash", None)
+    receipt.setdefault("output_hash", sha256_domain("structured-output", output) if output is not None else None)
+    receipt["seq"] = event.get("seq")
+    receipt["output"] = output
+    return receipt
+
+
+def _validation_receipts_from_events(events: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    receipts: list[dict[str, Any]] = []
+    for event in events:
+        receipt = _validation_receipt_from_event(event)
+        if receipt is not None:
+            receipts.append(receipt)
+    return receipts
+
+
+def _match_final_analysis_ref(
+    payload: dict[str, Any],
+    receipts: list[dict[str, Any]],
+    *,
+    before_seq: int | None = None,
+) -> dict[str, Any] | None:
+    usable = [
+        r for r in receipts
+        if before_seq is None or int(r.get("seq") or 0) < before_seq
+    ]
+    ref = payload.get("validated_output_ref")
+    if isinstance(ref, str) and ref.strip():
+        for receipt in usable:
+            if receipt.get("evidence_id") == ref.strip():
+                return receipt
+        return None
+    if isinstance(ref, dict):
+        eid = ref.get("evidence_id") or ref.get("id")
+        vh = ref.get("validation_hash")
+        oh = ref.get("output_hash")
+        if not eid and not vh and not oh:
+            return None
+        for receipt in usable:
+            if eid and receipt.get("evidence_id") != eid:
+                continue
+            if vh and receipt.get("validation_hash") and receipt.get("validation_hash") != vh:
+                continue
+            if oh and receipt.get("output_hash") and receipt.get("output_hash") != oh:
+                continue
+            return receipt
+        return None
+    for key in ("output", "validated_output"):
+        out = payload.get(key)
+        if isinstance(out, dict):
+            oh = sha256_domain("structured-output", out)
+            for receipt in usable:
+                if receipt.get("output_hash") == oh:
+                    return receipt
+    return None
+
+
+def _final_analysis_audit(
+    events: list[dict[str, Any]],
+    version: dict[str, Any] | None = None,
+) -> dict[str, Any]:
+    receipts = _validation_receipts_from_events(events)
+    finals = [e for e in events if isinstance(e, dict) and e.get("event_type") == "final_analysis"]
+    if not finals:
+        return {
+            "final_analysis_present": False,
+            "validated_output_ref_present": False,
+            "validated_output_ref_valid": False,
+            "validated_output_revalidated": False,
+            "validated_output_evidence_id": None,
+            "validated_output_validation_hash": None,
+            "validated_output_revalidation_error": None,
+            "entries": [],
+        }
+    entries: list[dict[str, Any]] = []
+    for event in finals:
+        payload = event.get("payload") if isinstance(event.get("payload"), dict) else {}
+        seq = int(event.get("seq") or 0)
+        ref = payload.get("validated_output_ref")
+        has_ref = bool(ref) or isinstance(payload.get("output"), dict) or isinstance(payload.get("validated_output"), dict)
+        receipt = _match_final_analysis_ref(payload, receipts, before_seq=seq)
+        revalidated = False
+        revalidation_error = None
+        if receipt is not None and isinstance(receipt.get("output"), dict) and version is not None:
+            try:
+                result = tool_evidence_validate({"output": receipt["output"]}, version)
+                revalidated = bool(
+                    result.get("valid")
+                    and result.get("evidence_id") == receipt.get("evidence_id")
+                )
+                if not revalidated:
+                    revalidation_error = "revalidation_receipt_mismatch"
+            except ToolError as exc:
+                revalidation_error = exc.code
+        entries.append({
+            "seq": seq,
+            "validated_output_ref_present": has_ref,
+            "validated_output_ref_valid": receipt is not None,
+            "validated_output_revalidated": revalidated,
+            "validated_output_revalidation_error": revalidation_error,
+            "matched_validation_seq": receipt.get("seq") if receipt else None,
+            "evidence_id": receipt.get("evidence_id") if receipt else None,
+            "validation_hash": receipt.get("validation_hash") if receipt else None,
+            "output_hash": receipt.get("output_hash") if receipt else None,
+            "output_retrievable": bool(receipt and isinstance(receipt.get("output"), dict)),
+        })
+    last = entries[-1]
+    return {
+        "final_analysis_present": True,
+        "validated_output_ref_present": last["validated_output_ref_present"],
+        "validated_output_ref_valid": last["validated_output_ref_valid"],
+        "validated_output_revalidated": last["validated_output_revalidated"],
+        "validated_output_evidence_id": last["evidence_id"],
+        "validated_output_validation_hash": last["validation_hash"],
+        "validated_output_revalidation_error": last["validated_output_revalidation_error"],
+        "entries": entries,
+    }
+
+
+def _parse_external_tool_calls(value: Any) -> tuple[dict[str, int], list[str]]:
+    errors: list[str] = []
+    normalized: dict[str, int] = {}
+    if isinstance(value, dict):
+        items: list[Any] = [{"tool": key, "count": count} for key, count in value.items()]
+    elif isinstance(value, list):
+        items = value
+    else:
+        return {}, ["external_tool_calls must be a list of {tool,count} objects or a tool->count mapping"]
+    if not items:
+        return {}, ["external_tool_calls must be non-empty when provided"]
+    for idx, item in enumerate(items):
+        if not isinstance(item, dict):
+            errors.append(f"external_tool_calls[{idx}] must be an object with tool/count")
+            continue
+        tool = item.get("tool")
+        count = item.get("count")
+        if not isinstance(tool, str) or not tool.strip():
+            errors.append(f"external_tool_calls[{idx}].tool must be a non-empty string")
+            continue
+        if isinstance(count, bool) or not isinstance(count, int) or count < 0:
+            errors.append(f"external_tool_calls[{idx}].count must be a non-negative integer")
+            continue
+        key = tool.strip()
+        normalized[key] = normalized.get(key, 0) + count
+    return normalized, errors
+
+
+def _external_tool_calls_declared(events: list[dict[str, Any]]) -> dict[str, Any]:
+    by_tool: dict[str, int] = {}
+    note_seqs: list[int] = []
+    for event in events:
+        if not isinstance(event, dict) or event.get("event_type") != "note":
+            continue
+        payload = event.get("payload") if isinstance(event.get("payload"), dict) else {}
+        if "external_tool_calls" not in payload:
+            continue
+        normalized, errors = _parse_external_tool_calls(payload.get("external_tool_calls"))
+        if errors:
+            continue
+        for tool, count in normalized.items():
+            by_tool[tool] = by_tool.get(tool, 0) + count
+        note_seqs.append(int(event.get("seq") or 0))
+    return {
+        "declared": bool(note_seqs),
+        "total_count": sum(by_tool.values()),
+        "by_tool": {key: by_tool[key] for key in sorted(by_tool)},
+        "note_seqs": note_seqs,
+        "note": (
+            "Self-declared out-of-session discovery calls for audit visibility only; "
+            "not session.call receipts and not counted in session budgets."
+        ),
+    }
+
+
 def _validate_transcript(
     transcript_path: Path,
     metadata_path: Path | None,
@@ -2670,6 +2863,7 @@ def _validate_transcript(
         session_id = str(first.get("session_id") or "")
     recognized_evidence: set[str] = set()
     seen_hypotheses: set[str] = set()
+    validation_receipts: list[dict[str, Any]] = []
     has_final = False
     computed_tool_calls = 0
     computed_response_bytes = 0
@@ -2733,6 +2927,10 @@ def _validate_transcript(
                 for ev_id in payload.get("evidence_ids") or []:
                     if not isinstance(ev_id, str) or not ev_id:
                         errors.append({"seq": idx, "error": "invalid evidence_id in tool_call receipt"})
+            if payload.get("tool") == "evidence.validate" and payload.get("ok") is True:
+                receipt = _validation_receipt_from_event(event)
+                if receipt is not None:
+                    validation_receipts.append(receipt)
         elif event_type == "evidence":
             ev_id = payload.get("evidence_id")
             if not isinstance(ev_id, str) or not ev_id.startswith("evidence:"):
@@ -2755,6 +2953,23 @@ def _validate_transcript(
                 errors.append({"seq": idx, "error": "hypothesis payload missing status"})
         elif event_type == "final_analysis":
             has_final = True
+            prior_receipts = [
+                r for r in validation_receipts
+                if int(r.get("seq") or 0) < idx
+            ]
+            if not prior_receipts:
+                errors.append({
+                    "seq": idx,
+                    "error": "final_analysis recorded before a successful evidence.validate call",
+                })
+            elif _match_final_analysis_ref(payload, prior_receipts, before_seq=idx) is None:
+                errors.append({
+                    "seq": idx,
+                    "error": (
+                        "final_analysis requires validated_output_ref matching a prior "
+                        "successful evidence.validate receipt (or full validated output)"
+                    ),
+                })
         elif event_type == "case_reveal":
             if not isinstance(payload.get("handle"), str) or not payload.get("handle"):
                 errors.append({"seq": idx, "error": "case_reveal payload missing handle"})
@@ -2763,6 +2978,10 @@ def _validate_transcript(
             ev_id = payload.get("reveal_evidence_id")
             if isinstance(ev_id, str) and ev_id.startswith("evidence:"):
                 recognized_evidence.add(ev_id)
+        elif event_type == "note" and "external_tool_calls" in payload:
+            _ext, ext_errors = _parse_external_tool_calls(payload.get("external_tool_calls"))
+            for ext_error in ext_errors:
+                errors.append({"seq": idx, "error": f"invalid external_tool_calls declaration: {ext_error}"})
         # Only hypothesis/revision records are transcript evidence-reference bindings.
         # Tool-call args (e.g. evidence.validate structured output) and agent-authored
         # output-internal inference IDs must not corrupt transcript integrity.
@@ -3151,6 +3370,16 @@ def tool_session_call(req: dict[str, Any], version: dict[str, Any]) -> dict[str,
             "budget_exempt": budget_exempt,
             "evidence_ids": evidence_ids,
         }
+        if tool == "evidence.validate":
+            output_arg = args.get("output")
+            payload["validation_receipt"] = {
+                "evidence_id": sub_result.get("evidence_id"),
+                "validation_hash": sub_result.get("validation_hash"),
+                "output_hash": (
+                    sha256_domain("structured-output", output_arg)
+                    if isinstance(output_arg, dict) else None
+                ),
+            }
         event = _append_session_event(
             root, session_id, "tool_call", actor="tool", payload=payload, version=version
         )
@@ -3262,6 +3491,14 @@ def tool_session_record(req: dict[str, Any], version: dict[str, Any]) -> dict[st
         ev_id = payload.get("evidence_id")
         if not isinstance(ev_id, str) or not ev_id.startswith("evidence:"):
             raise ToolError("invalid_input", "evidence payload requires an evidence_id starting with 'evidence:'")
+    if event_type == "note" and "external_tool_calls" in payload:
+        _normalized_external, external_errors = _parse_external_tool_calls(payload.get("external_tool_calls"))
+        if external_errors:
+            raise ToolError(
+                "invalid_input",
+                "invalid external_tool_calls declaration: " + "; ".join(external_errors),
+                details={"errors": external_errors},
+            )
     session_dir, transcript_path, metadata_path, _lock = _session_paths(root, session_id)
     if not transcript_path.exists() or not metadata_path.exists():
         raise ToolError("invalid_input", f"session not found: {session_id}")
@@ -3279,6 +3516,26 @@ def tool_session_record(req: dict[str, Any], version: dict[str, Any]) -> dict[st
                 "missing_evidence",
                 f"record references unknown evidence ID(s): {missing}",
                 details={"missing_evidence": missing, "event_type": event_type},
+            )
+    if event_type == "final_analysis":
+        receipts = _validation_receipts_from_events(events)
+        if not receipts:
+            raise ToolError(
+                "validation_ordering",
+                "final_analysis requires a prior successful evidence.validate call",
+                details={"event_type": "final_analysis", "session_id": session_id},
+            )
+        if _match_final_analysis_ref(payload, receipts) is None:
+            raise ToolError(
+                "invalid_input",
+                "final_analysis requires validated_output_ref matching a prior evidence.validate receipt (or full validated output)",
+                details={
+                    "event_type": "final_analysis",
+                    "expected_fields": ["validated_output_ref", "output|validated_output"],
+                    "receipt_evidence_ids": [
+                        r.get("evidence_id") for r in receipts if r.get("evidence_id")
+                    ],
+                },
             )
     event = _append_session_event(
         root, session_id, event_type, actor=str(actor), payload=payload, version=version
@@ -3367,6 +3624,10 @@ def tool_session_verify(req: dict[str, Any], version: dict[str, Any]) -> dict[st
         "event_type_counts": {k: counts[k] for k in sorted(counts)},
         "evidence_id_count": len(_existing_evidence_ids(events)),
         "final_analysis_present": bool(counts.get("final_analysis")),
+        "validated_output_refs": _final_analysis_audit(events)["entries"],
+        "validated_output_ref_present": _final_analysis_audit(events)["validated_output_ref_present"],
+        "validated_output_ref_valid": _final_analysis_audit(events)["validated_output_ref_valid"],
+        "external_tool_calls_declared": _external_tool_calls_declared(events),
         "budget": {
             "max_session_bytes": meta.get("max_session_bytes"),
             "max_session_calls": meta.get("max_session_calls"),
@@ -3635,10 +3896,12 @@ def _validation_schema_hints(errors: list[str]) -> list[str]:
             )) and any(token in e for token in (
                 "semantic_review", "semantic review",
             )),
-            "semantic_review: record an optional per-premise semantic review on source_premises, "
-            "e.g. {\"status\":\"accepted|rejected|needs_review\",\"note\":\"reason\"}; "
-            "or keep a non-empty condition_match_review/application_note text. Required when a "
-            "source premise has a structural condition_match=matched.",
+            "semantic_review: record a per-premise semantic review on source_premises, "
+            "e.g. {\"status\":\"accepted|rejected|needs_review\",\"note\":\"reason\","
+            "\"review_mode\":\"self|independent_agent|owner|human_expert\"}; "
+            "or keep non-empty condition_match_review/application_note text. Required when a "
+            "source premise has a structural condition_match=matched; rejected premises cannot "
+            "be cited in hypothesis supporting_evidence or inference references.",
         ),
         (
             lambda e: any(token in e for token in (
@@ -3659,6 +3922,7 @@ def _validation_schema_hints(errors: list[str]) -> list[str]:
 
 
 SEMANTIC_REVIEW_STATUSES = {"accepted", "rejected", "needs_review"}
+SEMANTIC_REVIEW_MODES = {"self", "independent_agent", "owner", "human_expert", "unspecified"}
 SCENARIO_STATUSES = {"candidate", "excluded", "confirmed", "needs_confirmation"}
 SEMANTIC_REVIEW_TEXT_KEYS = (
     "note", "reason", "rationale", "notes", "statement", "text", "rejection_reason",
@@ -3706,12 +3970,55 @@ def _has_unnegated_birth_token(text: str, token: str) -> bool:
         start = idx + max(1, len(needle))
 
 
-def _semantic_review_fields(item: dict[str, Any]) -> tuple[str | None, bool, bool]:
-    """Return (status, recorded_note, explicitly_rejected) from a semantic review."""
+def _find_condition_match(value: Any) -> dict[str, Any] | None:
+    """Find a condition_match dict at top level or nested source-premise metadata."""
+    if isinstance(value, dict):
+        cm = value.get("condition_match")
+        if isinstance(cm, dict):
+            return cm
+        for key in ("provenance", "metadata", "source", "meta"):
+            if key in value:
+                found = _find_condition_match(value[key])
+                if found is not None:
+                    return found
+        for key, nested in value.items():
+            if key in {"semantic_review", "condition_match"}:
+                continue
+            if isinstance(nested, (dict, list)):
+                found = _find_condition_match(nested)
+                if found is not None:
+                    return found
+    elif isinstance(value, list):
+        for item in value:
+            found = _find_condition_match(item)
+            if found is not None:
+                return found
+    return None
+
+
+def _condition_match_is_matched(cm: Any) -> bool:
+    return isinstance(cm, dict) and (
+        cm.get("status") == "matched" or cm.get("matched") is True
+    )
+
+
+def _has_review_provenance(obj: dict[str, Any]) -> bool:
+    prov = obj.get("review_provenance")
+    if isinstance(prov, str):
+        return bool(prov.strip())
+    if isinstance(prov, dict):
+        return bool(prov)
+    reviewer = obj.get("reviewer")
+    return isinstance(reviewer, str) and bool(reviewer.strip())
+
+
+def _semantic_review_fields(item: dict[str, Any]) -> tuple[str | None, bool, bool, str]:
+    """Return (status, recorded_note, explicitly_rejected, review_mode) from a semantic review."""
     sr = item.get("semantic_review")
     status: str | None = None
     recorded = False
     rejected = False
+    mode = "unspecified"
     if isinstance(sr, str):
         recorded = bool(sr.strip())
         low = sr.strip().lower()
@@ -3723,6 +4030,9 @@ def _semantic_review_fields(item: dict[str, Any]) -> tuple[str | None, bool, boo
             low = status.lower()
             rejected = "reject" in low or "not_supported" in low or "not supported" in low
         rejected = rejected or sr.get("rejected_condition_match") is True
+        raw_mode = sr.get("review_mode")
+        if isinstance(raw_mode, str) and raw_mode.strip():
+            mode = raw_mode.strip().lower()
         recorded = any(
             isinstance(sr.get(key), str) and sr.get(key).strip()
             for key in SEMANTIC_REVIEW_TEXT_KEYS
@@ -3732,7 +4042,9 @@ def _semantic_review_fields(item: dict[str, Any]) -> tuple[str | None, bool, boo
             isinstance(item.get(key), str) and item.get(key).strip()
             for key in SEMANTIC_REVIEW_NOTE_KEYS
         )
-    return status, recorded, rejected
+    if mode == "unspecified" and isinstance(item.get("review_mode"), str) and item.get("review_mode").strip():
+        mode = str(item["review_mode"]).strip().lower()
+    return status, recorded, rejected, mode
 
 
 def _semantic_review_summary(output: dict[str, Any]) -> dict[str, Any]:
@@ -3744,15 +4056,20 @@ def _semantic_review_summary(output: dict[str, Any]) -> dict[str, Any]:
     rejected_ids: list[str] = []
     needs_review_ids: list[str] = []
     status_counts: dict[str, int] = {}
+    mode_counts: dict[str, int] = {}
+    unspecified_mode_ids: list[str] = []
     for idx, premise in enumerate(premises):
         if not isinstance(premise, dict):
             continue
         eid = str(
             premise.get("evidence_id") or premise.get("id") or f"source_premises[{idx}]"
         )
-        status, recorded, explicitly_rejected = _semantic_review_fields(premise)
+        status, recorded, explicitly_rejected, mode = _semantic_review_fields(premise)
         if recorded:
             recorded_review_ids.append(eid)
+            mode_counts[mode] = mode_counts.get(mode, 0) + 1
+            if mode == "unspecified":
+                unspecified_mode_ids.append(eid)
         if status:
             status_key = status.lower()
             status_counts[status_key] = status_counts.get(status_key, 0) + 1
@@ -3760,10 +4077,7 @@ def _semantic_review_summary(output: dict[str, Any]) -> dict[str, Any]:
             rejected_ids.append(eid)
         if status and "need" in status.lower() and "reject" not in status.lower():
             needs_review_ids.append(eid)
-        cm = premise.get("condition_match")
-        structural_match = isinstance(cm, dict) and (
-            cm.get("status") == "matched" or cm.get("matched") is True
-        )
+        structural_match = _condition_match_is_matched(_find_condition_match(premise))
         if structural_match:
             structural_match_ids.append(eid)
             if recorded:
@@ -3781,6 +4095,11 @@ def _semantic_review_summary(output: dict[str, Any]) -> dict[str, Any]:
             f"{len(rejected_ids)} source premise(s) record semantic_review=rejected; "
             "do not cite them as supporting premises or inference evidence."
         )
+    if unspecified_mode_ids:
+        warnings.append(
+            f"{len(unspecified_mode_ids)} recorded semantic review(s) lack review_mode and "
+            "are labelled 'unspecified' (not human-expert review)."
+        )
     return {
         "status": "human_review_required",
         "requires_human_review": True,
@@ -3791,6 +4110,10 @@ def _semantic_review_summary(output: dict[str, Any]) -> dict[str, Any]:
         "semantic_review_status_counts": {
             k: status_counts[k] for k in sorted(status_counts)
         },
+        "semantic_review_mode_counts": {
+            k: mode_counts[k] for k in sorted(mode_counts)
+        },
+        "unspecified_review_mode_ids": unspecified_mode_ids,
         "structural_match_count": len(structural_match_ids),
         "unreviewed_structural_match_ids": unreviewed_ids,
         "rejected_semantic_review_ids": rejected_ids,
@@ -3798,10 +4121,11 @@ def _semantic_review_summary(output: dict[str, Any]) -> dict[str, Any]:
         "warnings": warnings,
         "note": (
             "Machine validation cannot verify semantic entailment; record per-premise "
-            "semantic_review status/note (or condition_match_review text) and keep human "
-            "ownership of semantic support decisions. recorded_review_count counts all "
-            "source premises with recorded review text; reviewed_structural_match_count "
-            "counts structurally matched premises with recorded review."
+            "semantic_review status/note/review_mode (or condition_match_review text) and keep "
+            "human ownership of semantic support decisions. recorded_review_count counts all "
+            "source premises with recorded review text; reviewed_structural_match_count counts "
+            "structurally matched premises with recorded review. Legacy reviews without "
+            "review_mode are labelled 'unspecified', never human_expert."
         ),
     }
 
@@ -3957,6 +4281,7 @@ def tool_evidence_validate(req: dict[str, Any], version: dict[str, Any]) -> dict
                 errors.append(f"chart_facts[{idx}]: missing fact/statement")
     # source_premises
     citation_count = 0
+    rejected_source_ids: set[str] = set()
     for idx, item in enumerate(output["source_premises"]):
         _register(item, "source_premises", idx)
         if not isinstance(item, dict):
@@ -3994,6 +4319,17 @@ def tool_evidence_validate(req: dict[str, Any], version: dict[str, Any]) -> dict
                     errors.append(
                         f"source_premises[{idx}]: semantic_review.rejected_condition_match must be boolean"
                     )
+                if "review_mode" in sr:
+                    mode = sr.get("review_mode")
+                    if not isinstance(mode, str) or mode not in SEMANTIC_REVIEW_MODES:
+                        errors.append(
+                            f"source_premises[{idx}]: semantic_review.review_mode must be one of "
+                            f"{sorted(SEMANTIC_REVIEW_MODES)}"
+                        )
+                    elif mode == "human_expert" and not _has_review_provenance(sr):
+                        errors.append(
+                            f"source_premises[{idx}]: semantic_review review_mode=human_expert requires explicit review_provenance/reviewer"
+                        )
                 if not any(
                     isinstance(sr.get(k), str) and sr.get(k).strip()
                     for k in SEMANTIC_REVIEW_TEXT_KEYS
@@ -4005,6 +4341,16 @@ def tool_evidence_validate(req: dict[str, Any], version: dict[str, Any]) -> dict
                 errors.append(
                     f"source_premises[{idx}]: semantic_review must be a string or object"
                 )
+        _, recorded_review, explicitly_rejected, _ = _semantic_review_fields(item)
+        if explicitly_rejected:
+            premise_id = item.get("evidence_id") or item.get("id")
+            if isinstance(premise_id, str) and premise_id:
+                rejected_source_ids.add(premise_id)
+        if _condition_match_is_matched(_find_condition_match(item)) and not recorded_review:
+            errors.append(
+                f"source_premises[{idx}]: structural condition_match=matched requires recorded "
+                "semantic_review status/note or condition_match_review/application_note text"
+            )
         raw_citations = item.get("citations", item.get("citation"))
         if raw_citations is None:
             errors.append(f"source_premises[{idx}]: missing citation")
@@ -4112,6 +4458,22 @@ def tool_evidence_validate(req: dict[str, Any], version: dict[str, Any]) -> dict
         for ref_id in refs:
             if ref_id not in evidence_layer_ids:
                 errors.append(f"{label}: references unknown evidence id {ref_id}")
+            elif ref_id in rejected_source_ids:
+                errors.append(
+                    f"{label}: references semantically rejected premise {ref_id}"
+                )
+    # rejected premise must not be cited as hypothesis supporting evidence
+    if rejected_source_ids:
+        for idx, hyp in enumerate(output["hypotheses"]):
+            if not isinstance(hyp, dict):
+                continue
+            hid = hyp.get("hypothesis_id") or hyp.get("id") or f"#{idx}"
+            for ref in hyp.get("supporting_evidence") or []:
+                ref_id = _extract_evidence_ref(ref)
+                if ref_id in rejected_source_ids:
+                    errors.append(
+                        f"hypotheses[{idx}] ({hid}): supporting_evidence cites semantically rejected premise {ref_id}"
+                    )
 
     # timing_windows
     timing_windows = output["timing_windows"]

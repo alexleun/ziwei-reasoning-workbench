@@ -282,11 +282,13 @@ class CleanWorkbenchTests(unittest.TestCase):
                     {**base, "tool": "evidence.validate", "args": {"output": bad}},
                     self.version,
                 )
-            at._dispatch(
+            validation_call = at._dispatch(
                 "session.call",
                 {**base, "tool": "evidence.validate", "args": {"output": valid_output()}},
                 self.version,
             )
+            validation_result = validation_call["tool_response"]["result"]
+            validation_ref = validation_result["evidence_id"]
             at._dispatch(
                 "session.record",
                 {
@@ -294,7 +296,7 @@ class CleanWorkbenchTests(unittest.TestCase):
                     "event_type": "final_analysis",
                     "payload": {
                         "summary": "Demo conditional analysis only; not a prediction.",
-                        "validation_evidence_id": "evidence:validation:demo",
+                        "validated_output_ref": validation_ref,
                     },
                 },
                 self.version,
@@ -305,6 +307,8 @@ class CleanWorkbenchTests(unittest.TestCase):
                 self.version,
             )
             self.assertTrue(verify["valid"])
+            self.assertTrue(verify["validated_output_ref_present"])
+            self.assertTrue(verify["validated_output_ref_valid"])
             replay = at._dispatch(
                 "session.replay", {"session_id": "clean-demo", "session_dir": tmp}, self.version
             )
@@ -470,7 +474,7 @@ class CleanWorkbenchTests(unittest.TestCase):
         self.assertIn("No full corpus is bundled", readme)
         self.assertTrue((ROOT / "docs/AGENT_ONBOARDING.md").exists())
         onboarding = (ROOT / "docs/AGENT_ONBOARDING.md").read_text(encoding="utf-8")
-        self.assertIn("does NOT ship a complete", onboarding)
+        self.assertIn("並唔包含完整紫微斗數知識庫", onboarding)
         self.assertIn("scripts.kb.import_source", onboarding)
 
 

@@ -1,97 +1,62 @@
-# Knowledge Base — Clean Schema and BYO Source Import
+# 知識庫（KB）— Clean Schema 與 BYO 來源匯入
 
-This folder contains the **clean-room knowledge-base schema**, a small project-authored
-draft baseline and synthetic demo corpus. **No full corpus is bundled.** Cloning this
-repo does not include the old private Project 2.2 KB; users must bring their own
-lawful sources and import them with `scripts.kb.import_source` (see
-`docs/AGENT_ONBOARDING.md`). No third-party copyrighted source texts or verbatim/
-derived passages are included.
+本目錄是 **紫微斗數 Agent Skill + Clean-room KB 平台** 的知識庫層，包含 clean schema、project-authored draft baseline、公有領域《紫微斗數全書》匯入、原創 `METHOD` 筆記、clause／rules、synthetic demo cases 及 BYO source import 流程。
 
-## Layout
+**本 repo 唔會 bundle 完整 corpus。** Clone 本 repo 不包含舊 private Project 2.2 或王亭之版權 corpus；用戶需依法提供自己擁有權利的來源，並用 `scripts.kb.import_source` 匯入（見 `docs/AGENT_ONBOARDING.md`）。本 repo 不含第三方版權 source texts、verbatim／derived passages。
 
-- `section_tree.yaml` — works and section nodes.
-- `claims/demo_claims.jsonl` — line-based source claims (demo only).
-- `knowledge/` — curated entries (`manifest.yaml`, `entries/*.yaml`) and assertions
-  (`assertions/manifest.yaml`, `assertions/entries/*.yaml`), plus generated summaries.
-- `clauses/` — classical clause decomposition layer (`manifest.yaml`, `quanshu.yaml`,
-  `coverage.json`, `README.md`): exact quote + claim/line anchors + subject/condition/
-  outcome/caveats/review fields; all current clauses are draft/needs_review (190
-  clauses; 134 have executable `condition_expr`).
-- `rules/inference/classical_rules.yaml` / `method_rules.yaml` — deterministic draft
-  rule compilations from QUANSHU clauses and original METHOD notes.
-- `rules/anshing/` — structured traditional calculation parameters (clean-room).
-- `rules/inference/` — clean-room draft ruleset: 27 seed rules (`rules.yaml`),
-  134 classical clause-derived rules (`classical_rules.yaml`), 73 METHOD procedure
-  rules (`method_rules.yaml`), 765 assertion-derived concrete/palace-expanded rules
-  (`assertion_rules.yaml`), 1,768 QUANSHU claim-level broad rules
-  (`quanshu_claim_rules.yaml`), 1,216 refined semantic QUANSHU sentence rules
-  (`quanshu_refined_rules.yaml`), and source metadata (`sources.yaml`).
-- `reviews/` — human/model review records (none in scaffold; add only after review).
-- `cases/ordinary/` — synthetic demo case; no real person or scraped personal data.
-- `index/` — generated SQLite index and `summary.json` (rebuild with `scripts.kb.index`);
-  additive clause tables `clauses`, `clause_claims`, `clause_assertions`, `clause_rules`.
-- `sources/` — place project-authored or properly licensed source files here.
+## 目錄結構
 
-## BYO source import
+- `section_tree.yaml` — works 及 section nodes。
+- `claims/` — line-based source claims（demo、baseline、studynotes、combos、sihua、playbook、quanshu、method）。
+- `knowledge/` — curated entries（`manifest.yaml`、`entries/*.yaml`）及 assertions（`assertions/manifest.yaml`、`assertions/entries/*.yaml`）及 generated summaries。
+- `clauses/` — classical clause layer（`manifest.yaml`、`quanshu.yaml`、`coverage.json`、`README.md`）：exact quote + claim／line anchors + subject／condition／outcome／caveats／review fields；全部 draft／needs_review（190 clauses；134 條有 executable `condition_expr`）。
+- `rules/anshing/` — 傳統安星計算參數（clean-room structured parameters）。
+- `rules/inference/` — clean-room draft 規則集：
+  - 27 seed rules（`rules.yaml`）
+  - 134 classical clause-derived rules（`classical_rules.yaml`）
+  - 98 METHOD procedure rules（`method_rules.yaml`；含 25 條原創中州派方法啟發規則）
+  - 765 assertion-derived concrete／palace-expanded rules（`assertion_rules.yaml`）
+  - 1,768 QUANSHU broad claim-level rules（`quanshu_claim_rules.yaml`）
+  - 1,216 QUANSHU refined semantic sentence rules（`quanshu_refined_rules.yaml`）
+  - source metadata（`sources.yaml`）
+- `reviews/` — review records（目前 clause review packet 全部 pending；冇 human expert reviewed records）。
+- `cases/ordinary/` — synthetic demo cases；不含真人／scraped personal data。
+- `index/` — generated SQLite index 及 `summary.json`（用 `scripts.kb.index` 重建）。
+- `sources/` — project-authored、公有領域或 properly licensed source files 及 metadata。
 
-Bring your own public-domain, self-authored or properly licensed material with the
-BYO importer:
+## BYO 來源匯入
 
 ```bash
 python3 -m scripts.kb.import_source --input-file docs/kb/import.example.json
 ```
 
-The importer requires `rights_confirmed: true` and a non-empty `license` string. It
-writes the source lines, metadata, claims, section tree, entries and optional
-assertions, then rebuilds the index (use `--no-build` to skip). See
-`docs/kb/import.example.json` for the request shape.
+Importer 要求 `rights_confirmed: true` 及非空 `license`；會寫入 source lines、metadata、claims、section tree、entries 及 optional assertions，然後重建 index（`--no-build` 可略過）。Request shape 見 `docs/kb/import.example.json`。
 
-Manual additions should follow the same schema: source files under `docs/kb/sources/`,
-claims under `docs/kb/claims/`, entries under `docs/kb/knowledge/entries/`, assertions
-under `docs/kb/knowledge/assertions/entries/`, and review records under
-`docs/kb/reviews/records/` only after review.
+手動新增內容要沿用同一 schema：source 放 `docs/kb/sources/`、claims 放 `docs/kb/claims/`、entries 放 `docs/kb/knowledge/entries/`、assertions 放 `docs/kb/knowledge/assertions/entries/`；只有真正完成 review 後才可加入 `docs/kb/reviews/records/`。
 
-Do not commit copyrighted books, full-text transcriptions, verbatim passages or
-derived corpora without permission. Do not remove copyright notices/attribution from
-third-party works. Keep source status honest (`draft` vs human-reviewed).
+不可在未經許可下 commit 版權書籍、全文轉錄、verbatim passages 或 derived corpora；不可移除第三方來源的版權聲明／attribution；review status 要誠實（`draft` vs human-reviewed）。
 
-## Included clean-room baseline and study-note corpus
+## 目前已包含的 clean-room KB
 
-The scaffold includes project-authored **draft** study material:
+- `BASELINE`（`docs/kb/baseline_import.json`）：12 宮 overview、14 主星、6 個推理概念、26 assertions + 26 rules；全部 project-authored draft。
+- `STUDYNOTES`（`docs/kb/study_notes_import.json`）：57 entries（12 宮細節、14 主星、14 輔佐煞曜、4 四化、7 layer／pan、6 method）+ 18 assertions。
+- `COMBOS`（`docs/kb/combos_import.json`）：168 palace × main-star combo entries + assertions，generic conditional wording。
+- `SIHUA_HINTS`（`docs/kb/sihua_hints_import.json`）：48 transformation × palace hints + assertions。
+- `PLAYBOOK`（`docs/kb/playbook_import.json`）：8 practical checklists + 5 assertions；layer_scope 已對齊 condition layers。
+- `QUANSHU`（`docs/kb/quanshu_import.json`）：公有領域《紫微斗數全書》卷一至卷三（zh.wikisource.org）— 89 sections／2,085 lines／459 chunked entries／27 star-palace assertions；mixed traditional／simplified source；全部 draft；source URLs／revisions／license 保留在 `docs/kb/sources/QUANSHU.meta.yaml`。
+- `clauses`（`docs/kb/clauses/quanshu.yaml`）：190 project-agent draft clauses across 66 sections；134 executable `condition_expr`；27 條 linked to draft QUANSHU assertions；全部 `draft` + `semantic_review: needs_review`；review packet 在 `docs/kb/reviews/clause-packet.json`。
+- `METHOD`（`docs/kb/method_import.json`）：98 project-authored 原創 method notes／entries／assertions，覆蓋全盤觀察、時間層、12 宮 matrices、盤別、推理邊界及 **25 條中州派方法啟發的原創星曜組合／方法規則（自己文字，非複製）**；全部 draft；no third-party text。
+- derived rules：`classical_rules.yaml`（134）、`method_rules.yaml`（98）、`assertion_rules.yaml`（765）、`quanshu_claim_rules.yaml`（1,768 broad claim-level）、`quanshu_refined_rules.yaml`（1,216 refined relation-aware sentence rules）；合共 **4,008 draft rules**。
+- 另加 5 個 synthetic demo cases 及 demo `KN-DEMO-001`／`DEMO-AS-001`／`DEMO-RULE-001`。
 
-- `BASELINE` (`docs/kb/baseline_import.json`): 12 palace overview entries,
-  14 main-star entries, 6 reasoning-concept entries, 26 assertions + 26 baseline rules;
-- `STUDYNOTES` (`docs/kb/study_notes_import.json`): practical original study notes —
-  12 detailed palace notes, 14 detailed main-star notes, 14 auxiliary/affliction star
-  notes, 4 transformation notes, 7 layer/pan notes and 6 method/scope notes
-  (57 entries + 18 auxiliary/transformation assertions);
-- `COMBOS` (`docs/kb/combos_import.json`): 168 palace × main-star combination entries
-  and assertions with generic conditional wording;
-- `SIHUA_HINTS` (`docs/kb/sihua_hints_import.json`): 48 transformation × palace landing
-  hints and assertions;
-- `PLAYBOOK` (`docs/kb/playbook_import.json`): 8 practical checklists (layer/pan/
-  birth-time/semantic-review) + 5 assertions;
-- `QUANSHU` (`docs/kb/quanshu_import.json`): public-domain 《紫微斗數全書》卷一至卷三 imported from zh.wikisource.org — 89 sections / 2,085 lines / 459 chunked entries / 27 star-palace assertions; mixed traditional/simplified source, all draft; source URLs/revisions/license preserved in `docs/kb/sources/QUANSHU.meta.yaml`;
-- `clauses` (`docs/kb/clauses/quanshu.yaml`): additive classical clause layer — 190 project-agent draft clauses across 66 sections (57 star-Q&A/四化/輔佐煞曜, 56 十二宮, 27 大限/流年/太歲, 50 星垣/賦文/方法); 134 executable `condition_expr`, 27 linked to draft QUANSHU assertions, all `draft` + `semantic_review: needs_review`; exact quotes and line/claim anchors validated; review packet in `docs/kb/reviews/clause-packet.json`;
-- `METHOD` (`docs/kb/method_import.json`): 73 project-authored original clean-room method notes/entries/assertions covering whole-chart method, temporal layers (`big_limit`/`annual`/`monthly`/`daily`/`hourly`), 12-palace matrices, `pan_variant` and reasoning boundaries; all draft; no third-party text;
-- derived rules: `classical_rules.yaml` (134 draft rules from QUANSHU clauses with executable conditions, source quotes/line ranges/clause IDs), `method_rules.yaml` (73 draft procedure rules linked to METHOD assertions), `assertion_rules.yaml` (765 draft rules compiled from existing COMBOS/SIHUA_HINTS/BASELINE/STUDYNOTES/PLAYBOOK/QUANSHU assertions; `{palace}` placeholders expand across 12 canonical palaces with concrete fact paths) and `quanshu_claim_rules.yaml` (1,768 broad draft rules from structurally mapped public-domain QUANSHU claims with exact line/quote/claim anchors) and `quanshu_refined_rules.yaml` (1,216 refined draft rules with sentence-level relation-aware combo, shorthand-star, palace/branch/brightness/sihua-stack conditions); total rules **3,983** with 27 seed rules, all draft;
-- plus 5 synthetic demo cases and demo `KN-DEMO-001` / `DEMO-AS-001` / `DEMO-RULE-001`.
+## 目前 counts 與限制
 
-Current clean-room totals: 846 entries, 2,472 claims, 366 assertions, 3,983 rules, 190
-clauses. All baseline/study-note/method entries, assertions, clauses and rules are
-`review_status: draft` and are **not** human-expert reviewed. Project-authored material is original generic
-structural summary; the `QUANSHU` work preserves a public-domain classical source text
-from Wikisource with attribution/revisions and remains draft pending human semantic
-curation. Clause decomposition is an additive draft analysis layer: exact quotes are
-source text, while condition/outcome/caveats are derived draft fields; reviewed
-clauses require an approved hash-bound human/owner review record and cannot be
-self-approved by `reviewer_type: agent`. The material is intentionally conditional; it is a starting point, not a
-complete or expert-verified system. Verify edition/jurisdiction/license before public
-release; do not import modern annotated editions or translations without permission.
+目前 clean-room 總計：**871 entries／2,497 claims／391 assertions／4,008 rules／190 clauses**。
+
+所有 baseline／study／method entries、assertions、clauses 及 rules 都是 `review_status: draft`，**未經 human-expert reviewed**；project-authored 內容是 generic structural summary；`QUANSHU` 保留公有領域古籍及 Wikisource attribution／revisions，仍未做人手 semantic curation。Clause decomposition 是 additive draft layer：exact quotes 是 source text，condition／outcome／caveats 是 derived draft fields；`reviewed` clauses 需要 approved hash-bound human/owner review record，不能由 `reviewer_type: agent` 自批。
+
+所有古籍古說／性別刻板／宿命式字句只作歷史文本研究，不是現代事實、專業建議或固定預測；公開發佈前仍需確認版本、司法管轄區及 license／attribution；不可匯入現代 annotated／translated editions 或王亭之原文而無合法權利。
 
 ## Demo corpus
 
-`KN-DEMO-001`, `DEMO-CLAIM-001`, `DEMO-AS-001`, `DEMO-RULE-001` and `ORD-WEB-001` are
-synthetic project-authored examples used for tests and schema illustration only. They
-are not real people, not verified truth, not prediction labels and not a substitute
-for expert-reviewed source curation.
+`KN-DEMO-001`、`DEMO-CLAIM-001`、`DEMO-AS-001`、`DEMO-RULE-001`、`ORD-WEB-001` 是 synthetic project-authored examples，只作 tests／schema illustration；不是真人、不是 verified truth、不是 prediction labels，也不是 expert-reviewed source curation。

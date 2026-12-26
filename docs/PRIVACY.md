@@ -1,30 +1,26 @@
-# Privacy and Birth Data
+# 私隱與出生資料政策
 
-Birth date/time/place, gender, life events and session transcripts are sensitive
-personal data. This scaffold is **local-first** and does not call the network or send
-telemetry.
+出生日期／時間／地點、性別、人生事件及 session transcripts 屬敏感個人資料。本 scaffold 以 **local-first** 為預設，不會主動連網、發送 telemetry 或上傳資料。
 
-## Local-first defaults
+## 本機優先預設
 
-- Sessions are stored under the local gitignored `var/sessions/` directory.
-- Do not commit real birth data, personal events or session logs.
-- Review/delete local sessions before sharing a machine or repository.
-- Keep backups/access controls on any local store containing real data.
+- Sessions 儲存在本地、已加入 gitignore 的 `var/sessions/`。
+- 不可 commit 真實出生資料、個人事件或 session logs。
+- 分享機器或 repo 前，先檢查及刪除本地 sessions。
+- 任何含真實資料的本地儲存都應有備份及存取控制。
 
-## Before any hosted/public deployment
+## 如日後考慮 hosted／public deployment
 
-A hosted service is **not** part of this scaffold and must not be deployed without a
-separate privacy/security review covering:
+Hosted service 不屬於本 scaffold，亦不可在未經獨立私隱／安全審查下部署。最少需覆蓋：
 
-- explicit consent and lawful basis;
-- data minimisation, retention and deletion;
-- encryption in transit and at rest;
-- access controls, logging/redaction and incident response;
-- third-party processor/region terms;
-- user export and account deletion;
-- age/vulnerable-user safeguards and abuse handling.
+- 明確同意及合法基礎；
+- 資料最小化、保留期限及刪除；
+- 傳輸中及靜態加密；
+- 存取控制、日誌／遮蔽及事故應變；
+- 第三方處理者／地區條款；
+- 用戶匯出及帳戶刪除；
+- 未成年／脆弱使用者保障及濫用處理。
 
-## Sharing checklist
+## 分享前檢查
 
-Before sharing a report/session, remove names, exact birth data, locations, health,
-relationship, financial or other identifying life facts unless the person consented.
+分享報告或 session 前，除非當事人明確同意，否則移除姓名、精確出生資料、地點、健康、關係、財務及其他可識別人生事實。

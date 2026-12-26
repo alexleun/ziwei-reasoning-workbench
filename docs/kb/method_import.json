@@ -125,6 +125,37 @@
         "福德宮盤別對照：比較天盤、地盤與人盤時，重新核對福德宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。",
         "父母宮盤別對照：比較天盤、地盤與人盤時，重新核對父母宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。"
       ]
+    },
+    {
+      "section_id": "METHOD-ZHONGZHOU",
+      "title": "中州派方法啟發的原創星曜組合規則（clean-room draft）",
+      "lines": [
+        "紫微天府同宮／會照時，先看帝座統籌與天府庫藏兩種力量能否互相成全；再查輔弼、祿存與四化，不作單一富貴斷語。",
+        "紫微天相同宮時，觀察帝座決斷與天相協調、文書、制度感之間的張力；要合看對宮與三方，不作必然掌權論。",
+        "紫微破軍同度時，觀察制度框架與破舊重整的拉扯；破軍主變動，需有吉化與後續承接，才可讀成開創而非只作動盪。",
+        "紫微貪狼同宮時，觀察帝座威嚴與欲望探索的並存；需看廟陷、空劫與四化，不把桃花或才藝簡化為固定吉凶。",
+        "武曲天府同宮時，觀察執行理財與庫藏保守的配合；要看祿存、昌曲與羊陀，區分穩健累積與過度保守。",
+        "武曲天相同宮時，觀察財務執行與制度協調的互動；天相可緩和武曲剛直，但仍需看對宮沖照與四化。",
+        "武曲七殺同度時，觀察資源決斷與高壓突破的張力；宜合看遷移、事業、羊陀火鈴，保留風險與反證。",
+        "武曲破軍同宮時，觀察財務變革與重建能力；破耗並見時先看現金流、文件與時間層，不作必破或必發論。",
+        "武曲貪狼同度時，觀察資源紀律與欲望機會的拉扯；火鈴可加強行動力，亦需防投機與過度擴張。",
+        "廉貞天府同宮時，觀察規範原則與保守資源的互動；要分清廉貞的界線感與天府的穩定需求，不作單一吉凶。",
+        "廉貞天相同宮時，觀察原則堅持與制度協調的張力；天相可制廉貞之激烈，但仍需看三方四正與四化。",
+        "廉貞七殺同度時，觀察規範約束與開創壓力的並存；宜以專業、流程或技術責任承接，不作必然刑傷斷語。",
+        "廉貞破軍同宮時，觀察原則重整與破舊改革的動力；需看空劫、羊陀火鈴與時間層，避免衝動破局。",
+        "廉貞貪狼同度時，觀察界線、欲望與人際吸引力的張力；需看廟陷、空亡與四化，不作道德化或宿命式判斷。",
+        "天同天梁同宮時，觀察福澤、協調與蔭庇、原則的配合；天梁可制天同之逸，但仍要注意落陷與煞曜干擾。",
+        "天同巨門同宮時，觀察情緒協調與口舌是非的互動；巨門需看化祿化忌與對宮，不作必然口舌或孤克。",
+        "天機天梁同宮時，觀察思考變動與原則庇蔭的配合；需看廟陷、昌曲與四化，不作單一宗教或技術定論。",
+        "天機巨門同宮時，觀察策略變動與表達辯論的張力；需看對宮與流曜，保留不同解釋與反證。",
+        "太陽天梁同宮／會照時，觀察公共付出與原則庇蔭的協調；需看廟陷、昌曲與四化，不作必然貴顯論。",
+        "太陽太陰同宮／會照時，觀察外顯與內在、日生夜生的差異；不可只憑日月並見便斷吉凶，須合看廟陷與對宮。",
+        "星曜互涉：主星、輔佐、煞曜與對宮要合看，任何單星都只作條件性權重，不作單一結論。",
+        "空宮借星：空宮先看對宮與三方借星，借入之星只作參考，不可當成本宮正坐主星；需保留不確定性。",
+        "四化層級：本命、大限、流年、流月四化分層列示，同星疊化與跨宮疊化要分開；不把化忌等同必然災禍。",
+        "六親與健康界線：六親與疾厄只作關係、作息與壓力主題的條件性觀察，不作醫療診斷、婚姻結局或單一宮定論。",
+        "反證與 falsifier：每個方向要列支持、反證、可觀察 falsifier、競爭可能與下一步證據查詢；事件只作事後說明，不作選盤或準確率證明。"
+      ]
     }
   ],
   "entries": [
@@ -2630,6 +2661,909 @@
         }
       ],
       "quote": "父母宮盤別對照：比較天盤、地盤與人盤時，重新核對父母宮的宮位、主星與四化位置差異，保留假設與反證，不把盤別差異當作時間層。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-074",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 74：紫府組合觀察",
+      "subjects": {
+        "stars": [
+          "紫微",
+          "天府"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "同度",
+        "三方四正"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 1,
+          "line_end": 1
+        }
+      ],
+      "quote": "紫微天府同宮／會照時，先看帝座統籌與天府庫藏兩種力量能否互相成全；再查輔弼、祿存與四化，不作單一富貴斷語。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-075",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 75：紫相組合觀察",
+      "subjects": {
+        "stars": [
+          "紫微",
+          "天相"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "同度",
+        "三方四正"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 2,
+          "line_end": 2
+        }
+      ],
+      "quote": "紫微天相同宮時，觀察帝座決斷與天相協調、文書、制度感之間的張力；要合看對宮與三方，不作必然掌權論。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-076",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 76：紫破組合觀察",
+      "subjects": {
+        "stars": [
+          "紫微",
+          "破軍"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "同度",
+        "三方四正"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 3,
+          "line_end": 3
+        }
+      ],
+      "quote": "紫微破軍同度時，觀察制度框架與破舊重整的拉扯；破軍主變動，需有吉化與後續承接，才可讀成開創而非只作動盪。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-077",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 77：紫貪組合觀察",
+      "subjects": {
+        "stars": [
+          "紫微",
+          "貪狼"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "同度",
+        "三方四正"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 4,
+          "line_end": 4
+        }
+      ],
+      "quote": "紫微貪狼同宮時，觀察帝座威嚴與欲望探索的並存；需看廟陷、空劫與四化，不把桃花或才藝簡化為固定吉凶。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-078",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 78：武府組合觀察",
+      "subjects": {
+        "stars": [
+          "武曲",
+          "天府"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "同度",
+        "三方四正"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 5,
+          "line_end": 5
+        }
+      ],
+      "quote": "武曲天府同宮時，觀察執行理財與庫藏保守的配合；要看祿存、昌曲與羊陀，區分穩健累積與過度保守。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-079",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 79：武相組合觀察",
+      "subjects": {
+        "stars": [
+          "武曲",
+          "天相"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "同度",
+        "三方四正"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 6,
+          "line_end": 6
+        }
+      ],
+      "quote": "武曲天相同宮時，觀察財務執行與制度協調的互動；天相可緩和武曲剛直，但仍需看對宮沖照與四化。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-080",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 80：武殺組合觀察",
+      "subjects": {
+        "stars": [
+          "武曲",
+          "七殺"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "同度",
+        "三方四正"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 7,
+          "line_end": 7
+        }
+      ],
+      "quote": "武曲七殺同度時，觀察資源決斷與高壓突破的張力；宜合看遷移、事業、羊陀火鈴，保留風險與反證。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-081",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 81：武破組合觀察",
+      "subjects": {
+        "stars": [
+          "武曲",
+          "破軍"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "同度",
+        "三方四正"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 8,
+          "line_end": 8
+        }
+      ],
+      "quote": "武曲破軍同宮時，觀察財務變革與重建能力；破耗並見時先看現金流、文件與時間層，不作必破或必發論。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-082",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 82：武貪組合觀察",
+      "subjects": {
+        "stars": [
+          "武曲",
+          "貪狼"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "同度",
+        "三方四正"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 9,
+          "line_end": 9
+        }
+      ],
+      "quote": "武曲貪狼同度時，觀察資源紀律與欲望機會的拉扯；火鈴可加強行動力，亦需防投機與過度擴張。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-083",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 83：廉府組合觀察",
+      "subjects": {
+        "stars": [
+          "廉貞",
+          "天府"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "同度",
+        "三方四正"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 10,
+          "line_end": 10
+        }
+      ],
+      "quote": "廉貞天府同宮時，觀察規範原則與保守資源的互動；要分清廉貞的界線感與天府的穩定需求，不作單一吉凶。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-084",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 84：廉相組合觀察",
+      "subjects": {
+        "stars": [
+          "廉貞",
+          "天相"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "同度",
+        "三方四正"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 11,
+          "line_end": 11
+        }
+      ],
+      "quote": "廉貞天相同宮時，觀察原則堅持與制度協調的張力；天相可制廉貞之激烈，但仍需看三方四正與四化。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-085",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 85：廉殺組合觀察",
+      "subjects": {
+        "stars": [
+          "廉貞",
+          "七殺"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "同度",
+        "三方四正"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 12,
+          "line_end": 12
+        }
+      ],
+      "quote": "廉貞七殺同度時，觀察規範約束與開創壓力的並存；宜以專業、流程或技術責任承接，不作必然刑傷斷語。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-086",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 86：廉破組合觀察",
+      "subjects": {
+        "stars": [
+          "廉貞",
+          "破軍"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "同度",
+        "三方四正"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 13,
+          "line_end": 13
+        }
+      ],
+      "quote": "廉貞破軍同宮時，觀察原則重整與破舊改革的動力；需看空劫、羊陀火鈴與時間層，避免衝動破局。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-087",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 87：廉貪組合觀察",
+      "subjects": {
+        "stars": [
+          "廉貞",
+          "貪狼"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "同度",
+        "三方四正"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 14,
+          "line_end": 14
+        }
+      ],
+      "quote": "廉貞貪狼同度時，觀察界線、欲望與人際吸引力的張力；需看廟陷、空亡與四化，不作道德化或宿命式判斷。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-088",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 88：同梁組合觀察",
+      "subjects": {
+        "stars": [
+          "天同",
+          "天梁"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "同度",
+        "三方四正"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 15,
+          "line_end": 15
+        }
+      ],
+      "quote": "天同天梁同宮時，觀察福澤、協調與蔭庇、原則的配合；天梁可制天同之逸，但仍要注意落陷與煞曜干擾。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-089",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 89：同巨組合觀察",
+      "subjects": {
+        "stars": [
+          "天同",
+          "巨門"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "同度",
+        "三方四正"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 16,
+          "line_end": 16
+        }
+      ],
+      "quote": "天同巨門同宮時，觀察情緒協調與口舌是非的互動；巨門需看化祿化忌與對宮，不作必然口舌或孤克。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-090",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 90：機梁組合觀察",
+      "subjects": {
+        "stars": [
+          "天機",
+          "天梁"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "同度",
+        "三方四正"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 17,
+          "line_end": 17
+        }
+      ],
+      "quote": "天機天梁同宮時，觀察思考變動與原則庇蔭的配合；需看廟陷、昌曲與四化，不作單一宗教或技術定論。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-091",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 91：機巨組合觀察",
+      "subjects": {
+        "stars": [
+          "天機",
+          "巨門"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "同度",
+        "三方四正"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 18,
+          "line_end": 18
+        }
+      ],
+      "quote": "天機巨門同宮時，觀察策略變動與表達辯論的張力；需看對宮與流曜，保留不同解釋與反證。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-092",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 92：陽梁組合觀察",
+      "subjects": {
+        "stars": [
+          "太陽",
+          "天梁"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "同度",
+        "三方四正"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 19,
+          "line_end": 19
+        }
+      ],
+      "quote": "太陽天梁同宮／會照時，觀察公共付出與原則庇蔭的協調；需看廟陷、昌曲與四化，不作必然貴顯論。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-093",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 93：日月組合觀察",
+      "subjects": {
+        "stars": [
+          "太陽",
+          "太陰"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "同度",
+        "三方四正"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 20,
+          "line_end": 20
+        }
+      ],
+      "quote": "太陽太陰同宮／會照時，觀察外顯與內在、日生夜生的差異；不可只憑日月並見便斷吉凶，須合看廟陷與對宮。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-094",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 94：星曜互涉：主星、輔佐、煞曜與對宮要合看，任何單星",
+      "subjects": {
+        "stars": [],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "三方四正"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 21,
+          "line_end": 21
+        }
+      ],
+      "quote": "星曜互涉：主星、輔佐、煞曜與對宮要合看，任何單星都只作條件性權重，不作單一結論。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-095",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 95：空宮借星：空宮先看對宮與三方借星，借入之星只作參",
+      "subjects": {
+        "stars": [],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "立極",
+        "借星安宮"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 22,
+          "line_end": 22
+        }
+      ],
+      "quote": "空宮借星：空宮先看對宮與三方借星，借入之星只作參考，不可當成本宮正坐主星；需保留不確定性。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-096",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 96：四化層級：本命、大限、流年、流月四化分層列示，同",
+      "subjects": {
+        "stars": [],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "四化疊加",
+        "層級交叉"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 23,
+          "line_end": 23
+        }
+      ],
+      "quote": "四化層級：本命、大限、流年、流月四化分層列示，同星疊化與跨宮疊化要分開；不把化忌等同必然災禍。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-097",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 97：六親與健康界線：六親與疾厄只作關係、作息與壓力主",
+      "subjects": {
+        "stars": [],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "取象語境"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 24,
+          "line_end": 24
+        }
+      ],
+      "quote": "六親與健康界線：六親與疾厄只作關係、作息與壓力主題的條件性觀察，不作醫療診斷、婚姻結局或單一宮定論。",
+      "related_entries": []
+    },
+    {
+      "entry_id": "KN-METHOD-098",
+      "section_id": "METHOD-ZHONGZHOU",
+      "domain": "auxiliary_profile",
+      "title": "方法筆記 98：反證與 falsifier：每個方向要列支持、反",
+      "subjects": {
+        "stars": [],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
+      "modality": "原則",
+      "reasoning_moves": [
+        "對比排除"
+      ],
+      "review_status": "draft",
+      "chart_facts": [
+        {
+          "fact": "context.layer",
+          "op": "equals",
+          "value": "natal"
+        }
+      ],
+      "line_spans": [
+        {
+          "line_start": 25,
+          "line_end": 25
+        }
+      ],
+      "quote": "反證與 falsifier：每個方向要列支持、反證、可觀察 falsifier、競爭可能與下一步證據查詢；事件只作事後說明，不作選盤或準確率證明。",
       "related_entries": []
     }
   ],
@@ -5178,6 +6112,894 @@
           "clean_room_method",
           "method_procedure",
           "pan_variant_coverage"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-074",
+      "entry_id": "KN-METHOD-074",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0001"
+      ],
+      "quote": "紫微天府同宮／會照時，先看帝座統籌與天府庫藏兩種力量能否互相成全；再查輔弼、祿存與四化，不作單一富貴斷語。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "紫微"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "天府"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "紫府組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_combo"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-075",
+      "entry_id": "KN-METHOD-075",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0002"
+      ],
+      "quote": "紫微天相同宮時，觀察帝座決斷與天相協調、文書、制度感之間的張力；要合看對宮與三方，不作必然掌權論。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "紫微"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "天相"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "紫相組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_combo"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-076",
+      "entry_id": "KN-METHOD-076",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0003"
+      ],
+      "quote": "紫微破軍同度時，觀察制度框架與破舊重整的拉扯；破軍主變動，需有吉化與後續承接，才可讀成開創而非只作動盪。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "紫微"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "破軍"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "紫破組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_combo"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-077",
+      "entry_id": "KN-METHOD-077",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0004"
+      ],
+      "quote": "紫微貪狼同宮時，觀察帝座威嚴與欲望探索的並存；需看廟陷、空劫與四化，不把桃花或才藝簡化為固定吉凶。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "紫微"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "貪狼"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "紫貪組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_combo"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-078",
+      "entry_id": "KN-METHOD-078",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0005"
+      ],
+      "quote": "武曲天府同宮時，觀察執行理財與庫藏保守的配合；要看祿存、昌曲與羊陀，區分穩健累積與過度保守。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "武曲"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "天府"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "武府組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_combo"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-079",
+      "entry_id": "KN-METHOD-079",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0006"
+      ],
+      "quote": "武曲天相同宮時，觀察財務執行與制度協調的互動；天相可緩和武曲剛直，但仍需看對宮沖照與四化。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "武曲"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "天相"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "武相組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_combo"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-080",
+      "entry_id": "KN-METHOD-080",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0007"
+      ],
+      "quote": "武曲七殺同度時，觀察資源決斷與高壓突破的張力；宜合看遷移、事業、羊陀火鈴，保留風險與反證。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "武曲"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "七殺"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "武殺組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_combo"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-081",
+      "entry_id": "KN-METHOD-081",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0008"
+      ],
+      "quote": "武曲破軍同宮時，觀察財務變革與重建能力；破耗並見時先看現金流、文件與時間層，不作必破或必發論。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "武曲"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "破軍"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "武破組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_combo"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-082",
+      "entry_id": "KN-METHOD-082",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0009"
+      ],
+      "quote": "武曲貪狼同度時，觀察資源紀律與欲望機會的拉扯；火鈴可加強行動力，亦需防投機與過度擴張。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "武曲"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "貪狼"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "武貪組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_combo"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-083",
+      "entry_id": "KN-METHOD-083",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0010"
+      ],
+      "quote": "廉貞天府同宮時，觀察規範原則與保守資源的互動；要分清廉貞的界線感與天府的穩定需求，不作單一吉凶。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "廉貞"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "天府"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "廉府組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_combo"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-084",
+      "entry_id": "KN-METHOD-084",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0011"
+      ],
+      "quote": "廉貞天相同宮時，觀察原則堅持與制度協調的張力；天相可制廉貞之激烈，但仍需看三方四正與四化。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "廉貞"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "天相"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "廉相組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_combo"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-085",
+      "entry_id": "KN-METHOD-085",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0012"
+      ],
+      "quote": "廉貞七殺同度時，觀察規範約束與開創壓力的並存；宜以專業、流程或技術責任承接，不作必然刑傷斷語。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "廉貞"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "七殺"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "廉殺組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_combo"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-086",
+      "entry_id": "KN-METHOD-086",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0013"
+      ],
+      "quote": "廉貞破軍同宮時，觀察原則重整與破舊改革的動力；需看空劫、羊陀火鈴與時間層，避免衝動破局。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "廉貞"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "破軍"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "廉破組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_combo"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-087",
+      "entry_id": "KN-METHOD-087",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0014"
+      ],
+      "quote": "廉貞貪狼同度時，觀察界線、欲望與人際吸引力的張力；需看廟陷、空亡與四化，不作道德化或宿命式判斷。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "廉貞"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "貪狼"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "廉貪組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_combo"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-088",
+      "entry_id": "KN-METHOD-088",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0015"
+      ],
+      "quote": "天同天梁同宮時，觀察福澤、協調與蔭庇、原則的配合；天梁可制天同之逸，但仍要注意落陷與煞曜干擾。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "天同"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "天梁"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "同梁組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_combo"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-089",
+      "entry_id": "KN-METHOD-089",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0016"
+      ],
+      "quote": "天同巨門同宮時，觀察情緒協調與口舌是非的互動；巨門需看化祿化忌與對宮，不作必然口舌或孤克。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "天同"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "巨門"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "同巨組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_combo"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-090",
+      "entry_id": "KN-METHOD-090",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0017"
+      ],
+      "quote": "天機天梁同宮時，觀察思考變動與原則庇蔭的配合；需看廟陷、昌曲與四化，不作單一宗教或技術定論。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "天機"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "天梁"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "機梁組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_combo"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-091",
+      "entry_id": "KN-METHOD-091",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0018"
+      ],
+      "quote": "天機巨門同宮時，觀察策略變動與表達辯論的張力；需看對宮與流曜，保留不同解釋與反證。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "天機"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "巨門"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "機巨組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_combo"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-092",
+      "entry_id": "KN-METHOD-092",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0019"
+      ],
+      "quote": "太陽天梁同宮／會照時，觀察公共付出與原則庇蔭的協調；需看廟陷、昌曲與四化，不作必然貴顯論。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "太陽"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "天梁"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "陽梁組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_combo"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-093",
+      "entry_id": "KN-METHOD-093",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0020"
+      ],
+      "quote": "太陽太陰同宮／會照時，觀察外顯與內在、日生夜生的差異；不可只憑日月並見便斷吉凶，須合看廟陷與對宮。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "太陽"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "contains",
+            "value": "太陰"
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "日月組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或中州派原文引述。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_combo"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-094",
+      "entry_id": "KN-METHOD-094",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0021"
+      ],
+      "quote": "星曜互涉：主星、輔佐、煞曜與對宮要合看，任何單星都只作條件性權重，不作單一結論。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "context.layer",
+            "op": "equals",
+            "value": "natal"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "not_empty",
+            "value": null
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "中州派方法啟發的原創流程提示（draft）；只作條件性推理與反證檢查，不作固定斷語。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_principle"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-095",
+      "entry_id": "KN-METHOD-095",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0022"
+      ],
+      "quote": "空宮借星：空宮先看對宮與三方借星，借入之星只作參考，不可當成本宮正坐主星；需保留不確定性。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "context.layer",
+            "op": "equals",
+            "value": "natal"
+          },
+          {
+            "fact": "palace.{palace}.main_stars",
+            "op": "is_empty",
+            "value": null
+          },
+          {
+            "fact": "palace.{palace}.visible_main_stars",
+            "op": "not_empty",
+            "value": null
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "中州派方法啟發的原創流程提示（draft）；只作條件性推理與反證檢查，不作固定斷語。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_principle"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-096",
+      "entry_id": "KN-METHOD-096",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0023"
+      ],
+      "quote": "四化層級：本命、大限、流年、流月四化分層列示，同星疊化與跨宮疊化要分開；不把化忌等同必然災禍。",
+      "layer_scope": [
+        "natal",
+        "big_limit",
+        "annual",
+        "monthly"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "context.layer",
+            "op": "in",
+            "value": [
+              "natal",
+              "big_limit",
+              "annual",
+              "monthly"
+            ]
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "not_empty",
+            "value": null
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "中州派方法啟發的原創流程提示（draft）；只作條件性推理與反證檢查，不作固定斷語。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_principle"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-097",
+      "entry_id": "KN-METHOD-097",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0024"
+      ],
+      "quote": "六親與健康界線：六親與疾厄只作關係、作息與壓力主題的條件性觀察，不作醫療診斷、婚姻結局或單一宮定論。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "context.layer",
+            "op": "equals",
+            "value": "natal"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "not_empty",
+            "value": null
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "中州派方法啟發的原創流程提示（draft）；只作條件性推理與反證檢查，不作固定斷語。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_principle"
+        ]
+      },
+      "modality": "原則",
+      "review_status": "draft"
+    },
+    {
+      "assertion_id": "METHOD-AS-098",
+      "entry_id": "KN-METHOD-098",
+      "claim_ids": [
+        "METHOD-METHOD-ZHONGZHOU-0025"
+      ],
+      "quote": "反證與 falsifier：每個方向要列支持、反證、可觀察 falsifier、競爭可能與下一步證據查詢；事件只作事後說明，不作選盤或準確率證明。",
+      "layer_scope": [
+        "natal"
+      ],
+      "conditions": {
+        "all": [
+          {
+            "fact": "context.layer",
+            "op": "equals",
+            "value": "natal"
+          },
+          {
+            "fact": "palace.{palace}.stars",
+            "op": "not_empty",
+            "value": null
+          }
+        ]
+      },
+      "outcome": {
+        "summary": "中州派方法啟發的原創流程提示（draft）；只作條件性推理與反證檢查，不作固定斷語。",
+        "tags": [
+          "clean_room_method",
+          "method_procedure",
+          "zhongzhou_inspired_principle"
         ]
       },
       "modality": "原則",

@@ -590,3 +590,8 @@ works:
     title: 天地人盤十二宮對照
     line_start: 62
     line_end: 73
+  - section_id: METHOD-ZHONGZHOU
+    parent_id: null
+    title: 中州派方法啟發的原創星曜組合規則（clean-room draft）
+    line_start: 74
+    line_end: 98

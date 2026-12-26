@@ -1,74 +1,73 @@
 # 紫微斗數推理工作台 / Zi Wei Dou Shu Reasoning Workbench
 
-A **clean-room, local-first, deterministic reasoning workbench** for Zi Wei Dou Shu.
+**Agent Skill + Clean-room KB 平台**：以公開、可審計、deterministic 的工具，協助 AI Agent 依紫微斗數來源做條件性推理、整理命盤結構、保留反證與未知，而不是提供固定宿命或預測答案。
 
-**Status: private clean-room review — NOT public yet.** Public release requires the gates in [`docs/PUBLIC_PREVIEW_CHECKLIST.md`](docs/PUBLIC_PREVIEW_CHECKLIST.md).
+本專案以**繁體中文**作為主要使用者語言；工具、schema 與 code identifiers 保留英文，方便 Agent 及程式介面使用。
 
-> **No full corpus is bundled.** If you clone this project, you must provide your own
-> public-domain, self-authored or properly licensed source material. Your own AI Agent
-> should run the onboarding workflow in [`docs/AGENT_ONBOARDING.md`](docs/AGENT_ONBOARDING.md)
-> and use `scripts.kb.import_source` to import it. The bundled baseline/demo KB is
-> generic draft material only — not the old private Project 2.2 corpus and not
-> expert-reviewed.
+> **研究、學習與自我反思用途**；非專業建議，不是命理專家系統，不聲稱預測準確率、命中率或固定宿命。醫療、法律、財務、感情等重大決定請諮詢合資格專業人士。
 
-> 研究、學習與自我反思用途；非專業建議，不是命理專家系統，不聲稱預測準確率或固定宿命。
+> **目前狀態：private clean-room review，尚未公開發佈。** 公開發佈前仍需完成 [`docs/PUBLIC_PREVIEW_CHECKLIST.md`](docs/PUBLIC_PREVIEW_CHECKLIST.md) 的確認及 owner 指示；本 repo 不會自動改變 GitHub visibility。
 
-## What this repository is
+## 這個 repo 係乜
 
-This is a new clean-room project scaffold. It keeps the deterministic chart engine,
-agent tool contract, session/audit layer, reasoning skill, practice diagnostics and
-synthetic tests, while **excluding all third-party copyrighted source texts and
-verbatim/derived knowledge corpora** from the previous private research project.
+這是一個 clean-room 的 **紫微斗數 Agent Skill + Knowledge Base 平台**：
 
-It is **not** the old private corpus. The old repository's Wang Tingzhi book
-PDFs/DOCX/text, page transcriptions, verbatim claims/passages and derived KB
-entries/assertions/rules are **not** included here. Cloning this repo does **not**
-give you the old Project 2.2 knowledge base. A small project-authored draft baseline
-and synthetic demo corpus are included only to keep the schema and tests runnable;
-real use requires BYO source import by you/your Agent.
+- **Skill**：`.opencode/skills/ziwei-reasoning-workbench/SKILL.md` 定義 Agent 的推理流程、工具合約、證據層、反證與安全邊界。
+- **KB**：公有領域《紫微斗數全書》、原創 `METHOD` 筆記、project-authored baseline／study notes／combos／sihua hints／playbooks，加上 clause、refined rule、assertion rule 層。
+- **Tool platform**：deterministic 排盤、state、transform、diff、render、knowledge search/get、case practice、session transcript、evidence validation。
+- **BYO import**：用戶可依法匯入自己擁有權利的公有領域／原創／授權來源；repo 本身唔會 bundle 舊 private Project 2.2／王亭之版權 corpus。
 
-## Current scaffold
+> **No full corpus is bundled.** Clone 之後，repo 內有 project-authored draft baseline、公有領域《紫微斗數全書》匯入及原創方法筆記，但唔等於完整或 expert-reviewed 命理知識庫。若要擴充來源，請先閱讀 [`docs/AGENT_ONBOARDING.md`](docs/AGENT_ONBOARDING.md)，用 `python3 -m scripts.kb.import_source` 匯入你有權使用的資料。
 
-- `zwds/` — deterministic chart engine: calendar/time correction, star placement,
-  state snapshots, transformations, temporal/pan diff, SVG rendering, clean-room
-  traditional calculation ruleset.
-- `scripts/kb/agent_tools.py` — CLI JSON agent tools: chart cast/state/transform/diff/
-  render, knowledge search/get (entry/claim/passage/assertion/rule/clause), case
-  search/get/reveal, session transcript, evidence validation, practice
-  rubric/exercise/review, validate/benchmark.
-- `scripts/kb/clauses.py` — classical clause schema/validator/coverage/review packet
-  over exact public-domain source quotes (`knowledge.search kind="clause"`).
-- `scripts/kb/compile_classical_rules.py` — deterministic compiler for draft
-  `classical_rules.yaml` (QUANSHU clauses), `method_rules.yaml` (METHOD notes) and
-  `assertion_rules.yaml` (clean-room assertion expansion).
-- `scripts/kb/compile_quanshu_claim_rules.py` — deterministic broad claim-level rule
-  compiler for public-domain QUANSHU claims (`quanshu_claim_rules.yaml`).
-- `scripts/kb/compile_quanshu_refined_rules.py` — deterministic sentence-level refined
-  semantic rule compiler for QUANSHU (`quanshu_refined_rules.yaml`: relation-aware
-  same-palace/opposite/sanfang combos, shorthand stars, brightness/sihua stacks, palace
-  aliases and safe section context).
-- `scripts/kb/practice.py` — qualitative practice rubric and friction diagnostics
-  (no accuracy/hit-rate/learned weights).
-- `scripts/inference/` — deterministic inference schema/facts/engine/traces.
-- `.opencode/skills/ziwei-reasoning-workbench/SKILL.md` — reasoning skill contract.
-- `scripts/kb/llm_consult.py` — LLM prompt mirroring the skill contract.
-- `docs/SPEC.md`, `docs/TOOL_CONTRACT.md` — clean-room specification and contract.
-- `docs/kb/` — clean schema + **project-authored draft baseline and expansions** + imported public-domain 《紫微斗數全書》 (89 sections / 2,085 claims / 459 chunked entries / 27 assertions from Wikisource; mixed-script source, public-domain notice preserved) + **classical clause decomposition layer** (190 draft clauses, 134 with executable conditions, exact quote/line anchors, condition/outcome/caveats and hash-bound review packet; all draft/needs_review) + original **METHOD** notes (73 draft entries/assertions) + **3,983 draft rules** (27 seed + 134 classical clause-derived + 73 method procedure + 765 assertion-derived palace-expanded + 1,768 QUANSHU claim-level + 1,216 refined semantic QUANSHU sentence rules; includes temporal/pan layer coverage) + synthetic demo cases; **BYO source import** (`python3 -m scripts.kb.import_source --input-file docs/kb/import.example.json`) for your own public-domain, own-authored or properly licensed material.
-- `docs/SAFETY.md`, `docs/PRIVACY.md`, `docs/PUBLIC_PREVIEW_CHECKLIST.md` — private review readiness docs (not a public deployment).
-- `docs/AGENT_ONBOARDING.md` — public-user/Agent workflow for BYO corpus import when no full corpus is bundled.
-- `tests/test_clean_workbench.py` — synthetic regression tests (no third-party corpus).
+## 目前 KB 規模（全部 draft）
 
-## Quick start
+- Entries：**871**
+- Claims：**2,497**
+- Assertions：**391**
+- Rules：**4,008**
+  - 27 seed rules
+  - 134 classical clause-derived rules
+  - 98 METHOD procedure rules（含 25 條原創中州派方法啟發規則）
+  - 765 assertion-derived palace-expanded rules
+  - 1,768 QUANSHU broad claim-level rules
+  - 1,216 QUANSHU refined sentence rules
+- Clauses：**190**（134 條有 executable `condition_expr`）
+- Public-domain source：公有領域《紫微斗數全書》89 sections／2,085 claims（Wikisource attribution、revision、license metadata 保留）
+- Original method：`METHOD` 98 entries／assertions，覆蓋全盤觀察、時間層、盤別、方法邊界及中州派方法啟發規則
+- 全部新內容仍為 `review_status: draft`；冇 human expert reviewed records；冇 expert／accuracy 宣稱
+
+## 主要目錄
+
+- `zwds/` — deterministic 排盤引擎：曆法／時間修正、安星、state、transform、temporal/pan diff、SVG render。
+- `scripts/kb/agent_tools.py` — CLI JSON Agent tools：`chart.cast`／`chart.state`／`chart.transform`／`chart.diff`／`chart.render`、`knowledge.search`／`knowledge.get`、`case.*`、`session.*`、`evidence.validate`、`practice.*`、`validate`／`benchmark`。
+- `scripts/kb/clauses.py` — classical clause schema／validator／coverage／review packet。
+- `scripts/kb/compile_classical_rules.py` — 編譯 classical clause、METHOD、assertion 規則。
+- `scripts/kb/compile_quanshu_claim_rules.py` — 編譯 QUANSHU broad claim-level 規則。
+- `scripts/kb/compile_quanshu_refined_rules.py` — 編譯 refined semantic sentence 規則（關係、簡寫星、亮度、四化疊加、宮位 context）。
+- `scripts/kb/practice.py` — qualitative practice rubric／friction diagnostics（不計 accuracy／hit-rate／learned weights）。
+- `.opencode/skills/ziwei-reasoning-workbench/SKILL.md` — 繁體中文 Agent Skill 合約。
+- `docs/QUICKSTART.md` — 公眾 clone 後快速開始。
+- `docs/AGENT_ONBOARDING.md` — 無完整 corpus 時的 Agent BYO onboarding。
+- `docs/SAFETY.md`／`docs/PRIVACY.md`／`docs/PUBLIC_PREVIEW_CHECKLIST.md` — 安全、私隱與公開發佈前檢查。
+- `docs/kb/` — clean KB schema、公有領域古籍、clause、METHOD、rules、index、cases。
+- `tests/` — synthetic／clean-room 回歸測試（不包含第三方版權 corpus）。
+
+## 快速開始
+
+更完整步驟見 [`docs/QUICKSTART.md`](docs/QUICKSTART.md)。
 
 ```bash
+pip install -r requirements.txt
 python3 -m scripts.kb.index build
-python3 -m zwds.rules validate
 python3 -m scripts.kb.agent_tools validate
-python3 -m scripts.kb.practice validate
+python3 -m scripts.kb.clauses validate
+python3 -m scripts.kb.compile_classical_rules --check
+python3 -m scripts.kb.compile_quanshu_claim_rules --check
+python3 -m scripts.kb.compile_quanshu_refined_rules --check
 python3 -m unittest discover -s tests -q
 ```
 
-Example chart cast:
+建立命盤例子：
 
 ```bash
 python3 -m scripts.kb.agent_tools chart.cast --input-json '{
@@ -77,34 +76,30 @@ python3 -m scripts.kb.agent_tools chart.cast --input-json '{
 }'
 ```
 
-## Clean-room and source policy
+Agent 使用流程：
 
-- No third-party book PDFs/DOCX/text are included.
-- No verbatim source passages, claims, entries, assertions or compiled rules derived
-  from third-party copyrighted works are included.
-- The included baseline and demo entries/assertions/rules are project-authored draft content and are not human-expert reviewed.
-- The imported public-domain 《紫微斗數全書》 text and its 190 draft clause decompositions preserve Wikisource attribution/revision/licence metadata; all clauses remain draft/needs_review until owner/human review, and archaic/fatalistic source wording is historical material, not advice or fixed prediction.
-- Derived `classical_rules.yaml`/`method_rules.yaml` and `METHOD` notes are original draft clean-room content (no Wang Tingzhi or other copyrighted text); temporal/pan rules are thin draft coverage, not expert-reviewed Zhongzhou-school parity.
-- The traditional calculation ruleset is a structured functional ruleset with
-  generic descriptions and no third-party source text.
-- Cloning does not include a complete corpus. To use your own source material, follow
-  `docs/AGENT_ONBOARDING.md`, run the BYO importer with a source you have the right to
-  use (`python3 -m scripts.kb.import_source --input-file ...`) and rebuild the index.
-  Do not commit copyrighted books or verbatim excerpts without permission. See
-  `docs/kb/README.md`.
+1. 先讀 `.opencode/skills/ziwei-reasoning-workbench/SKILL.md` 及 `docs/TOOL_CONTRACT.md`。
+2. 每次推斷先用 `chart.cast`／`chart.state`／`chart.transform`／`chart.diff` 取得事實，再用 `knowledge.search`／`knowledge.get` 查來源。
+3. 用 `evidence.validate` 檢查 structured output；如用 session，先 `session.call evidence.validate`，再以 `validated_output_ref` 記錄 `final_analysis`。
+4. 所有 outputs 保持條件性、列反證／falsifier／unknowns；不可用模型記憶、其他流派或網上資料補位。
 
-## Safety and scope
+## Clean-room 與來源政策
 
-- Outputs are conditional directions, possible changes, conditions, timing windows,
-  counter-evidence and unknowns — never fixed destiny or exact predictions.
-- No prediction accuracy, hit-rate, learned weights or neural distillation.
-- Birth data and personal events are sensitive; run locally, avoid committing real
-  personal data, and review session logs before sharing.
-- This is a research/learning tool, not medical, legal, financial, relationship or
-  other professional advice.
+- 不包含第三方版權書籍 PDF／DOCX／文字、現代註解、轉錄或衍生 verbatim corpus。
+- 公開版本以公有領域《紫微斗數全書》及 project-authored 原創內容為主；`METHOD` 的中州派方法啟發規則以我們自己的繁體中文重新建立，不複製王亭之原文。
+- 保留 Wikisource 來源、revision、license／attribution metadata；公開發佈前仍需確認版本、司法管轄區及 attribution 要求。
+- 所有 baseline／study／method／clause／rule／assertion 仍為 draft；不可當成 human-expert reviewed 或 accuracy 證明。
+- 用戶自行 BYO import 的資料，由匯入者確認權利與 license；不可移除來源版權／署名；不可將敏感個人資料 commit 到 repo。
+- 詳細見 [`NOTICE.md`](NOTICE.md)、[`docs/kb/README.md`](docs/kb/README.md)。
+
+## 安全與範圍
+
+- 只輸出條件性方向、可能變化、條件、時間窗口、反證與未知；不可固定宿命或精確預測。
+- 不提供 prediction accuracy、hit-rate、learned weights、neural distillation 或 fine-tuning。
+- 出生資料、個人事件、健康資料及 session transcripts 屬敏感資料：本機優先處理，避免 commit 個人資料及 session 到 git；分享前先移除可識別資料。
+- 不提供醫療、法律、財務、感情或其他專業建議；高風險決定請諮詢合資格專業人士。
+- 出生時辰 branch-only／早子晚子／DST 不確定時，保留 `chart_scenarios` 及 `event_use_policy`；歷史事件只可作事後說明及 falsifier 問題，不可用於選盤或證明準確率。
 
 ## License
 
-Code in this clean-room scaffold is released under the MIT License (see `LICENSE`).
-You are responsible for ensuring that any source material you import is
-public-domain, self-authored or properly licensed; see `NOTICE.md`.
+本 clean-room scaffold 的 code 以 MIT License 發佈（見 [`LICENSE`](LICENSE)）。你需自行確保匯入的來源材料屬公有領域、自己原創或已獲合法授權；詳見 [`NOTICE.md`](NOTICE.md)。

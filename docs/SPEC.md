@@ -1,3 +1,5 @@
+> 本文件是 clean-room 工作台的技術規格參考；主要欄位名／tool 名保留英文，中文使用說明、快速開始及 Agent Skill 見 `README.md`、`docs/QUICKSTART.md`、`.opencode/skills/ziwei-reasoning-workbench/SKILL.md`。
+
 # Zi Wei Dou Shu Reasoning Workbench — Project 2.0 Specification
 
 | Field | Value |
@@ -153,13 +155,14 @@ The loop may call tools many times. A single call must not be required to retrie
 ### FR-3 Knowledge corpus and retrieval
 
 - Preserve the curated clean-room corpus with source anchors and provenance: current
-  committed state has 846 entries, 2,472 claims, 366 assertions and 3,983 rules (all
+  committed state has 871 entries, 2,497 claims, 391 assertions and 4,008 rules (all
   project-authored/imported draft unless explicitly reviewed), plus 5 synthetic demo
-  cases. `METHOD` adds 73 original clean-room method notes/entries/assertions covering
+  cases. `METHOD` adds 98 original clean-room method notes/entries/assertions covering
   whole-chart method, temporal/pan layers and reasoning boundaries; `quanshu_claim_rules.yaml`
   adds 1,768 broad claim-level public-domain draft rules; `quanshu_refined_rules.yaml`
   adds 1,216 sentence-level refined semantic draft rules with relation-aware combos,
-  shorthand star expansion, stacked sihua and aliases/section context. The public-domain 《紫微斗數全書》 (Wikisource 卷一至卷三) originally imported
+  shorthand star expansion, stacked sihua and aliases/section context; METHOD also
+  includes 25 own-words Zhongzhou-inspired combo/principle draft rules. The public-domain 《紫微斗數全書》 (Wikisource 卷一至卷三) originally imported
   has 89 sections / 2,085 claims / 459 chunked entries / 27 draft assertions with
   source URLs, revision IDs and licence metadata preserved. Do not claim expert
   validation or prediction accuracy.
@@ -194,7 +197,7 @@ The loop may call tools many times. A single call must not be required to retrie
     deterministic sentence-level refinement adds 1,216 draft rules
     (`quanshu_refined_rules.yaml`) with star+branch, star+palace, brightness, sihua
     stack, shorthand stars, same-palace/opposite/sanfang combo conditions and section
-    context. Total **3,983** draft rules with `big_limit`/`annual`/
+    context. Total **4,008** draft rules with `big_limit`/`annual`/
     `monthly`/`daily`/`hourly`/`pan_variant` coverage; broad/refined rules remain
     draft machine extraction, not human/expert-reviewed Zhongzhou-school precision.
 - Provide search over:
