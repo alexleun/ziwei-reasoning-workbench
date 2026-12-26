@@ -18,8 +18,8 @@ ROOT = Path(__file__).resolve().parents[2]
 INDEX_DIR = ROOT / "docs/kb/index"
 DB_PATH = INDEX_DIR / "knowledge.sqlite"
 SUMMARY_PATH = INDEX_DIR / "summary.json"
-SCHEMA_VERSION = 3
-INDEX_VERSION = "2.1.0"
+SCHEMA_VERSION = 4
+INDEX_VERSION = "2.2.0"
 RETIRED_JSONL_BYTES = {
     "knowledge/catalog.jsonl": 6061599,
     "knowledge/assertions/catalog.jsonl": 267544,
@@ -76,7 +76,7 @@ TABLE_COLUMNS: dict[str, tuple[str, ...]] = {
     "clause_rules": ("clause_id", "rule_id"),
     "review_records": (
         "review_id", "reviewer", "reviewed_at", "decision", "notes",
-        "checks_json",
+        "checks_json", "review_mode", "review_provenance_json",
     ),
     "review_targets": ("review_id", "kind", "target_id", "content_hash"),
 }
@@ -246,7 +246,9 @@ CREATE TABLE review_records (
     reviewed_at TEXT NOT NULL,
     decision TEXT NOT NULL,
     notes TEXT NOT NULL,
-    checks_json TEXT NOT NULL
+    checks_json TEXT NOT NULL,
+    review_mode TEXT,
+    review_provenance_json TEXT
 );
 CREATE TABLE review_targets (
     review_id TEXT NOT NULL REFERENCES review_records(review_id) ON DELETE CASCADE,
@@ -532,6 +534,8 @@ def _collect_data(
             rid, str(rec.get("reviewer") or ""), str(rec.get("reviewed_at") or ""),
             str(rec.get("decision") or ""), str(rec.get("notes") or ""),
             _j(rec.get("checks") or []),
+            rec.get("review_mode") if isinstance(rec.get("review_mode"), str) else None,
+            _j(rec.get("review_provenance")) if rec.get("review_provenance") is not None else None,
         ))
         for target in sorted(
             [t for t in (rec.get("targets") or []) if isinstance(t, dict)],
@@ -1172,11 +1176,12 @@ def _load_reviews(db: Path) -> list[dict[str, Any]]:
                 "kind": kind, "id": target_id, "content_hash": chash,
             })
         records: list[dict[str, Any]] = []
-        for rid, reviewer, reviewed_at, decision, notes, checks_json in con.execute(
-            "SELECT review_id, reviewer, reviewed_at, decision, notes, checks_json "
+        for rid, reviewer, reviewed_at, decision, notes, checks_json, review_mode, prov_json in con.execute(
+            "SELECT review_id, reviewer, reviewed_at, decision, notes, checks_json, "
+            "review_mode, review_provenance_json "
             "FROM review_records ORDER BY review_id"
         ).fetchall():
-            records.append({
+            record = {
                 "schema_version": 1,
                 "review_id": rid,
                 "reviewer": reviewer,
@@ -1185,7 +1190,12 @@ def _load_reviews(db: Path) -> list[dict[str, Any]]:
                 "targets": target_map.get(str(rid), []),
                 "notes": notes,
                 "checks": json.loads(checks_json),
-            })
+            }
+            if review_mode is not None:
+                record["review_mode"] = review_mode
+            if prov_json is not None:
+                record["review_provenance"] = json.loads(prov_json)
+            records.append(record)
         return records
     finally:
         con.close()

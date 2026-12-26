@@ -49,6 +49,25 @@ python3 -m scripts.kb.import_source --input-file docs/kb/import.example.json
 - `METHOD`（`docs/kb/method_import.json`）：156 筆原創方法筆記、條目與 assertion，包含 18 條易變、氣理、五行、代數統計與星象為型原則，40 條流月、流日、流時高解析度規則與大限流年觸發，以及 25 條原創星曜組合方法。
 - 規則檔：`classical_rules.yaml`（134）、`method_rules.yaml`（156）、`assertion_rules.yaml`（765）、`quanshu_claim_rules.yaml`（1,768）與 `quanshu_refined_rules.yaml`（1,216），合計 4,066 條草稿規則。
 
+## 維護者審核佇列
+
+知識庫內容全部維持草稿；維護者可使用確定性審核工作流，依內容雜湊建立可追溯的審核佇列與 append-only 審核記錄：
+
+```bash
+python3 -m scripts.kb.review_workflow queue --kind entry --limit 20
+python3 -m scripts.kb.review_workflow queue --kind assertion --limit 20
+python3 -m scripts.kb.review_workflow decide \
+  --kind entry --target-id KN-DEMO-001 --content-hash <sha256> \
+  --decision approved --reviewer maintainer --notes "已核對內容" --checks "已核對雜湊"
+python3 -m scripts.kb.review_workflow coverage
+python3 -m scripts.kb.review validate
+```
+
+- 佇列支援 `assertion`、`rule`、`entry`、`clause`、`session_premise` 與 `temporal_gap`，具固定排序、分頁游標與篩選。
+- `decide` 只寫入 `review_mode=owner` 的 append-only 雜湊綁定紀錄，不會改寫原始 claim、條目、條文、規則或工作階段紀錄；`temporal_gap` 為唯讀缺口票據，不可用來虛構規則。
+- 審核紀錄不升級為 `human_expert`，不構成專家驗證或準確率證明；所有內容仍依實際審核狀態與草稿標示使用。
+- `coverage` 回報未完成佇列、條目／條文審核覆蓋與時間層缺口；不提供不透明排名或品質分數。
+
 ## 數量與限制
 
 目前總計：929 筆條目、2,555 筆 claim、449 筆 assertion、4,066 條規則與 190 條 clause。

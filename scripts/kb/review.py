@@ -23,10 +23,11 @@ RULE_PACKET_PATH = REVIEWS_DIR / "rule-packet.json"
 RULE_SUMMARY_PATH = REVIEWS_DIR / "rule-summary.json"
 SEED_RULES_PATH = ROOT / "docs/kb/rules/inference/rules.yaml"
 RECORDS_DIR = REVIEWS_DIR / "records"
-ALLOWED_DECISIONS = {"approved", "rejected"}
-ALLOWED_TARGET_KINDS = {"assertion", "rule", "clause"}
+ALLOWED_DECISIONS = {"approved", "rejected", "needs_review"}
+ALLOWED_TARGET_KINDS = {"assertion", "rule", "clause", "entry"}
 ALLOWED_REVIEWER_TYPES = {"agent", "human", "owner"}
-ALLOWED_RECORD_KEYS = {
+ALLOWED_REVIEW_MODES = {"self", "independent_agent", "owner", "human_expert", "unspecified"}
+REQUIRED_RECORD_KEYS = {
     "schema_version",
     "review_id",
     "reviewer",
@@ -35,8 +36,9 @@ ALLOWED_RECORD_KEYS = {
     "targets",
     "notes",
     "checks",
-    "reviewer_type",
 }
+OPTIONAL_RECORD_KEYS = {"reviewer_type", "review_mode", "review_provenance"}
+ALLOWED_RECORD_KEYS = REQUIRED_RECORD_KEYS | OPTIONAL_RECORD_KEYS
 CORE_ASSERTION_FIELDS = (
     "assertion_id",
     "entry_id",
@@ -60,6 +62,23 @@ CORE_RULE_FIELDS = (
     "conclusion",
     "source",
     "knowledge_refs",
+)
+CORE_ENTRY_FIELDS = (
+    "entry_id",
+    "work",
+    "section_id",
+    "domain",
+    "title",
+    "subjects",
+    "modality",
+    "reasoning_moves",
+    "chart_facts",
+    "related_entries",
+    "line_spans",
+    "quote",
+    "observation_descriptors",
+    "provenance",
+    "passages",
 )
 
 
@@ -95,6 +114,18 @@ def rule_core(rule: dict[str, Any]) -> dict[str, Any]:
 
 def rule_content_hash(rule: dict[str, Any]) -> str:
     return canonical_hash(rule_core(rule))
+
+
+def entry_core(entry: dict[str, Any]) -> dict[str, Any]:
+    core: dict[str, Any] = {}
+    for key in CORE_ENTRY_FIELDS:
+        if key in entry:
+            core[key] = copy.deepcopy(entry[key])
+    return core
+
+
+def entry_content_hash(entry: dict[str, Any]) -> str:
+    return canonical_hash(entry_core(entry))
 
 
 def load_seed_rules(path: Path | str | None = None) -> list[dict[str, Any]]:
@@ -154,7 +185,7 @@ def validate_record_format(record: Any, idx: int = 0) -> list[str]:
     extra = sorted(set(record) - ALLOWED_RECORD_KEYS - {"_file"})
     if extra:
         errors.append(f"{rid}: unknown keys {extra}")
-    for key in sorted(ALLOWED_RECORD_KEYS):
+    for key in sorted(REQUIRED_RECORD_KEYS):
         if key not in record:
             errors.append(f"{rid}: missing required field {key}")
     if record.get("schema_version") != 1:
@@ -170,6 +201,24 @@ def validate_record_format(record: Any, idx: int = 0) -> list[str]:
         errors.append(f"{rid}: invalid decision {record.get('decision')!r}")
     if "reviewer_type" in record and record.get("reviewer_type") not in ALLOWED_REVIEWER_TYPES:
         errors.append(f"{rid}: invalid reviewer_type {record.get('reviewer_type')!r}")
+    if "review_mode" in record:
+        mode = record.get("review_mode")
+        if not isinstance(mode, str) or mode not in ALLOWED_REVIEW_MODES:
+            errors.append(f"{rid}: invalid review_mode {mode!r}")
+        elif mode == "human_expert":
+            prov = record.get("review_provenance")
+            if not (
+                (isinstance(prov, str) and prov.strip())
+                or (isinstance(prov, dict) and bool(prov))
+            ):
+                errors.append(f"{rid}: review_mode=human_expert requires explicit review_provenance")
+    if "review_provenance" in record:
+        prov = record.get("review_provenance")
+        if not (
+            (isinstance(prov, str) and prov.strip())
+            or (isinstance(prov, dict) and bool(prov))
+        ):
+            errors.append(f"{rid}: review_provenance must be non-empty string or object")
     if not isinstance(record.get("notes"), str) or not record.get("notes", "").strip():
         errors.append(f"{rid}: notes must be non-empty string")
     checks = record.get("checks")
@@ -223,6 +272,7 @@ def target_hash_index() -> dict[tuple[str, str], str]:
 
     assertions = index_mod.load_assertions_catalog()
     rules = index_mod.load_rules_catalog()
+    entries = index_mod.load_entries_catalog()
     index: dict[tuple[str, str], str] = {}
     for assertion in assertions:
         if isinstance(assertion, dict) and assertion.get("assertion_id"):
@@ -230,6 +280,9 @@ def target_hash_index() -> dict[tuple[str, str], str]:
     for rule in rules:
         if isinstance(rule, dict) and rule.get("rule_id"):
             index[("rule", str(rule["rule_id"]))] = rule_content_hash(rule)
+    for entry in entries:
+        if isinstance(entry, dict) and entry.get("entry_id"):
+            index[("entry", str(entry["entry_id"]))] = entry_content_hash(entry)
     try:
         clause_records = index_mod.load_clauses_catalog()
     except Exception:  # noqa: BLE001
@@ -307,6 +360,8 @@ def build_review_lookup(
                 "content_hash": target.get("content_hash"),
                 "reviewer": rec.get("reviewer"),
                 "reviewer_type": rec.get("reviewer_type"),
+                "review_mode": rec.get("review_mode"),
+                "review_provenance": rec.get("review_provenance"),
             })
     return lookup
 
@@ -326,6 +381,9 @@ def validate_reviewed_item(
     elif kind == "rule":
         item_id = item.get("rule_id")
         content_hash = rule_content_hash(item)
+    elif kind == "entry":
+        item_id = item.get("entry_id")
+        content_hash = entry_content_hash(item)
     else:
         from scripts.kb import clauses as clauses_mod
 
@@ -352,9 +410,10 @@ def validate_reviewed_item(
             else:
                 return []
         else:
+            decision = entry.get("decision")
             if entry.get("content_hash") != content_hash:
                 errors.append(
-                    f"{item_id}: review {rid} is rejected and has stale content_hash mismatch"
+                    f"{item_id}: review {rid} is {decision} and has stale content_hash mismatch"
                 )
             else:
                 errors.append(f"{item_id}: review {rid} is not approved")
@@ -719,40 +778,44 @@ def validate_reviews(
     errors.extend(validate_review_records(records, index=index))
     if errors:
         return errors
-    packet, summary = build_review_packet(directory, write=False)
-    if (packet.get("target_count") or 0) < 30:
-        errors.append(f"review packet: requires at least 30 targets, got {packet.get('target_count')}")
-    errors.extend(
-        validate_remediation_notes(directory, records=records, index=index, packet=packet)
-    )
+    packet = None
+    summary = None
     root = _reviews_root(directory)
-    packet_path = root / str(manifest.get("packet") or "packet.json")
-    summary_path = root / str(manifest.get("summary") or "summary.json")
-    if check_generated:
-        if not packet_path.exists():
-            errors.append(f"review packet missing: {packet_path}")
-        elif packet_path.read_text(encoding="utf-8") != json.dumps(packet, ensure_ascii=False, indent=2, sort_keys=True) + "\n":
-            errors.append("review packet.json is out of date; run scripts.kb.review packet")
-        if not summary_path.exists():
-            errors.append(f"review summary missing: {summary_path}")
-        elif summary_path.read_text(encoding="utf-8") != json.dumps(summary, ensure_ascii=False, indent=2, sort_keys=True) + "\n":
-            errors.append("review summary.json is out of date; run scripts.kb.review packet")
-    rule_packet, rule_summary = build_rule_review_packet(directory, write=False)
-    if rule_packet.get("target_count") != 27:
-        errors.append(
-            f"rule review packet: requires all 27 seed rules, got {rule_packet.get('target_count')}"
+    legacy_packet = bool(manifest.get("packet") or manifest.get("rule_packet"))
+    if legacy_packet:
+        packet, summary = build_review_packet(directory, write=False)
+        if (packet.get("target_count") or 0) < 30:
+            errors.append(f"review packet: requires at least 30 targets, got {packet.get('target_count')}")
+        errors.extend(
+            validate_remediation_notes(directory, records=records, index=index, packet=packet)
         )
-    if check_generated:
-        rule_packet_path = root / str(manifest.get("rule_packet") or RULE_PACKET_PATH.name)
-        rule_summary_path = root / str(manifest.get("rule_summary") or RULE_SUMMARY_PATH.name)
-        if not rule_packet_path.exists():
-            errors.append(f"rule review packet missing: {rule_packet_path}")
-        elif rule_packet_path.read_text(encoding="utf-8") != json.dumps(rule_packet, ensure_ascii=False, indent=2, sort_keys=True) + "\n":
-            errors.append("rule-packet.json is out of date; run scripts.kb.review rule-packet")
-        if not rule_summary_path.exists():
-            errors.append(f"rule review summary missing: {rule_summary_path}")
-        elif rule_summary_path.read_text(encoding="utf-8") != json.dumps(rule_summary, ensure_ascii=False, indent=2, sort_keys=True) + "\n":
-            errors.append("rule-summary.json is out of date; run scripts.kb.review rule-packet")
+        packet_path = root / str(manifest.get("packet") or "packet.json")
+        summary_path = root / str(manifest.get("summary") or "summary.json")
+        if check_generated:
+            if not packet_path.exists():
+                errors.append(f"review packet missing: {packet_path}")
+            elif packet_path.read_text(encoding="utf-8") != json.dumps(packet, ensure_ascii=False, indent=2, sort_keys=True) + "\n":
+                errors.append("review packet.json is out of date; run scripts.kb.review packet")
+            if not summary_path.exists():
+                errors.append(f"review summary missing: {summary_path}")
+            elif summary_path.read_text(encoding="utf-8") != json.dumps(summary, ensure_ascii=False, indent=2, sort_keys=True) + "\n":
+                errors.append("review summary.json is out of date; run scripts.kb.review packet")
+        rule_packet, rule_summary = build_rule_review_packet(directory, write=False)
+        if rule_packet.get("target_count") != 27:
+            errors.append(
+                f"rule review packet: requires all 27 seed rules, got {rule_packet.get('target_count')}"
+            )
+        if check_generated:
+            rule_packet_path = root / str(manifest.get("rule_packet") or RULE_PACKET_PATH.name)
+            rule_summary_path = root / str(manifest.get("rule_summary") or RULE_SUMMARY_PATH.name)
+            if not rule_packet_path.exists():
+                errors.append(f"rule review packet missing: {rule_packet_path}")
+            elif rule_packet_path.read_text(encoding="utf-8") != json.dumps(rule_packet, ensure_ascii=False, indent=2, sort_keys=True) + "\n":
+                errors.append("rule-packet.json is out of date; run scripts.kb.review rule-packet")
+            if not rule_summary_path.exists():
+                errors.append(f"rule review summary missing: {rule_summary_path}")
+            elif rule_summary_path.read_text(encoding="utf-8") != json.dumps(rule_summary, ensure_ascii=False, indent=2, sort_keys=True) + "\n":
+                errors.append("rule-summary.json is out of date; run scripts.kb.review rule-packet")
     if load_index:
         assertions = index_mod.load_assertions_catalog()
     else:
@@ -783,7 +846,16 @@ def validate_reviews(
             errors.extend(
                 validate_reviewed_item("clause", clause, review_records=records, review_lookup=review_lookup)
             )
-    if formal and load_index:
+    try:
+        entry_items = index_mod.load_entries_catalog() if load_index else []
+    except Exception:  # noqa: BLE001
+        entry_items = []
+    for entry in entry_items:
+        if isinstance(entry, dict) and entry.get("review_status") == "reviewed":
+            errors.extend(
+                validate_reviewed_item("entry", entry, review_records=records, review_lookup=review_lookup)
+            )
+    if formal and load_index and legacy_packet and summary is not None:
         if summary.get("approved_target_count", 0) < 20:
             errors.append(
                 f"reviews: formal corpus requires at least 20/30 approved targets, got {summary.get('approved_target_count', 0)}"

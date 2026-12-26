@@ -101,7 +101,7 @@ checks:
   - 已檢查主體與條件
 ```
 
-5. 只有符合內容雜湊的核准審核紀錄，才可將條文設為 `review_status: reviewed`、`semantic_review.status: accepted` 並填寫對應 `review_record_id`。`reviewer_type: agent` 的紀錄僅供備註，不可將條文標記為已審核。
+5. 只有符合內容雜湊的核准審核紀錄，才可將條文設為 `review_status: reviewed`、`semantic_review.status: accepted` 並填寫對應 `review_record_id`。`reviewer_type: agent` 的紀錄僅供備註，不可將條文標記為已審核。維護者亦可使用 `python3 -m scripts.kb.review_workflow queue --kind clause` 檢視待審條文，並以 `decide` 建立 append-only 審核紀錄。
 6. 拒絕的審核紀錄或條文維持拒絕狀態，不得作為正面支持。
 7. 條文核心內容變更後，舊雜湊即失效，須重新審核。
 
