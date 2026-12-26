@@ -17,8 +17,9 @@ other professional advice; redirect high-stakes decisions to qualified professio
 ## Corpus onboarding (no bundled full corpus)
 
 This clean-room repo does **not** bundle a complete Zi Wei Dou Shu corpus; only a
-generic draft baseline, synthetic demo and a public-domain 《紫微斗數全書》 import (plus
-its draft classical clause layer) are included. Before giving substantive
+generic draft baseline, synthetic demo, a public-domain 《紫微斗數全書》 import (plus
+its draft classical clause layer/derived classical rules) and original draft `METHOD`
+notes/rules are included. Before giving substantive
 knowledge-based readings, check `agent_tools validate` counts and `knowledge.search`
 results. If only `BASELINE`/`DEMO` content exists, tell the user that a real corpus is
 missing and follow `docs/AGENT_ONBOARDING.md`: ask for lawful public-domain,
@@ -49,6 +50,11 @@ Use the JSON CLI tools in `scripts.kb.agent_tools` (see `docs/TOOL_CONTRACT.md`)
   source wording as fixed prediction or modern advice. `knowledge.search` kind=clause
   filters include `modality`/`polarity`/`section_id`; `knowledge.get kind=clause`
   returns the full clause, exact source claim passage, source anchor and linked IDs.
+  Draft derived rules are searchable via `kind=rule` with `work=QUANSHU` (classical
+  clause rules, source includes `clause_id`) and `work=METHOD` (original method
+  procedure rules; `METHOD` entries/assertions are draft too). Temporal/pan coverage
+  (`big_limit`/`annual`/`monthly`/`daily`/`hourly`/`pan_variant`) is thin draft
+  coverage, not expert-reviewed Zhongzhou parity; never present it as complete rules.
   Multi-term search tries strict all-terms first; if zero results it returns a
   deterministic partial-match fallback with `page_info.match_mode="any_terms_fallback"`,
   `partial_match=true`, `query_terms`, per-item `matched_terms` and a no-results hint

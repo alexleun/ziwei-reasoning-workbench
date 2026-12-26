@@ -245,7 +245,10 @@ absolute `chart_file` path and `chart_layer` (default `layer` or `natal`) for
 condition-aware matching hints.
 
 Assertions, rules and clauses are searched independently by ID, condition fields,
-palace/star/sihua/relation/section or text. Clause search adds filters `section_id`,
+palace/star/sihua/relation/section or text. Rules include seed rules plus draft
+`classical_rules.yaml` (QUANSHU clause-derived; `source[].clause_id` records the exact
+clause) and draft `method_rules.yaml` (original `METHOD` procedure rules); work/layer
+filters surface `QUANSHU`/`METHOD` and temporal/pan layer coverage. Clause search adds filters `section_id`,
 `clause_id`, `modality`, `polarity`; clause items carry exact `quote` + `claim_id`/
 line/source anchors, `subject` (stars/palaces/sihua/layer_scope), `condition_text`,
 optional executable `condition_expr`, `outcome_text`/`outcome_tags`, `caveats`,

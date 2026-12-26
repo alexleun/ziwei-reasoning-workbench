@@ -1,0 +1,944 @@
+schema_version: 2
+ruleset_version: 0.2.0
+rules:
+- rule_id: METHOD-RULE-001
+  description: 方法流程提示 METHOD-AS-001（METHOD-CORE）：方法筆記 01：全盤觀察次序：先看父母田宅與背景，再看命宮、福德；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  - 三方四正
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: equals
+      value: natal
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：先建立全盤背景與主題宮位，再逐層檢查相關結構與反證；只作 draft 流程提示。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 1
+    line_end: 1
+    quote: 全盤觀察次序：先看父母田宅與背景，再看命宮、福德及主題宮位，最後合看星系、廟旺、四化、借星與三方四正；不可只憑一星一句直斷。
+    assertion_id: METHOD-AS-001
+  knowledge_refs:
+  - assertion_id: METHOD-AS-001
+    entry_id: KN-METHOD-001
+    claim_ids:
+    - METHOD-METHOD-CORE-0001
+  review_status: draft
+- rule_id: METHOD-RULE-002
+  description: 方法流程提示 METHOD-AS-002（METHOD-CORE）：方法筆記 02：立極：每個時間層都要以該層命宮重新立極，不可把本；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  - big_limit
+  - annual
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: equals
+      value: natal
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：先確認所處時間層並以該層命宮立極，再比較本命與層間宮位變化。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 2
+    line_end: 2
+    quote: 立極：每個時間層都要以該層命宮重新立極，不可把本命宮位直接套用到流年或流月。
+    assertion_id: METHOD-AS-002
+  knowledge_refs:
+  - assertion_id: METHOD-AS-002
+    entry_id: KN-METHOD-002
+    claim_ids:
+    - METHOD-METHOD-CORE-0002
+  review_status: draft
+- rule_id: METHOD-RULE-003
+  description: 方法流程提示 METHOD-AS-003（METHOD-CORE）：方法筆記 03：對宮與三方四正：先後觀察對宮、三合與四正關係，區；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 對沖
+  - 三方四正
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: equals
+      value: natal
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：同時檢查直接同度與會照衝照差異，避免把單一宮位訊號當成定論。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 3
+    line_end: 3
+    quote: 對宮與三方四正：先後觀察對宮、三合與四正關係，區分直接同度與會照衝照，保留反證。
+    assertion_id: METHOD-AS-003
+  knowledge_refs:
+  - assertion_id: METHOD-AS-003
+    entry_id: KN-METHOD-003
+    claim_ids:
+    - METHOD-METHOD-CORE-0003
+  review_status: draft
+- rule_id: METHOD-RULE-004
+  description: 方法流程提示 METHOD-AS-004（METHOD-CORE）：方法筆記 04：空宮借星：空宮先看對宮與三方借星，並標明借星來源；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 借星安宮
+  - 三方四正
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: equals
+      value: natal
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：空宮需清楚標示借星來源、限制與不確定性，不可把借星等同本宮主星。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 4
+    line_end: 4
+    quote: 空宮借星：空宮先看對宮與三方借星，並標明借星來源與限制，不把借星當成本宮主星。
+    assertion_id: METHOD-AS-004
+  knowledge_refs:
+  - assertion_id: METHOD-AS-004
+    entry_id: KN-METHOD-004
+    claim_ids:
+    - METHOD-METHOD-CORE-0004
+  review_status: draft
+- rule_id: METHOD-RULE-005
+  description: 方法流程提示 METHOD-AS-005（METHOD-CORE）：方法筆記 05：星系組合：同宮星系先看主星組合，再看輔佐煞曜修飾；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 同度
+  - 單星對星
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: equals
+      value: natal
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：先觀察主星組合與會照，再以輔佐煞曜修飾；保留多個競爭方向。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 5
+    line_end: 5
+    quote: 星系組合：同宮星系先看主星組合，再看輔佐煞曜修飾，不作單星固定結論。
+    assertion_id: METHOD-AS-005
+  knowledge_refs:
+  - assertion_id: METHOD-AS-005
+    entry_id: KN-METHOD-005
+    claim_ids:
+    - METHOD-METHOD-CORE-0005
+  review_status: draft
+- rule_id: METHOD-RULE-006
+  description: 方法流程提示 METHOD-AS-006（METHOD-CORE）：方法筆記 06：廟旺落陷：廟旺落陷只作相對強弱與條件提示，需配合；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 取象語境
+  - 層級交叉
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: equals
+      value: natal
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：把廟旺落陷視為相對條件，配合四化、時間層與現實資料，不作絕對強弱判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 6
+    line_end: 6
+    quote: 廟旺落陷：廟旺落陷只作相對強弱與條件提示，需配合四化、時間層與實際處境。
+    assertion_id: METHOD-AS-006
+  knowledge_refs:
+  - assertion_id: METHOD-AS-006
+    entry_id: KN-METHOD-006
+    claim_ids:
+    - METHOD-METHOD-CORE-0006
+  review_status: draft
+- rule_id: METHOD-RULE-007
+  description: 方法流程提示 METHOD-AS-007（METHOD-CORE）：方法筆記 07：四化：四化需分清本命、大限、流年、流月層，觀察化；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  - big_limit
+  - annual
+  - monthly
+  reasoning_moves:
+  - 四化疊加
+  - 層級交叉
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: equals
+      value: natal
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：逐層列出四化落宮與疊化，分清不同層級與同星疊化，並要求反證。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 7
+    line_end: 7
+    quote: 四化：四化需分清本命、大限、流年、流月層，觀察化祿權科忌落宮與疊化，不把化忌等同必然災禍。
+    assertion_id: METHOD-AS-007
+  knowledge_refs:
+  - assertion_id: METHOD-AS-007
+    entry_id: KN-METHOD-007
+    claim_ids:
+    - METHOD-METHOD-CORE-0007
+  review_status: draft
+- rule_id: METHOD-RULE-008
+  description: 方法流程提示 METHOD-AS-008（METHOD-CORE）：方法筆記 08：輔佐煞曜：左輔右弼昌曲魁鉞祿馬與羊陀火鈴空劫只作；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 同度
+  - 會照
+  - 取象語境
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: equals
+      value: natal
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：把輔佐煞曜視為修飾條件，需合看宮位、會照與時間層，不作單曜吉凶定論。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 8
+    line_end: 8
+    quote: 輔佐煞曜：左輔右弼昌曲魁鉞祿馬與羊陀火鈴空劫只作結構修飾，需看宮位與會議關係。
+    assertion_id: METHOD-AS-008
+  knowledge_refs:
+  - assertion_id: METHOD-AS-008
+    entry_id: KN-METHOD-008
+    claim_ids:
+    - METHOD-METHOD-CORE-0008
+  review_status: draft
+- rule_id: METHOD-RULE-009
+  description: 方法流程提示 METHOD-AS-009（METHOD-CORE）：方法筆記 09：空劫與空亡：空亡、截空、旬空、地空地劫等需保留版；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 取象語境
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: equals
+      value: natal
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：空亡類條件需標明版本差異與不確定性，只作條件性觀察，不作絕對判斷。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 9
+    line_end: 9
+    quote: 空劫與空亡：空亡、截空、旬空、地空地劫等需保留版本差異與不確定性，不作絕對斷語。
+    assertion_id: METHOD-AS-009
+  knowledge_refs:
+  - assertion_id: METHOD-AS-009
+    entry_id: KN-METHOD-009
+    claim_ids:
+    - METHOD-METHOD-CORE-0009
+  review_status: draft
+- rule_id: METHOD-RULE-010
+  description: 方法流程提示 METHOD-AS-010（METHOD-CORE）：方法筆記 10：命身與福德：命宮、身宮、福德宮需互相參看，避免只；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  - 取象語境
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: equals
+      value: natal
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：命宮、身宮與福德宮交叉參看，保留不同層面與反證，不作單宮定論。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 10
+    line_end: 10
+    quote: 命身與福德：命宮、身宮、福德宮需互相參看，避免只憑單宮定性格或人生方向。
+    assertion_id: METHOD-AS-010
+  knowledge_refs:
+  - assertion_id: METHOD-AS-010
+    entry_id: KN-METHOD-010
+    claim_ids:
+    - METHOD-METHOD-CORE-0010
+  review_status: draft
+- rule_id: METHOD-RULE-011
+  description: 方法流程提示 METHOD-AS-011（METHOD-TEMPORAL）：方法筆記 11：大限：大限以十年為段，先看大限命宮與本命宮位互動；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - big_limit
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 四化疊加
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: equals
+      value: big_limit
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：以大限命宮為當前立極，比較本命宮位、大限四化與流曜，列條件與反證。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 11
+    line_end: 11
+    quote: 大限：大限以十年為段，先看大限命宮與本命宮位互動，再看大限四化與流曜。
+    assertion_id: METHOD-AS-011
+  knowledge_refs:
+  - assertion_id: METHOD-AS-011
+    entry_id: KN-METHOD-011
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-0001
+  review_status: draft
+- rule_id: METHOD-RULE-012
+  description: 方法流程提示 METHOD-AS-012（METHOD-TEMPORAL）：方法筆記 12：流年：流年以大限為背景，先看太歲落宮與流年命宮，；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - annual
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: equals
+      value: annual
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：先以大限作背景，再檢查太歲落宮、流年命宮及流年四化與三方四正。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 12
+    line_end: 12
+    quote: 流年：流年以大限為背景，先看太歲落宮與流年命宮，再看流年四化與三方四正。
+    assertion_id: METHOD-AS-012
+  knowledge_refs:
+  - assertion_id: METHOD-AS-012
+    entry_id: KN-METHOD-012
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-0002
+  review_status: draft
+- rule_id: METHOD-RULE-013
+  description: 方法流程提示 METHOD-AS-013（METHOD-TEMPORAL）：方法筆記 13：流月：流月以流年為背景，留意流月命宮、流月四化與；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - monthly
+  reasoning_moves:
+  - 立極
+  - 層級交叉
+  - 應期觸發
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: equals
+      value: monthly
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：以流年作背景檢查流月命宮與四化；有提供日期範圍時引用，否則標明未知。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 13
+    line_end: 13
+    quote: 流月：流月以流年為背景，留意流月命宮、流月四化與節氣月份範圍，不猜測未提供的日期。
+    assertion_id: METHOD-AS-013
+  knowledge_refs:
+  - assertion_id: METHOD-AS-013
+    entry_id: KN-METHOD-013
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-0003
+  review_status: draft
+- rule_id: METHOD-RULE-014
+  description: 方法流程提示 METHOD-AS-014（METHOD-TEMPORAL）：方法筆記 14：流日：流日只作短周期觀察，需與流月、流年方向一致；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - daily
+  reasoning_moves:
+  - 層級交叉
+  - 應期觸發
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: equals
+      value: daily
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：流日只作短期條件檢查，需與流月流年一致；缺層時明確回報不可用。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 14
+    line_end: 14
+    quote: 流日：流日只作短周期觀察，需與流月、流年方向一致；缺少流日層時回報 layer_unavailable 或 unknown。
+    assertion_id: METHOD-AS-014
+  knowledge_refs:
+  - assertion_id: METHOD-AS-014
+    entry_id: KN-METHOD-014
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-0004
+  review_status: draft
+- rule_id: METHOD-RULE-015
+  description: 方法流程提示 METHOD-AS-015（METHOD-TEMPORAL）：方法筆記 15：流時：流時只作時段級條件提示，不可當成長期命運結；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - hourly
+  reasoning_moves:
+  - 層級交叉
+  - 應期觸發
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: equals
+      value: hourly
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：流時只作時段級條件提示；未提供層級時明確回報，不作長期結論。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 15
+    line_end: 15
+    quote: 流時：流時只作時段級條件提示，不可當成長期命運結論；缺少流時層時不可靜默 fallback。
+    assertion_id: METHOD-AS-015
+  knowledge_refs:
+  - assertion_id: METHOD-AS-015
+    entry_id: KN-METHOD-015
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-0005
+  review_status: draft
+- rule_id: METHOD-RULE-016
+  description: 方法流程提示 METHOD-AS-016（METHOD-TEMPORAL）：方法筆記 16：四化疊加：本命、大限、流年、流月四化重疊時，分清；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  - big_limit
+  - annual
+  - monthly
+  reasoning_moves:
+  - 四化疊加
+  - 層級交叉
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - natal
+      - big_limit
+      - annual
+      - monthly
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：逐層比較四化重疊，分清同星與不同宮位疊化，列出支持與反證條件。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 16
+    line_end: 16
+    quote: 四化疊加：本命、大限、流年、流月四化重疊時，分清同星疊化與不同宮位疊化，列條件與反證。
+    assertion_id: METHOD-AS-016
+  knowledge_refs:
+  - assertion_id: METHOD-AS-016
+    entry_id: KN-METHOD-016
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-0006
+  review_status: draft
+- rule_id: METHOD-RULE-017
+  description: 方法流程提示 METHOD-AS-017（METHOD-TEMPORAL）：方法筆記 17：應期條件：時間窗口需寫明層級、條件、反例與可觀察；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - big_limit
+  - annual
+  - monthly
+  reasoning_moves:
+  - 層級交叉
+  - 應期觸發
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+      - annual
+      - monthly
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：時間窗口需列明層級、觸發條件、反例與 falsifier，不作精確年份承諾。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 17
+    line_end: 17
+    quote: 應期條件：時間窗口需寫明層級、條件、反例與可觀察 falsifier，不作精確事件年份承諾。
+    assertion_id: METHOD-AS-017
+  knowledge_refs:
+  - assertion_id: METHOD-AS-017
+    entry_id: KN-METHOD-017
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-0007
+  review_status: draft
+- rule_id: METHOD-RULE-018
+  description: 方法流程提示 METHOD-AS-018（METHOD-TEMPORAL）：方法筆記 18：天地人盤：天盤、地盤、人盤的宮位差異需用 cha；只作 draft 流程檢查，不作固定預測。
+  topic: pan_variant
+  rule_kind: procedure
+  layer_scope:
+  - pan_variant
+  reasoning_moves:
+  - 層級交叉
+  - 對比排除
+  modality: 原則
+  condition:
+    all:
+    - fact: pan.type
+      op: exists
+      value: null
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：以盤別轉換與差異工具呈現天地人盤差別，不可假設宮位相同。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 18
+    line_end: 18
+    quote: 天地人盤：天盤、地盤、人盤的宮位差異需用 chart.transform/chart.diff 呈現，不可假設三盤相同。
+    assertion_id: METHOD-AS-018
+  knowledge_refs:
+  - assertion_id: METHOD-AS-018
+    entry_id: KN-METHOD-018
+    claim_ids:
+    - METHOD-METHOD-TEMPORAL-0008
+  review_status: draft
+- rule_id: METHOD-RULE-019
+  description: 方法流程提示 METHOD-AS-019（METHOD-PAN）：方法筆記 19：天盤：天盤以本命立極作基準，適合觀察長期結構與本；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 立極
+  - 取象語境
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: equals
+      value: natal
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：以天盤本命立極作長期結構基準，仍需多宮與多層交叉觀察。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 19
+    line_end: 19
+    quote: 天盤：天盤以本命立極作基準，適合觀察長期結構與本命傾向。
+    assertion_id: METHOD-AS-019
+  knowledge_refs:
+  - assertion_id: METHOD-AS-019
+    entry_id: KN-METHOD-019
+    claim_ids:
+    - METHOD-METHOD-PAN-0001
+  review_status: draft
+- rule_id: METHOD-RULE-020
+  description: 方法流程提示 METHOD-AS-020（METHOD-PAN）：方法筆記 20：地盤：地盤作為盤別差異觀察，需與天盤比較命宮與宮；只作 draft 流程檢查，不作固定預測。
+  topic: pan_variant
+  rule_kind: procedure
+  layer_scope:
+  - pan_variant
+  reasoning_moves:
+  - 對比排除
+  - 立極
+  modality: 原則
+  condition:
+    all:
+    - fact: pan.type
+      op: exists
+      value: null
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：地盤用作盤別差異比較，需與天盤對照且不可混淆為時間層。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 20
+    line_end: 20
+    quote: 地盤：地盤作為盤別差異觀察，需與天盤比較命宮與宮位變化，不混淆為時間層。
+    assertion_id: METHOD-AS-020
+  knowledge_refs:
+  - assertion_id: METHOD-AS-020
+    entry_id: KN-METHOD-020
+    claim_ids:
+    - METHOD-METHOD-PAN-0002
+  review_status: draft
+- rule_id: METHOD-RULE-021
+  description: 方法流程提示 METHOD-AS-021（METHOD-PAN）：方法筆記 21：人盤：人盤用於人際或視角差異的條件觀察，需明確標；只作 draft 流程檢查，不作固定預測。
+  topic: pan_variant
+  rule_kind: procedure
+  layer_scope:
+  - pan_variant
+  reasoning_moves:
+  - 對比排除
+  - 取象語境
+  modality: 原則
+  condition:
+    all:
+    - fact: pan.type
+      op: exists
+      value: null
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：人盤作視角差異條件觀察，需標明盤別、假設與不確定性。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 21
+    line_end: 21
+    quote: 人盤：人盤用於人際或視角差異的條件觀察，需明確標示盤別與不確定性。
+    assertion_id: METHOD-AS-021
+  knowledge_refs:
+  - assertion_id: METHOD-AS-021
+    entry_id: KN-METHOD-021
+    claim_ids:
+    - METHOD-METHOD-PAN-0003
+  review_status: draft
+- rule_id: METHOD-RULE-022
+  description: 方法流程提示 METHOD-AS-022（METHOD-BOUNDARY）：方法筆記 22：邊界：古說與流派差異只作歷史文本與條件參考，不作；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 取象語境
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: equals
+      value: natal
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：古說與流派差異只作研究參考，不作現代事實或專業建議。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 22
+    line_end: 22
+    quote: 邊界：古說與流派差異只作歷史文本與條件參考，不作現代事實、醫療法律財務感情建議。
+    assertion_id: METHOD-AS-022
+  knowledge_refs:
+  - assertion_id: METHOD-AS-022
+    entry_id: KN-METHOD-022
+    claim_ids:
+    - METHOD-METHOD-BOUNDARY-0001
+  review_status: draft
+- rule_id: METHOD-RULE-023
+  description: 方法流程提示 METHOD-AS-023（METHOD-BOUNDARY）：方法筆記 23：反證：每個 hypothesis 要列支持、反證；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 對比排除
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: equals
+      value: natal
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：每個 hypothesis 必須列支持、反證、falsifier、競爭可能與下一步查詢。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 23
+    line_end: 23
+    quote: 反證：每個 hypothesis 要列支持、反證、falsifier、競爭可能與下一步證據查詢。
+    assertion_id: METHOD-AS-023
+  knowledge_refs:
+  - assertion_id: METHOD-AS-023
+    entry_id: KN-METHOD-023
+    claim_ids:
+    - METHOD-METHOD-BOUNDARY-0002
+  review_status: draft
+- rule_id: METHOD-RULE-024
+  description: 方法流程提示 METHOD-AS-024（METHOD-BOUNDARY）：方法筆記 24：來源：引用古典文本時保留來源、版本、行號與 dr；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 取象語境
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: equals
+      value: natal
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：引用需保留來源、版本、行號與 draft 狀態，不可捏造原文或 citation。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 24
+    line_end: 24
+    quote: 來源：引用古典文本時保留來源、版本、行號與 draft 狀態，不捏造原文或 citation。
+    assertion_id: METHOD-AS-024
+  knowledge_refs:
+  - assertion_id: METHOD-AS-024
+    entry_id: KN-METHOD-024
+    claim_ids:
+    - METHOD-METHOD-BOUNDARY-0003
+  review_status: draft
+- rule_id: METHOD-RULE-025
+  description: 方法流程提示 METHOD-AS-025（METHOD-BOUNDARY）：方法筆記 25：公開邊界：所有新規則與方法筆記維持 draft，；只作 draft 流程檢查，不作固定預測。
+  topic: core_inference
+  rule_kind: procedure
+  layer_scope:
+  - natal
+  reasoning_moves:
+  - 取象語境
+  modality: 原則
+  condition:
+    all:
+    - fact: context.layer
+      op: equals
+      value: natal
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
+  conclusion:
+    summary: 方法步驟提示：所有新規則與筆記維持 draft，不作專家認證、準確率或固定宿命聲明。
+    tags:
+    - clean_room_method
+    - draft
+    - method_procedure
+    - method_rule
+  source:
+  - work: METHOD
+    line_start: 25
+    line_end: 25
+    quote: 公開邊界：所有新規則與方法筆記維持 draft，不作 expert-reviewed、accuracy、固定宿命或公開部署聲明。
+    assertion_id: METHOD-AS-025
+  knowledge_refs:
+  - assertion_id: METHOD-AS-025
+    entry_id: KN-METHOD-025
+    claim_ids:
+    - METHOD-METHOD-BOUNDARY-0004
+  review_status: draft

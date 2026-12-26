@@ -10,4 +10,5 @@ files:
 - entries/imported_combos.yaml
 - entries/imported_sihua_hints.yaml
 - entries/imported_quanshu.yaml
+- entries/imported_method.yaml
 summary: summary.json

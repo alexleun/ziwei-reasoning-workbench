@@ -38,13 +38,15 @@ real use requires BYO source import by you/your Agent.
   rubric/exercise/review, validate/benchmark.
 - `scripts/kb/clauses.py` — classical clause schema/validator/coverage/review packet
   over exact public-domain source quotes (`knowledge.search kind="clause"`).
+- `scripts/kb/compile_classical_rules.py` — deterministic compiler for draft
+  `classical_rules.yaml` (QUANSHU clauses) and `method_rules.yaml` (METHOD notes).
 - `scripts/kb/practice.py` — qualitative practice rubric and friction diagnostics
   (no accuracy/hit-rate/learned weights).
 - `scripts/inference/` — deterministic inference schema/facts/engine/traces.
 - `.opencode/skills/ziwei-reasoning-workbench/SKILL.md` — reasoning skill contract.
 - `scripts/kb/llm_consult.py` — LLM prompt mirroring the skill contract.
 - `docs/SPEC.md`, `docs/TOOL_CONTRACT.md` — clean-room specification and contract.
-- `docs/kb/` — clean schema + **project-authored draft baseline and expansions** + imported public-domain 《紫微斗數全書》 (89 sections / 2,085 claims / 459 chunked entries / 27 assertions from Wikisource; mixed-script source, public-domain notice preserved) + **classical clause decomposition layer** (190 draft clauses with exact quote/line anchors, condition/outcome/caveats and hash-bound review packet; all draft/needs_review) + synthetic demo cases; **BYO source import** (`python3 -m scripts.kb.import_source --input-file docs/kb/import.example.json`) for your own public-domain, own-authored or properly licensed material.
+- `docs/kb/` — clean schema + **project-authored draft baseline and expansions** + imported public-domain 《紫微斗數全書》 (89 sections / 2,085 claims / 459 chunked entries / 27 assertions from Wikisource; mixed-script source, public-domain notice preserved) + **classical clause decomposition layer** (190 draft clauses, 134 with executable conditions, exact quote/line anchors, condition/outcome/caveats and hash-bound review packet; all draft/needs_review) + original **METHOD** notes (25 draft entries/assertions) + **186 draft rules** (27 seed + 134 classical clause-derived + 25 method procedure rules; includes temporal/pan layer coverage) + synthetic demo cases; **BYO source import** (`python3 -m scripts.kb.import_source --input-file docs/kb/import.example.json`) for your own public-domain, own-authored or properly licensed material.
 - `docs/SAFETY.md`, `docs/PRIVACY.md`, `docs/PUBLIC_PREVIEW_CHECKLIST.md` — private review readiness docs (not a public deployment).
 - `docs/AGENT_ONBOARDING.md` — public-user/Agent workflow for BYO corpus import when no full corpus is bundled.
 - `tests/test_clean_workbench.py` — synthetic regression tests (no third-party corpus).
@@ -75,6 +77,7 @@ python3 -m scripts.kb.agent_tools chart.cast --input-json '{
   from third-party copyrighted works are included.
 - The included baseline and demo entries/assertions/rules are project-authored draft content and are not human-expert reviewed.
 - The imported public-domain 《紫微斗數全書》 text and its 190 draft clause decompositions preserve Wikisource attribution/revision/licence metadata; all clauses remain draft/needs_review until owner/human review, and archaic/fatalistic source wording is historical material, not advice or fixed prediction.
+- Derived `classical_rules.yaml`/`method_rules.yaml` and `METHOD` notes are original draft clean-room content (no Wang Tingzhi or other copyrighted text); temporal/pan rules are thin draft coverage, not expert-reviewed Zhongzhou-school parity.
 - The traditional calculation ruleset is a structured functional ruleset with
   generic descriptions and no third-party source text.
 - Cloning does not include a complete corpus. To use your own source material, follow

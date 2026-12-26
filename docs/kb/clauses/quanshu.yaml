@@ -1552,7 +1552,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 紫微原屬土，官祿宮主星，有相為有用，無相為孤君，諸宮皆降福，逢凶福自申，
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 紫微
   outcome_text: 紫微原屬土，官祿宮主星，有相為有用，無相為孤君，諸宮皆降福，逢凶福自申，
   outcome_tags:
   - batch1_star_qa
@@ -1592,7 +1596,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 三方有吉拱，方作貴人評，若還無輔弼，諸惡共飲凌，帝為無道主，考究要知因，
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 紫微
   outcome_text: 三方有吉拱，方作貴人評，若還無輔弼，諸惡共飲凌，帝為無道主，考究要知因，
   outcome_tags:
   - batch1_star_qa
@@ -1636,7 +1644,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 以左輔右弼為相，以天相昌曲為從，以魁鉞為傳令，以日月為分司，以祿馬為掌爵之司，以天府為帑藏之主，身命逢之，不勝其吉。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 紫微
   outcome_text: 以左輔右弼為相，以天相昌曲為從，以魁鉞為傳令，以日月為分司，以祿馬為掌爵之司，以天府為帑藏之主，身命逢之，不勝其吉。
   outcome_tags:
   - batch1_star_qa
@@ -1724,7 +1736,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 天梁星同位，定作道與僧，女人若逢此，性巧必淫奔，天同與昌曲，聚拱主華榮
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 天機
   outcome_text: 天梁星同位，定作道與僧，女人若逢此，性巧必淫奔，天同與昌曲，聚拱主華榮
   outcome_tags:
   - batch1_star_qa
@@ -1764,7 +1780,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 定數於人命之中，若逢吉聚則為富貴，若逢沖殺亦必好善。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 天機
   outcome_text: 定數於人命之中，若逢吉聚則為富貴，若逢沖殺亦必好善。
   outcome_tags:
   - batch1_star_qa
@@ -1852,7 +1872,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 若與太陰會，驟發貴無倫，有輝照身命，平步入金門，巨門不相犯，升殿承君恩，
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 太陽
   outcome_text: 若與太陰會，驟發貴無倫，有輝照身命，平步入金門，巨門不相犯，升殿承君恩，
   outcome_tags:
   - batch1_star_qa
@@ -1892,7 +1916,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 偏垣逢暗度，貧賤不可言，男人必克父，女命夫不全，火鈴逢若定，羊陀眼目昏，
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 太陽
   outcome_text: 偏垣逢暗度，貧賤不可言，男人必克父，女命夫不全，火鈴逢若定，羊陀眼目昏，
   outcome_tags:
   - batch1_star_qa
@@ -1978,7 +2006,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 若陷囚會於震宮，必為破主淹留之舉。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 武曲
   outcome_text: 若陷囚會於震宮，必為破主淹留之舉。
   outcome_tags:
   - batch1_star_qa
@@ -2023,7 +2055,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 與太陰以互權，天府、天相為佐貳之星，財帛田宅為專司之所。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 武曲
   outcome_text: 與太陰以互權，天府、天相為佐貳之星，財帛田宅為專司之所。
   outcome_tags:
   - batch1_star_qa
@@ -2110,7 +2146,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 希夷先生曰：天同南斗益算保生之星，化祿為善，逢吉為祥，身命值之，主為人謙遜，稟性溫和。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 天同
   outcome_text: 希夷先生曰：天同南斗益算保生之星，化祿為善，逢吉為祥，身命值之，主為人謙遜，稟性溫和。
   outcome_tags:
   - batch1_star_qa
@@ -2199,7 +2239,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 只宜官祿身命之位，遇吉福映，逢凶則不慈。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 廉貞
   outcome_text: 只宜官祿身命之位，遇吉福映，逢凶則不慈。
   outcome_tags:
   - batch1_star_qa
@@ -2286,7 +2330,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 又曰：此星不論諸宮皆吉，女命得之清正機巧，旺夫益子，雖見沖破，亦以善論，僧道宜之有師號。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 天府
   outcome_text: 又曰：此星不論諸宮皆吉，女命得之清正機巧，旺夫益子，雖見沖破，亦以善論，僧道宜之有師號。
   outcome_tags:
   - batch1_star_qa
@@ -2373,7 +2421,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 嫌巨曜以來纏，怕羊陀以同度，廉囚相犯，七殺相沖，恐非得意之垣，定作傷殘之論。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 太陰
   outcome_text: 嫌巨曜以來纏，怕羊陀以同度，廉囚相犯，七殺相沖，恐非得意之垣，定作傷殘之論。
   outcome_tags:
   - batch1_star_qa
@@ -2462,7 +2514,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 惟會火鈴能富貴，美在財帛與武曲太陰同，終非所自發，則為淫佚。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 貪狼
   outcome_text: 惟會火鈴能富貴，美在財帛與武曲太陰同，終非所自發，則為淫佚。
   outcome_tags:
   - batch1_star_qa
@@ -2549,7 +2605,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 會太陽則吉凶相半，逢七殺則主殺傷。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 巨門
   outcome_text: 會太陽則吉凶相半，逢七殺則主殺傷。
   outcome_tags:
   - batch1_star_qa
@@ -2635,7 +2695,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 天相原屬水，化印主官祿，身命二宮逢，定主多財福，形體又肥滿，語言不輕瀆，
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 天相
   outcome_text: 天相原屬水，化印主官祿，身命二宮逢，定主多財福，形體又肥滿，語言不輕瀆，
   outcome_tags:
   - batch1_star_qa
@@ -2725,7 +2789,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 巨門若相會，勞碌歷艱辛，若逢天機照，僧道享山林，二星在辰戌，福壽不須論。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 天梁
   outcome_text: 巨門若相會，勞碌歷艱辛，若逢天機照，僧道享山林，二星在辰戌，福壽不須論。
   outcome_tags:
   - batch1_star_qa
@@ -2810,7 +2878,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 殺居陷地不堪言，凶禍猶如抱虎眠，若是殺強無制伏，少年惡死到黃泉。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 七殺
   outcome_text: 殺居陷地不堪言，凶禍猶如抱虎眠，若是殺強無制伏，少年惡死到黃泉。
   outcome_tags:
   - batch1_star_qa
@@ -2895,7 +2967,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 虐視六親如寇讎，處骨肉無仁義，惟六癸六甲生人合格主富貴。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 破軍
   outcome_text: 虐視六親如寇讎，處骨肉無仁義，惟六癸六甲生人合格主富貴。
   outcome_tags:
   - batch1_star_qa
@@ -3026,7 +3102,15 @@ clauses:
     layer_scope:
     - annual
   condition_text: 南北昌曲星，数中推第一，身命最为佳，诸吉恐非吉，得居人命上，桃花浪三汲，
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - annual
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 南北昌曲星，数中推第一，身命最为佳，诸吉恐非吉，得居人命上，桃花浪三汲，
   outcome_tags:
   - auxiliary_or_sihua_qa
@@ -3287,7 +3371,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 女人吉凑作命妇，二限逢之，内外威严，杀凑平常。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.direct_sihua.化祿
+      op: exists
+      value: null
   outcome_text: 女人吉凑作命妇，二限逢之，内外威严，杀凑平常。
   outcome_tags:
   - auxiliary_or_sihua_qa
@@ -3327,7 +3415,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 科权相逢必定文章冠世，人皆钦仰。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.direct_sihua.化權
+      op: exists
+      value: null
   outcome_text: 科权相逢必定文章冠世，人皆钦仰。
   outcome_tags:
   - auxiliary_or_sihua_qa
@@ -3367,7 +3459,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 希夷先生答曰：科星上界应试，主掌文墨之星。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.direct_sihua.化科
+      op: exists
+      value: null
   outcome_text: 希夷先生答曰：科星上界应试，主掌文墨之星。
   outcome_tags:
   - auxiliary_or_sihua_qa
@@ -3407,7 +3503,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 如会紫府、昌曲、左右、科权禄，与忌同宫又兼四杀共处，即发财亦不佳，功名亦不成就。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.direct_sihua.化忌
+      op: exists
+      value: null
   outcome_text: 如会紫府、昌曲、左右、科权禄，与忌同宫又兼四杀共处，即发财亦不佳，功名亦不成就。
   outcome_tags:
   - auxiliary_or_sihua_qa
@@ -3447,7 +3547,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 如单逢四杀、耗使、劫空，主奔波带疾。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.{palace}.direct_sihua.化忌
+      op: exists
+      value: null
   outcome_text: 如单逢四杀、耗使、劫空，主奔波带疾。
   outcome_tags:
   - auxiliary_or_sihua_qa
@@ -4592,7 +4696,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 天机庙旺有二人，与巨门同二人，陷地，相背不一心，天梁同二人，太阴同二三人，见羊陀火铃虽有而克害。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.兄弟宮.stars
+      op: not_empty
+      value: null
   outcome_text: 天机庙旺有二人，与巨门同二人，陷地，相背不一心，天梁同二人，太阴同二三人，见羊陀火铃虽有而克害。
   outcome_tags:
   - batch2_palaces
@@ -4636,7 +4744,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 天同入庙四五人，天梁同二三人，巨门同无杀三人，太阴同四五人，陷地，只二人，见羊陀火铃空劫忌，少宜分居不和。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.兄弟宮.stars
+      op: not_empty
+      value: null
   outcome_text: 天同入庙四五人，天梁同二三人，巨门同无杀三人，太阴同四五人，陷地，只二人，见羊陀火铃空劫忌，少宜分居不和。
   outcome_tags:
   - batch2_palaces
@@ -4679,7 +4791,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 太阴入庙兄弟五人，太阳同亦五六人，天机同二人，科权同四五人，见羊陀火铃空劫减半，且克宜分居相背。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.兄弟宮.stars
+      op: not_empty
+      value: null
   outcome_text: 太阴入庙兄弟五人，太阳同亦五六人，天机同二人，科权同四五人，见羊陀火铃空劫减半，且克宜分居相背。
   outcome_tags:
   - batch2_palaces
@@ -4723,7 +4839,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 巨门庙旺二人，陷地，各胞有，宜分居，太阳同加左右昌曲有三人，天机同有二人，更乖违不一心，天同二三人，加羊陀火铃空劫孤克。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.兄弟宮.stars
+      op: not_empty
+      value: null
   outcome_text: 巨门庙旺二人，陷地，各胞有，宜分居，太阳同加左右昌曲有三人，天机同有二人，更乖违不一心，天同二三人，加羊陀火铃空劫孤克。
   outcome_tags:
   - batch2_palaces
@@ -4816,7 +4936,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 武曲背克宜迟娶，同年夫妇也相当，加吉星因妻得财，凶娶因妻去产，贪狼同招迟无刑七杀同克二三妻，加羊陀火铃空劫更克。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.夫妻宮.stars
+      op: not_empty
+      value: null
   outcome_text: 武曲背克宜迟娶，同年夫妇也相当，加吉星因妻得财，凶娶因妻去产，贪狼同招迟无刑七杀同克二三妻，加羊陀火铃空劫更克。
   outcome_tags:
   - batch2_palaces
@@ -4860,7 +4984,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 太阴入庙男女皆贵美夫妇，加昌曲极美，加羊陀火铃空劫耗忌，不克主生离，太阳同谐老，夫同同内助，天机同美好宜少年。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.夫妻宮.stars
+      op: not_empty
+      value: null
   outcome_text: 太阴入庙男女皆贵美夫妇，加昌曲极美，加羊陀火铃空劫耗忌，不克主生离，太阳同谐老，夫同同内助，天机同美好宜少年。
   outcome_tags:
   - batch2_palaces
@@ -4904,7 +5032,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 巨门宜年长定克欠和，太阳同无四杀加谐老，天机同内助美貌，天同同性聪之妻并头，加羊陀火铃空劫定克二妻或主生离。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.夫妻宮.stars
+      op: not_empty
+      value: null
   outcome_text: 巨门宜年长定克欠和，太阳同无四杀加谐老，天机同内助美貌，天同同性聪之妻并头，加羊陀火铃空劫定克二妻或主生离。
   outcome_tags:
   - batch2_palaces
@@ -4944,7 +5076,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 斗君过度在妻宫逢吉星妻妾美无灾克，逢恶星妻妾有灾厄，又看人本命妻宫若克妻者的主其年刑伤妻妾，若不克者可断其年有灾。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.夫妻宮.stars
+      op: not_empty
+      value: null
   outcome_text: 斗君过度在妻宫逢吉星妻妾美无灾克，逢恶星妻妾有灾厄，又看人本命妻宫若克妻者的主其年刑伤妻妾，若不克者可断其年有灾。
   outcome_tags:
   - batch2_palaces
@@ -5040,7 +5176,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 廉贞一人，天府同主贵子三人，若贪狼破军七杀同主孤，再加羊陀火铃空劫全无，天相同有二子。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.子女宮.stars
+      op: not_empty
+      value: null
   outcome_text: 廉贞一人，天府同主贵子三人，若贪狼破军七杀同主孤，再加羊陀火铃空劫全无，天相同有二子。
   outcome_tags:
   - batch2_palaces
@@ -5083,7 +5223,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 巨门入庙二入，先难后易，太阳同居一二子易养，加羊陀火铃子少，天机同一人，有吉星同二人加空劫全无。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.子女宮.stars
+      op: not_empty
+      value: null
   outcome_text: 巨门入庙二入，先难后易，太阳同居一二子易养，加羊陀火铃子少，天机同一人，有吉星同二人加空劫全无。
   outcome_tags:
   - batch2_palaces
@@ -5126,7 +5270,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 天梁庙旺二人，加羊陀火铃空劫早克，天同同加昌曲左右吉星有三人，天机同有二人，加羊陀火铃空劫全无。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.子女宮.stars
+      op: not_empty
+      value: null
   outcome_text: 天梁庙旺二人，加羊陀火铃空劫早克，天同同加昌曲左右吉星有三人，天机同有二人，加羊陀火铃空劫全无。
   outcome_tags:
   - batch2_palaces
@@ -5166,7 +5314,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 羊陀陷宫孤单，加吉星庙旺有一人，如对宫有吉星多无杀冲，亦有三四人，见耗杀忌，在本宫绝嗣。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.子女宮.stars
+      op: not_empty
+      value: null
   outcome_text: 羊陀陷宫孤单，加吉星庙旺有一人，如对宫有吉星多无杀冲，亦有三四人，见耗杀忌，在本宫绝嗣。
   outcome_tags:
   - batch2_palaces
@@ -5259,7 +5411,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 太阳入庙丰足，陷宫劳碌不遂，太阴同加左右吉星发财不小，禄存同操心得财玫大富，巨门同早年成败中未充盈。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.財帛宮.stars
+      op: not_empty
+      value: null
   outcome_text: 太阳入庙丰足，陷宫劳碌不遂，太阴同加左右吉星发财不小，禄存同操心得财玫大富，巨门同早年成败中未充盈。
   outcome_tags:
   - batch2_palaces
@@ -5302,7 +5458,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 武曲丰足化吉有巨万家资，无吉加闹中进财，破军同东来西去先无后有，天相同财帛丰盈，遇贵生财成家，
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.財帛宮.stars
+      op: not_empty
+      value: null
   outcome_text: 武曲丰足化吉有巨万家资，无吉加闹中进财，破军同东来西去先无后有，天相同财帛丰盈，遇贵生财成家，
   outcome_tags:
   - batch2_palaces
@@ -5347,7 +5507,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 太阴入庙富足仓箱，陷宫成败不聚，太阳同先少后多，天机同白手生财成家，天同同财旺生身，禄存兼左右同主大富。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.財帛宮.stars
+      op: not_empty
+      value: null
   outcome_text: 太阴入庙富足仓箱，陷宫成败不聚，太阳同先少后多，天机同白手生财成家，天同同财旺生身，禄存兼左右同主大富。
   outcome_tags:
   - batch2_palaces
@@ -5390,7 +5554,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 太阳同入庙守见成家计，天机同财气生身，所作不一，天同同白手成家，九流人吉，加羊陀火铃空劫破财多端。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.財帛宮.stars
+      op: not_empty
+      value: null
   outcome_text: 太阳同入庙守见成家计，天机同财气生身，所作不一，天同同白手成家，九流人吉，加羊陀火铃空劫破财多端。
   outcome_tags:
   - batch2_palaces
@@ -5483,7 +5651,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 武曲襁褓灾迍手足头面有伤，羊陀同一生常有灾，天相同招暗疾，七杀同血疾，贪狼同庙旺无疾，陷地加四杀，眼手足疾痔疾疯疮。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.疾厄宮.stars
+      op: not_empty
+      value: null
   outcome_text: 武曲襁褓灾迍手足头面有伤，羊陀同一生常有灾，天相同招暗疾，七杀同血疾，贪狼同庙旺无疾，陷地加四杀，眼手足疾痔疾疯疮。
   outcome_tags:
   - batch2_palaces
@@ -5528,7 +5700,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 廉贞襁褓灾疮腰足之疾，入庙加吉和平，遇贪狼同，陷地眼疾灾多，七杀破军天府同灾少。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.疾厄宮.stars
+      op: not_empty
+      value: null
   outcome_text: 廉贞襁褓灾疮腰足之疾，入庙加吉和平，遇贪狼同，陷地眼疾灾多，七杀破军天府同灾少。
   outcome_tags:
   - batch2_palaces
@@ -5570,7 +5746,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 若太阳同加吉美一生灾少，羊陀火铃眼目疾，加空劫有疯疾，天同同加羊陀，陷宫主加症同火铃多灾。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.疾厄宮.stars
+      op: not_empty
+      value: null
   outcome_text: 若太阳同加吉美一生灾少，羊陀火铃眼目疾，加空劫有疯疾，天同同加羊陀，陷宫主加症同火铃多灾。
   outcome_tags:
   - batch2_palaces
@@ -5613,7 +5793,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 巨门少年脓血之厄，太阳同有头疯疽，天同同下部主有疯症，加羊火酒免之疾，加忌有耳目之忧。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.疾厄宮.stars
+      op: not_empty
+      value: null
   outcome_text: 巨门少年脓血之厄，太阳同有头疯疽，天同同下部主有疯症，加羊火酒免之疾，加忌有耳目之忧。
   outcome_tags:
   - batch2_palaces
@@ -5706,7 +5890,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 武曲闹忙中进少不宜静守，贪狼同作巨商，七杀破军同身心不得静守，加羊陀火铃在外招是非。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.遷移宮.stars
+      op: not_empty
+      value: null
   outcome_text: 武曲闹忙中进少不宜静守，贪狼同作巨商，七杀破军同身心不得静守，加羊陀火铃在外招是非。
   outcome_tags:
   - batch2_palaces
@@ -5750,7 +5938,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 廉贞出外通达近贵，在家日少，贪狼同闹中立脚，七杀同在外广招财，天相同动中则吉，加羊陀并三方有凶杀死于外道。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.遷移宮.stars
+      op: not_empty
+      value: null
   outcome_text: 廉贞出外通达近贵，在家日少，贪狼同闹中立脚，七杀同在外广招财，天相同动中则吉，加羊陀并三方有凶杀死于外道。
   outcome_tags:
   - batch2_palaces
@@ -5793,7 +5985,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 贪狼独守在外劳碌，闹中横进财，廉贞同加四杀，在外艰难，武曲同作巨商，加羊陀火铃空劫耗杀流年遭兵劫掠。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.遷移宮.stars
+      op: not_empty
+      value: null
   outcome_text: 贪狼独守在外劳碌，闹中横进财，廉贞同加四杀，在外艰难，武曲同作巨商，加羊陀火铃空劫耗杀流年遭兵劫掠。
   outcome_tags:
   - batch2_palaces
@@ -5837,7 +6033,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 七杀在外日多，在家日少，武曲同动中则吉，廉贞同在外生财，紫微同在外多遂志，加羊陀火铃空劫又操心不宁或流荡天涯。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.遷移宮.stars
+      op: not_empty
+      value: null
   outcome_text: 七杀在外日多，在家日少，武曲同动中则吉，廉贞同在外生财，紫微同在外多遂志，加羊陀火铃空劫又操心不宁或流荡天涯。
   outcome_tags:
   - batch2_palaces
@@ -5931,7 +6131,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 天机入庙得力，陷空怨主，天梁同晚招，太阴同欠力，巨门加吉星有奴婢，加擎陀火铃空劫全难。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.交友宮.stars
+      op: not_empty
+      value: null
   outcome_text: 天机入庙得力，陷空怨主，天梁同晚招，太阴同欠力，巨门加吉星有奴婢，加擎陀火铃空劫全难。
   outcome_tags:
   - batch2_palaces
@@ -5977,7 +6181,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 武曲旺宫不少，一呼百诺，天府同多奴多婢，破军同招怨，会走，末年有招，天相同得力，七杀同，背主，贪狼同欠力。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.交友宮.stars
+      op: not_empty
+      value: null
   outcome_text: 武曲旺宫不少，一呼百诺，天府同多奴多婢，破军同招怨，会走，末年有招，天相同得力，七杀同，背主，贪狼同欠力。
   outcome_tags:
   - batch2_palaces
@@ -6021,7 +6229,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 天同得力旺相，巨门先难后易，太阴同得力，天梁同助主，加羊陀火铃有背主之奴，若见空劫怨主会走。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.交友宮.stars
+      op: not_empty
+      value: null
   outcome_text: 天同得力旺相，巨门先难后易，太阴同得力，天梁同助主，加羊陀火铃有背主之奴，若见空劫怨主会走。
   outcome_tags:
   - batch2_palaces
@@ -6065,7 +6277,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 廉贞陷地奴背主，晚年方招得，入庙一呼百诺，贪狼同欠力，七杀同背主，天同同多奴多婢，加羊陀火铃不旺，会走。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.交友宮.stars
+      op: not_empty
+      value: null
   outcome_text: 廉贞陷地奴背主，晚年方招得，入庙一呼百诺，贪狼同欠力，七杀同背主，天同同多奴多婢，加羊陀火铃不旺，会走。
   outcome_tags:
   - batch2_palaces
@@ -6158,7 +6374,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 天机入庙权贵，会文曲为良巨，见羊陀火铃方宜，天梁同文武之材，太阴同名振边夷，陷宫退官失职，吏员立脚。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.事業宮.stars
+      op: not_empty
+      value: null
   outcome_text: 天机入庙权贵，会文曲为良巨，见羊陀火铃方宜，天梁同文武之材，太阴同名振边夷，陷宫退官失职，吏员立脚。
   outcome_tags:
   - batch2_palaces
@@ -6201,7 +6421,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 武曲入庙与昌曲左右同宫，武职峥嵘，常人发福，会科权禄为财富之官，贪狼同为贪污之官，破军同军旅内出身，
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.事業宮.stars
+      op: not_empty
+      value: null
   outcome_text: 武曲入庙与昌曲左右同宫，武职峥嵘，常人发福，会科权禄为财富之官，贪狼同为贪污之官，破军同军旅内出身，
   outcome_tags:
   - batch2_palaces
@@ -6245,7 +6469,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 天同入庙文武皆宜，无羊陀火铃吉，巨门同先小后大，太阳昌曲科权禄吉美天姿，同权贵太阴同，陷宫胥更论。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.事業宮.stars
+      op: not_empty
+      value: null
   outcome_text: 天同入庙文武皆宜，无羊陀火铃吉，巨门同先小后大，太阳昌曲科权禄吉美天姿，同权贵太阴同，陷宫胥更论。
   outcome_tags:
   - batch2_palaces
@@ -6289,7 +6517,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 太阴入庙多贵，陷地气高横破难显达，会太阳昌曲左右三品之贵，天同同文武皆宜，天机同闹中进身吏员立脚。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.事業宮.stars
+      op: not_empty
+      value: null
   outcome_text: 太阴入庙多贵，陷地气高横破难显达，会太阳昌曲左右三品之贵，天同同文武皆宜，天机同闹中进身吏员立脚。
   outcome_tags:
   - batch2_palaces
@@ -6381,7 +6613,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 太阳入庙得祖业，初旺未平，太阴同加吉星田多，巨门同在寅宫旺盛，在申宫退祖，不为无田产，陷地逢羊陀火铃空劫全无。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.田宅宮.stars
+      op: not_empty
+      value: null
   outcome_text: 太阳入庙得祖业，初旺未平，太阴同加吉星田多，巨门同在寅宫旺盛，在申宫退祖，不为无田产，陷地逢羊陀火铃空劫全无。
   outcome_tags:
   - batch2_palaces
@@ -6426,7 +6662,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 天相同先见破后方有，七杀同心不欲，天府同守见成家业，贪狼同晚置，见火铃星同极美，田产茂盛，同空劫有进有退。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.田宅宮.stars
+      op: not_empty
+      value: null
   outcome_text: 天相同先见破后方有，七杀同心不欲，天府同守见成家业，贪狼同晚置，见火铃星同极美，田产茂盛，同空劫有进有退。
   outcome_tags:
   - batch2_palaces
@@ -6470,7 +6710,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 太阴入庙田多，陷地加忌及羊陀火铃空劫田全无，天机同自创置，天同同白手自置，同左右权禄及禄存主多田产。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.田宅宮.stars
+      op: not_empty
+      value: null
   outcome_text: 太阴入庙田多，陷地加忌及羊陀火铃空劫田全无，天机同自创置，天同同白手自置，同左右权禄及禄存主多田产。
   outcome_tags:
   - batch2_palaces
@@ -6513,7 +6757,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 破军在子午宫守祖业荣昌，但见有进退，加羊陀火铃退祖田少，紫微同有见成家业，廉贞同先破后有置，耗忌全无。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.田宅宮.stars
+      op: not_empty
+      value: null
   outcome_text: 破军在子午宫守祖业荣昌，但见有进退，加羊陀火铃退祖田少，紫微同有见成家业，廉贞同先破后有置，耗忌全无。
   outcome_tags:
   - batch2_palaces
@@ -6607,7 +6855,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 天机先劳后逸，巨门同劳力欠安，天梁同享福，太阴同主快乐，加羊陀火铃空劫奔走不得宁静。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.福德宮.stars
+      op: not_empty
+      value: null
   outcome_text: 天机先劳后逸，巨门同劳力欠安，天梁同享福，太阴同主快乐，加羊陀火铃空劫奔走不得宁静。
   outcome_tags:
   - batch2_palaces
@@ -6651,7 +6903,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 廉贞独守忙中生福，天相同有福有寿，天府同安乐无忧，破军同不守静，劳心费力，再加羊陀火铃劳苦终身，末年如意。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.福德宮.stars
+      op: not_empty
+      value: null
   outcome_text: 廉贞独守忙中生福，天相同有福有寿，天府同安乐无忧，破军同不守静，劳心费力，再加羊陀火铃劳苦终身，末年如意。
   outcome_tags:
   - batch2_palaces
@@ -6695,7 +6951,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 太阴入庙享福快乐，太阳同极美，僧道亦清洁享福，天机同心忙，天同同安静无忧，加羊陀火铃空劫，有忧有喜，不得安静。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.福德宮.stars
+      op: not_empty
+      value: null
   outcome_text: 太阴入庙享福快乐，太阳同极美，僧道亦清洁享福，天机同心忙，天同同安静无忧，加羊陀火铃空劫，有忧有喜，不得安静。
   outcome_tags:
   - batch2_palaces
@@ -6739,7 +6999,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 天相安逸享福有寿，紫微同快乐，天机同忙中吉，太阳同福寿双全加羊陀火铃空劫不得心静。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.福德宮.stars
+      op: not_empty
+      value: null
   outcome_text: 天相安逸享福有寿，紫微同快乐，天机同忙中吉，太阳同福寿双全加羊陀火铃空劫不得心静。
   outcome_tags:
   - batch2_palaces
@@ -6833,7 +7097,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 廉贞难为父母，祖重拜，贪狼同早刑，七杀孤克，天府同免刑，破军同早刑，加羊陀火铃空劫，父母不周全。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.父母宮.stars
+      op: not_empty
+      value: null
   outcome_text: 廉贞难为父母，祖重拜，贪狼同早刑，七杀孤克，天府同免刑，破军同早刑，加羊陀火铃空劫，父母不周全。
   outcome_tags:
   - batch2_palaces
@@ -6877,7 +7145,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 天府父母双全，紫微同亦无刑，廉贞武曲同，在庙旺无刑，加羊陀火铃空劫主伤。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.父母宮.stars
+      op: not_empty
+      value: null
   outcome_text: 天府父母双全，紫微同亦无刑，廉贞武曲同，在庙旺无刑，加羊陀火铃空劫主伤。
   outcome_tags:
   - batch2_palaces
@@ -6921,7 +7193,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 七杀克早离祖，六亲骨肉孤独，武曲同亦刑，廉贞同刑早，紫微同加吉星无刑，加羊陀火铃空劫，父母不周全。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.父母宮.stars
+      op: not_empty
+      value: null
   outcome_text: 七杀克早离祖，六亲骨肉孤独，武曲同亦刑，廉贞同刑早，紫微同加吉星无刑，加羊陀火铃空劫，父母不周全。
   outcome_tags:
   - batch2_palaces
@@ -6962,7 +7238,11 @@ clauses:
     layer_scope:
     - natal
   condition_text: 陀罗幼年刑伤，会日月重重退祖，二姓安居，加吉星入赘过房，或重拜二姓延生。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: palace.父母宮.stars
+      op: not_empty
+      value: null
   outcome_text: 陀罗幼年刑伤，会日月重重退祖，二姓安居，加吉星入赘过房，或重拜二姓延生。
   outcome_tags:
   - batch2_palaces
@@ -7003,7 +7283,15 @@ clauses:
     layer_scope:
     - big_limit
   condition_text: 如宫分星缠全吉庙旺得地，无擎羊陀罗火铃空劫者，主十年安静，人财全美。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 如宫分星缠全吉庙旺得地，无擎羊陀罗火铃空劫者，主十年安静，人财全美。
   outcome_tags:
   - batch3_temporal
@@ -7044,7 +7332,15 @@ clauses:
     layer_scope:
     - big_limit
   condition_text: 如宫分星缠陷地，值擎羊陀罗火铃空劫忌，又加流年恶杀凑合，及小限巡逢凶杀，则官灾死亡立见。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 如宫分星缠陷地，值擎羊陀罗火铃空劫忌，又加流年恶杀凑合，及小限巡逢凶杀，则官灾死亡立见。
   outcome_tags:
   - batch3_temporal
@@ -7089,7 +7385,15 @@ clauses:
     layer_scope:
     - big_limit
   condition_text: 凡行至寅申巳亥子午宫，遇紫微天府天同太阳太阴昌曲禄存禄主吉星，主人财兴旺，添丁进口之庆。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 凡行至寅申巳亥子午宫，遇紫微天府天同太阳太阴昌曲禄存禄主吉星，主人财兴旺，添丁进口之庆。
   outcome_tags:
   - batch3_temporal
@@ -7130,7 +7434,15 @@ clauses:
     layer_scope:
     - big_limit
   condition_text: 行至辰戍丑未卯酉，遇恶杀廉贞天使羊陀火铃空劫忌星，主人酒色荒迷，贫乏死生。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 行至辰戍丑未卯酉，遇恶杀廉贞天使羊陀火铃空劫忌星，主人酒色荒迷，贫乏死生。
   outcome_tags:
   - batch3_temporal
@@ -7169,7 +7481,15 @@ clauses:
     layer_scope:
     - big_limit
   condition_text: 遇左右昌曲，仕宦迁官加职，士民生子发财，妇人喜事，僧道亦利，商贾得益。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 遇左右昌曲，仕宦迁官加职，士民生子发财，妇人喜事，僧道亦利，商贾得益。
   outcome_tags:
   - batch3_temporal
@@ -7214,7 +7534,15 @@ clauses:
     layer_scope:
     - big_limit
   condition_text: 凡大小二限及太岁，怕行天伤天使夹地，怕行天空地劫之地，怕行擎羊陀罗之地，及羊陀冲照，怕脱凶限，怕逢凶限，又怕伤使劫空羊陀并夹岁限。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 凡大小二限及太岁，怕行天伤天使夹地，怕行天空地劫之地，怕行擎羊陀罗之地，及羊陀冲照，怕脱凶限，怕逢凶限，又怕伤使劫空羊陀并夹岁限。
   outcome_tags:
   - batch3_temporal
@@ -7253,7 +7581,15 @@ clauses:
     layer_scope:
     - big_limit
   condition_text: 更须看月值恶杀，日值恶杀，加凑大小岁月日时五者参详吉凶推断。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 更须看月值恶杀，日值恶杀，加凑大小岁月日时五者参详吉凶推断。
   outcome_tags:
   - batch3_temporal
@@ -7295,7 +7631,15 @@ clauses:
     layer_scope:
     - big_limit
   condition_text: 太岁行至奏书将军直符天使天伤羊陀火铃空劫忌星，逢一二位，主人离财散，疾病哭泣之兆。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 太岁行至奏书将军直符天使天伤羊陀火铃空劫忌星，逢一二位，主人离财散，疾病哭泣之兆。
   outcome_tags:
   - batch3_temporal
@@ -7335,7 +7679,16 @@ clauses:
     - big_limit
     - annual
   condition_text: 须详大限独守吉凶何如，小限独守吉凶何如，太岁独守吉凶何如。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+      - annual
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 须详大限独守吉凶何如，小限独守吉凶何如，太岁独守吉凶何如。
   outcome_tags:
   - batch3_temporal
@@ -7375,7 +7728,16 @@ clauses:
     - big_limit
     - annual
   condition_text: 又看大限与小限相逢吉凶何如，大限逢太岁吉凶何如，小限逢太岁吉凶何如，祸福所定。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+      - annual
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 又看大限与小限相逢吉凶何如，大限逢太岁吉凶何如，小限逢太岁吉凶何如，祸福所定。
   outcome_tags:
   - batch3_temporal
@@ -7415,7 +7777,16 @@ clauses:
     - big_limit
     - annual
   condition_text: 原文泛論（非明確條件句）；原文見 quote。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+      - annual
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 阳男阴女南斗为福。
   outcome_tags:
   - batch3_temporal
@@ -7455,7 +7826,16 @@ clauses:
     - big_limit
     - annual
   condition_text: 原文泛論（非明確條件句）；原文見 quote。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+      - annual
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 北斗诸星吉凶，大限断上五年应?
   outcome_tags:
   - batch3_temporal
@@ -7495,7 +7875,16 @@ clauses:
     - big_limit
     - annual
   condition_text: 原文泛論（非明確條件句）；原文見 quote。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+      - annual
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 南斗诸星吉凶，大限断下五年应，小限断下半年应。
   outcome_tags:
   - batch3_temporal
@@ -7535,7 +7924,15 @@ clauses:
     layer_scope:
     - annual
   condition_text: 凡太岁看三方对照星辰吉凶何如以定祸福，太岁在命宫行者祸福尤紧。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - annual
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 凡太岁看三方对照星辰吉凶何如以定祸福，太岁在命宫行者祸福尤紧。
   outcome_tags:
   - batch3_temporal
@@ -7575,7 +7972,16 @@ clauses:
     - big_limit
     - annual
   condition_text: 假如有人大小二限及太岁到凶陷地，有延过寿去不死者，乃是其人曾行阴腾，平日利物济人，反身修德，以作善降福，虽凶不害。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+      - annual
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 假如有人大小二限及太岁到凶陷地，有延过寿去不死者，乃是其人曾行阴腾，平日利物济人，反身修德，以作善降福，虽凶不害。
   outcome_tags:
   - batch3_temporal
@@ -7615,7 +8021,15 @@ clauses:
     layer_scope:
     - annual
   condition_text: 如遇羊陀，流年亦庚禄居申，流羊在酉，流陀在未，是命在卯宫原有酉宫擎羊冲合，流年又遇流羊流陀，谓之羊陀迭并。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - annual
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 如遇羊陀，流年亦庚禄居申，流羊在酉，流陀在未，是命在卯宫原有酉宫擎羊冲合，流年又遇流羊流陀，谓之羊陀迭并。
   outcome_tags:
   - batch3_temporal
@@ -7656,7 +8070,15 @@ clauses:
     layer_scope:
     - annual
   condition_text: 如命中三合原有七杀守照，而流年又遇流羊流陀冲照凶，七杀重逢二者为祸最毒，入庙灾晦减轻，如陷地逢忌及卯酉遇擎羊为闲宫，午生人不利也。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - annual
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 如命中三合原有七杀守照，而流年又遇流羊流陀冲照凶，七杀重逢二者为祸最毒，入庙灾晦减轻，如陷地逢忌及卯酉遇擎羊为闲宫，午生人不利也。
   outcome_tags:
   - batch3_temporal
@@ -7697,7 +8119,15 @@ clauses:
     layer_scope:
     - annual
   condition_text: 诗曰 羊陀迭并命难逃，七杀重逢祸必遭，太岁二限临此地，十生九死不坚牢。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - annual
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 诗曰 羊陀迭并命难逃，七杀重逢祸必遭，太岁二限临此地，十生九死不坚牢。
   outcome_tags:
   - batch3_temporal
@@ -7737,7 +8167,16 @@ clauses:
     - big_limit
     - annual
   condition_text: 人生子命忌寅申 假如子年生人切忌寅申岁限，灾晦至重，及忌子午岁限相冲。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+      - annual
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 人生子命忌寅申 假如子年生人切忌寅申岁限，灾晦至重，及忌子午岁限相冲。
   outcome_tags:
   - batch3_temporal
@@ -7778,7 +8217,16 @@ clauses:
     - big_limit
     - annual
   condition_text: 丑午生人丑午瞋 假如丑年生人忌午丑岁限，午生人亦忌丑午岁限，及忌七杀星，灾晦极重。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+      - annual
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 丑午生人丑午瞋 假如丑年生人忌午丑岁限，午生人亦忌丑午岁限，及忌七杀星，灾晦极重。
   outcome_tags:
   - batch3_temporal
@@ -7818,7 +8266,16 @@ clauses:
     - big_limit
     - annual
   condition_text: 寅卯之人防巳亥 假如寅卯人忌巳亥岁限，及忌卯酉寅申相冲。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+      - annual
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 寅卯之人防巳亥 假如寅卯人忌巳亥岁限，及忌卯酉寅申相冲。
   outcome_tags:
   - batch3_temporal
@@ -7859,7 +8316,16 @@ clauses:
     - big_limit
     - annual
   condition_text: 龙蛇切忌本身临 假如巳生人忌逢巳年及忌行到巳限、辰生人忌行辰年又忌行到辰限为天罗，又忌行到戌为地网，限遇此灾晦疾厄之险，官非破财忧制连连矣。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+      - annual
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 龙蛇切忌本身临 假如巳生人忌逢巳年及忌行到巳限、辰生人忌行辰年又忌行到辰限为天罗，又忌行到戌为地网，限遇此灾晦疾厄之险，官非破财忧制连连矣。
   outcome_tags:
   - batch3_temporal
@@ -7899,7 +8365,16 @@ clauses:
     - big_limit
     - annual
   condition_text: 申人铃火灾殃重 假如申生人忌逢火铃二星，必主灾晦至重，及忌寅年冲。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+      - annual
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 申人铃火灾殃重 假如申生人忌逢火铃二星，必主灾晦至重，及忌寅年冲。
   outcome_tags:
   - batch3_temporal
@@ -7940,7 +8415,16 @@ clauses:
     - big_limit
     - annual
   condition_text: 未遇猪鸡墓患殷 假如未生人忌逢酉戌岁限，又忌见擎羊在四墓宫。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+      - annual
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 未遇猪鸡墓患殷 假如未生人忌逢酉戌岁限，又忌见擎羊在四墓宫。
   outcome_tags:
   - batch3_temporal
@@ -7980,7 +8464,16 @@ clauses:
     - big_limit
     - annual
   condition_text: 戌亥羊陀须避忌 假如戌亥生人忌遇羊陀灾重，戌生人又行到戍宫岁限为地网，又忌行到辰宫岁限为天罗，谓之辰戌相冲不美。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+      - annual
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 戌亥羊陀须避忌 假如戌亥生人忌遇羊陀灾重，戌生人又行到戍宫岁限为地网，又忌行到辰宫岁限为天罗，谓之辰戌相冲不美。
   outcome_tags:
   - batch3_temporal
@@ -8020,7 +8513,16 @@ clauses:
     - big_limit
     - annual
   condition_text: 酉人陀刃亦非亲 假如酉生人亦忌羊陀岁限及忌行卯宫限，及卯年岁君相冲。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+      - annual
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 酉人陀刃亦非亲 假如酉生人亦忌羊陀岁限及忌行卯宫限，及卯年岁君相冲。
   outcome_tags:
   - batch3_temporal
@@ -8060,7 +8562,16 @@ clauses:
     - big_limit
     - annual
   condition_text: 猪犬生人莫遇蛇，辰戍切忌到网罗，预先整顿衣冠木，未免生人唱挽歌。
-  condition_expr: null
+  condition_expr:
+    all:
+    - fact: context.layer
+      op: in
+      value:
+      - big_limit
+      - annual
+    - fact: palace.{palace}.stars
+      op: not_empty
+      value: null
   outcome_text: 猪犬生人莫遇蛇，辰戍切忌到网罗，预先整顿衣冠木，未免生人唱挽歌。
   outcome_tags:
   - batch3_temporal

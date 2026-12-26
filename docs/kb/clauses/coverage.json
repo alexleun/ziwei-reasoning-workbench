@@ -72,6 +72,42 @@
       "title": "推理方法與界線筆記",
       "work": "STUDYNOTES"
     },
+    "METHOD-BOUNDARY": {
+      "by_review_status": {},
+      "claims_total": 4,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "推理邊界",
+      "work": "METHOD"
+    },
+    "METHOD-CORE": {
+      "by_review_status": {},
+      "claims_total": 10,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "全盤觀察與立極",
+      "work": "METHOD"
+    },
+    "METHOD-PAN": {
+      "by_review_status": {},
+      "claims_total": 3,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "盤別觀察",
+      "work": "METHOD"
+    },
+    "METHOD-TEMPORAL": {
+      "by_review_status": {},
+      "claims_total": 8,
+      "clauses": 0,
+      "linked_assertion_ids": [],
+      "linked_rule_ids": [],
+      "title": "時間層與疊化",
+      "work": "METHOD"
+    },
     "PALACES": {
       "by_review_status": {},
       "claims_total": 12,
@@ -1127,6 +1163,13 @@
       "sections_covered": 0,
       "sections_total": 1
     },
+    "METHOD": {
+      "by_review_status": {},
+      "claims_total": 25,
+      "clauses": 0,
+      "sections_covered": 0,
+      "sections_total": 4
+    },
     "PLAYBOOK": {
       "by_review_status": {},
       "claims_total": 8,
@@ -1158,7 +1201,7 @@
       "sections_total": 6
     }
   },
-  "condition_expr_count": 38,
+  "condition_expr_count": 134,
   "linked_clause_count": 27,
   "orphan_links": [],
   "policy": "Coverage visibility only; draft clauses are not reviewed evidence or expert truth, and unlinked/uncovered sections are source gaps rather than absence of classical relevance.",
@@ -1214,6 +1257,30 @@
       "section_id": "METHOD",
       "title": "推理方法與界線筆記",
       "work": "STUDYNOTES"
+    },
+    {
+      "claims_total": 4,
+      "section_id": "METHOD-BOUNDARY",
+      "title": "推理邊界",
+      "work": "METHOD"
+    },
+    {
+      "claims_total": 10,
+      "section_id": "METHOD-CORE",
+      "title": "全盤觀察與立極",
+      "work": "METHOD"
+    },
+    {
+      "claims_total": 3,
+      "section_id": "METHOD-PAN",
+      "title": "盤別觀察",
+      "work": "METHOD"
+    },
+    {
+      "claims_total": 8,
+      "section_id": "METHOD-TEMPORAL",
+      "title": "時間層與疊化",
+      "work": "METHOD"
     },
     {
       "claims_total": 12,

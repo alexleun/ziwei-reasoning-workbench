@@ -15,9 +15,14 @@ derived passages are included.
   (`assertions/manifest.yaml`, `assertions/entries/*.yaml`), plus generated summaries.
 - `clauses/` — classical clause decomposition layer (`manifest.yaml`, `quanshu.yaml`,
   `coverage.json`, `README.md`): exact quote + claim/line anchors + subject/condition/
-  outcome/caveats/review fields; all current clauses are draft/needs_review.
+  outcome/caveats/review fields; all current clauses are draft/needs_review (190
+  clauses; 134 have executable `condition_expr`).
+- `rules/inference/classical_rules.yaml` / `method_rules.yaml` — deterministic draft
+  rule compilations from QUANSHU clauses and original METHOD notes.
 - `rules/anshing/` — structured traditional calculation parameters (clean-room).
-- `rules/inference/` — minimal clean-room inference ruleset and sources.
+- `rules/inference/` — clean-room draft ruleset: 27 seed rules (`rules.yaml`),
+  134 classical clause-derived rules (`classical_rules.yaml`), 25 METHOD procedure
+  rules (`method_rules.yaml`), sources metadata (`sources.yaml`).
 - `reviews/` — human/model review records (none in scaffold; add only after review).
 - `cases/ordinary/` — synthetic demo case; no real person or scraped personal data.
 - `index/` — generated SQLite index and `summary.json` (rebuild with `scripts.kb.index`);
@@ -64,11 +69,14 @@ The scaffold includes project-authored **draft** study material:
 - `PLAYBOOK` (`docs/kb/playbook_import.json`): 8 practical checklists (layer/pan/
   birth-time/semantic-review) + 5 assertions;
 - `QUANSHU` (`docs/kb/quanshu_import.json`): public-domain 《紫微斗數全書》卷一至卷三 imported from zh.wikisource.org — 89 sections / 2,085 lines / 459 chunked entries / 27 star-palace assertions; mixed traditional/simplified source, all draft; source URLs/revisions/license preserved in `docs/kb/sources/QUANSHU.meta.yaml`;
-- `clauses` (`docs/kb/clauses/quanshu.yaml`): additive classical clause layer — 190 project-agent draft clauses across 66 sections (57 star-Q&A/四化/輔佐煞曜, 56 十二宮, 27 大限/流年/太歲, 50 星垣/賦文/方法); 38 executable `condition_expr`, 27 linked to draft QUANSHU assertions, all `draft` + `semantic_review: needs_review`; exact quotes and line/claim anchors validated; review packet in `docs/kb/reviews/clause-packet.json`;
+- `clauses` (`docs/kb/clauses/quanshu.yaml`): additive classical clause layer — 190 project-agent draft clauses across 66 sections (57 star-Q&A/四化/輔佐煞曜, 56 十二宮, 27 大限/流年/太歲, 50 星垣/賦文/方法); 134 executable `condition_expr`, 27 linked to draft QUANSHU assertions, all `draft` + `semantic_review: needs_review`; exact quotes and line/claim anchors validated; review packet in `docs/kb/reviews/clause-packet.json`;
+- `METHOD` (`docs/kb/method_import.json`): 25 project-authored original clean-room method notes/entries/assertions covering whole-chart method, temporal layers (`big_limit`/`annual`/`monthly`/`daily`/`hourly`), `pan_variant` and reasoning boundaries; all draft; no third-party text;
+- derived rules: `classical_rules.yaml` (134 draft rules from QUANSHU clauses with executable conditions, source quotes/line ranges/clause IDs) and `method_rules.yaml` (25 draft procedure rules linked to METHOD assertions); total rules 186 (with 27 seed rules), all draft;
 - plus 5 synthetic demo cases and demo `KN-DEMO-001` / `DEMO-AS-001` / `DEMO-RULE-001`.
 
-All baseline/study-note entries, assertions and rules are `review_status: draft` and
-are **not** human-expert reviewed. Project-authored material is original generic
+Current clean-room totals: 798 entries, 2,424 claims, 318 assertions, 186 rules, 190
+clauses. All baseline/study-note/method entries, assertions, clauses and rules are
+`review_status: draft` and are **not** human-expert reviewed. Project-authored material is original generic
 structural summary; the `QUANSHU` work preserves a public-domain classical source text
 from Wikisource with attribution/revisions and remains draft pending human semantic
 curation. Clause decomposition is an additive draft analysis layer: exact quotes are

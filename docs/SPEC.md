@@ -153,9 +153,10 @@ The loop may call tools many times. A single call must not be required to retrie
 ### FR-3 Knowledge corpus and retrieval
 
 - Preserve the curated clean-room corpus with source anchors and provenance: current
-  committed state has 773 entries, 2,399 claims, 293 assertions and 27 rules (all
+  committed state has 798 entries, 2,424 claims, 318 assertions and 186 rules (all
   project-authored/imported draft unless explicitly reviewed), plus 5 synthetic demo
-  cases. The public-domain 《紫微斗數全書》 (Wikisource 卷一至卷三) originally imported
+  cases. `METHOD` adds 25 original clean-room method notes/entries/assertions covering
+  whole-chart method, temporal/pan layers and reasoning boundaries. The public-domain 《紫微斗數全書》 (Wikisource 卷一至卷三) originally imported
   has 89 sections / 2,085 claims / 459 chunked entries / 27 draft assertions with
   source URLs, revision IDs and licence metadata preserved. Do not claim expert
   validation or prediction accuracy.
@@ -174,10 +175,16 @@ The loop may call tools many times. A single call must not be required to retrie
     alone cannot mark reviewed); raw source/claims/entries/assertions/rules are never
     overwritten;
   - current QUANSHU batch: 190 draft clauses across 66 sections (57 star Q&A/四化/
-    輔佐煞曜, 56 十二宮, 27 大限/流年/太歲, 50 星垣/賦文/方法), 38 with executable
+    輔佐煞曜, 56 十二宮, 27 大限/流年/太歲, 50 星垣/賦文/方法), 134 with executable
     `condition_expr`; all `draft` + `needs_review`, review packet generated, gaps
     visible in `docs/kb/clauses/coverage.json`; do not bulk-convert every claim into a
-    rule.
+    rule;
+  - deterministic clause→rule compilation adds 134 draft classical rules
+    (`classical_rules.yaml`, exact QUANSHU source/line/clause_id anchors) and 25
+    draft METHOD procedure rules (`method_rules.yaml`, linked to METHOD assertions),
+    giving 186 total draft rules with `big_limit`/`annual`/`monthly`/`daily`/`hourly`/
+    `pan_variant` layer coverage; these are thin draft coverage, not expert-reviewed
+    Zhongzhou-school parity.
 - Provide search over:
   - entries/claims/passages by text, palace, star, sihua, relation, domain, work, section_id, entry_id, claim_id;
   - assertions and rules independently by ID, condition fields, palace/star, or text (not only as a side-effect of selected entries);

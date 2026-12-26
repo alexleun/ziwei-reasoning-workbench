@@ -2495,7 +2495,15 @@
         ],
         "claim_id": "QUANSHU-V1-010-0020",
         "clause_id": "CL-QUANSHU-V1-010-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.main_stars",
+              "op": "contains",
+              "value": "紫微"
+            }
+          ]
+        },
         "condition_text": "紫微原屬土，官祿宮主星，有相為有用，無相為孤君，諸宮皆降福，逢凶福自申，",
         "line_end": 195,
         "line_start": 195,
@@ -2528,7 +2536,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "61db9d6b02f93d9eef47c76cd180eba417d55ef7413458efb0c80931c225b3f9",
+      "content_hash": "28d794b45959e84c8190273c323f8ec7c0640583a9c1cf775cb51f18ff0f4341",
       "id": "CL-QUANSHU-V1-010-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -2562,7 +2570,15 @@
         ],
         "claim_id": "QUANSHU-V1-010-0023",
         "clause_id": "CL-QUANSHU-V1-010-03",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.main_stars",
+              "op": "contains",
+              "value": "紫微"
+            }
+          ]
+        },
         "condition_text": "三方有吉拱，方作貴人評，若還無輔弼，諸惡共飲凌，帝為無道主，考究要知因，",
         "line_end": 198,
         "line_start": 198,
@@ -2593,7 +2609,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "95f20df0acdfc91eeb7e7cb140253b5cdb9f46744366ad174a3ff9b42a3fa56b",
+      "content_hash": "08c332cf70681b1906b371dc262bb397b1be8da8be2a2807f0f6843c51d741d7",
       "id": "CL-QUANSHU-V1-010-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -2627,7 +2643,15 @@
         ],
         "claim_id": "QUANSHU-V1-010-0026",
         "clause_id": "CL-QUANSHU-V1-010-04",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.main_stars",
+              "op": "contains",
+              "value": "紫微"
+            }
+          ]
+        },
         "condition_text": "以左輔右弼為相，以天相昌曲為從，以魁鉞為傳令，以日月為分司，以祿馬為掌爵之司，以天府為帑藏之主，身命逢之，不勝其吉。",
         "line_end": 201,
         "line_start": 201,
@@ -2662,7 +2686,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "eb4e9fd398222552defbf191135b34eb890203b0ead130d65696b2c71f82b179",
+      "content_hash": "a709e45ca5ccdacb883468bc24223fdd8b59035fb7f406a4ce33146b0a9b4d2d",
       "id": "CL-QUANSHU-V1-010-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -2772,7 +2796,15 @@
         ],
         "claim_id": "QUANSHU-V1-011-0006",
         "clause_id": "CL-QUANSHU-V1-011-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.main_stars",
+              "op": "contains",
+              "value": "天機"
+            }
+          ]
+        },
         "condition_text": "天梁星同位，定作道與僧，女人若逢此，性巧必淫奔，天同與昌曲，聚拱主華榮",
         "line_end": 208,
         "line_start": 208,
@@ -2805,7 +2837,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "033a304d741dbabf068198e8305820be4481d80aeff32dca59ea00abc0fc437e",
+      "content_hash": "c5be6c67552051a3e05e0a0e63dfc2aebcce72333cb43c943e02191659655cfe",
       "id": "CL-QUANSHU-V1-011-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -2839,7 +2871,15 @@
         ],
         "claim_id": "QUANSHU-V1-011-0009",
         "clause_id": "CL-QUANSHU-V1-011-03",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.main_stars",
+              "op": "contains",
+              "value": "天機"
+            }
+          ]
+        },
         "condition_text": "定數於人命之中，若逢吉聚則為富貴，若逢沖殺亦必好善。",
         "line_end": 211,
         "line_start": 211,
@@ -2870,7 +2910,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "45013bb32c4e69c6c0ccf776d869e532259367aacf276e2615833f1551a0940e",
+      "content_hash": "940182d3690c4cf5e261b004a842920a2fed66dac1e5de24766fbf98150bf5a3",
       "id": "CL-QUANSHU-V1-011-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -2981,7 +3021,15 @@
         ],
         "claim_id": "QUANSHU-V1-012-0006",
         "clause_id": "CL-QUANSHU-V1-012-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.main_stars",
+              "op": "contains",
+              "value": "太陽"
+            }
+          ]
+        },
         "condition_text": "若與太陰會，驟發貴無倫，有輝照身命，平步入金門，巨門不相犯，升殿承君恩，",
         "line_end": 217,
         "line_start": 217,
@@ -3014,7 +3062,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "617578e039f37a5d6bed34e9fe0abe21a7600763c53b6fc410a77a9c2043c2b0",
+      "content_hash": "5594a052e5f9bb7d07c6f1e3fdbfc71ad367e2bc303920a047bc82dc7645cb9a",
       "id": "CL-QUANSHU-V1-012-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -3048,7 +3096,15 @@
         ],
         "claim_id": "QUANSHU-V1-012-0007",
         "clause_id": "CL-QUANSHU-V1-012-03",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.main_stars",
+              "op": "contains",
+              "value": "太陽"
+            }
+          ]
+        },
         "condition_text": "偏垣逢暗度，貧賤不可言，男人必克父，女命夫不全，火鈴逢若定，羊陀眼目昏，",
         "line_end": 218,
         "line_start": 218,
@@ -3079,7 +3135,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "3d85a686f7dfea11581a6a45804c7a0fea43e6818a992782001e9503d23fd2cc",
+      "content_hash": "c31175b10cd3ae1bac648d426babcf67276d614955d6396de3ff277fea0896a1",
       "id": "CL-QUANSHU-V1-012-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -3189,7 +3245,15 @@
         ],
         "claim_id": "QUANSHU-V1-013-0001",
         "clause_id": "CL-QUANSHU-V1-013-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.main_stars",
+              "op": "contains",
+              "value": "武曲"
+            }
+          ]
+        },
         "condition_text": "若陷囚會於震宮，必為破主淹留之舉。",
         "line_end": 221,
         "line_start": 221,
@@ -3220,7 +3284,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "eccbbfb98900112bd5721bcbc77d01fe46dc8448712ae175ced94ad001f9e5b6",
+      "content_hash": "bafadfe7ccbb7dc95b420d81278e84cca833645a177b6c68c49f6270acf2b890",
       "id": "CL-QUANSHU-V1-013-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -3254,7 +3318,15 @@
         ],
         "claim_id": "QUANSHU-V1-013-0002",
         "clause_id": "CL-QUANSHU-V1-013-03",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.main_stars",
+              "op": "contains",
+              "value": "武曲"
+            }
+          ]
+        },
         "condition_text": "與太陰以互權，天府、天相為佐貳之星，財帛田宅為專司之所。",
         "line_end": 222,
         "line_start": 222,
@@ -3291,7 +3363,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "01a7e44ca359a4f6519df5af2a563ddb8c3819f571c08311fec4b43358cd3d27",
+      "content_hash": "ff2b28857fed744c362a7a1848bb6c109b7c285ab80a38421d7f4f4e99f8b3e9",
       "id": "CL-QUANSHU-V1-013-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -3402,7 +3474,15 @@
         ],
         "claim_id": "QUANSHU-V1-014-0002",
         "clause_id": "CL-QUANSHU-V1-014-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.main_stars",
+              "op": "contains",
+              "value": "天同"
+            }
+          ]
+        },
         "condition_text": "希夷先生曰：天同南斗益算保生之星，化祿為善，逢吉為祥，身命值之，主為人謙遜，稟性溫和。",
         "line_end": 224,
         "line_start": 224,
@@ -3435,7 +3515,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "55eac6cdc82bb5ad7f107d2406953d46d711df28c98394cc2838bd0f9ae2e1be",
+      "content_hash": "22274a58429df714c7ea2c7f7915e92416f18eb5dfaa5ab716d56f2129e9b0fd",
       "id": "CL-QUANSHU-V1-014-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -3548,7 +3628,15 @@
         ],
         "claim_id": "QUANSHU-V1-015-0001",
         "clause_id": "CL-QUANSHU-V1-015-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.main_stars",
+              "op": "contains",
+              "value": "廉貞"
+            }
+          ]
+        },
         "condition_text": "只宜官祿身命之位，遇吉福映，逢凶則不慈。",
         "line_end": 225,
         "line_start": 225,
@@ -3581,7 +3669,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "07dea73c385f73708b56e0c859f265df0981446e2006a4430a429ab04d125cf3",
+      "content_hash": "52dd987a8c71abee01f67a63386cc2e518cb72bdd5a8cdaad7f505d563466e28",
       "id": "CL-QUANSHU-V1-015-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -3693,7 +3781,15 @@
         ],
         "claim_id": "QUANSHU-V1-016-0002",
         "clause_id": "CL-QUANSHU-V1-016-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.main_stars",
+              "op": "contains",
+              "value": "天府"
+            }
+          ]
+        },
         "condition_text": "又曰：此星不論諸宮皆吉，女命得之清正機巧，旺夫益子，雖見沖破，亦以善論，僧道宜之有師號。",
         "line_end": 229,
         "line_start": 229,
@@ -3724,7 +3820,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "291e4d8b697bab23574c043ff43c4786bbec0289c79a195fc5b03a78c99d53c0",
+      "content_hash": "ca9ce73d52eb465551e40c2c0f6627fef9236e2ab8d5175e1d8563b054ae5041",
       "id": "CL-QUANSHU-V1-016-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -3834,7 +3930,15 @@
         ],
         "claim_id": "QUANSHU-V1-017-0002",
         "clause_id": "CL-QUANSHU-V1-017-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.main_stars",
+              "op": "contains",
+              "value": "太陰"
+            }
+          ]
+        },
         "condition_text": "嫌巨曜以來纏，怕羊陀以同度，廉囚相犯，七殺相沖，恐非得意之垣，定作傷殘之論。",
         "line_end": 234,
         "line_start": 234,
@@ -3866,7 +3970,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "c0fe8e34bbe6a1850898a71bc5cf3645b39084ed1f10e64af65cb5ff0c2fbd74",
+      "content_hash": "f0354550dbc96a8824c2f5330bfbf9badae41219c5edb13386eacca75981527f",
       "id": "CL-QUANSHU-V1-017-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -3976,7 +4080,15 @@
         ],
         "claim_id": "QUANSHU-V1-018-0002",
         "clause_id": "CL-QUANSHU-V1-018-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.main_stars",
+              "op": "contains",
+              "value": "貪狼"
+            }
+          ]
+        },
         "condition_text": "惟會火鈴能富貴，美在財帛與武曲太陰同，終非所自發，則為淫佚。",
         "line_end": 236,
         "line_start": 236,
@@ -4011,7 +4123,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "a66763ee1965e03442be0d62b51008acc5c378eabd3f513b2677172952b95e54",
+      "content_hash": "bd8488a88ced94299f9aa1c6a9f5cd2df96f95111135b95968ab191b7284b9d7",
       "id": "CL-QUANSHU-V1-018-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -4120,7 +4232,15 @@
         ],
         "claim_id": "QUANSHU-V1-019-0002",
         "clause_id": "CL-QUANSHU-V1-019-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.main_stars",
+              "op": "contains",
+              "value": "巨門"
+            }
+          ]
+        },
         "condition_text": "會太陽則吉凶相半，逢七殺則主殺傷。",
         "line_end": 239,
         "line_start": 239,
@@ -4153,7 +4273,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "28041b790aec000eff4f5643323ca6ad12fbbd5803e1f23fb59161f4a15806b2",
+      "content_hash": "439b20cb72868e7237c65d92260cd6157504a436824adaeb16a16c2e84486451",
       "id": "CL-QUANSHU-V1-019-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -4262,7 +4382,15 @@
         ],
         "claim_id": "QUANSHU-V1-020-0004",
         "clause_id": "CL-QUANSHU-V1-020-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.main_stars",
+              "op": "contains",
+              "value": "天相"
+            }
+          ]
+        },
         "condition_text": "天相原屬水，化印主官祿，身命二宮逢，定主多財福，形體又肥滿，語言不輕瀆，",
         "line_end": 243,
         "line_start": 243,
@@ -4295,7 +4423,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "5a694a8dfd3944f70ac878c703686b31ece7e7ebcdb6263b8c5c173a5df21eb7",
+      "content_hash": "dc56ddaea30badc92495e766881cfe2c79208ace8a6299fee784d3c119ed47b6",
       "id": "CL-QUANSHU-V1-020-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -4408,7 +4536,15 @@
         ],
         "claim_id": "QUANSHU-V1-021-0006",
         "clause_id": "CL-QUANSHU-V1-021-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.main_stars",
+              "op": "contains",
+              "value": "天梁"
+            }
+          ]
+        },
         "condition_text": "巨門若相會，勞碌歷艱辛，若逢天機照，僧道享山林，二星在辰戌，福壽不須論。",
         "line_end": 250,
         "line_start": 250,
@@ -4441,7 +4577,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "dcb20702b7f7b762f05973eafbe689664675a2e6bbb4fcf7c726f2a5074b46ec",
+      "content_hash": "bd3ef0f8ba643576e9c6e73b348ecc5e1839dbcab87c8d92608aef361920df55",
       "id": "CL-QUANSHU-V1-021-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -4550,7 +4686,15 @@
         ],
         "claim_id": "QUANSHU-V1-022-0005",
         "clause_id": "CL-QUANSHU-V1-022-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.main_stars",
+              "op": "contains",
+              "value": "七殺"
+            }
+          ]
+        },
         "condition_text": "殺居陷地不堪言，凶禍猶如抱虎眠，若是殺強無制伏，少年惡死到黃泉。",
         "line_end": 255,
         "line_start": 255,
@@ -4581,7 +4725,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "cbd9c0c96975dd2a47c64723e92d30cd167deca00e824959be9e1e865be1167e",
+      "content_hash": "9ef37cdd50bea6266e194b15d41808a7450872af758fb0cd253724b0ff4a762d",
       "id": "CL-QUANSHU-V1-022-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -4690,7 +4834,15 @@
         ],
         "claim_id": "QUANSHU-V1-023-0001",
         "clause_id": "CL-QUANSHU-V1-023-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.main_stars",
+              "op": "contains",
+              "value": "破軍"
+            }
+          ]
+        },
         "condition_text": "虐視六親如寇讎，處骨肉無仁義，惟六癸六甲生人合格主富貴。",
         "line_end": 256,
         "line_start": 256,
@@ -4721,7 +4873,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "7c61c3fd61781d52f3cad8aa2184580f0b496e6ac719a8a05bbf70878fe237e1",
+      "content_hash": "946b332c67cebeead498ff21e7b2aad539031d9f8c721f70fd586c61219a2eb8",
       "id": "CL-QUANSHU-V1-023-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -4903,7 +5055,22 @@
         ],
         "claim_id": "QUANSHU-V1-026-0003",
         "clause_id": "CL-QUANSHU-V1-026-01",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "annual"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "南北昌曲星，数中推第一，身命最为佳，诸吉恐非吉，得居人命上，桃花浪三汲，",
         "line_end": 267,
         "line_start": 267,
@@ -4935,7 +5102,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "97fb6c630de63f81a58066835eae5ebfa7888b2f266f1487dec23e774657b7f2",
+      "content_hash": "dce246e09d025bd99818fd2ef681a7153545e41232811b89cf76be13d6f035fa",
       "id": "CL-QUANSHU-V1-026-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -5332,7 +5499,15 @@
         ],
         "claim_id": "QUANSHU-V1-032-0001",
         "clause_id": "CL-QUANSHU-V1-032-01",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.direct_sihua.化祿",
+              "op": "exists",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "女人吉凑作命妇，二限逢之，内外威严，杀凑平常。",
         "line_end": 289,
         "line_start": 289,
@@ -5363,7 +5538,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "a6cc4803b33760b6da30fac87dce631e704fb3f30b2dff37f6432e39057419dc",
+      "content_hash": "dd8cb04cd8dc6a3b40203b2195873387ea07d1f878a08c54809cb029141f8d68",
       "id": "CL-QUANSHU-V1-032-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -5397,7 +5572,15 @@
         ],
         "claim_id": "QUANSHU-V1-033-0001",
         "clause_id": "CL-QUANSHU-V1-033-01",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.direct_sihua.化權",
+              "op": "exists",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "科权相逢必定文章冠世，人皆钦仰。",
         "line_end": 290,
         "line_start": 290,
@@ -5428,7 +5611,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "f8a273ee876d319f24f293875a1366128ca484ed64cd918447c2e8911858f6c0",
+      "content_hash": "b6bd4f46ac54d9df4e325140614e5f2b1db4566934c8fdf5451cebfb2285a295",
       "id": "CL-QUANSHU-V1-033-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -5462,7 +5645,15 @@
         ],
         "claim_id": "QUANSHU-V1-034-0001",
         "clause_id": "CL-QUANSHU-V1-034-01",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.direct_sihua.化科",
+              "op": "exists",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "希夷先生答曰：科星上界应试，主掌文墨之星。",
         "line_end": 291,
         "line_start": 291,
@@ -5493,7 +5684,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "d22b8fddc739818eaca23d83b3482d6d308efb88bc20e2bc8d0dbcc9c1173c31",
+      "content_hash": "2a069dcd8621d08406210f065966082ece7fbf9d305d2be4538b01545bb3d98e",
       "id": "CL-QUANSHU-V1-034-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -5527,7 +5718,15 @@
         ],
         "claim_id": "QUANSHU-V1-035-0002",
         "clause_id": "CL-QUANSHU-V1-035-01",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.direct_sihua.化忌",
+              "op": "exists",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "如会紫府、昌曲、左右、科权禄，与忌同宫又兼四杀共处，即发财亦不佳，功名亦不成就。",
         "line_end": 293,
         "line_start": 293,
@@ -5558,7 +5757,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "0bb4906d2b446129ad489a8f2a4fc53b0357bd8a611b765e781bb267644e06f6",
+      "content_hash": "bf132b9883083756c6ed93117efc23c66bbf4c892b73e1bbb98b99dc385c4469",
       "id": "CL-QUANSHU-V1-035-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -5592,7 +5791,15 @@
         ],
         "claim_id": "QUANSHU-V1-035-0002",
         "clause_id": "CL-QUANSHU-V1-035-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.{palace}.direct_sihua.化忌",
+              "op": "exists",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "如单逢四杀、耗使、劫空，主奔波带疾。",
         "line_end": 293,
         "line_start": 293,
@@ -5623,7 +5830,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "98e80275974bae4b6a7f02ad2a688fc72a617a829c6ec3486c552b5e42486a6e",
+      "content_hash": "2e2061e544075ecdefed841c92aa4ff1415cc10a5bcced8154db8a4eaeba7757",
       "id": "CL-QUANSHU-V1-035-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -7441,7 +7648,15 @@
         ],
         "claim_id": "QUANSHU-V2-060-0002",
         "clause_id": "CL-QUANSHU-V2-060-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.兄弟宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "天机庙旺有二人，与巨门同二人，陷地，相背不一心，天梁同二人，太阴同二三人，见羊陀火铃虽有而克害。",
         "line_end": 1343,
         "line_start": 1343,
@@ -7477,7 +7692,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "426e4bbc0f783c1252c99c83971d1d761fa01bb6de6be3818b66f9fa76fbc6e0",
+      "content_hash": "e5431c5b0ce20403ac72fd0e7d0191d382c9ff5376455be5b20193a5bfffe4e5",
       "id": "CL-QUANSHU-V2-060-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -7511,7 +7726,15 @@
         ],
         "claim_id": "QUANSHU-V2-060-0005",
         "clause_id": "CL-QUANSHU-V2-060-03",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.兄弟宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "天同入庙四五人，天梁同二三人，巨门同无杀三人，太阴同四五人，陷地，只二人，见羊陀火铃空劫忌，少宜分居不和。",
         "line_end": 1346,
         "line_start": 1346,
@@ -7547,7 +7770,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "9ddcd07c5faf03868a18e1dd3f2c8c5107087281579d4952188edfc55000ccb8",
+      "content_hash": "241f48a6e1a335f0ecb7f8ec94d9e60f443735cdfc7984373ad91e63b328929e",
       "id": "CL-QUANSHU-V2-060-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -7581,7 +7804,15 @@
         ],
         "claim_id": "QUANSHU-V2-060-0008",
         "clause_id": "CL-QUANSHU-V2-060-04",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.兄弟宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "太阴入庙兄弟五人，太阳同亦五六人，天机同二人，科权同四五人，见羊陀火铃空劫减半，且克宜分居相背。",
         "line_end": 1349,
         "line_start": 1349,
@@ -7616,7 +7847,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "8f5f9f7d35b8e6cf0135e0985d554241172a23c35ce0d5e3c478c79d6dae58d5",
+      "content_hash": "ba28691d5fc02ae69b55e9ce67eb9c2f7880fa86b35b2e4fd61e9d5bfb9106d2",
       "id": "CL-QUANSHU-V2-060-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -7650,7 +7881,15 @@
         ],
         "claim_id": "QUANSHU-V2-060-0010",
         "clause_id": "CL-QUANSHU-V2-060-05",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.兄弟宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "巨门庙旺二人，陷地，各胞有，宜分居，太阳同加左右昌曲有三人，天机同有二人，更乖违不一心，天同二三人，加羊陀火铃空劫孤克。",
         "line_end": 1351,
         "line_start": 1351,
@@ -7686,7 +7925,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "222ede90183f480d00db09c146535d798489865ed451e2068fac13df48f917be",
+      "content_hash": "fc833e04759da90cee452915c20ba4abed1d419a68dfd430c8a07a4029c3b6c9",
       "id": "CL-QUANSHU-V2-060-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -7801,7 +8040,15 @@
         ],
         "claim_id": "QUANSHU-V2-061-0005",
         "clause_id": "CL-QUANSHU-V2-061-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.夫妻宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "武曲背克宜迟娶，同年夫妇也相当，加吉星因妻得财，凶娶因妻去产，贪狼同招迟无刑七杀同克二三妻，加羊陀火铃空劫更克。",
         "line_end": 1368,
         "line_start": 1368,
@@ -7836,7 +8083,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "a1d14f913d793980066c010c77925093beb2e9765f3b15b2427f391ddbb39e7b",
+      "content_hash": "d8ec855efd5cfb4514d070c5998ff041d4dadee98389aea40f1fcbf1e2e0e81f",
       "id": "CL-QUANSHU-V2-061-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -7870,7 +8117,15 @@
         ],
         "claim_id": "QUANSHU-V2-061-0009",
         "clause_id": "CL-QUANSHU-V2-061-03",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.夫妻宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "太阴入庙男女皆贵美夫妇，加昌曲极美，加羊陀火铃空劫耗忌，不克主生离，太阳同谐老，夫同同内助，天机同美好宜少年。",
         "line_end": 1372,
         "line_start": 1372,
@@ -7906,7 +8161,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "54bb6299d1a019b0e896332ff035ba3182278d5c0f40ec92e6832ac4921964cd",
+      "content_hash": "efa632e296d0e138593dc552838d64c687e8a83baf58baa91f2f0cd4a6aed295",
       "id": "CL-QUANSHU-V2-061-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -7940,7 +8195,15 @@
         ],
         "claim_id": "QUANSHU-V2-061-0011",
         "clause_id": "CL-QUANSHU-V2-061-04",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.夫妻宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "巨门宜年长定克欠和，太阳同无四杀加谐老，天机同内助美貌，天同同性聪之妻并头，加羊陀火铃空劫定克二妻或主生离。",
         "line_end": 1374,
         "line_start": 1374,
@@ -7976,7 +8239,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "bbfbe6b0fadeff93da60e234bd743c5244ef64f8d07e0bb2933493255344b797",
+      "content_hash": "d54e7748dff0b0de4a334fe926cf0dd8c6cc2d7fa214268871bdaa59d93e8beb",
       "id": "CL-QUANSHU-V2-061-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -8010,7 +8273,15 @@
         ],
         "claim_id": "QUANSHU-V2-061-0023",
         "clause_id": "CL-QUANSHU-V2-061-05",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.夫妻宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "斗君过度在妻宫逢吉星妻妾美无灾克，逢恶星妻妾有灾厄，又看人本命妻宫若克妻者的主其年刑伤妻妾，若不克者可断其年有灾。",
         "line_end": 1386,
         "line_start": 1386,
@@ -8041,7 +8312,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "ee9038800f442a04e19a8752c0ae3a2d0c6b1c1193f5a718d203d6294e04c93c",
+      "content_hash": "31f155c15008e6bc59f59ba75deec1c51bb25535998418210ef940f89f919f9b",
       "id": "CL-QUANSHU-V2-061-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -8156,7 +8427,15 @@
         ],
         "claim_id": "QUANSHU-V2-062-0012",
         "clause_id": "CL-QUANSHU-V2-062-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.子女宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "廉贞一人，天府同主贵子三人，若贪狼破军七杀同主孤，再加羊陀火铃空劫全无，天相同有二子。",
         "line_end": 1398,
         "line_start": 1398,
@@ -8194,7 +8473,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "ee0277fb8c386944d5723fe59f456a0c736d4c6b68e9cc0d25556b09d61f9d2f",
+      "content_hash": "c37ddbd990f55d5fb401a2bf91cd97d57ca9d9a30f83ecc39ecaa85d3d79eef5",
       "id": "CL-QUANSHU-V2-062-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -8228,7 +8507,15 @@
         ],
         "claim_id": "QUANSHU-V2-062-0017",
         "clause_id": "CL-QUANSHU-V2-062-03",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.子女宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "巨门入庙二入，先难后易，太阳同居一二子易养，加羊陀火铃子少，天机同一人，有吉星同二人加空劫全无。",
         "line_end": 1403,
         "line_start": 1403,
@@ -8263,7 +8550,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "4deb3016a23244a72e8bbe124764241e5742e7f537060ba5ef5ddd4e91bde87d",
+      "content_hash": "3b0d984645a97da365204592d869ff9846a95f199aaadedd32f8339b976f94b1",
       "id": "CL-QUANSHU-V2-062-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -8297,7 +8584,15 @@
         ],
         "claim_id": "QUANSHU-V2-062-0020",
         "clause_id": "CL-QUANSHU-V2-062-04",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.子女宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "天梁庙旺二人，加羊陀火铃空劫早克，天同同加昌曲左右吉星有三人，天机同有二人，加羊陀火铃空劫全无。",
         "line_end": 1406,
         "line_start": 1406,
@@ -8332,7 +8627,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "e922dd3ad5dcc670777748e44cae63fcde90bd4693705bab90cb476acb8c0770",
+      "content_hash": "fdf55b34c66e4b2f82807353717699d6089502e6610e0e525e16ed47fba1dad7",
       "id": "CL-QUANSHU-V2-062-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -8366,7 +8661,15 @@
         ],
         "claim_id": "QUANSHU-V2-062-0028",
         "clause_id": "CL-QUANSHU-V2-062-05",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.子女宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "羊陀陷宫孤单，加吉星庙旺有一人，如对宫有吉星多无杀冲，亦有三四人，见耗杀忌，在本宫绝嗣。",
         "line_end": 1414,
         "line_start": 1414,
@@ -8397,7 +8700,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "e575c4db9b5cdac0afa47965b9758792bf127d5ca1926ad5cf83ff213755e4cf",
+      "content_hash": "1c5eb107006015ddff6792c0a60b45b658186d855e5ed5e5c0cfdbadd1b5af02",
       "id": "CL-QUANSHU-V2-062-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -8511,7 +8814,15 @@
         ],
         "claim_id": "QUANSHU-V2-063-0004",
         "clause_id": "CL-QUANSHU-V2-063-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.財帛宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "太阳入庙丰足，陷宫劳碌不遂，太阴同加左右吉星发财不小，禄存同操心得财玫大富，巨门同早年成败中未充盈。",
         "line_end": 1422,
         "line_start": 1422,
@@ -8547,7 +8858,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "71a015d52f3740933559dc5b17d364361b06c9495e86bfccba46f660fe900a6a",
+      "content_hash": "37efc4a8580d4a3a23725294ae4daabfe56eda1d51d6a47b936401a45dfef52b",
       "id": "CL-QUANSHU-V2-063-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -8581,7 +8892,15 @@
         ],
         "claim_id": "QUANSHU-V2-063-0005",
         "clause_id": "CL-QUANSHU-V2-063-03",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.財帛宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "武曲丰足化吉有巨万家资，无吉加闹中进财，破军同东来西去先无后有，天相同财帛丰盈，遇贵生财成家，",
         "line_end": 1423,
         "line_start": 1423,
@@ -8616,7 +8935,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "fa33b4ca36ab7fd7f5c6b84ca8e7e6bb080a5264445ee3f3be055d5ad5efe39b",
+      "content_hash": "6447ed25080fdab66c9e175eccfb74de17fa960a080b39dbaaabd791c8875b57",
       "id": "CL-QUANSHU-V2-063-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -8650,7 +8969,15 @@
         ],
         "claim_id": "QUANSHU-V2-063-0011",
         "clause_id": "CL-QUANSHU-V2-063-04",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.財帛宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "太阴入庙富足仓箱，陷宫成败不聚，太阳同先少后多，天机同白手生财成家，天同同财旺生身，禄存兼左右同主大富。",
         "line_end": 1429,
         "line_start": 1429,
@@ -8687,7 +9014,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "086699744eb6f98290dfc0b8f77ee83151f57f03ac360e5f6d5cfcbeb0eb2c6a",
+      "content_hash": "e0821302be8e8f51fc6237738f4936c1e790e1ac715db993c242a8bced66b145",
       "id": "CL-QUANSHU-V2-063-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -8721,7 +9048,15 @@
         ],
         "claim_id": "QUANSHU-V2-063-0014",
         "clause_id": "CL-QUANSHU-V2-063-05",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.財帛宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "太阳同入庙守见成家计，天机同财气生身，所作不一，天同同白手成家，九流人吉，加羊陀火铃空劫破财多端。",
         "line_end": 1432,
         "line_start": 1432,
@@ -8756,7 +9091,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "e7c68573409017b738d86ada42acb68009821f6e1c957160d767bbefd175d0df",
+      "content_hash": "1f59ba47293dd7dcf99c05e9ab4e2526ab8168c70a8b3fd745f92bfbdbfe20ad",
       "id": "CL-QUANSHU-V2-063-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -8870,7 +9205,15 @@
         ],
         "claim_id": "QUANSHU-V2-064-0005",
         "clause_id": "CL-QUANSHU-V2-064-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.疾厄宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "武曲襁褓灾迍手足头面有伤，羊陀同一生常有灾，天相同招暗疾，七杀同血疾，贪狼同庙旺无疾，陷地加四杀，眼手足疾痔疾疯疮。",
         "line_end": 1452,
         "line_start": 1452,
@@ -8906,7 +9249,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "2b6cd39a7df161a40d6a945bf93d1c80a23a2c58d7d11c4e2f19e0d6ee11a3ed",
+      "content_hash": "4592ca19335917fb346c6342b806e058f4270c2cb04ef94d4231d3ba801fa6b5",
       "id": "CL-QUANSHU-V2-064-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -8940,7 +9283,15 @@
         ],
         "claim_id": "QUANSHU-V2-064-0007",
         "clause_id": "CL-QUANSHU-V2-064-03",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.疾厄宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "廉贞襁褓灾疮腰足之疾，入庙加吉和平，遇贪狼同，陷地眼疾灾多，七杀破军天府同灾少。",
         "line_end": 1454,
         "line_start": 1454,
@@ -8977,7 +9328,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "76bfec5025f15f6f3cf3cc6a8e450ba73eed8e2a466cea04d3909ee367b35434",
+      "content_hash": "106c20d7c6afe93a272f65c6ff7acc6a15148c801f80607c58072fbcf185aa03",
       "id": "CL-QUANSHU-V2-064-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -9011,7 +9362,15 @@
         ],
         "claim_id": "QUANSHU-V2-064-0010",
         "clause_id": "CL-QUANSHU-V2-064-04",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.疾厄宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "若太阳同加吉美一生灾少，羊陀火铃眼目疾，加空劫有疯疾，天同同加羊陀，陷宫主加症同火铃多灾。",
         "line_end": 1457,
         "line_start": 1457,
@@ -9045,7 +9404,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "2012b509d0b80dbabb105723119f0fb856edba0a29394544b304be26115daab7",
+      "content_hash": "5f2ef2fbfee7761e301181f2fe87f691d8e5dee7742d92cd632cc8bbdcf69d68",
       "id": "CL-QUANSHU-V2-064-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -9079,7 +9438,15 @@
         ],
         "claim_id": "QUANSHU-V2-064-0011",
         "clause_id": "CL-QUANSHU-V2-064-05",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.疾厄宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "巨门少年脓血之厄，太阳同有头疯疽，天同同下部主有疯症，加羊火酒免之疾，加忌有耳目之忧。",
         "line_end": 1458,
         "line_start": 1458,
@@ -9114,7 +9481,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "347879aef6b06b59352be1e6d47cc87d003245446a542a4d9c3727d4807e4c80",
+      "content_hash": "be1d7f61697884265da6f751e034d0472a21fe8beeacb954ffddd6b25a5c9f37",
       "id": "CL-QUANSHU-V2-064-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -9228,7 +9595,15 @@
         ],
         "claim_id": "QUANSHU-V2-065-0004",
         "clause_id": "CL-QUANSHU-V2-065-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.遷移宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "武曲闹忙中进少不宜静守，贪狼同作巨商，七杀破军同身心不得静守，加羊陀火铃在外招是非。",
         "line_end": 1474,
         "line_start": 1474,
@@ -9264,7 +9639,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "9d1a69a6888fe26299fc3107fb39c6ee6f3a21f84d8ae308773761711c8f5c95",
+      "content_hash": "a0dd321d3f6d51286845880cddb53f206ed16c6048aca833b0791a7b5bf3c608",
       "id": "CL-QUANSHU-V2-065-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -9298,7 +9673,15 @@
         ],
         "claim_id": "QUANSHU-V2-065-0006",
         "clause_id": "CL-QUANSHU-V2-065-03",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.遷移宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "廉贞出外通达近贵，在家日少，贪狼同闹中立脚，七杀同在外广招财，天相同动中则吉，加羊陀并三方有凶杀死于外道。",
         "line_end": 1476,
         "line_start": 1476,
@@ -9334,7 +9717,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "24a941a7f0671d4168ad0bc0f16b5bd869d458c8af8d6cd02259e85ad2a447b5",
+      "content_hash": "428accc2d45f90b55495c6aaaef61277ea6cfa340059db8fc7fbbad4025b9b43",
       "id": "CL-QUANSHU-V2-065-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -9368,7 +9751,15 @@
         ],
         "claim_id": "QUANSHU-V2-065-0009",
         "clause_id": "CL-QUANSHU-V2-065-04",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.遷移宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "贪狼独守在外劳碌，闹中横进财，廉贞同加四杀，在外艰难，武曲同作巨商，加羊陀火铃空劫耗杀流年遭兵劫掠。",
         "line_end": 1479,
         "line_start": 1479,
@@ -9403,7 +9794,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "993ff28667de7d7f4cc26f86ef250cde5b3e9a7ba695a34bfe38dcf5474d180b",
+      "content_hash": "aefde5fae531c1643792dab962d33b0ab3a61d4843b224a9d65055098c3509f7",
       "id": "CL-QUANSHU-V2-065-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -9437,7 +9828,15 @@
         ],
         "claim_id": "QUANSHU-V2-065-0013",
         "clause_id": "CL-QUANSHU-V2-065-05",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.遷移宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "七杀在外日多，在家日少，武曲同动中则吉，廉贞同在外生财，紫微同在外多遂志，加羊陀火铃空劫又操心不宁或流荡天涯。",
         "line_end": 1483,
         "line_start": 1483,
@@ -9473,7 +9872,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "8d56aa1caa9d26404c3291ad9704532dff78aa78ac71efa684a9de331daf0e0f",
+      "content_hash": "a1fe79bc568ea438793ee2ec012420472d725ced3a4484e337925105bce5b28c",
       "id": "CL-QUANSHU-V2-065-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -9588,7 +9987,15 @@
         ],
         "claim_id": "QUANSHU-V2-066-0002",
         "clause_id": "CL-QUANSHU-V2-066-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.交友宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "天机入庙得力，陷空怨主，天梁同晚招，太阴同欠力，巨门加吉星有奴婢，加擎陀火铃空劫全难。",
         "line_end": 1496,
         "line_start": 1496,
@@ -9624,7 +10031,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "6c577661ccdcc331c5db731d297f8c6ffae5dfa72ec632eb412c08808af84a61",
+      "content_hash": "503a5907eda95dd781eecc3ec8e317289a8a6aae8d3f683465e25459b64eb3c2",
       "id": "CL-QUANSHU-V2-066-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -9658,7 +10065,15 @@
         ],
         "claim_id": "QUANSHU-V2-066-0004",
         "clause_id": "CL-QUANSHU-V2-066-03",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.交友宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "武曲旺宫不少，一呼百诺，天府同多奴多婢，破军同招怨，会走，末年有招，天相同得力，七杀同，背主，贪狼同欠力。",
         "line_end": 1498,
         "line_start": 1498,
@@ -9696,7 +10111,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "da3cdaab5d6997fbffef6d241f10a854f9d2b9f4308c49ab50841f0f06b8a3e4",
+      "content_hash": "4e4d29984da5b032748bd0b7d2cb96234ca0cf6ad53ea9e9f1d99a667b259596",
       "id": "CL-QUANSHU-V2-066-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -9730,7 +10145,15 @@
         ],
         "claim_id": "QUANSHU-V2-066-0005",
         "clause_id": "CL-QUANSHU-V2-066-04",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.交友宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "天同得力旺相，巨门先难后易，太阴同得力，天梁同助主，加羊陀火铃有背主之奴，若见空劫怨主会走。",
         "line_end": 1499,
         "line_start": 1499,
@@ -9766,7 +10189,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "fe43e5bf4243e8b7be443098fecdbbd09087f83892cd5c359c05378446f4245c",
+      "content_hash": "cf76ed55b0a696c7dda69544c12df73bf4aa2b9c0aa2e50b29143c09f598b7dd",
       "id": "CL-QUANSHU-V2-066-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -9800,7 +10223,15 @@
         ],
         "claim_id": "QUANSHU-V2-066-0006",
         "clause_id": "CL-QUANSHU-V2-066-05",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.交友宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "廉贞陷地奴背主，晚年方招得，入庙一呼百诺，贪狼同欠力，七杀同背主，天同同多奴多婢，加羊陀火铃不旺，会走。",
         "line_end": 1500,
         "line_start": 1500,
@@ -9836,7 +10267,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "ebb1e6684bafe4d5475a14f9ee57f058da9f5d639f08e656f1c0c7170306b006",
+      "content_hash": "c7efc745ac71de6583a78b0a8393a528556cbcaa55f4710966366b18540c000f",
       "id": "CL-QUANSHU-V2-066-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -9950,7 +10381,15 @@
         ],
         "claim_id": "QUANSHU-V2-067-0002",
         "clause_id": "CL-QUANSHU-V2-067-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.事業宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "天机入庙权贵，会文曲为良巨，见羊陀火铃方宜，天梁同文武之材，太阴同名振边夷，陷宫退官失职，吏员立脚。",
         "line_end": 1520,
         "line_start": 1520,
@@ -9986,7 +10425,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "601b3188624b245f0a5473893192ec47de4d67e7178f52c2baa7aaf777b4a82b",
+      "content_hash": "3c0068fd6bbad66954335f3aa80c88c4ac31bc3d1ca1d8a954f025b9240cae20",
       "id": "CL-QUANSHU-V2-067-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -10020,7 +10459,15 @@
         ],
         "claim_id": "QUANSHU-V2-067-0004",
         "clause_id": "CL-QUANSHU-V2-067-03",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.事業宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "武曲入庙与昌曲左右同宫，武职峥嵘，常人发福，会科权禄为财富之官，贪狼同为贪污之官，破军同军旅内出身，",
         "line_end": 1522,
         "line_start": 1522,
@@ -10055,7 +10502,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "e68447fca5bbfe53390d4de78253890ca09f4d469d1f76be1ff40305ac1f7b76",
+      "content_hash": "bf49225516371c84f1612cc7e8c0d181ea111d1ae7ba870b075bdb7e535070e1",
       "id": "CL-QUANSHU-V2-067-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -10089,7 +10536,15 @@
         ],
         "claim_id": "QUANSHU-V2-067-0006",
         "clause_id": "CL-QUANSHU-V2-067-04",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.事業宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "天同入庙文武皆宜，无羊陀火铃吉，巨门同先小后大，太阳昌曲科权禄吉美天姿，同权贵太阴同，陷宫胥更论。",
         "line_end": 1524,
         "line_start": 1524,
@@ -10125,7 +10580,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "9824d96ab036648b955ac3624037a0b78898ef84b84ad831dc8b481d44a20268",
+      "content_hash": "555717463993cbb3dc7c5c831200a0d98810faacedc8299fc422cc2df33dcc46",
       "id": "CL-QUANSHU-V2-067-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -10159,7 +10614,15 @@
         ],
         "claim_id": "QUANSHU-V2-067-0009",
         "clause_id": "CL-QUANSHU-V2-067-05",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.事業宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "太阴入庙多贵，陷地气高横破难显达，会太阳昌曲左右三品之贵，天同同文武皆宜，天机同闹中进身吏员立脚。",
         "line_end": 1527,
         "line_start": 1527,
@@ -10195,7 +10658,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "715b67ba1cdca96e9800d4d870dea4273295f19012a7a34af2471ab6602119ae",
+      "content_hash": "6c85ece7552b5a2da319512c6915d8ef1906947b63bbc8ba0f3b1c6925564179",
       "id": "CL-QUANSHU-V2-067-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -10309,7 +10772,15 @@
         ],
         "claim_id": "QUANSHU-V2-068-0003",
         "clause_id": "CL-QUANSHU-V2-068-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.田宅宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "太阳入庙得祖业，初旺未平，太阴同加吉星田多，巨门同在寅宫旺盛，在申宫退祖，不为无田产，陷地逢羊陀火铃空劫全无。",
         "line_end": 1558,
         "line_start": 1558,
@@ -10344,7 +10815,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "8977bc1cc0776a1a2ba9e8181f3ac1a5ea559d9bf2a297865b69b7cba3f23dfc",
+      "content_hash": "1ff0338cf06f9fca325c37a7828d348cecd8c5179b7831b9a567fdfd881e905c",
       "id": "CL-QUANSHU-V2-068-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -10378,7 +10849,15 @@
         ],
         "claim_id": "QUANSHU-V2-068-0005",
         "clause_id": "CL-QUANSHU-V2-068-03",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.田宅宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "天相同先见破后方有，七杀同心不欲，天府同守见成家业，贪狼同晚置，见火铃星同极美，田产茂盛，同空劫有进有退。",
         "line_end": 1560,
         "line_start": 1560,
@@ -10415,7 +10894,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "032bf5dbcebe072979c1f681a1be95cba13abe07334085300cae89772cf8d422",
+      "content_hash": "ef9d2e15588d6d1466a582425c6d7adf8e86a6fdf00a5878bf1093159eb57b01",
       "id": "CL-QUANSHU-V2-068-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -10449,7 +10928,15 @@
         ],
         "claim_id": "QUANSHU-V2-068-0009",
         "clause_id": "CL-QUANSHU-V2-068-04",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.田宅宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "太阴入庙田多，陷地加忌及羊陀火铃空劫田全无，天机同自创置，天同同白手自置，同左右权禄及禄存主多田产。",
         "line_end": 1564,
         "line_start": 1564,
@@ -10485,7 +10972,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "c61f22d06c8dd723e14e650ea6fad6c0835daaedab0d283b01441f4d583d07a2",
+      "content_hash": "3b17147f67ce28f88ae82b046615341ff7f1231e7160673484cca92280a201e0",
       "id": "CL-QUANSHU-V2-068-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -10519,7 +11006,15 @@
         ],
         "claim_id": "QUANSHU-V2-068-0014",
         "clause_id": "CL-QUANSHU-V2-068-05",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.田宅宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "破军在子午宫守祖业荣昌，但见有进退，加羊陀火铃退祖田少，紫微同有见成家业，廉贞同先破后有置，耗忌全无。",
         "line_end": 1569,
         "line_start": 1569,
@@ -10554,7 +11049,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "64de9f80d1ea06787c9e55a96929fb40997461e7c213a390c29dfbb0a8ec73c2",
+      "content_hash": "5068baa3f92234d5e8ace443aaa212ece77f7db12487a34846c682f2547e82c0",
       "id": "CL-QUANSHU-V2-068-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -10669,7 +11164,15 @@
         ],
         "claim_id": "QUANSHU-V2-069-0002",
         "clause_id": "CL-QUANSHU-V2-069-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.福德宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "天机先劳后逸，巨门同劳力欠安，天梁同享福，太阴同主快乐，加羊陀火铃空劫奔走不得宁静。",
         "line_end": 1580,
         "line_start": 1580,
@@ -10705,7 +11208,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "ebdf8a9be0b959c543490c06822951ddf8927357e1c4d6bc6172f8aa3f5e7b6b",
+      "content_hash": "db76b5012e9c3194d54eae13923a1ae3b1048c509929472f597afbc9d6156a63",
       "id": "CL-QUANSHU-V2-069-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -10739,7 +11242,15 @@
         ],
         "claim_id": "QUANSHU-V2-069-0008",
         "clause_id": "CL-QUANSHU-V2-069-03",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.福德宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "廉贞独守忙中生福，天相同有福有寿，天府同安乐无忧，破军同不守静，劳心费力，再加羊陀火铃劳苦终身，末年如意。",
         "line_end": 1586,
         "line_start": 1586,
@@ -10775,7 +11286,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "fe9c9f1b29196f2ec76e885bc5f9c3fa30b2f4406cf005f2f227c6e6585bb15a",
+      "content_hash": "384d1e14dc94ff04adc76b2f6d1b9629989c14cea22b7de8026099da0344236a",
       "id": "CL-QUANSHU-V2-069-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -10809,7 +11320,15 @@
         ],
         "claim_id": "QUANSHU-V2-069-0010",
         "clause_id": "CL-QUANSHU-V2-069-04",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.福德宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "太阴入庙享福快乐，太阳同极美，僧道亦清洁享福，天机同心忙，天同同安静无忧，加羊陀火铃空劫，有忧有喜，不得安静。",
         "line_end": 1588,
         "line_start": 1588,
@@ -10845,7 +11364,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "3d6513fbb7c03411ffc7a4e0810faa3e0edd2d376a519eee6ad114510e6ea903",
+      "content_hash": "ae227644408d647ed2b018281ed3de0327be01687b51a06e946c72bb1d3b7ee8",
       "id": "CL-QUANSHU-V2-069-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -10879,7 +11398,15 @@
         ],
         "claim_id": "QUANSHU-V2-069-0013",
         "clause_id": "CL-QUANSHU-V2-069-05",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.福德宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "天相安逸享福有寿，紫微同快乐，天机同忙中吉，太阳同福寿双全加羊陀火铃空劫不得心静。",
         "line_end": 1591,
         "line_start": 1591,
@@ -10915,7 +11442,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "e5d8f21ba831890148039e099d44822af688e8771b786e2ec5c6a297cb0a621f",
+      "content_hash": "a7cfb5af471dc2f901be9d2cf846435cc63b9b827918471e3e790d84e82e967a",
       "id": "CL-QUANSHU-V2-069-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11029,7 +11556,15 @@
         ],
         "claim_id": "QUANSHU-V2-070-0012",
         "clause_id": "CL-QUANSHU-V2-070-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.父母宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "廉贞难为父母，祖重拜，贪狼同早刑，七杀孤克，天府同免刑，破军同早刑，加羊陀火铃空劫，父母不周全。",
         "line_end": 1617,
         "line_start": 1617,
@@ -11066,7 +11601,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "bcfeec13726508b92f33c115bd90fd22d420949dcf280213ca46826823a79b0b",
+      "content_hash": "1288c55cbcb853981a8039f8cd90a29e14bdda8f6728504787df0aa40648f48b",
       "id": "CL-QUANSHU-V2-070-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11100,7 +11635,15 @@
         ],
         "claim_id": "QUANSHU-V2-070-0013",
         "clause_id": "CL-QUANSHU-V2-070-03",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.父母宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "天府父母双全，紫微同亦无刑，廉贞武曲同，在庙旺无刑，加羊陀火铃空劫主伤。",
         "line_end": 1618,
         "line_start": 1618,
@@ -11136,7 +11679,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "a4cdda874da5ef7bfafdd263c09bb5d8cc5ca2867e4058b967f08a22c32a36cc",
+      "content_hash": "fcd62fcb32a7c8614f94b252c0d9a68282fe0f99f27f38a60cc5cfd981c793b1",
       "id": "CL-QUANSHU-V2-070-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11170,7 +11713,15 @@
         ],
         "claim_id": "QUANSHU-V2-070-0020",
         "clause_id": "CL-QUANSHU-V2-070-04",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.父母宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "七杀克早离祖，六亲骨肉孤独，武曲同亦刑，廉贞同刑早，紫微同加吉星无刑，加羊陀火铃空劫，父母不周全。",
         "line_end": 1625,
         "line_start": 1625,
@@ -11206,7 +11757,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "feb660a8ddf30c59bc0a11515ac624b76dac67a8ab105c2a9c9572d7418b792b",
+      "content_hash": "7e7bf8a5c1876ad49f69fc9dc1a727d7737cf36ed8f55893dd43675abe16a315",
       "id": "CL-QUANSHU-V2-070-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11240,7 +11791,15 @@
         ],
         "claim_id": "QUANSHU-V2-070-0028",
         "clause_id": "CL-QUANSHU-V2-070-05",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "palace.父母宮.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "陀罗幼年刑伤，会日月重重退祖，二姓安居，加吉星入赘过房，或重拜二姓延生。",
         "line_end": 1633,
         "line_start": 1633,
@@ -11273,7 +11832,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "b38f335e6451ace259599d7deef6984f3574460ef0a2be567971781fb4c87968",
+      "content_hash": "b87f587e8a160086a79888ab446f11e53348834e4635dcaa77b2bc0d2ec93292",
       "id": "CL-QUANSHU-V2-070-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11307,7 +11866,22 @@
         ],
         "claim_id": "QUANSHU-V3-081-0001",
         "clause_id": "CL-QUANSHU-V3-081-01",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "如宫分星缠全吉庙旺得地，无擎羊陀罗火铃空劫者，主十年安静，人财全美。",
         "line_end": 1692,
         "line_start": 1692,
@@ -11339,7 +11913,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "73fa949584857ff08f61faea7dee402cdf65f8b1ff2671bfacf672c7d7bfe6f3",
+      "content_hash": "27768d9eb0544ed65540425b250b1d7a73aae946abd77c584d7e9786c90b8729",
       "id": "CL-QUANSHU-V3-081-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11373,7 +11947,22 @@
         ],
         "claim_id": "QUANSHU-V3-081-0001",
         "clause_id": "CL-QUANSHU-V3-081-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "如宫分星缠陷地，值擎羊陀罗火铃空劫忌，又加流年恶杀凑合，及小限巡逢凶杀，则官灾死亡立见。",
         "line_end": 1692,
         "line_start": 1692,
@@ -11405,7 +11994,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "32dafe9997ca0624aa238e2b7a8ff01fbb47127d5df5c4caed699939dbdb3f94",
+      "content_hash": "93a158359f87cb2a10162039fd1a65d2a22cb35eb810c1daf543b7fc255e8eab",
       "id": "CL-QUANSHU-V3-081-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11439,7 +12028,22 @@
         ],
         "claim_id": "QUANSHU-V3-081-0001",
         "clause_id": "CL-QUANSHU-V3-081-03",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "凡行至寅申巳亥子午宫，遇紫微天府天同太阳太阴昌曲禄存禄主吉星，主人财兴旺，添丁进口之庆。",
         "line_end": 1692,
         "line_start": 1692,
@@ -11475,7 +12079,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "8810f8712f174bb34607bbbfb153e8e0c70889f6a92c6f3d01157b6b1e1e99b2",
+      "content_hash": "c057e87e379d6f339b97bfb5a8f4af1d67f0572ae1cfd861a11e7d4521193f09",
       "id": "CL-QUANSHU-V3-081-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11509,7 +12113,22 @@
         ],
         "claim_id": "QUANSHU-V3-081-0001",
         "clause_id": "CL-QUANSHU-V3-081-04",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "行至辰戍丑未卯酉，遇恶杀廉贞天使羊陀火铃空劫忌星，主人酒色荒迷，贫乏死生。",
         "line_end": 1692,
         "line_start": 1692,
@@ -11541,7 +12160,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "4e07acae210d724d26d20c0e6343a201e590bcf53aff7bf93b42fa49f39458a0",
+      "content_hash": "7dace854eee89000040ae45561241a7ce6e03c5fb67a1b5acbe3adb619296fdc",
       "id": "CL-QUANSHU-V3-081-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11575,7 +12194,22 @@
         ],
         "claim_id": "QUANSHU-V3-081-0001",
         "clause_id": "CL-QUANSHU-V3-081-05",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "遇左右昌曲，仕宦迁官加职，士民生子发财，妇人喜事，僧道亦利，商贾得益。",
         "line_end": 1692,
         "line_start": 1692,
@@ -11604,7 +12238,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "3c780340dd1b4349322d98f1a34fd647eb1a11977ea52c4ff6903913542a5149",
+      "content_hash": "10f9c18ce3c1e247a9204fe6b52ef8c1cac00cc546f44b9ae3d9a95706d2f315",
       "id": "CL-QUANSHU-V3-081-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11638,7 +12272,22 @@
         ],
         "claim_id": "QUANSHU-V3-081-0001",
         "clause_id": "CL-QUANSHU-V3-081-06",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "凡大小二限及太岁，怕行天伤天使夹地，怕行天空地劫之地，怕行擎羊陀罗之地，及羊陀冲照，怕脱凶限，怕逢凶限，又怕伤使劫空羊陀并夹岁限。",
         "line_end": 1692,
         "line_start": 1692,
@@ -11674,7 +12323,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "8e3973ebaf4890affd14203e21793b030c06512457ea73ca35a3d9001036caa5",
+      "content_hash": "a9f0df468fe3e5ada447698806206aae355d72b951be3d94dda4f187d67dc96a",
       "id": "CL-QUANSHU-V3-081-06",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11708,7 +12357,22 @@
         ],
         "claim_id": "QUANSHU-V3-081-0001",
         "clause_id": "CL-QUANSHU-V3-081-07",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "更须看月值恶杀，日值恶杀，加凑大小岁月日时五者参详吉凶推断。",
         "line_end": 1692,
         "line_start": 1692,
@@ -11737,7 +12401,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "7e997e92b79b2f08549b299f58d7a98d1df13fd200fafc25c0636d1e3d98db8f",
+      "content_hash": "f0d1f839177e570d4ec6aa1465b1132376a138c5459a86f700a95708d0d71c8b",
       "id": "CL-QUANSHU-V3-081-07",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11771,7 +12435,22 @@
         ],
         "claim_id": "QUANSHU-V3-081-0002",
         "clause_id": "CL-QUANSHU-V3-081-08",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "太岁行至奏书将军直符天使天伤羊陀火铃空劫忌星，逢一二位，主人离财散，疾病哭泣之兆。",
         "line_end": 1693,
         "line_start": 1693,
@@ -11804,7 +12483,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "10cbae992655ca4689b22cf56493e52a57707b5f9782b46dfd524c72f838ebe5",
+      "content_hash": "9b4d5242bd56f4fa6f62f5be0175268484f104762f27843d912c671d2b0194af",
       "id": "CL-QUANSHU-V3-081-08",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11838,7 +12517,23 @@
         ],
         "claim_id": "QUANSHU-V3-082-0001",
         "clause_id": "CL-QUANSHU-V3-082-01",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit",
+                "annual"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "须详大限独守吉凶何如，小限独守吉凶何如，太岁独守吉凶何如。",
         "line_end": 1694,
         "line_start": 1694,
@@ -11868,7 +12563,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "63a150c6591f8d237e81a3ccc507e88ca0651b4db3425b97d32ed63bdb4fcb29",
+      "content_hash": "958f667852cfef3ba76fe16c2cf4e12f945f5397bfb1cc0cfe93d2f0af085728",
       "id": "CL-QUANSHU-V3-082-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11902,7 +12597,23 @@
         ],
         "claim_id": "QUANSHU-V3-082-0001",
         "clause_id": "CL-QUANSHU-V3-082-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit",
+                "annual"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "又看大限与小限相逢吉凶何如，大限逢太岁吉凶何如，小限逢太岁吉凶何如，祸福所定。",
         "line_end": 1694,
         "line_start": 1694,
@@ -11932,7 +12643,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "271199a354614437b21b785bb860468c17026ceb8c7a50054f7eae2b9c9b5c3d",
+      "content_hash": "5a5f02f7d45a331740b8841c79e28853f96afc18f48cc1e83df130226a00f120",
       "id": "CL-QUANSHU-V3-082-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -11966,7 +12677,23 @@
         ],
         "claim_id": "QUANSHU-V3-083-0001",
         "clause_id": "CL-QUANSHU-V3-083-01",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit",
+                "annual"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "原文泛論（非明確條件句）；原文見 quote。",
         "line_end": 1695,
         "line_start": 1695,
@@ -11996,7 +12723,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "c02cc0b7b8af847c87266772fac09c8f342744a8efe4f435358a6e0591865efc",
+      "content_hash": "1b34afe886814e89a108d68ec16417129ab845cf00a6ce607efe1db3437fab48",
       "id": "CL-QUANSHU-V3-083-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12030,7 +12757,23 @@
         ],
         "claim_id": "QUANSHU-V3-083-0002",
         "clause_id": "CL-QUANSHU-V3-083-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit",
+                "annual"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "原文泛論（非明確條件句）；原文見 quote。",
         "line_end": 1696,
         "line_start": 1696,
@@ -12060,7 +12803,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "2eb8be0dcb7c54254e79e3089c6b0b7d1495160432848a87c210dab09d7e647e",
+      "content_hash": "26c83406ac70cba314b5a17d88f495b7dc4b8a1f2f7eba2ebb1edf55e4500aec",
       "id": "CL-QUANSHU-V3-083-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12094,7 +12837,23 @@
         ],
         "claim_id": "QUANSHU-V3-083-0003",
         "clause_id": "CL-QUANSHU-V3-083-03",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit",
+                "annual"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "原文泛論（非明確條件句）；原文見 quote。",
         "line_end": 1697,
         "line_start": 1697,
@@ -12124,7 +12883,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "a5ca716c602d5e563c6fcc21e3b10994d0f8684d38153ef9c843b3f34014cff7",
+      "content_hash": "5a920b6501e099f8b004162282ed01d6dbd06cda1a2e8967eeabe3ad883697f6",
       "id": "CL-QUANSHU-V3-083-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12158,7 +12917,22 @@
         ],
         "claim_id": "QUANSHU-V3-084-0001",
         "clause_id": "CL-QUANSHU-V3-084-01",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "annual"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "凡太岁看三方对照星辰吉凶何如以定祸福，太岁在命宫行者祸福尤紧。",
         "line_end": 1698,
         "line_start": 1698,
@@ -12189,7 +12963,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "6d3d03a7fb7b9151270bea15768a22cc42d4ff2948208842aa3378259d3dc1d4",
+      "content_hash": "dc07024512e26af65b34222986dcafff5455b05764f951b5339e79c938be658c",
       "id": "CL-QUANSHU-V3-084-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12223,7 +12997,23 @@
         ],
         "claim_id": "QUANSHU-V3-085-0001",
         "clause_id": "CL-QUANSHU-V3-085-01",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit",
+                "annual"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "假如有人大小二限及太岁到凶陷地，有延过寿去不死者，乃是其人曾行阴腾，平日利物济人，反身修德，以作善降福，虽凶不害。",
         "line_end": 1699,
         "line_start": 1699,
@@ -12253,7 +13043,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "9a2a3350bf7e432ea7ecd6288a6ef738cfd396f9152df7e125dc9d777a0e53fe",
+      "content_hash": "03495251001e013cd4c3f6c4f5a5c4ff11a1d558e8ed06d3233f6abcfdc5b6ec",
       "id": "CL-QUANSHU-V3-085-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12287,7 +13077,22 @@
         ],
         "claim_id": "QUANSHU-V3-086-0001",
         "clause_id": "CL-QUANSHU-V3-086-01",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "annual"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "如遇羊陀，流年亦庚禄居申，流羊在酉，流陀在未，是命在卯宫原有酉宫擎羊冲合，流年又遇流羊流陀，谓之羊陀迭并。",
         "line_end": 1700,
         "line_start": 1700,
@@ -12318,7 +13123,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "a18ae52575b627fcc5f01291d5a60b1e5e99e2421eabfb6b990386cab6734805",
+      "content_hash": "620f191d124067770a4023ce7e465335441d9ae280f10a635d38c1ad4afc0a04",
       "id": "CL-QUANSHU-V3-086-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12352,7 +13157,22 @@
         ],
         "claim_id": "QUANSHU-V3-087-0001",
         "clause_id": "CL-QUANSHU-V3-087-01",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "annual"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "如命中三合原有七杀守照，而流年又遇流羊流陀冲照凶，七杀重逢二者为祸最毒，入庙灾晦减轻，如陷地逢忌及卯酉遇擎羊为闲宫，午生人不利也。",
         "line_end": 1701,
         "line_start": 1701,
@@ -12384,7 +13204,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "f36bf0ed6169cfc4ccd2468ca0bae9dbcde9866b15ab2e6de38426bb90eea780",
+      "content_hash": "eee020321e05002815f1f2b85a362ae01f6a5d8ddeeb6beb1e6c0aeba5efca9f",
       "id": "CL-QUANSHU-V3-087-01",
       "kind": "clause",
       "linked_assertion_ids": [
@@ -12420,7 +13240,22 @@
         ],
         "claim_id": "QUANSHU-V3-087-0002",
         "clause_id": "CL-QUANSHU-V3-087-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "annual"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "诗曰 羊陀迭并命难逃，七杀重逢祸必遭，太岁二限临此地，十生九死不坚牢。",
         "line_end": 1702,
         "line_start": 1702,
@@ -12451,7 +13286,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "852a8427466c26dbba026557219c5d5768aaa974c20b408e83c00f4086f8fbf6",
+      "content_hash": "9dba441e14033d00321e85c9761df945d73d95be9d183cd150f7a1e4864770ae",
       "id": "CL-QUANSHU-V3-087-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12485,7 +13320,23 @@
         ],
         "claim_id": "QUANSHU-V3-088-0001",
         "clause_id": "CL-QUANSHU-V3-088-01",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit",
+                "annual"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "人生子命忌寅申 假如子年生人切忌寅申岁限，灾晦至重，及忌子午岁限相冲。",
         "line_end": 1703,
         "line_start": 1703,
@@ -12515,7 +13366,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "d7342138ee3104dd2b50d77bb78ed374a8a275b963837a76e5ac315ba805fded",
+      "content_hash": "ea4955cba88b0bf75a874b5a446f333824d0b0bf077b152736bf109dd9bb1930",
       "id": "CL-QUANSHU-V3-088-01",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12549,7 +13400,23 @@
         ],
         "claim_id": "QUANSHU-V3-088-0002",
         "clause_id": "CL-QUANSHU-V3-088-02",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit",
+                "annual"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "丑午生人丑午瞋 假如丑年生人忌午丑岁限，午生人亦忌丑午岁限，及忌七杀星，灾晦极重。",
         "line_end": 1704,
         "line_start": 1704,
@@ -12581,7 +13448,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "ac524bc2e8769c10a111ccab81aedd931c508715595271072a17738c0ee8c410",
+      "content_hash": "17c220555a84af86b86448f3d59570d6fb70a15b66e8974647ed563e2a4aa44d",
       "id": "CL-QUANSHU-V3-088-02",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12615,7 +13482,23 @@
         ],
         "claim_id": "QUANSHU-V3-088-0003",
         "clause_id": "CL-QUANSHU-V3-088-03",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit",
+                "annual"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "寅卯之人防巳亥 假如寅卯人忌巳亥岁限，及忌卯酉寅申相冲。",
         "line_end": 1705,
         "line_start": 1705,
@@ -12645,7 +13528,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "2ecf19049da41afdd1b1e55591ceb65407d6992e72e63fb72227a4fe73939deb",
+      "content_hash": "c6d946c1e66a66f95cd954159713588e550b71548454cc696198f58e9fce08b3",
       "id": "CL-QUANSHU-V3-088-03",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12679,7 +13562,23 @@
         ],
         "claim_id": "QUANSHU-V3-088-0004",
         "clause_id": "CL-QUANSHU-V3-088-04",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit",
+                "annual"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "龙蛇切忌本身临 假如巳生人忌逢巳年及忌行到巳限、辰生人忌行辰年又忌行到辰限为天罗，又忌行到戌为地网，限遇此灾晦疾厄之险，官非破财忧制连连矣。",
         "line_end": 1706,
         "line_start": 1706,
@@ -12711,7 +13610,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "d97be464363a21ffbe2c7bcd53f508038fd79a908cd49b2e7e395af5180bcfc4",
+      "content_hash": "26bae261401929b12b076b2668e154931ea49fff38c1d40165d314b87560b4a4",
       "id": "CL-QUANSHU-V3-088-04",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12745,7 +13644,23 @@
         ],
         "claim_id": "QUANSHU-V3-088-0005",
         "clause_id": "CL-QUANSHU-V3-088-05",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit",
+                "annual"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "申人铃火灾殃重 假如申生人忌逢火铃二星，必主灾晦至重，及忌寅年冲。",
         "line_end": 1707,
         "line_start": 1707,
@@ -12775,7 +13690,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "de903c7f5ba70ea51d87c9847079cf6425af2e0b35a3036d0377f1e2127a242c",
+      "content_hash": "8f04d75e8dab59b2ecec3dcba6c519b3fa560e39ea24df01802314d9505e4217",
       "id": "CL-QUANSHU-V3-088-05",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12809,7 +13724,23 @@
         ],
         "claim_id": "QUANSHU-V3-088-0006",
         "clause_id": "CL-QUANSHU-V3-088-06",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit",
+                "annual"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "未遇猪鸡墓患殷 假如未生人忌逢酉戌岁限，又忌见擎羊在四墓宫。",
         "line_end": 1708,
         "line_start": 1708,
@@ -12841,7 +13772,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "516fbd93028526293e35488b138fbbe6a574ad1fc2f987833956fccab6bc2a52",
+      "content_hash": "54452c339ccb6cefcc5b91989710e40618459a27f2a058ff31ff6505f0c1ff39",
       "id": "CL-QUANSHU-V3-088-06",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12875,7 +13806,23 @@
         ],
         "claim_id": "QUANSHU-V3-088-0007",
         "clause_id": "CL-QUANSHU-V3-088-07",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit",
+                "annual"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "戌亥羊陀须避忌 假如戌亥生人忌遇羊陀灾重，戌生人又行到戍宫岁限为地网，又忌行到辰宫岁限为天罗，谓之辰戌相冲不美。",
         "line_end": 1709,
         "line_start": 1709,
@@ -12905,7 +13852,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "20ae02d5271bed21b9431093fa7a1505d2f3ae78767742f83dc51aed84cd7fe7",
+      "content_hash": "5184fc24e6c6710ddd29febc00f331eecea2b68b891b6c90371bd5c46ed3649a",
       "id": "CL-QUANSHU-V3-088-07",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -12939,7 +13886,23 @@
         ],
         "claim_id": "QUANSHU-V3-088-0008",
         "clause_id": "CL-QUANSHU-V3-088-08",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit",
+                "annual"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "酉人陀刃亦非亲 假如酉生人亦忌羊陀岁限及忌行卯宫限，及卯年岁君相冲。",
         "line_end": 1710,
         "line_start": 1710,
@@ -12969,7 +13932,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "d813f6b60b214d5190daa011154ff16770895ee055e48e0ba3fde45b9932a359",
+      "content_hash": "176342a07bd0c241f441d34017621635a9e159407285dbcca50d35968badb243",
       "id": "CL-QUANSHU-V3-088-08",
       "kind": "clause",
       "linked_assertion_ids": [],
@@ -13003,7 +13966,23 @@
         ],
         "claim_id": "QUANSHU-V3-088-0009",
         "clause_id": "CL-QUANSHU-V3-088-09",
-        "condition_expr": null,
+        "condition_expr": {
+          "all": [
+            {
+              "fact": "context.layer",
+              "op": "in",
+              "value": [
+                "big_limit",
+                "annual"
+              ]
+            },
+            {
+              "fact": "palace.{palace}.stars",
+              "op": "not_empty",
+              "value": null
+            }
+          ]
+        },
         "condition_text": "猪犬生人莫遇蛇，辰戍切忌到网罗，预先整顿衣冠木，未免生人唱挽歌。",
         "line_end": 1711,
         "line_start": 1711,
@@ -13033,7 +14012,7 @@
         },
         "work": "QUANSHU"
       },
-      "content_hash": "2b22d36eb02bd979673af646fdb35e377b8b88c65471b78f88f398f572dbbe92",
+      "content_hash": "90ffd6605d97d832ca763c275508d2741f99d8dfbb75eb7fc14084666bbf864a",
       "id": "CL-QUANSHU-V3-088-09",
       "kind": "clause",
       "linked_assertion_ids": [],

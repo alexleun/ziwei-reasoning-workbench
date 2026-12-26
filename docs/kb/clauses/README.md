@@ -150,9 +150,11 @@ checks:
 - Batch 2 — 十二宮 chapters: **56** clauses (target 30–60).
 - Batch 3 — 大限 / 二限 / 流年 / 太歲 chapters: **27** clauses (target 25–50).
 - Batch 4 — 星垣論 / 斗數準繩 / 發微論 / 賦文: **50** clauses (target 30–60).
-- Total: **190** clauses across **66/89** sections; **38** have executable
-  `condition_expr`; **27** link to existing draft QUANSHU assertions; all 190 remain
-  `draft` and `needs_review` pending owner/human review. Coverage gaps are listed in
+- Total: **190** clauses across **66/89** sections; **134** have executable
+  `condition_expr` (main/auxiliary star, palace and temporal layer contexts);
+  **27** link to existing draft QUANSHU assertions; all 190 remain `draft` and
+  `needs_review` pending owner/human review. The 134 executable clauses are compiled
+  into draft `docs/kb/rules/inference/classical_rules.yaml` (no quote copy as outcome). Coverage gaps are listed in
   `coverage.json`; uncovered sections are source-curation gaps, not absence of
   classical relevance.
 

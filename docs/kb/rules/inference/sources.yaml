@@ -14,3 +14,17 @@ sources:
     line_start: 1
     line_end: 32
     notes: Project-authored original structural notes; no third-party source text.
+  QUANSHU:
+    work: 紫微斗數全書（公有領域古籍原文）
+    format: clean_text
+    file: docs/kb/sources/QUANSHU.txt
+    line_start: 1
+    line_end: 2085
+    notes: Public-domain Qing-dynasty text from zh.wikisource.org (卷一至卷三); attribution/revisions preserved in docs/kb/sources/QUANSHU.meta.yaml; mixed traditional/simplified draft source.
+  METHOD:
+    work: 中州派方法啟發的原創推理筆記（clean-room draft）
+    format: clean_text
+    file: docs/kb/sources/METHOD.txt
+    line_start: 1
+    line_end: 25
+    notes: Project-authored original clean-room method notes; no third-party source text; all draft.

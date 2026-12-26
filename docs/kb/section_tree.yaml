@@ -545,3 +545,28 @@ works:
     title: 论诸星同垣各司所宜分别富贵贫贱夭寿
     line_start: 1787
     line_end: 2085
+- work_id: METHOD
+  title: 中州派方法啟發的原創推理筆記（clean-room draft）
+  author: Project contributors
+  source_file: docs/kb/sources/METHOD.txt
+  nodes:
+  - section_id: METHOD-CORE
+    parent_id: null
+    title: 全盤觀察與立極
+    line_start: 1
+    line_end: 10
+  - section_id: METHOD-TEMPORAL
+    parent_id: null
+    title: 時間層與疊化
+    line_start: 11
+    line_end: 18
+  - section_id: METHOD-PAN
+    parent_id: null
+    title: 盤別觀察
+    line_start: 19
+    line_end: 21
+  - section_id: METHOD-BOUNDARY
+    parent_id: null
+    title: 推理邊界
+    line_start: 22
+    line_end: 25
