@@ -59,12 +59,16 @@ The scaffold includes project-authored **draft** study material:
   hints and assertions;
 - `PLAYBOOK` (`docs/kb/playbook_import.json`): 8 practical checklists (layer/pan/
   birth-time/semantic-review) + 5 assertions;
+- `QUANSHU` (`docs/kb/quanshu_import.json`): public-domain 《紫微斗數全書》卷一至卷三 imported from zh.wikisource.org — 89 sections / 2,085 lines / 459 chunked entries / 27 star-palace assertions; mixed traditional/simplified source, all draft; source URLs/revisions/license preserved in `docs/kb/sources/QUANSHU.meta.yaml`;
 - plus 5 synthetic demo cases and demo `KN-DEMO-001` / `DEMO-AS-001` / `DEMO-RULE-001`.
 
 All baseline/study-note entries, assertions and rules are `review_status: draft` and
-are **not** human-expert reviewed. All text is original project-authored structural
-summary, not copied from third-party books. The material is intentionally generic and
-conditional; it is a starting seed, not a complete or expert-verified system.
+are **not** human-expert reviewed. Project-authored material is original generic
+structural summary; the `QUANSHU` work preserves a public-domain classical source text
+from Wikisource with attribution/revisions and remains draft pending human semantic
+curation. The material is intentionally conditional; it is a starting point, not a
+complete or expert-verified system. Verify edition/jurisdiction/license before public
+release; do not import modern annotated editions or translations without permission.
 
 ## Demo corpus
 

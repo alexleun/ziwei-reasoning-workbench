@@ -31,6 +31,11 @@
 - **Study-note expansion batch:** `docs/kb/study_notes_import.json` imports
   `STUDYNOTES` (57 project-authored draft entries + 18 assertions): detailed palace,
   main-star, auxiliary/affliction, transformation, layer/pan and method notes.
+- **Public-domain classical source batch:** `QUANSHU` imports 《紫微斗數全書》卷一至卷三
+  from zh.wikisource.org (public-domain notice preserved): 89 sections / 2,085 lines /
+  459 chunked entries / 27 draft star-palace assertions; source URLs/revisions/license recorded in
+  `docs/kb/sources/QUANSHU.meta.yaml`; mixed-script original remains draft and
+  uncurated semantically.
 - **Practical expansion batch:** `COMBOS` (168 palace × main-star combos + 168
   assertions), `SIHUA_HINTS` (48 transformation × palace hints + 48 assertions),
   `PLAYBOOK` (8 checklists + 5 assertions), 4 additional synthetic cases, and

@@ -216,7 +216,7 @@ def _optional_int(obj: dict[str, Any], key: str, default: int | None = None) -> 
 def _norm_text(value: Any) -> str:
     if not isinstance(value, str):
         value = canonical_json(value)
-    return unicodedata.normalize("NFKC", value).lower()
+    return unicodedata.normalize("NFKC", value).translate(SIMPLIFIED_TERM_MAP).lower()
 
 
 def _json_text(value: Any) -> str:

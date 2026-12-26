@@ -195,7 +195,7 @@ class CleanWorkbenchTests(unittest.TestCase):
         self.assertIn("DEMO-CLAIM-001", json.dumps(got, ensure_ascii=False))
         baseline = at._dispatch(
             "knowledge.search",
-            {"kind": "entry", "query": "命宮", "limit": 10},
+            {"kind": "entry", "query": "命宮", "work": "BASELINE", "limit": 5},
             self.version,
         )
         self.assertTrue(any(i["entry_id"].startswith("KN-BASELINE-PALACE-") for i in baseline["items"]))
@@ -427,7 +427,7 @@ class CleanWorkbenchTests(unittest.TestCase):
         self.assertTrue(any(i["entry_id"].startswith("KN-SIHUA-") for i in sihua["items"]))
         alias = at._dispatch(
             "knowledge.search",
-            {"kind": "entry", "query": "命宫", "limit": 5},
+            {"kind": "entry", "query": "命宫", "work": "BASELINE", "limit": 5},
             self.version,
         )
         self.assertTrue(any(i["entry_id"].startswith("KN-BASELINE-PALACE-") for i in alias["items"]))
@@ -435,6 +435,28 @@ class CleanWorkbenchTests(unittest.TestCase):
             "case.search", {"corpus": "ordinary", "limit": 10}, self.version
         )
         self.assertGreaterEqual(cases["page_info"]["total"], 5)
+
+    def test_public_domain_quanshu_import(self):
+        validation = at._dispatch("validate", {}, self.version)
+        counts = validation["counts"]
+        self.assertGreaterEqual(counts["entries_active"], 773)
+        self.assertGreaterEqual(counts["assertions_active"], 293)
+        search = at._dispatch(
+            "knowledge.search",
+            {"kind": "entry", "query": "紫微 所主", "limit": 10},
+            self.version,
+        )
+        self.assertTrue(any(i["entry_id"].startswith("KN-QUANSHU-") for i in search["items"]))
+        meta = (ROOT / "docs/kb/sources/QUANSHU.meta.yaml").read_text(encoding="utf-8")
+        self.assertIn("Public domain", meta)
+        self.assertIn("zh.wikisource.org", meta)
+        # haystack canonicalization should match mixed simplified/traditional text
+        psearch = at._dispatch(
+            "knowledge.search",
+            {"kind": "entry", "query": "事业宫", "work": "QUANSHU", "limit": 5},
+            self.version,
+        )
+        self.assertTrue(any(i["entry_id"].startswith("KN-QUANSHU-") for i in psearch["items"]))
 
     def test_skill_prompt_and_clean_room_boundaries(self):
         self.assertEqual(pr.validate_practice(), [])

@@ -17,8 +17,10 @@ validation.
 - Expand with a project-authored `STUDYNOTES` batch (57 detailed draft entries + 18
   assertions) for palaces, main stars, auxiliary/affliction stars, transformations,
   layers and method.
-- Rebuild the clean-room index and add tests asserting baseline/study-note counts,
-  draft status and searchability.
+- Import public-domain 《紫微斗數全書》 (Wikisource 卷一至卷三) as `QUANSHU` with source
+  URLs/revisions/license metadata; keep draft and preserve attribution.
+- Rebuild the clean-room index and add tests asserting baseline/study-note/QUANSHU
+  counts, draft status and searchability.
 - Update KB/README/report documentation with baseline scope and limits.
 
 ## Out of scope

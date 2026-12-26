@@ -41,7 +41,7 @@ real use requires BYO source import by you/your Agent.
 - `.opencode/skills/ziwei-reasoning-workbench/SKILL.md` — reasoning skill contract.
 - `scripts/kb/llm_consult.py` — LLM prompt mirroring the skill contract.
 - `docs/SPEC.md`, `docs/TOOL_CONTRACT.md` — clean-room specification and contract.
-- `docs/kb/` — clean schema + **project-authored draft baseline** (314 entries/266 assertions/27 rules incl. demo: baseline + study notes + palace-star combinations + sihua landing hints + practical playbooks + synthetic cases) + synthetic demo data; **BYO source import** (`python3 -m scripts.kb.import_source --input-file docs/kb/import.example.json`) for your own public-domain, own-authored or properly licensed material.
+- `docs/kb/` — clean schema + **project-authored draft baseline and expansions** + imported public-domain 《紫微斗數全書》 (89 sections / 2,085 claims / 459 chunked entries / 27 assertions from Wikisource; mixed-script source, public-domain notice preserved) + synthetic demo cases; **BYO source import** (`python3 -m scripts.kb.import_source --input-file docs/kb/import.example.json`) for your own public-domain, own-authored or properly licensed material.
 - `docs/SAFETY.md`, `docs/PRIVACY.md`, `docs/PUBLIC_PREVIEW_CHECKLIST.md` — private review readiness docs (not a public deployment).
 - `docs/AGENT_ONBOARDING.md` — public-user/Agent workflow for BYO corpus import when no full corpus is bundled.
 - `tests/test_clean_workbench.py` — synthetic regression tests (no third-party corpus).

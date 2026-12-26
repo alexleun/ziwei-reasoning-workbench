@@ -1,0 +1,515 @@
+version: 1
+assertions:
+- assertion_id: QUANSHU-AS-V1-010
+  entry_id: KN-QUANSHU-V1-010-01
+  claim_ids:
+  - QUANSHU-V1-010-0001
+  quote: 答曰：紫微屬土，乃中天之尊星為帝座，主掌造化樞機，人生主宰。仗五行育萬物，以人命為之立定數。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 紫微
+  outcome:
+    summary: 《紫微斗數全書》問紫微所主若何？原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - star_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V1-011
+  entry_id: KN-QUANSHU-V1-011-01
+  claim_ids:
+  - QUANSHU-V1-011-0001
+  quote: 答曰：天機屬木，南斗第三益算之善星也。後化氣曰善，又得地合之行事，解諸星之順逆。定數於人命，逢諸吉咸集，則萬事皆善。勤於禮佛，敬乎六親，利於林泉，宜於僧道。無惡虐不仁之心，有靈機應變之志。淵魚察見，作事有方。女命遇之為福，逢吉為吉，遇凶為凶。或守於身，更逢天梁，必有高藝隨身。習者宜詳玩之。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 天機
+  outcome:
+    summary: 《紫微斗數全書》問天機所主如何？原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - star_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V1-012
+  entry_id: KN-QUANSHU-V1-012-01
+  claim_ids:
+  - QUANSHU-V1-012-0001
+  quote: 答曰：太陽星屬火，日之精也。乃造化之表儀，在數主人有貴氣，能為文為武。諸吉集則降禎祥，處黑星則勞心費力。若隨身命之中，居於廟樂之地。為數中之至曜，乃官祿之樞機。後化貴化祿，最宜在官祿宮。男作父星，女為夫主。命逢諸吉守照，更得太陰同照，富貴全美。若身居之，逢吉聚，則可在貴人門下客，否則公卿走卒。夫妻亦為強宮，男為諸吉聚，可因妻得貴。陷地加殺，傷妻不吉。男女宮得八座，加吉星在廟旺地，主生貴子，權柄不小。若財帛宮於旺地，會吉相助，不怕巨門纏，其富貴綿遠矣！若旺相無空劫，一生主富。居田宅，得祖父蔭澤。若左右諸吉星皆至，大小二限俱到，必有驟興之喜。若限不扶，不可以三合論議，恐應小差。女命逢之，限旺亦可共享。與鈴刑忌集限，目下有憂，或生剋父母。刑殺聚限，有傷官之憂，常人有官非之撓。與羊陀聚則有疾病，與火鈴合其苦楚不少。推而至此，禍福了然。遷移宮其福與身命不同，難招祖業，移根換葉，出祖為家。限步逢之，決要動移。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 太陽
+  outcome:
+    summary: 《紫微斗數全書》問太陽所主若何？原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - star_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V1-013
+  entry_id: KN-QUANSHU-V1-013-01
+  claim_ids:
+  - QUANSHU-V1-013-0001
+  quote: 答曰：武曲北斗第六星，屬金，乃財帛宮主。與天府同宮有壽，其施權於十二宮分，其臨地有廟、旺、陷宮。主於人，性剛果決，有喜有怒，可福可災。若陷囚會於震宮，必為破主淹留之舉。與祿馬交馳，發財於遠郡。若貪狼同度，慳吝之人。破軍同財鄉，財到手而成空。諸凶聚而作禍，吉集以成祥。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 武曲
+  outcome:
+    summary: 《紫微斗數全書》問武曲星所主為何？原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - star_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V1-014
+  entry_id: KN-QUANSHU-V1-014-01
+  claim_ids:
+  - QUANSHU-V1-014-0001
+  quote: 答曰：天同星屬水，乃南方第四星也，為福德宮之主宰。復云：化福最喜遇吉曜，助福添祥，為人廉潔，貌稟清奇。有機樞無亢激，不怕七殺相侵，不怕諸殺同纏。限若逢之，一生得地，十二宮中皆曰福，無破定為祥。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 天同
+  outcome:
+    summary: 《紫微斗數全書》問天同星所主若何？原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - star_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V1-015
+  entry_id: KN-QUANSHU-V1-015-01
+  claim_ids:
+  - QUANSHU-V1-015-0001
+  quote: 答曰：廉貞屬火，北斗第五星也。在斗司品秩，在數司權令。不臨廟旺，更犯官符，故曰化囚為殺。觸之不可解其禍，逢之不可測其祥。主人心狠性狂，不習禮義。逢帝座執威權，遇祿存主富貴，遇文昌好禮樂，遇殺曜顯武職，在官祿有威權，在身命為次桃花。若居旺宮，則賭博迷花而致訟。限逢巨門於陷地，則是非起於官司。逢財星耗合祖業必破，遇刑忌則膿血不免。遇白虎則刑杖難逃，遇武曲於受制之鄉，恐木壓蛇傷。同火曜於陷空之地，主投河自縊。破軍與日月以濟行，目疾而不免。限逢至此，災不可攘。只宜官祿身命之位，遇吉福映，逢凶則不慈。若在他宮，禍福宜詳。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 廉貞
+  outcome:
+    summary: 《紫微斗數全書》問廉貞所主若何？原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - star_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V1-016
+  entry_id: KN-QUANSHU-V1-016-01
+  claim_ids:
+  - QUANSHU-V1-016-0001
+  quote: 答曰：天府屬土，南斗主令第一星也。為財帛之主宰，在斗司福權之宿，會吉皆為富貴之基，定作文昌之論。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 天府
+  outcome:
+    summary: 《紫微斗數全書》問天府所主若何？原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - star_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V1-017
+  entry_id: KN-QUANSHU-V1-017-01
+  claim_ids:
+  - QUANSHU-V1-017-0001
+  quote: 答曰：太陰乃水之精，為田宅主，化富，與日為配。天儀表有上弦下弦之用，黃到黑到分勢尚好，虧數定廟樂。其為人也聰明俊秀，其稟性也端雅純祥。上弦為要之機，下弦減威之論。所值不以所見無妨，若相生坐於太陽，日在卯，月在酉，俱為旺地，為富貴之基。命坐銀輝之宮，諸吉咸集，為享福之論。若居陷地，則落弱之名。若上弦下弦，仍以不逢巨門為佳。身若居之，則有隨娘繼拜，或離祖過房。身命若見惡殺交沖，必作傷殘之論。除非僧道，反獲禎祥。決禍福最為要緊，不可參差。又或與文曲同居身命，定是九流術士。男為妻宿，又作母星。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 太陰
+  outcome:
+    summary: 《紫微斗數全書》問太陰星所主若何？原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - star_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V1-018
+  entry_id: KN-QUANSHU-V1-018-01
+  claim_ids:
+  - QUANSHU-V1-018-0001
+  quote: 答曰：貪狼北斗解厄之神，第一星也。屬水，化氣為桃花，為標準，乃主禍福之神。受善惡定奸詐瞞人，授學神仙之術。又好高吟浮蕩，作巧成拙。入廟樂之宮，可為祥可為禍。會破軍迷花戀酒而喪命，同祿存可吉。遇耗因以虛花，遇廉貞也不潔，見七殺或配以遭刑。遇羊陀主痔疾，逢刑忌有斑痕，二限為禍非輕。與七殺同守身命，男有穿窬之體，女有偷香之態。諸吉壓不能為福，眾凶聚愈藏其奸。以事藏機，虛花無實。與人交厚者薄，而薄者又厚。故云：七殺守身終是夭，貪狼入廟必為娼。若身命與破軍同居，更居三合之鄉生旺之地，男好飲而賭博遊蕩，好女無媒而自嫁，淫奔私竊，輕則隨客奔馳，重則遊於歌妓。喜見空亡，返主端正。若與武曲同度，為人諂佞奸貪，每存肥己之心，並無濟人之意。與貞同，公庭必定遭刑。四殺同，定為屠宰。羊陀交並，必作風流之鬼。昌曲同度，必多虛而少實。與七殺同纏，男女淫邪虛花。巨門交戰，口舌是非常有。若犯帝座，無制便為無益之人。得輔弼昌曲夾制，則無此論。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 貪狼
+  outcome:
+    summary: 《紫微斗數全書》問貪狼所主若何？原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - star_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V1-019
+  entry_id: KN-QUANSHU-V1-019-01
+  claim_ids:
+  - QUANSHU-V1-019-0001
+  quote: 答曰：巨門屬水、金。北斗第二星也，為陰精之星，化氣為暗。在身命一生招口舌之非；在兄弟則骨肉參商；在夫妻主於隔角，生離死別，縱夫妻有對，不免汙名失節；在子息損後方招，雖有而無；在財帛有爭競之意；在疾厄遇刑忌，眼目之災，殺臨主殘疾；在遷移則招是非；在奴僕則多怨逆；在官祿主招刑杖；在田宅則破蕩祖業；在福德其禍稍輕；在父母則遭棄擲。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 巨門
+  outcome:
+    summary: 《紫微斗數全書》問巨門所主若何？原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - star_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V1-020
+  entry_id: KN-QUANSHU-V1-020-01
+  claim_ids:
+  - QUANSHU-V1-020-0001
+  quote: 答曰：天相屬水，南斗第五星也。為司爵之宿，為福善，化氣曰印，是為官祿文星，佐帝之位。若人命逢之，言語誠實，事不虛偽。見人難，有惻隱之心；見人惡，抱不平之氣。官祿得之則顯榮，帝座合之則爭權。佐日月之光，兼化廉貞之惡。身命得之而榮耀；子息得之而嗣續昌，十二宮中皆為祥福，不隨惡而變志，不因殺而改移。限步逢之，富不可量。此星若臨生旺之鄉，雖不逢帝座，若得左右，則職掌威權。或居閑弱之地，也作吉利，二限逢之主富貴。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 天相
+  outcome:
+    summary: 《紫微斗數全書》問天相星所主若何？原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - star_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V1-021
+  entry_id: KN-QUANSHU-V1-021-01
+  claim_ids:
+  - QUANSHU-V1-021-0001
+  quote: 答曰：天梁屬土，南斗第二星也。司壽化氣為蔭為福壽，乃父母之主命化暴戾為祥和。於人命則性情磊落，於相貌則厚重溫謙，循直無私。臨事果決，蔭於身福及子孫。遇昌曲於財宮，逢太陽於福德三合，乃萬全聲名。顯於王室職位，臨於風憲。若逢耗曜，更逢天機及殺，宜僧道，亦受王家制誥。逢貪巨同度而亂禮亂家。居奴僕、疾厄、相貌作豐餘之論。見廉貞刑忌，必無災厄克激之虞；遇火鈴刑暗，亦無征戰之撓。太歲沖而為福，白虎臨而無殃。論而至此，數決窮通之論也。命或對宮有天梁主有壽，乃極吉之星。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 天梁
+  outcome:
+    summary: 《紫微斗數全書》問天梁星所主若何？原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - star_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V1-022
+  entry_id: KN-QUANSHU-V1-022-01
+  claim_ids:
+  - QUANSHU-V1-022-0001
+  quote: 答曰：七殺南斗第六星也，屬火、金。乃斗中之上將，實成敗之孤辰。在斗司斗柄，主於風憲。其威作金之靈，其性若清涼之狀。主於數則宜僧道，主於身定歷艱辛。在命宮若限不扶夭折，在官祿得地，化禍為祥。在子息，而子息孤單；居夫婦而鴛衾半冷。會刑囚於田宅、父母，刑傷父母，產業難留。逢刑忌殺於遷移、疾厄，終身殘疾，縱使一身孤獨，也應壽年不長。與囚於身命，折肱傷股，又主癆傷。會囚耗於遷移，死於道路。若臨陷弱之宮，為殘較減。若值正陰之宮，作禍憂深。流年殺曜莫教逢，身殺星辰戌迭並，身殺逢惡曜於要地，命逢殺曜於三方，流殺又迭並，二限之中又逢，主陣亡掠死。合太陽巨門會帝旺之鄉則吉，處空亡犯刑殺遭禍不輕。大小二限合身命逢殺，雖帝制也無功。三合對沖，雖祿亦無力。蓋世英雄為殺制，此時一夢南柯。此乃倒限之地，所主務要仔細推詳，乃數中之惡曜，實非善星也。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 七殺
+  outcome:
+    summary: 《紫微斗數全書》問七殺星所主若何？原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - star_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V1-023
+  entry_id: KN-QUANSHU-V1-023-01
+  claim_ids:
+  - QUANSHU-V1-023-0001
+  quote: 答曰：破軍屬水，北斗第七星也，司夫妻、子息、奴僕之神。居子午入廟，在天為殺氣，在數為耗星，故化氣曰耗。主人暴凶狡詐，其性奸猾，與人寡合，動輒損人。不成人之善，善助人之惡。虐視六親如寇讎，處骨肉無仁義，惟六癸六甲生人合格主富貴。陷地加殺沖破，巧藝殘疾，不守祖業，僧道宜之。女人沖破淫蕩無恥。此星居紫微則失威權；逢天府則作奸偽；會紫貪則鼠竊狗盜。與廉貞火鈴同度則決起官非；與巨門同度則口舌爭鬥；與刑忌同度，則終身殘疾。與武曲入財位則東傾西敗；與文星守命一生貧士。遇諸凶結黨破敗，遇陷地其禍不輕。惟天梁可制其惡，天祿可解其狂。若逢流殺交並，家業蕩空。與文曲入於水域，殘疾、離鄉。遇文昌於震宮，遇吉可貴。若女命逢之，無媒自嫁，喪節飄流。凡坐人身命居子午，貪狼七殺相拱則威震華夷。或與武曲同居巳宮，貪狼拱亦居臺閣。但看惡星何如？甲癸生人入格，到老亦不全美也。在身命陷地，棄祖離宗；在兄弟骨肉參商；在夫妻不正，主婚姻進退；在子息先損後成；
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 破軍
+  outcome:
+    summary: 《紫微斗數全書》問破軍所主若何？原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - star_profile
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V2-059
+  entry_id: KN-QUANSHU-V2-059-01
+  claim_ids:
+  - QUANSHU-V2-059-0001
+  quote: 紫微土，南北斗化帝座，为官禄主。紫微面紫色或白青，腰背肥满，为人忠厚老成，谦恭耿直，其威制七杀降火铃。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.命宮.main_stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 《紫微斗數全書》一 命宫原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - palace_overview
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V2-060
+  entry_id: KN-QUANSHU-V2-060-01
+  claim_ids:
+  - QUANSHU-V2-060-0001
+  quote: 紫微有倚靠年长之兄，天府同三人，天相同三四人，破军同亦有三人，或各胞生，加羊陀火铃空劫克害有则欠和。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.兄弟宮.main_stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 《紫微斗數全書》二兄弟原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - palace_overview
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V2-061
+  entry_id: KN-QUANSHU-V2-061-01
+  claim_ids:
+  - QUANSHU-V2-061-0001
+  quote: 紫微晚聘谐老性刚，天府同谐老，天相同年少，破军同刑剋，加羊陀火铃亦刑，贪狼同有吉星免刑。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.夫妻宮.main_stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 《紫微斗數全書》三妻妾原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - palace_overview
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V2-062
+  entry_id: KN-QUANSHU-V2-062-01
+  claim_ids:
+  - QUANSHU-V2-062-0001
+  quote: 凡看子女先看本宫星宿主有几子。若加羊陀火玲空劫杀忌主生子女有刑克，次看对宫有冲刑否。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.子女宮.main_stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 《紫微斗數全書》四子女原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - palace_overview
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V2-063
+  entry_id: KN-QUANSHU-V2-063-01
+  claim_ids:
+  - QUANSHU-V2-063-0001
+  quote: 紫微丰足仓箱，加羊陀火铃空劫不旺，破军同先难后易，天相同财帛蓄积，
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.財帛宮.main_stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 《紫微斗數全書》五财帛原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - palace_overview
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V2-064
+  entry_id: KN-QUANSHU-V2-064-01
+  claim_ids:
+  - QUANSHU-V2-064-0001
+  quote: 先看命宫星曜落陷加羊陀火铃空劫化忌守照如何，又看疾厄宫星曜善恶庙旺落陷如何断之。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.疾厄宮.main_stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 《紫微斗數全書》六疾厄原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - palace_overview
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V2-065
+  entry_id: KN-QUANSHU-V2-065-01
+  claim_ids:
+  - QUANSHU-V2-065-0001
+  quote: 紫微同左右出外贵人扶持发福，天府同出入通达，天相同在外发财，破军同贵人见爱，小人不足，加羊陀火铃空劫在外不安静。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.遷移宮.main_stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 《紫微斗數全書》七迁移原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - palace_overview
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V2-066
+  entry_id: KN-QUANSHU-V2-066-01
+  claim_ids:
+  - QUANSHU-V2-066-0001
+  quote: 紫微成行得力，旺主生财，加擎羊火铃陀罗欠力，破军同先难后有招，天相同得力，加空劫招怨逃走。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.交友宮.main_stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 《紫微斗數全書》八奴仆原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - palace_overview
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V2-067
+  entry_id: KN-QUANSHU-V2-067-01
+  claim_ids:
+  - QUANSHU-V2-067-0001
+  quote: 紫微庙旺遇左右昌曲魁钺，轩胜位至封候伯，加羊陀火铃平常，天府同权贵名利两全，天相加内外权贵清正，破军同闹中安身。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.事業宮.main_stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 《紫微斗數全書》九官禄原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - palace_overview
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V2-068
+  entry_id: KN-QUANSHU-V2-068-01
+  claim_ids:
+  - QUANSHU-V2-068-0001
+  quote: 紫微茂盛自置旺相，加羊陀火铃空劫，有置有去，破军同退祖，天相同有见成家业，得左右昌曲。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.田宅宮.main_stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 《紫微斗數全書》十田宅原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - palace_overview
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V2-069
+  entry_id: KN-QUANSHU-V2-069-01
+  claim_ids:
+  - QUANSHU-V2-069-0001
+  quote: 紫微福厚享福安乐，天府天相同终身获吉，破军同劳心费力不安，加羊陀铃空劫福薄，天机同享福终身。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.福德宮.main_stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 《紫微斗數全書》十一福德原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - palace_overview
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V2-070
+  entry_id: KN-QUANSHU-V2-070-01
+  claim_ids:
+  - QUANSHU-V2-070-0001
+  quote: 凡看父母以太阳星为父，太阴星为母。太阳在陷宫主先克父，太阴星在陷宫主先克母。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.父母宮.main_stars
+      op: not_empty
+      value: null
+  outcome:
+    summary: 《紫微斗數全書》十二父母原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - palace_overview
+  modality: 原則
+  review_status: draft
+- assertion_id: QUANSHU-AS-V3-087
+  entry_id: KN-QUANSHU-V3-087-01
+  claim_ids:
+  - QUANSHU-V3-087-0001
+  quote: 如命中三合原有七杀守照，而流年又遇流羊流陀冲照凶，七杀重逢二者为祸最毒，入庙灾晦减轻，如陷地逢忌及卯酉遇擎羊为闲宫，午生人不利也。然七杀逢吉曜众亦转凶化吉，不可一概论凶。擎羊陀罗七杀逢紫微天相禄存三合拱照可解。
+  layer_scope:
+  - natal
+  conditions:
+    all:
+    - fact: palace.{palace}.main_stars
+      op: contains
+      value: 七殺
+  outcome:
+    summary: 《紫微斗數全書》论七杀重逢原文段落；只作古典原文來源檢索，需人工語義整理及覆核，不作固定斷語。
+    tags:
+    - classical_quanshu
+    - star_profile
+  modality: 原則
+  review_status: draft

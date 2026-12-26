@@ -9,4 +9,5 @@ files:
 - entries/imported_playbook.yaml
 - entries/imported_combos.yaml
 - entries/imported_sihua_hints.yaml
+- entries/imported_quanshu.yaml
 summary: summary.json

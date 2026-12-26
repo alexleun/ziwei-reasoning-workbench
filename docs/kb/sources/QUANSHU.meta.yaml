@@ -1,0 +1,21 @@
+work_id: QUANSHU
+title: 紫微斗數全書（公有領域古籍原文）
+author: 舊題陳希夷撰；羅洪先序
+license: Public domain (Qing-dynasty 《紫微斗數全書》 text; Wikisource transcription attribution preserved; verify jurisdiction/edition)
+rights_confirmed: true
+source_file: docs/kb/sources/QUANSHU.txt
+notes: BYO source imported by scripts.kb.import_source; caller confirmed rights/license.
+source_work: 紫微斗數全書（卷一至卷三）
+source_edition: zh.wikisource.org 公有領域古籍原文（清朝；Wikisource 標示作者逝世逾百年且 1931 年前出版）
+source_pages:
+- https://zh.wikisource.org/wiki/紫微斗數全書
+- https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+- https://zh.wikisource.org/wiki/紫微斗數全書/卷二
+- https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+source_revisions:
+  卷一: 13706661
+  卷二: 1963110
+  卷三: 2268626
+retrieved_at: '2026-12-26'
+attribution: 原文據 Wikisource 公有領域轉錄；整理/標點/分段由 Wikisource 貢獻者及本匯入處理，僅作研究用途。
+license_note: Public domain per Wikisource page statement; verify edition/jurisdiction and preserve attribution before public release.
