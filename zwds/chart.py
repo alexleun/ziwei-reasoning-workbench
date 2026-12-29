@@ -423,11 +423,40 @@ def build_chart(data: dict[str, Any], *, ruleset: Ruleset | None = None, pan_typ
             "changed_ming_from": ming_b, "changed_ming_to": changed_branch,
         }
     brightness_sources = ruleset.table("brightness.fourteen_main").get("source") or []
+    corrected_meta = normalized.get("corrected") or {}
+    formula_source = (
+        "time.city_offsets (TRAD-ANSING traditional Luoyang basis)"
+        if normalized.get("correction_mode") == "trad_luoyang"
+        else (
+            "clock (local civil time; no longitude offset)"
+            if normalized.get("correction_mode") == "clock"
+            else "time.city_astronomy longitude + NOAA/Spencer equation-of-time approximation"
+        )
+    )
     chart_metadata = {
         "school": "ziwei",
         "life_master_basis": "year_branch",
         "sihua_school": "ziwei_tianfu_ke",
         "brightness_source": "+".join(str(item) for item in brightness_sources) if brightness_sources else None,
+        "correction_mode": normalized.get("correction_mode", "trad_luoyang"),
+        "equation_of_time_applied": bool(corrected_meta.get("equation_of_time_applied")),
+        "equation_of_time_minutes": corrected_meta.get("equation_of_time_minutes"),
+        "time_correction": {
+            "mode": normalized.get("correction_mode", "trad_luoyang"),
+            "formula_source": formula_source,
+            "city": normalized.get("city"),
+            "city_offset_minutes": corrected_meta.get("city_offset_minutes"),
+            "longitude_correction_minutes": corrected_meta.get("longitude_correction_minutes"),
+            "longitude": corrected_meta.get("longitude"),
+            "timezone_offset_minutes": corrected_meta.get("timezone_offset_minutes"),
+            "standard_meridian": corrected_meta.get("standard_meridian"),
+            "equation_of_time_applied": bool(corrected_meta.get("equation_of_time_applied")),
+            "equation_of_time_minutes": corrected_meta.get("equation_of_time_minutes"),
+            "dst_applied": bool(corrected_meta.get("dst_applied")),
+            "corrected_time": corrected_meta.get("corrected_time"),
+            "corrected_date": corrected_meta.get("corrected_date"),
+            "hour_branch": corrected_meta.get("hour_branch"),
+        },
     }
     output = {
         "schema_version": "1.0",
@@ -445,6 +474,9 @@ def build_chart(data: dict[str, Any], *, ruleset: Ruleset | None = None, pan_typ
             "day_ganzhi": normalized.get("day_ganzhi"),
             "hour_branch": normalized["corrected"]["hour_branch"],
             "shichen": normalized["corrected"]["shichen"],
+            "corrected_time": normalized["corrected"].get("corrected_time"),
+            "corrected_date": normalized["corrected"].get("corrected_date"),
+            "correction_mode": normalized.get("correction_mode", "trad_luoyang"),
             "prev_solar_term": normalized.get("prev_solar_term"),
         },
         "ming_branch": (ming_b if pan == "heaven" else changed_branch),

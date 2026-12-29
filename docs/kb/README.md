@@ -14,7 +14,7 @@
 - `rules/inference/`：推論規則集：
   - 27 條基礎規則（`rules.yaml`）
   - 134 條條文規則（`classical_rules.yaml`）
-  - 156 條方法規則（`method_rules.yaml`，包含 18 條易理五行原則、40 條高解析度時間層規則與 25 條原創星曜組合方法）
+  - 156 條方法規則（`method_rules.yaml`，包含 18 條易理五行原則、40 條高解析度時間層規則、15 條具具體條件之盤別規則與 25 條原創星曜組合方法；其中紫破、武相、武殺、廉府、同梁等組合摘要含具體張力與反證檢查提示）
   - 765 條 assertion 延伸規則（`assertion_rules.yaml`）
   - 1,768 條《紫微斗數全書》broad claim-level 規則（`quanshu_claim_rules.yaml`，含 `disambiguation`、`inference_eligibility` 與 `background_only` 中繼資料）
   - 1,216 條《紫微斗數全書》精煉句規則（`quanshu_refined_rules.yaml`）
@@ -46,7 +46,7 @@ python3 -m scripts.kb.import_source --input-file docs/kb/import.example.json
 - `PLAYBOOK`（`docs/kb/playbook_import.json`）：8 份實用檢查清單與 5 條 assertion。
 - `QUANSHU`（`docs/kb/quanshu_import.json`）：公開領域《紫微斗數全書》卷一至卷三（zh.wikisource.org），包含 89 個章節、2,085 行、459 筆分段條目與 27 條星曜宮位 assertion；來源網址、修訂版本與授權資料保留於 `docs/kb/sources/QUANSHU.meta.yaml`。
 - `clauses`（`docs/kb/clauses/quanshu.yaml`）：190 條草稿條文，分布於 66 個章節；134 條具可執行 `condition_expr`；27 條連結至草稿 assertion；全部為草稿並標示待語意審核。
-- `METHOD`（`docs/kb/method_import.json`）：156 筆原創方法筆記、條目與 assertion，包含 18 條易變、氣理、五行、代數統計與星象為型原則，40 條流月、流日、流時高解析度規則與大限流年觸發，以及 25 條原創星曜組合方法。
+- `METHOD`（`docs/kb/method_import.json`）：156 筆原創方法筆記、條目與 assertion，包含 18 條易變、氣理、五行、代數統計與星象為型原則，40 條流月、流日、流時高解析度規則與大限流年觸發，以及 25 條原創星曜組合方法。盤別對照 assertion 具備具體 `pan.type`、`pan.changed_palace`／`pan.target_branch` 條件，會被 `validate` 計入 `pan_variant.rules_with_specific_condition`。
 - 規則檔：`classical_rules.yaml`（134）、`method_rules.yaml`（156）、`assertion_rules.yaml`（765）、`quanshu_claim_rules.yaml`（1,768）與 `quanshu_refined_rules.yaml`（1,216），合計 4,066 條草稿規則。
 
 ## 維護者審核佇列

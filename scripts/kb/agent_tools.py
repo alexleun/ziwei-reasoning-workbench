@@ -15,6 +15,7 @@ import json
 import os
 import platform
 import re
+import select
 import sqlite3
 import sys
 import time
@@ -22,6 +23,8 @@ import unicodedata
 import uuid
 from collections import Counter
 from datetime import datetime, timezone
+from datetime import date as Date
+from datetime import timedelta
 from pathlib import Path
 from typing import Any
 
@@ -56,7 +59,7 @@ from scripts.kb.provenance import (
     version_hash,
     version_metadata,
 )
-from zwds.calendar import BRANCHES
+from zwds.calendar import BRANCHES, lunar_to_solar_date, solar_to_lunar
 from zwds.chart import build_chart
 from zwds.errors import CalendarError, ChartError, InputValidationError
 from zwds.rules import load_ruleset, validate_ruleset
@@ -70,8 +73,11 @@ REPLAYABLE_TOOLS = {
     "chart.cast",
     "chart.state",
     "chart.render",
+    "chart.render_html",
     "chart.transform",
     "chart.diff",
+    "chart.timeline",
+    "chart.check_boundary",
     "knowledge.search",
     "knowledge.get",
     "case.search",
@@ -370,10 +376,71 @@ def _normalize_pan_type(pan_type: Any) -> str:
 
 CHART_CAST_ALLOWED = {
     "birth", "calendar", "date", "time", "time_branch", "gender", "location",
-    "leap", "dst", "year_ganzhi", "pan_type", "pan", "query", "case_id", "compact",
+    "leap", "dst", "year_ganzhi", "correction_mode", "longitude",
+    "timezone_offset_minutes", "pan_type", "pan", "query", "case_id", "compact",
 }
-BIRTH_KEYS = {"calendar", "date", "time", "time_branch", "gender", "location", "leap", "dst", "year_ganzhi"}
+BIRTH_KEYS = {
+    "calendar", "date", "time", "time_branch", "gender", "location", "leap",
+    "dst", "year_ganzhi", "correction_mode", "longitude", "timezone_offset_minutes",
+}
 QUERY_KEYS = {"year", "age", "month", "day", "hour", "hour_branch", "day_ganzhi", "year_ganzhi", "leap"}
+
+
+def _layer_digest(chart: dict[str, Any], layer: str) -> dict[str, Any] | None:
+    """Compact, useful summary for one time layer (natal or queried layer)."""
+    try:
+        state = build_state_snapshot(chart, layer=layer)
+    except Exception:  # noqa: BLE001
+        return None
+    palaces = [p for p in (state.get("palaces") or []) if isinstance(p, dict)]
+    ming = next((p for p in palaces if p.get("is_ming")), None)
+    main_by_palace: dict[str, list[dict[str, Any]]] = {}
+    for p in palaces:
+        stars = []
+        for st in p.get("main_stars") or []:
+            if not isinstance(st, dict):
+                continue
+            rec = {"name": st.get("name")}
+            if st.get("brightness"):
+                rec["brightness"] = st.get("brightness")
+            if st.get("sihua"):
+                rec["sihua"] = list(st.get("sihua") or [])
+            if st.get("natal_sihua"):
+                rec["natal_sihua"] = list(st.get("natal_sihua") or [])
+            stars.append(rec)
+        main_by_palace[str(p.get("palace") or "")] = stars
+    ming_palace = None
+    if ming is not None:
+        ming_palace = {
+            "palace": ming.get("palace"),
+            "branch": ming.get("branch"),
+            "stem": ming.get("stem"),
+            "natal_palace": ming.get("natal_palace"),
+            "main_stars": [
+                {
+                    **{k: st.get(k) for k in ("name", "brightness", "sihua", "natal_sihua") if st.get(k) not in (None, [])},
+                }
+                for st in (ming.get("main_stars") or []) if isinstance(st, dict)
+            ],
+            "borrowed_from": copy.deepcopy(ming.get("borrowed_from")),
+            "borrowed_star_names": sorted(
+                str(st.get("name")) for st in (ming.get("borrowed_stars") or [])
+                if isinstance(st, dict) and st.get("name")
+            ),
+        }
+    metadata = copy.deepcopy(state.get("layer_metadata") or {})
+    digest = {
+        "layer": layer,
+        "layer_metadata": metadata,
+        "anchors": copy.deepcopy(state.get("anchors") or {}),
+        "sihua": copy.deepcopy(state.get("sihua") or {}),
+        "ming_palace": ming_palace,
+        "main_stars_by_palace": main_by_palace,
+    }
+    for key in ("solar_date_range", "time_range"):
+        if metadata.get(key) is not None:
+            digest[key] = copy.deepcopy(metadata.get(key))
+    return digest
 
 
 def _compact_chart_summary(chart: dict[str, Any]) -> dict[str, Any]:
@@ -401,9 +468,18 @@ def _compact_chart_summary(chart: dict[str, Any]) -> dict[str, Any]:
             "key_auxiliary_stars": aux,
         })
     layers = chart.get("layers") if isinstance(chart.get("layers"), dict) else {}
+    available_layers = ["natal"] + sorted(str(k) for k in layers if isinstance(layers.get(k), dict))
+    layer_summaries = {}
+    for layer_name in available_layers:
+        digest = _layer_digest(chart, layer_name)
+        if digest is not None:
+            layer_summaries[layer_name] = digest
+    inp = chart.get("input") if isinstance(chart.get("input"), dict) else {}
+    corrected = inp.get("corrected") if isinstance(inp.get("corrected"), dict) else {}
     return {
         "schema_version": chart.get("schema_version"),
         "ruleset_version": chart.get("ruleset_version"),
+        "chart_metadata": copy.deepcopy(chart.get("chart_metadata") or {}),
         "pan_type": chart.get("pan_type"),
         "pan_metadata": copy.deepcopy(chart.get("pan_metadata") or {}),
         "ming_branch": chart.get("ming_branch"),
@@ -418,9 +494,24 @@ def _compact_chart_summary(chart: dict[str, Any]) -> dict[str, Any]:
             "year_ganzhi": birth.get("year_ganzhi"),
             "lunar": copy.deepcopy(birth.get("lunar") or {}),
             "hour_branch": birth.get("hour_branch"),
+            "corrected_time": birth.get("corrected_time"),
+            "corrected_date": birth.get("corrected_date"),
+            "correction_mode": birth.get("correction_mode"),
+        },
+        "correction": {
+            "mode": corrected.get("correction_mode"),
+            "corrected_time": corrected.get("corrected_time"),
+            "corrected_date": corrected.get("corrected_date"),
+            "hour_branch": corrected.get("hour_branch"),
+            "city_offset_minutes": corrected.get("city_offset_minutes"),
+            "longitude_correction_minutes": corrected.get("longitude_correction_minutes"),
+            "equation_of_time_applied": corrected.get("equation_of_time_applied"),
+            "equation_of_time_minutes": corrected.get("equation_of_time_minutes"),
+            "dst_applied": corrected.get("dst_applied"),
         },
         "palaces": palaces,
-        "available_layers": ["natal"] + sorted(str(k) for k in layers if isinstance(layers.get(k), dict)),
+        "available_layers": available_layers,
+        "layer_summaries": layer_summaries,
     }
 
 
@@ -673,10 +764,14 @@ def tool_chart_state(req: dict[str, Any], version: dict[str, Any]) -> dict[str, 
     return result
 
 
-CHART_RENDER_ALLOWED = {"chart", "chart_file", "include_shensha", "title", "output_file"}
+CHART_RENDER_ALLOWED = {
+    "chart", "chart_file", "include_shensha", "title", "output_file", "format",
+}
 
 
-def tool_chart_render(req: dict[str, Any], version: dict[str, Any]) -> dict[str, Any]:
+def _render_chart_request(
+    req: dict[str, Any], version: dict[str, Any], *, force_format: str | None = None
+) -> dict[str, Any]:
     _check_keys(req, CHART_RENDER_ALLOWED)
     if "chart" in req and "chart_file" in req:
         raise ToolError("invalid_input", "provide only one of chart or chart_file")
@@ -701,33 +796,607 @@ def tool_chart_render(req: dict[str, Any], version: dict[str, Any]) -> dict[str,
     title = req.get("title", "紫微斗數命盤")
     if not isinstance(title, str) or not title.strip():
         raise ToolError("invalid_input", "title must be a non-empty string")
-    try:
-        from zwds.render import render_chart_svg
+    fmt = force_format or req.get("format", "svg")
+    if not isinstance(fmt, str) or fmt.strip().lower() not in {"svg", "html"}:
+        raise ToolError(
+            "invalid_input",
+            f"format must be 'svg' or 'html': {req.get('format')!r}",
+            details={"allowed_formats": ["svg", "html"]},
+        )
+    fmt = fmt.strip().lower()
+    chart_hash = sha256_domain("chart", chart)
+    result: dict[str, Any] = {}
+    output_payload: str
+    if fmt == "html":
+        try:
+            from zwds.render import render_chart_html, render_chart_svg
 
-        svg = render_chart_svg(chart, include_shensha=include_shensha, title=title)
-    except Exception as exc:  # noqa: BLE001
-        raise ToolError("invalid_input", f"SVG render failed: {exc}") from exc
-    svg_hash = sha256_domain("svg", {"svg": svg})
-    evidence_id = make_evidence_id(
-        "chart-svg",
-        {"svg_hash": svg_hash, "chart_hash": sha256_domain("chart", chart), "include_shensha": include_shensha},
-        version,
-    )
-    result: dict[str, Any] = {
-        "svg": svg,
-        "svg_hash": svg_hash,
-        "chart_hash": sha256_domain("chart", chart),
-        "include_shensha": include_shensha,
-        "title": title,
-        "evidence_id": evidence_id,
-    }
+            html = render_chart_html(chart, include_shensha=include_shensha, title=title)
+            svg_hash = sha256_domain(
+                "svg",
+                {"svg": render_chart_svg(chart, include_shensha=include_shensha, title=title)},
+            )
+        except Exception as exc:  # noqa: BLE001
+            raise ToolError("invalid_input", f"HTML render failed: {exc}") from exc
+        html_hash = sha256_domain("html", {"html": html})
+        evidence_id = make_evidence_id(
+            "chart-html",
+            {"html_hash": html_hash, "svg_hash": svg_hash, "chart_hash": chart_hash, "include_shensha": include_shensha},
+            version,
+        )
+        result = {
+            "format": "html",
+            "html": html,
+            "html_hash": html_hash,
+            "svg_hash": svg_hash,
+            "chart_hash": chart_hash,
+            "include_shensha": include_shensha,
+            "title": title,
+            "evidence_id": evidence_id,
+        }
+        output_payload = html
+    else:
+        try:
+            from zwds.render import render_chart_svg
+
+            svg = render_chart_svg(chart, include_shensha=include_shensha, title=title)
+        except Exception as exc:  # noqa: BLE001
+            raise ToolError("invalid_input", f"SVG render failed: {exc}") from exc
+        svg_hash = sha256_domain("svg", {"svg": svg})
+        evidence_id = make_evidence_id(
+            "chart-svg",
+            {"svg_hash": svg_hash, "chart_hash": chart_hash, "include_shensha": include_shensha},
+            version,
+        )
+        result = {
+            "format": "svg",
+            "svg": svg,
+            "svg_hash": svg_hash,
+            "chart_hash": chart_hash,
+            "include_shensha": include_shensha,
+            "title": title,
+            "evidence_id": evidence_id,
+        }
+        output_payload = svg
     if req.get("output_file") is not None:
         out_path_val = _require_str(req, "output_file")
         out_path = Path(out_path_val)
         out_path.parent.mkdir(parents=True, exist_ok=True)
-        out_path.write_text(svg, encoding="utf-8")
+        out_path.write_text(output_payload, encoding="utf-8")
         result["output_file"] = str(out_path)
     return result
+
+
+def tool_chart_render(req: dict[str, Any], version: dict[str, Any]) -> dict[str, Any]:
+    return _render_chart_request(req, version)
+
+
+def tool_chart_render_html(req: dict[str, Any], version: dict[str, Any]) -> dict[str, Any]:
+    return _render_chart_request(req, version, force_format="html")
+
+
+def _extract_birth_from_request(req: dict[str, Any]) -> dict[str, Any]:
+    if "birth" in req:
+        if not isinstance(req["birth"], dict):
+            raise ToolError("invalid_input", "birth must be a JSON object")
+        _check_keys(req["birth"], BIRTH_KEYS | {"case_id"}, "birth")
+        if "case_id" in req["birth"]:
+            raise ToolError("invalid_input", "case_id is not accepted in birth input")
+        if any(k in req for k in BIRTH_KEYS):
+            raise ToolError("invalid_input", "provide birth fields either under birth or at top level, not both")
+        birth = copy.deepcopy(req["birth"])
+    else:
+        birth = {k: copy.deepcopy(req[k]) for k in BIRTH_KEYS if k in req}
+    if not birth:
+        raise ToolError("invalid_input", "explicit birth input is required")
+    return birth
+
+
+def _chart_signature(chart: dict[str, Any]) -> dict[str, Any]:
+    inp = chart.get("input") if isinstance(chart.get("input"), dict) else {}
+    corrected = inp.get("corrected") if isinstance(inp.get("corrected"), dict) else {}
+    birth = chart.get("birth") if isinstance(chart.get("birth"), dict) else {}
+    lunar = birth.get("lunar") if isinstance(birth.get("lunar"), dict) else {}
+    main_by_palace: dict[str, list[Any]] = {}
+    for p in chart.get("palaces") or []:
+        if not isinstance(p, dict):
+            continue
+        main_by_palace[str(p.get("palace") or "")] = [
+            s.get("name") for s in (p.get("stars") or [])
+            if isinstance(s, dict) and s.get("category") == "主曜"
+        ]
+    return {
+        "corrected_date": corrected.get("corrected_date"),
+        "corrected_time": corrected.get("corrected_time"),
+        "hour_branch": corrected.get("hour_branch"),
+        "day_ganzhi": birth.get("day_ganzhi"),
+        "lunar_date": f"{lunar.get('year')}-{lunar.get('month')}-{lunar.get('day')}",
+        "leap": bool(lunar.get("leap")),
+        "wuxing_ju": chart.get("wuxing_ju"),
+        "ming_branch": chart.get("ming_branch"),
+        "shen_branch": chart.get("shen_branch"),
+        "life_master": chart.get("life_master"),
+        "body_master": chart.get("body_master"),
+        "main_stars_by_palace": main_by_palace,
+    }
+
+
+def _diff_signature(base: dict[str, Any], other: dict[str, Any]) -> list[str]:
+    return sorted(k for k in base if base.get(k) != other.get(k))
+
+
+def _shift_birth_date(birth: dict[str, Any], day_shift: int) -> dict[str, Any]:
+    out = copy.deepcopy(birth)
+    if day_shift == 0:
+        return out
+    date_str = str(out.get("date") or "")
+    calendar = str(out.get("calendar") or "").lower()
+    if calendar == "solar":
+        out["date"] = (Date.fromisoformat(date_str) + timedelta(days=day_shift)).isoformat()
+    else:
+        y, m, d = (int(x) for x in date_str.split("-"))
+        leap = bool(out.get("leap", False))
+        solar = lunar_to_solar_date(y, m, d, leap) + timedelta(days=day_shift)
+        rec = solar_to_lunar(solar.year, solar.month, solar.day)
+        l = rec["lunar"]
+        out["date"] = f"{int(l['year']):04d}-{int(l['month']):02d}-{int(l['day']):02d}"
+        out["leap"] = bool(l.get("leap", False))
+    return out
+
+
+def _format_offset_date(offset: int) -> str:
+    sign = "+" if offset >= 0 else "-"
+    a = abs(offset)
+    return f"{sign}{a // 60:02d}:{a % 60:02d}"
+
+
+def tool_chart_check_boundary(req: dict[str, Any], version: dict[str, Any]) -> dict[str, Any]:
+    allowed = BIRTH_KEYS | {
+        "birth", "pan_type", "pan", "window_minutes", "step_minutes",
+        "include_correction_modes", "include_dst_sensitivity",
+    }
+    _check_keys(req, allowed)
+    birth = _extract_birth_from_request(req)
+    if "pan_type" in req and "pan" in req:
+        raise ToolError("invalid_input", "provide only one of pan_type or pan")
+    pan = _normalize_pan_type(req.get("pan_type", req.get("pan")))
+    window = _optional_int(req, "window_minutes", 60)
+    step = _optional_int(req, "step_minutes", 15)
+    assert window is not None and step is not None
+    if window < 1 or window > 180:
+        raise ToolError("invalid_input", "window_minutes must be between 1 and 180")
+    if step < 1 or step > 60:
+        raise ToolError("invalid_input", "step_minutes must be between 1 and 60")
+    include_modes = req.get("include_correction_modes", True)
+    include_dst = req.get("include_dst_sensitivity", True)
+    if not isinstance(include_modes, bool):
+        raise ToolError("invalid_input", "include_correction_modes must be a boolean")
+    if not isinstance(include_dst, bool):
+        raise ToolError("invalid_input", "include_dst_sensitivity must be a boolean")
+    ruleset = load_ruleset()
+    errors = validate_ruleset(ruleset)
+    if errors:
+        raise ToolError("internal_error", "ruleset validation failed", details={"errors": errors[:5]})
+
+    def _build(b: dict[str, Any]) -> dict[str, Any]:
+        return build_chart(b, ruleset=ruleset, pan_type=pan)
+
+    baseline_chart = _build(birth)
+    baseline_norm = baseline_chart.get("input") or {}
+    baseline_sig = _chart_signature(baseline_chart)
+    baseline_corrected = baseline_norm.get("corrected") or {}
+    baseline_hash = sha256_domain("chart", baseline_chart)
+    raw_time = str((baseline_norm.get("original") or {}).get("time") or "")
+    raw_h, raw_m = (int(x) for x in raw_time.split(":")[:2])
+    raw_minutes = raw_h * 60 + raw_m
+    base_date_str = str((baseline_norm.get("original") or {}).get("date") or birth.get("date") or "")
+    base_calendar = str(baseline_norm.get("calendar") or birth.get("calendar") or "solar").lower()
+
+    offsets = set(range(-window, window + 1, step))
+    offsets.add(-window)
+    offsets.add(0)
+    offsets.add(window)
+    candidates: list[dict[str, Any]] = []
+    for offset in sorted(offsets):
+        total = raw_minutes + offset
+        day_shift = total // (24 * 60)
+        cand_minutes = total % (24 * 60)
+        cand_time = f"{cand_minutes // 60:02d}:{cand_minutes % 60:02d}"
+        cand_birth = _shift_birth_date(birth, day_shift)
+        cand_birth["time"] = cand_time
+        cand_birth.pop("time_branch", None)
+        # Keep the input date for day_shift=0 to avoid lunar round-trip noise.
+        if day_shift == 0:
+            cand_birth["date"] = birth.get("date")
+            if "leap" in birth:
+                cand_birth["leap"] = birth.get("leap")
+        try:
+            cand_chart = _build(cand_birth)
+        except Exception as exc:  # noqa: BLE001
+            candidates.append({
+                "offset_minutes": offset,
+                "offset_label": _format_offset_date(offset),
+                "input_time": cand_time,
+                "error": f"{type(exc).__name__}: {exc}",
+            })
+            continue
+        sig = _chart_signature(cand_chart)
+        changed = _diff_signature(baseline_sig, sig)
+        cand_hash = sha256_domain("chart", cand_chart)
+        corrected = ((cand_chart.get("input") or {}).get("corrected") or {})
+        candidates.append({
+            "offset_minutes": offset,
+            "offset_label": _format_offset_date(offset),
+            "input_time": cand_time,
+            "corrected_time": corrected.get("corrected_time"),
+            "corrected_date": corrected.get("corrected_date"),
+            "hour_branch": corrected.get("hour_branch"),
+            "chart_hash": cand_hash,
+            "chart_changed": cand_hash != baseline_hash,
+            "changed_fields": changed,
+        })
+
+    # Group contiguous candidate offsets by hour branch + corrected date for readability.
+    segments: list[dict[str, Any]] = []
+    for cand in candidates:
+        if "error" in cand:
+            continue
+        key = (cand.get("corrected_date"), cand.get("hour_branch"))
+        if segments and segments[-1]["_key"] == key:
+            seg = segments[-1]
+            seg["end_offset_minutes"] = cand["offset_minutes"]
+            seg["end_offset_label"] = cand["offset_label"]
+            seg["end_input_time"] = cand["input_time"]
+            seg["candidate_count"] += 1
+        else:
+            segments.append({
+                "_key": key,
+                "start_offset_minutes": cand["offset_minutes"],
+                "end_offset_minutes": cand["offset_minutes"],
+                "start_offset_label": cand["offset_label"],
+                "end_offset_label": cand["offset_label"],
+                "start_input_time": cand["input_time"],
+                "end_input_time": cand["input_time"],
+                "corrected_date": cand.get("corrected_date"),
+                "hour_branch": cand.get("hour_branch"),
+                "candidate_count": 1,
+            })
+    for seg in segments:
+        seg.pop("_key", None)
+
+    valid_candidates = [c for c in candidates if "error" not in c]
+    hour_branches = sorted({str(c.get("hour_branch")) for c in valid_candidates if c.get("hour_branch")})
+    dates = sorted({str(c.get("corrected_date")) for c in valid_candidates if c.get("corrected_date")})
+    changed_candidates = [c for c in valid_candidates if c.get("chart_changed")]
+    summary = {
+        "baseline_input_time": raw_time,
+        "baseline_corrected_time": baseline_corrected.get("corrected_time"),
+        "baseline_corrected_date": baseline_corrected.get("corrected_date"),
+        "baseline_hour_branch": baseline_corrected.get("hour_branch"),
+        "candidate_count": len(valid_candidates),
+        "hour_branches_in_window": hour_branches,
+        "corrected_dates_in_window": dates,
+        "shichen_boundary_within_window": len(hour_branches) > 1,
+        "date_boundary_within_window": len(dates) > 1,
+        "chart_changes_within_window": bool(changed_candidates),
+        "changed_candidate_count": len(changed_candidates),
+        "window_minutes": window,
+        "step_minutes": step,
+    }
+    warnings: list[str] = []
+    if summary["shichen_boundary_within_window"]:
+        warnings.append(
+            f"Within ±{window} minutes, corrected shichen spans {hour_branches}; confirm the birth "
+            "record or present multiple chart scenarios instead of choosing one silently."
+        )
+    if summary["date_boundary_within_window"]:
+        warnings.append(
+            f"Within ±{window} minutes, correction crosses a calendar date boundary ({dates}); "
+            "check day pillar and lunar date sensitivity."
+        )
+    if summary["chart_changes_within_window"] and not summary["shichen_boundary_within_window"]:
+        warnings.append("Chart output changes within the scan window even when the hour branch is stable.")
+    if baseline_corrected.get("equation_of_time_applied"):
+        warnings.append(
+            "true_solar_time mode applied the NOAA/Spencer equation-of-time approximation; "
+            "historical timezone or DST rules outside the ruleset tables still require verification."
+        )
+
+    mode_sensitivity: dict[str, Any] = {"included": include_modes, "modes": {}}
+    if include_modes:
+        for mode in ("trad_luoyang", "clock", "true_solar_time"):
+            mb = copy.deepcopy(birth)
+            mb["correction_mode"] = mode
+            try:
+                mchart = _build(mb)
+                msig = _chart_signature(mchart)
+                mcorrected = ((mchart.get("input") or {}).get("corrected") or {})
+                mode_sensitivity["modes"][mode] = {
+                    "available": True,
+                    "corrected_time": mcorrected.get("corrected_time"),
+                    "corrected_date": mcorrected.get("corrected_date"),
+                    "hour_branch": mcorrected.get("hour_branch"),
+                    "chart_hash": sha256_domain("chart", mchart),
+                    "chart_changed_from_baseline": sha256_domain("chart", mchart) != baseline_hash,
+                    "changed_fields": _diff_signature(baseline_sig, msig),
+                }
+            except Exception as exc:  # noqa: BLE001
+                mode_sensitivity["modes"][mode] = {
+                    "available": False,
+                    "error": f"{type(exc).__name__}: {exc}",
+                }
+        mode_hashes = {
+            v.get("chart_hash") for v in mode_sensitivity["modes"].values()
+            if isinstance(v, dict) and v.get("available")
+        }
+        mode_sensitivity["chart_differs_across_modes"] = len(mode_hashes) > 1
+
+    dst_sensitivity: dict[str, Any] = {
+        "included": include_dst,
+        "baseline_dst_period": copy.deepcopy(baseline_corrected.get("dst_period")),
+        "checks": {},
+    }
+    if include_dst:
+        for dst_mode in ("auto", "yes", "no"):
+            db = copy.deepcopy(birth)
+            db["dst"] = dst_mode
+            try:
+                dchart = _build(db)
+                dcorrected = ((dchart.get("input") or {}).get("corrected") or {})
+                dsig = _chart_signature(dchart)
+                dst_sensitivity["checks"][dst_mode] = {
+                    "available": True,
+                    "dst_applied": bool(dcorrected.get("dst_applied")),
+                    "dst_period": copy.deepcopy(dcorrected.get("dst_period")),
+                    "corrected_time": dcorrected.get("corrected_time"),
+                    "corrected_date": dcorrected.get("corrected_date"),
+                    "hour_branch": dcorrected.get("hour_branch"),
+                    "chart_hash": sha256_domain("chart", dchart),
+                    "chart_changed_from_baseline": sha256_domain("chart", dchart) != baseline_hash,
+                    "changed_fields": _diff_signature(baseline_sig, dsig),
+                }
+            except Exception as exc:  # noqa: BLE001
+                dst_sensitivity["checks"][dst_mode] = {
+                    "available": False,
+                    "error": f"{type(exc).__name__}: {exc}",
+                }
+        dst_hashes = {
+            v.get("chart_hash") for v in dst_sensitivity["checks"].values()
+            if isinstance(v, dict) and v.get("available")
+        }
+        dst_sensitivity["chart_differs_across_dst_modes"] = len(dst_hashes) > 1
+        if dst_sensitivity["chart_differs_across_dst_modes"]:
+            warnings.append(
+                "Historical DST setting (auto/yes/no) changes the chart for this date; verify the "
+                "birth record and applicable historical DST period."
+            )
+
+    payload = {
+        "correction_mode": baseline_norm.get("correction_mode"),
+        "pan_type": pan,
+        "baseline": {
+            "input_time": raw_time,
+            "input_date": base_date_str,
+            "corrected_time": baseline_corrected.get("corrected_time"),
+            "corrected_date": baseline_corrected.get("corrected_date"),
+            "hour_branch": baseline_corrected.get("hour_branch"),
+            "chart_hash": baseline_hash,
+        },
+        "summary": summary,
+        "candidates": candidates,
+        "segments": segments,
+        "correction_mode_sensitivity": mode_sensitivity,
+        "dst_sensitivity": dst_sensitivity,
+        "warnings": warnings,
+        "note": (
+            "Deterministic boundary scan only; it reports chart/shichen sensitivity and never "
+            "selects a chart from life events or claims predictive accuracy."
+        ),
+    }
+    boundary_hash = sha256_domain("chart-boundary", payload)
+    input_hash = sha256_domain(
+        "birth-input",
+        {
+            "birth": birth,
+            "pan_type": pan,
+            "window_minutes": window,
+            "step_minutes": step,
+            "anshing_ruleset_version": version.get("anshing_ruleset_version"),
+        },
+    )
+    evidence_id = make_evidence_id(
+        "boundary",
+        {"boundary_hash": boundary_hash, "input_hash": input_hash, "baseline_chart_hash": baseline_hash},
+        version,
+    )
+    result = dict(payload)
+    result.update({
+        "boundary_hash": boundary_hash,
+        "input_hash": input_hash,
+        "baseline_chart_hash": baseline_hash,
+        "evidence_id": evidence_id,
+    })
+    return result
+
+
+CHART_TIMELINE_ALLOWED = BIRTH_KEYS | {
+    "birth", "pan_type", "pan", "mode", "years", "start_year", "end_year",
+    "year", "months",
+}
+
+
+def tool_chart_timeline(req: dict[str, Any], version: dict[str, Any]) -> dict[str, Any]:
+    _check_keys(req, CHART_TIMELINE_ALLOWED)
+    birth = _extract_birth_from_request(req)
+    if "pan_type" in req and "pan" in req:
+        raise ToolError("invalid_input", "provide only one of pan_type or pan")
+    pan = _normalize_pan_type(req.get("pan_type", req.get("pan")))
+    mode = req.get("mode", "annual")
+    if not isinstance(mode, str) or mode.strip().lower() not in {"annual", "monthly"}:
+        raise ToolError(
+            "invalid_input",
+            f"mode must be 'annual' or 'monthly': {mode!r}",
+            details={"allowed_modes": ["annual", "monthly"]},
+        )
+    mode = mode.strip().lower()
+    years: list[int] = []
+    if req.get("years") is not None:
+        raw_years = req["years"]
+        if not isinstance(raw_years, list) or not raw_years:
+            raise ToolError("invalid_input", "years must be a non-empty list of integers")
+        for item in raw_years:
+            if isinstance(item, bool) or not isinstance(item, int):
+                raise ToolError("invalid_input", "years must contain integers")
+            years.append(item)
+    elif req.get("start_year") is not None or req.get("end_year") is not None:
+        start = _optional_int(req, "start_year")
+        end = _optional_int(req, "end_year")
+        if start is None or end is None:
+            raise ToolError("invalid_input", "start_year and end_year must both be provided")
+        if end < start:
+            raise ToolError("invalid_input", "end_year must be >= start_year")
+        years = list(range(start, end + 1))
+    elif req.get("year") is not None:
+        y = req["year"]
+        if isinstance(y, bool) or not isinstance(y, int):
+            raise ToolError("invalid_input", "year must be an integer")
+        years = [y]
+    if mode == "annual":
+        if not years:
+            raise ToolError("invalid_input", "annual timeline requires years, start_year/end_year or year")
+        years = sorted(set(years))
+        if len(years) > 50:
+            raise ToolError("invalid_input", "timeline supports at most 50 years per request")
+        if any(y < 1 or y > 9999 for y in years):
+            raise ToolError("invalid_input", "year out of range")
+    else:
+        if len(set(years)) != 1:
+            raise ToolError("invalid_input", "monthly timeline requires a single year (year or start_year=end_year)")
+        target_year = years[0]
+        if target_year < 1 or target_year > 9999:
+            raise ToolError("invalid_input", "year out of range")
+        raw_months = req.get("months")
+        if raw_months is None:
+            months = list(range(1, 13))
+        else:
+            if not isinstance(raw_months, list) or not raw_months:
+                raise ToolError("invalid_input", "months must be a non-empty list of integers 1..12")
+            months = []
+            for item in raw_months:
+                if isinstance(item, bool) or not isinstance(item, int) or not (1 <= item <= 12):
+                    raise ToolError("invalid_input", "months must contain integers between 1 and 12")
+                months.append(item)
+            months = sorted(set(months))
+        years = [target_year]
+        query_list = [{"year": target_year, "month": m} for m in months]
+    if mode == "annual":
+        query_list = [{"year": y} for y in years]
+
+    ruleset = load_ruleset()
+    errors = validate_ruleset(ruleset)
+    if errors:
+        raise ToolError("internal_error", "ruleset validation failed", details={"errors": errors[:5]})
+    items: list[dict[str, Any]] = []
+    for q in query_list:
+        q_chart = build_chart(copy.deepcopy(birth), ruleset=ruleset, pan_type=pan, query=q)
+        layer_name = mode
+        layer_obj = (q_chart.get("layers") or {}).get(layer_name)
+        if not isinstance(layer_obj, dict):
+            raise ToolError("layer_unavailable", f"timeline layer unavailable: {layer_name}")
+        digest = _layer_digest(q_chart, layer_name) or {}
+        try:
+            state = build_state_snapshot(q_chart, layer=layer_name)
+        except YishuStateError as exc:
+            raise ToolError("invalid_input", str(exc)) from exc
+        chash = sha256_domain("chart", q_chart)
+        shash = change_analysis_mod.state_hash(state, q_chart, layer_name, version)
+        meta = digest.get("layer_metadata") or {}
+        label = (
+            f"{q['year']} 流年" if mode == "annual"
+            else f"{q['year']}年{q['month']}月 流月"
+        )
+        item_payload = {
+            "label": label,
+            "query": q,
+            "layer": layer_name,
+            "year": q.get("year"),
+            "month": q.get("month"),
+            "year_ganzhi": meta.get("year_ganzhi"),
+            "month_ganzhi": meta.get("month_ganzhi"),
+            "lunar_month": meta.get("lunar_month"),
+            "leap": meta.get("leap"),
+            "layer_ming_branch": (digest.get("anchors") or {}).get("layer_ming_branch") or meta.get("ming_branch"),
+            "ming_palace": digest.get("ming_palace"),
+            "sihua": digest.get("sihua"),
+            "main_stars_by_palace": digest.get("main_stars_by_palace"),
+            "solar_date_range": digest.get("solar_date_range"),
+            "chart_hash": chash,
+            "state_hash": shash,
+        }
+        item_evidence_id = make_evidence_id(
+            "timeline-item",
+            {"layer": layer_name, "query": q, "chart_hash": chash, "state_hash": shash},
+            version,
+        )
+        item_payload["evidence_id"] = item_evidence_id
+        items.append(item_payload)
+
+    timeline_hash = sha256_domain(
+        "chart-timeline",
+        {
+            "mode": mode,
+            "queries": query_list,
+            "items": [
+                {"query": i["query"], "chart_hash": i["chart_hash"], "state_hash": i["state_hash"]}
+                for i in items
+            ],
+            "pan_type": pan,
+        },
+    )
+    input_hash = sha256_domain(
+        "birth-input",
+        {
+            "birth": birth,
+            "pan_type": pan,
+            "mode": mode,
+            "queries": query_list,
+            "anshing_ruleset_version": version.get("anshing_ruleset_version"),
+        },
+    )
+    evidence_id = make_evidence_id(
+        "timeline",
+        {"timeline_hash": timeline_hash, "input_hash": input_hash},
+        version,
+    )
+    summary = {
+        "item_count": len(items),
+        "mode": mode,
+        "years": years,
+        "unique_layer_ming_branches": sorted({
+            str(i.get("layer_ming_branch")) for i in items if i.get("layer_ming_branch")
+        }),
+        "sihua_series": {
+            typ: [((i.get("sihua") or {}).get(typ)) for i in items]
+            for typ in ("化祿", "化權", "化科", "化忌")
+        },
+    }
+    return {
+        "mode": mode,
+        "pan_type": pan,
+        "years": years,
+        "months": [q["month"] for q in query_list] if mode == "monthly" else [],
+        "item_count": len(items),
+        "summary": summary,
+        "items": items,
+        "timeline_hash": timeline_hash,
+        "input_hash": input_hash,
+        "evidence_id": evidence_id,
+        "note": (
+            "Batch timeline summaries come from deterministic chart layers; each item exposes "
+            "layer ming branch, sihua and main stars by palace. Re-derive detailed state with "
+            "chart.state when needed; never use life events to select a chart."
+        ),
+    }
 
 
 def tool_chart_transform(req: dict[str, Any], version: dict[str, Any]) -> dict[str, Any]:
@@ -1165,6 +1834,12 @@ def _claim_card(claim: dict[str, Any], kind: str, version: dict[str, Any], match
 def _assertion_card(assertion: dict[str, Any], version: dict[str, Any], matched_fields: list[str]) -> dict[str, Any]:
     passages = [p for p in (assertion.get("passages") or []) if isinstance(p, dict)]
     status_fields = _status_fields(assertion.get("review_status"), "assertion")
+    raw_quote = assertion.get("quote")
+    quote_preview = raw_quote
+    quote_truncated = False
+    if isinstance(raw_quote, str) and len(raw_quote) > 500:
+        quote_preview = raw_quote[:500] + "…"
+        quote_truncated = True
     return {
         "kind": "assertion",
         "id": assertion["assertion_id"],
@@ -1182,7 +1857,9 @@ def _assertion_card(assertion: dict[str, Any], version: dict[str, Any], matched_
         "status_label": str(assertion.get("review_status") or "draft"),
         **status_fields,
         "claim_ids": copy.deepcopy(assertion.get("claim_ids") or []),
-        "quote": assertion.get("quote"),
+        "quote": quote_preview,
+        "quote_chars": len(raw_quote) if isinstance(raw_quote, str) else None,
+        "quote_truncated": quote_truncated,
         "subjects": copy.deepcopy(assertion.get("subjects") or {}),
         "citations": _assertion_citations(assertion),
         "passage_count": len(passages),
@@ -1204,6 +1881,8 @@ def _assertion_card(assertion: dict[str, Any], version: dict[str, Any], matched_
 def _assertion_full(assertion: dict[str, Any], version: dict[str, Any]) -> dict[str, Any]:
     item = _assertion_card(assertion, version, [])
     item.update({
+        "quote": assertion.get("quote"),
+        "quote_truncated": False,
         "record": copy.deepcopy(assertion),
         "passages": copy.deepcopy(assertion.get("passages") or []),
     })
@@ -1499,6 +2178,8 @@ def _candidate_from_rule(rule: dict[str, Any], ctx: dict[str, Any]) -> dict[str,
     claim_ids: set[str] = set()
     works: set[str] = set()
     domains: set[str] = set()
+    subject_stars: set[str] = set()
+    subject_palaces: set[str] = set()
     for ref in rule.get("knowledge_refs") or []:
         if not isinstance(ref, dict):
             continue
@@ -1510,6 +2191,9 @@ def _candidate_from_rule(rule: dict[str, Any], ctx: dict[str, Any]) -> dict[str,
                     works.add(str(e["work"]))
                 if e.get("domain"):
                     domains.add(str(e["domain"]))
+                subj = e.get("subjects") if isinstance(e.get("subjects"), dict) else {}
+                subject_stars.update(_norm_text(s) for s in (subj.get("stars") or []))
+                subject_palaces.update(_norm_text(p) for p in (subj.get("palaces") or []))
         if ref.get("assertion_id"):
             assertion_ids.add(str(ref["assertion_id"]))
             a = ctx["assertions_by_id"].get(str(ref["assertion_id"]))
@@ -1518,6 +2202,9 @@ def _candidate_from_rule(rule: dict[str, Any], ctx: dict[str, Any]) -> dict[str,
                     works.add(str(a["work"]))
                 if a.get("entry_domain"):
                     domains.add(str(a["entry_domain"]))
+                subj = a.get("subjects") if isinstance(a.get("subjects"), dict) else {}
+                subject_stars.update(_norm_text(s) for s in (subj.get("stars") or []))
+                subject_palaces.update(_norm_text(p) for p in (subj.get("palaces") or []))
         for cid in ref.get("claim_ids") or []:
             claim_ids.add(str(cid))
     for src in rule.get("source") or []:
@@ -1539,8 +2226,8 @@ def _candidate_from_rule(rule: dict[str, Any], ctx: dict[str, Any]) -> dict[str,
         "assertion_ids": assertion_ids,
         "rule_ids": {str(rule["rule_id"])},
         "entry_ids": entry_ids,
-        "subject_stars": set(),
-        "subject_palaces": set(),
+        "subject_stars": subject_stars,
+        "subject_palaces": subject_palaces,
         "works": works,
         "domains": domains,
         "disambiguation": get_rule_disambiguation(rule),
@@ -1550,9 +2237,9 @@ def _candidate_from_rule(rule: dict[str, Any], ctx: dict[str, Any]) -> dict[str,
 
 def _candidate_from_clause(clause: dict[str, Any], ctx: dict[str, Any]) -> dict[str, Any]:
     subjects = clause.get("subject") if isinstance(clause.get("subject"), dict) else {}
-    passages_text = " ".join(
-        str(p.get("raw_text") or "") for p in (clause.get("passages") or []) if isinstance(p, dict)
-    )
+    # Clause search is anchored to the decomposed quote/condition, not the full
+    # parent claim paragraph (which can mention unrelated stars in other sentences).
+    passages_text = str(clause.get("quote") or "")
     condition_text = _json_text({
         "condition_text": clause.get("condition_text"),
         "condition_expr": clause.get("condition_expr"),
@@ -1638,7 +2325,10 @@ SIMPLIFIED_TERM_MAP = str.maketrans({
     "层": "層", "时": "時", "间": "間", "与": "與", "为": "為",
     "无": "無", "实": "實", "际": "際", "变": "變", "动": "動",
     "学": "學", "习": "習", "证": "證", "书": "書", "资": "資",
-    "压": "壓", "关": "關", "数": "數", "术": "術",
+    "压": "壓", "关": "關", "数": "數", "术": "術", "隐": "隱",
+    "论": "論", "庙": "廟", "贵": "貴", "贱": "賤", "显": "顯",
+    "应": "應", "运": "運", "岁": "歲", "叠": "疊", "冲": "沖",
+    "会": "會", "照": "照", "缘": "緣", "华": "華", "盖": "蓋",
 })
 QUERY_TERM_ALIASES = {
     "命盘": "命宮",
@@ -1880,12 +2570,137 @@ def _condition_match_hint(
         }
 
 
+PATTERN_ALIASES = {
+    "石中隱玉": {
+        "display_name": "石中隱玉",
+        "stars": ["巨門"],
+        "branches": ["子", "午"],
+        "expanded_terms": ["巨門", "子午"],
+        "suggested_kinds": ["rule", "assertion", "entry"],
+        "explanation": (
+            "「石中隱玉」是傳統格名，常見說法指巨門居子午宮（或身命居子午逢巨門），"
+            "並須合看三方四正、科權祿與煞忌。知識庫未必已拆出獨立條文；以下以巨門＋子午"
+            "作條件檢索提示，不是固定富貴或吉凶斷語。"
+        ),
+    },
+    "紫府朝垣": {
+        "display_name": "紫府朝垣",
+        "stars": ["紫微", "天府"],
+        "branches": [],
+        "expanded_terms": ["紫微", "天府"],
+        "suggested_kinds": ["rule", "assertion", "entry"],
+        "explanation": "傳統格名常指紫微、天府相會或朝拱；須合看宮位、廟陷、輔佐與四化，不作單一富貴斷語。",
+    },
+    "府相朝垣": {
+        "display_name": "府相朝垣",
+        "stars": ["天府", "天相"],
+        "branches": [],
+        "expanded_terms": ["天府", "天相"],
+        "suggested_kinds": ["rule", "assertion", "entry"],
+        "explanation": "傳統格名常指天府、天相朝會；須合看命宮、三方四正與四化，不作單一吉凶斷語。",
+    },
+    "日月並明": {
+        "display_name": "日月並明",
+        "stars": ["太陽", "太陰"],
+        "branches": ["卯", "酉"],
+        "expanded_terms": ["太陽", "太陰"],
+        "suggested_kinds": ["rule", "assertion", "entry"],
+        "explanation": "傳統格名常指太陽、太陰皆得位或並明；須合看廟陷、日夜生與對宮，不作必然貴顯論。",
+    },
+    "機月同梁": {
+        "display_name": "機月同梁",
+        "stars": ["天機", "太陰", "天同", "天梁"],
+        "branches": [],
+        "expanded_terms": ["天機", "太陰", "天同", "天梁"],
+        "suggested_kinds": ["rule", "assertion", "entry"],
+        "explanation": "傳統格名常指天機、太陰、天同、天梁會照；須合看宮位結構与四化，不作職業或命運定論。",
+    },
+    "火貪格": {
+        "display_name": "火貪格",
+        "stars": ["火星", "貪狼"],
+        "branches": [],
+        "expanded_terms": ["火星", "貪狼"],
+        "suggested_kinds": ["rule", "assertion", "entry"],
+        "explanation": "傳統格名常指火星與貪狼同度或會照；須合看廟陷、四化與反證，不作突然暴發的固定預測。",
+    },
+    "鈴貪格": {
+        "display_name": "鈴貪格",
+        "stars": ["鈴星", "貪狼"],
+        "branches": [],
+        "expanded_terms": ["鈴星", "貪狼"],
+        "suggested_kinds": ["rule", "assertion", "entry"],
+        "explanation": "傳統格名常指鈴星與貪狼同度或會照；須合看廟陷、四化與反證，不作固定吉凶或應期承諾。",
+    },
+    "殺破狼": {
+        "display_name": "殺破狼",
+        "stars": ["七殺", "破軍", "貪狼"],
+        "branches": [],
+        "expanded_terms": ["七殺", "破軍", "貪狼"],
+        "suggested_kinds": ["rule", "assertion", "entry"],
+        "explanation": "傳統術語指七殺、破軍、貪狼會照的變動型結構；須合看宮位、廟陷、四化與反證，不作必然動盪論。",
+    },
+}
+PATTERN_ALIAS_KEYS_NORM = {_norm_text(k): k for k in PATTERN_ALIASES}
+
+
+def _find_pattern_alias(query_text: str, terms: list[str]) -> tuple[str, dict[str, Any]] | None:
+    for norm_key, key in PATTERN_ALIAS_KEYS_NORM.items():
+        if query_text == norm_key or norm_key in terms:
+            return key, PATTERN_ALIASES[key]
+    return None
+
+COMPACT_CARD_KEYS = {
+    "entry": [
+        "kind", "id", "entry_id", "work", "section_id", "section_title", "domain",
+        "title", "subjects", "modality", "review_status", "status_label", "excerpt",
+        "relevant_passages", "citations", "evidence_id", "matched_fields", "matched_terms",
+        "matched_term_count", "condition_match",
+    ],
+    "claim": [
+        "kind", "id", "claim_id", "entry_ids", "work", "section_id", "raw_text",
+        "review_status", "citations", "evidence_id", "matched_fields", "matched_terms",
+    ],
+    "passage": [
+        "kind", "id", "claim_id", "entry_ids", "work", "section_id", "raw_text",
+        "review_status", "citations", "evidence_id", "matched_fields", "matched_terms",
+    ],
+    "assertion": [
+        "kind", "id", "assertion_id", "entry_id", "entry_title", "work", "section_id",
+        "layer_scope", "conditions", "outcome", "modality", "review_status", "status_label",
+        "quote", "quote_truncated", "subjects", "citations", "source_anchor", "evidence_id",
+        "matched_fields", "matched_terms", "matched_term_count", "condition_match",
+    ],
+    "rule": [
+        "kind", "id", "rule_id", "description", "topic", "rule_kind", "layer_scope",
+        "reasoning_moves", "modality", "condition", "conclusion", "source", "disambiguation",
+        "review_status", "status_label", "citations", "evidence_id", "matched_fields",
+        "matched_terms", "matched_term_count", "condition_match",
+    ],
+    "clause": [
+        "kind", "id", "clause_id", "work", "section_id", "section_title", "claim_id",
+        "quote", "subject", "condition_text", "outcome_text", "outcome_tags", "modality",
+        "polarity", "review_status", "status_label", "citations", "source_anchor",
+        "evidence_id", "matched_fields", "matched_terms", "matched_term_count",
+        "condition_match",
+    ],
+}
+
+
+def _compact_knowledge_card(card: dict[str, Any]) -> dict[str, Any]:
+    keys = COMPACT_CARD_KEYS.get(str(card.get("kind") or ""), [])
+    return {k: copy.deepcopy(card[k]) for k in keys if k in card}
+
+
+def _project_knowledge_card(card: dict[str, Any], fields: list[str]) -> dict[str, Any]:
+    return {k: copy.deepcopy(card[k]) for k in fields if k in card}
+
+
 KNOWLEDGE_SEARCH_ALLOWED = {
     "kind", "query", "q", "palace", "star", "sihua", "relation", "domain", "work",
     "section_id", "entry_id", "claim_id", "assertion_id", "rule_id", "clause_id",
     "condition_field", "fact", "layer", "layer_scope", "modality", "polarity",
     "review_status", "ambiguity", "limit", "cursor", "max_bytes", "chart", "chart_file",
-    "chart_layer", "allow_partial", "min_matched_terms",
+    "chart_layer", "allow_partial", "min_matched_terms", "compact", "fields",
 }
 
 
@@ -1951,6 +2766,25 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
             details={"limit": limit, "max": SEARCH_MAX_LIMIT},
         )
     max_bytes = _parse_max_bytes(req, SEARCH_DEFAULT_BYTES)
+    compact = req.get("compact", False)
+    if not isinstance(compact, bool):
+        raise ToolError("invalid_input", "compact must be a boolean")
+    fields_raw = req.get("fields")
+    fields_list: list[str] | None = None
+    if fields_raw is not None:
+        if not isinstance(fields_raw, list) or not fields_raw:
+            raise ToolError("invalid_input", "fields must be a non-empty list of field names")
+        seen_fields: list[str] = []
+        for item in fields_raw:
+            if not isinstance(item, str) or not item.strip():
+                raise ToolError("invalid_input", "fields entries must be non-empty strings")
+            key = item.strip()
+            if key not in seen_fields:
+                seen_fields.append(key)
+        if len(seen_fields) > 50:
+            raise ToolError("invalid_input", "fields supports at most 50 field names")
+        fields_list = seen_fields
+    card_mode = "fields" if fields_list is not None else ("compact" if compact else "full")
     if req.get("palace") is not None:
         palace = _require_str(req, "palace")
         if palace not in entries_mod.CANONICAL_PALACES:
@@ -2071,8 +2905,11 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
                 "with chart.state/chart.transform/chart.diff."
             )
 
-    def _run_filter(partial: bool) -> list[tuple[int, str, dict[str, Any], list[str], list[str]]]:
+    def _run_filter(
+        partial: bool, active_terms: list[str] | None = None
+    ) -> list[tuple[int, str, dict[str, Any], list[str], list[str]]]:
         out: list[tuple[int, str, dict[str, Any], list[str], list[str]]] = []
+        match_terms = terms if active_terms is None else active_terms
         for cand in candidates:
             record = cand["record"]
             matched_fields: set[str] = set()
@@ -2141,8 +2978,15 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
                 else:
                     continue
             if star_norm is not None:
-                if star_norm in cand["subject_stars"] or star_norm in cand["haystack"]:
+                if kind == "clause" and cand["subject_stars"]:
+                    if star_norm in cand["subject_stars"]:
+                        matched_fields.add("star")
+                    else:
+                        continue
+                elif star_norm in cand["subject_stars"]:
                     matched_fields.add("star")
+                elif star_norm in cand["haystack"]:
+                    matched_fields.add("star_text")
                 else:
                     continue
             if sihua_norm is not None:
@@ -2164,13 +3008,13 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
                 if layer_cmp not in layer_scope:
                     continue
                 matched_fields.add("layer")
-            ok, score, query_fields, matched_terms = _match_fields(cand, terms, partial=partial)
+            ok, score, query_fields, matched_terms = _match_fields(cand, match_terms, partial=partial)
             if not ok:
                 continue
             if partial and len(matched_terms) < effective_min_terms:
                 continue
             matched_fields.update(query_fields)
-            if terms:
+            if match_terms:
                 matched_fields.add("text")
             if chart_obj is not None and kind in {"assertion", "rule", "clause"}:
                 hint = _condition_match_hint(record, kind, chart_obj, str(chart_layer), palace)
@@ -2199,11 +3043,50 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
             match_mode = "any_terms_fallback"
         else:
             partial_fallback_suppressed = True
-    if match_mode == "any_terms_fallback":
+    alias_match = _find_pattern_alias(query_text, terms)
+    pattern_alias: dict[str, Any] | None = None
+    alias_terms: list[str] = []
+    alias_used_partial = False
+    if alias_match is not None:
+        alias_key, alias_cfg = alias_match
+        alias_terms = [_canonical_query_term(t) for t in alias_cfg.get("expanded_terms") or []]
+        pattern_alias = {
+            "name": alias_key,
+            "display_name": alias_cfg.get("display_name", alias_key),
+            "stars": list(alias_cfg.get("stars") or []),
+            "branches": list(alias_cfg.get("branches") or []),
+            "expanded_terms": list(alias_terms),
+            "suggested_kinds": list(alias_cfg.get("suggested_kinds") or []),
+            "explanation": alias_cfg.get("explanation"),
+            "used_for_results": False,
+            "suggested_queries": [
+                {"kind": k, "query": " ".join(alias_terms), "limit": 5}
+                for k in (alias_cfg.get("suggested_kinds") or [])
+            ],
+            "note": "Conventional shorthand expansion; it is a retrieval hint, not a fixed verdict or expert definition.",
+        }
+        if not filtered and alias_terms:
+            filtered = _run_filter(False, active_terms=alias_terms)
+            if filtered:
+                match_mode = "pattern_alias_expansion"
+                pattern_alias["used_for_results"] = True
+                alias_star_norms = {_norm_text(x) for x in (alias_cfg.get("stars") or [])}
+                alias_name_norm = _norm_text(alias_key)
+                boosted = []
+                for score, ident, cand, matched_fields, matched_terms in filtered:
+                    bonus = 0
+                    if alias_star_norms and (alias_star_norms & set(cand.get("subject_stars") or set())):
+                        bonus += 150
+                    if alias_name_norm in cand.get("haystack", ""):
+                        bonus += 500
+                    boosted.append((score + bonus, ident, cand, matched_fields, matched_terms))
+                filtered = boosted
+    if match_mode in {"any_terms_fallback"} or alias_used_partial:
         filtered.sort(key=lambda item: (-len(item[4]), -item[0], item[1]))
     else:
         filtered.sort(key=lambda item: (-item[0], item[1]))
     total = len(filtered)
+    effective_terms = alias_terms if pattern_alias and pattern_alias.get("used_for_results") else terms
 
     filters_echo = {
         k: v for k, v in {
@@ -2228,6 +3111,10 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
     if chart_obj is not None:
         query_key["chart_hash"] = chart_hash
         query_key["chart_layer"] = chart_layer
+    if card_mode != "full":
+        query_key["card_mode"] = card_mode
+    if fields_list is not None:
+        query_key["fields"] = fields_list
     qhash = sha256_domain("knowledge-query", query_key)
     vhash = version_hash(version)
     offset = 0
@@ -2248,7 +3135,7 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
         items: list[dict[str, Any]] = []
         for _score, _ident, cand, matched_fields, matched_terms in items_meta:
             if cand["kind"] == "entry":
-                card = _entry_card(cand["record"], version, matched_fields, query_terms=terms)
+                card = _entry_card(cand["record"], version, matched_fields, query_terms=effective_terms)
             elif cand["kind"] in {"claim", "passage"}:
                 card = _claim_card(cand["record"], cand["kind"], version, matched_fields)
             elif cand["kind"] == "assertion":
@@ -2259,9 +3146,13 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
                 card = _rule_card(cand["record"], version, matched_fields)
             if cand.get("condition_match") is not None:
                 card["condition_match"] = copy.deepcopy(cand["condition_match"])
-            if terms:
+            if effective_terms:
                 card["matched_terms"] = list(matched_terms)
                 card["matched_term_count"] = len(matched_terms)
+            if fields_list is not None:
+                card = _project_knowledge_card(card, fields_list)
+            elif compact:
+                card = _compact_knowledge_card(card)
             items.append(card)
         returned = len(items)
         next_offset = offset_value + returned
@@ -2278,15 +3169,22 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
             "max_bytes": max_bytes,
             "match_mode": match_mode,
             "query_terms": list(terms),
-            "partial_match": match_mode == "any_terms_fallback",
+            "effective_query_terms": list(effective_terms),
+            "partial_match": match_mode == "any_terms_fallback" or alias_used_partial,
             "strict_total": strict_total,
             "allow_partial": allow_partial,
+            "card_mode": card_mode,
+            "compact": bool(compact),
         }
+        if fields_list is not None:
+            page_info["fields"] = list(fields_list)
+        if pattern_alias is not None:
+            page_info["pattern_alias"] = copy.deepcopy(pattern_alias)
         if terms:
             page_info["min_matched_terms"] = effective_min_terms
             page_info["ranked_by"] = (
                 "matched_term_count_desc_then_score_desc_then_id"
-                if match_mode == "any_terms_fallback"
+                if (match_mode == "any_terms_fallback" or alias_used_partial)
                 else "score_desc_then_id"
             )
         if partial_fallback_suppressed:
@@ -2320,8 +3218,20 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
                 hint = "No active source records matched the selected filters."
             if zero_layer_coverage:
                 hint += " Layer filter has zero active source records (knowledge coverage gap)."
+            if pattern_alias is not None:
+                hint += (
+                    f" Pattern alias {pattern_alias['display_name']}: "
+                    f"{pattern_alias.get('explanation')}"
+                )
+                suggested = pattern_alias.get("suggested_queries") or []
+                if suggested:
+                    first = suggested[0]
+                    hint += (
+                        f" Try kind={first['kind']} query={first['query']!r} "
+                        f"or widen filters."
+                    )
             page_info["no_results_hint"] = hint
-        return {
+        result_payload = {
             "kind": kind,
             "query": query_key,
             "items": items,
@@ -2334,8 +3244,11 @@ def tool_knowledge_search(req: dict[str, Any], version: dict[str, Any]) -> dict[
                 "broad_ambiguity": "Rule items carry disambiguation metadata (none/low/medium/high). High-ambiguity broad rules use generic section/palace context; prefer refined/assertion/METHOD rules, inspect exact quotes and record semantic_review before citing.",
             },
             "page_info": page_info,
-            "evidence_ids": [item["evidence_id"] for item in items],
+            "evidence_ids": [item["evidence_id"] for item in items if isinstance(item.get("evidence_id"), str)],
         }
+        if pattern_alias is not None:
+            result_payload["pattern_alias"] = copy.deepcopy(pattern_alias)
+        return result_payload
 
     items_slice = list(page_candidates)
     truncated_by_bytes = False
@@ -3280,21 +4193,46 @@ def _append_session_event(
 
 
 SESSION_INIT_ALLOWED = {
-    "session_id", "session_dir", "title", "metadata",
+    "session_id", "session_dir", "title", "note", "metadata",
     "max_session_bytes", "max_session_calls",
 }
 
 
 def tool_session_init(req: dict[str, Any], version: dict[str, Any]) -> dict[str, Any]:
-    _check_keys(req, SESSION_INIT_ALLOWED)
+    extra = sorted(set(req) - SESSION_INIT_ALLOWED)
+    if extra:
+        raise ToolError(
+            "invalid_input",
+            f"session.init has unknown field(s): {', '.join(extra)}",
+            details={
+                "unknown_fields": extra,
+                "allowed_fields": sorted(SESSION_INIT_ALLOWED),
+                "expected_fields": ["session_id", "title", "note", "metadata", "max_session_bytes", "max_session_calls"],
+                "example": {
+                    "session_id": "demo-1",
+                    "title": "研究記錄",
+                    "note": "初步觀察",
+                    "metadata": {"topic": "命宮"},
+                },
+            },
+        )
     root = _session_root(req)
     session_id = _session_id(req, allow_generate=True)
     title = req.get("title", "")
     if not isinstance(title, str):
-        raise ToolError("invalid_input", "title must be a string")
+        raise ToolError(
+            "invalid_input", "title must be a string",
+            details={"field": "title", "expected_fields": ["session_id", "title", "note", "metadata", "max_session_bytes", "max_session_calls"]},
+        )
+    note = req.get("note", "")
+    if not isinstance(note, str):
+        raise ToolError("invalid_input", "note must be a string")
     extra_metadata = req.get("metadata", {})
     if not isinstance(extra_metadata, dict):
-        raise ToolError("invalid_input", "metadata must be a JSON object")
+        raise ToolError(
+            "invalid_input", "metadata must be a JSON object",
+            details={"field": "metadata", "expected_fields": ["session_id", "title", "note", "metadata"]},
+        )
     max_session_bytes = _optional_int(req, "max_session_bytes", DEFAULT_SESSION_MAX_BYTES)
     max_session_calls = _optional_int(req, "max_session_calls", DEFAULT_SESSION_MAX_CALLS)
     assert max_session_bytes is not None and max_session_calls is not None
@@ -3311,6 +4249,7 @@ def tool_session_init(req: dict[str, Any], version: dict[str, Any]) -> dict[str,
                 raise ToolError("invalid_input", f"session already exists: {session_id}")
             payload = {
                 "title": title,
+                "note": note,
                 "metadata": copy.deepcopy(extra_metadata),
                 "max_session_bytes": max_session_bytes,
                 "max_session_calls": max_session_calls,
@@ -3334,6 +4273,7 @@ def tool_session_init(req: dict[str, Any], version: dict[str, Any]) -> dict[str,
                 "schema_version": 1,
                 "session_id": session_id,
                 "title": title,
+                "note": note,
                 "created_at": event["timestamp_utc"],
                 "event_count": 1,
                 "head_hash": event["event_hash"],
@@ -3350,6 +4290,8 @@ def tool_session_init(req: dict[str, Any], version: dict[str, Any]) -> dict[str,
             fcntl.flock(lock_file.fileno(), fcntl.LOCK_UN)
     return {
         "session_id": session_id,
+        "title": title,
+        "note": note,
         "transcript_path": str(transcript_path),
         "session_metadata_path": str(metadata_path),
         "event_count": 1,
@@ -3401,7 +4343,23 @@ def _session_budget_snapshot(metadata_path: Path) -> dict[str, int]:
 
 
 def tool_session_call(req: dict[str, Any], version: dict[str, Any]) -> dict[str, Any]:
-    _check_keys(req, SESSION_CALL_ALLOWED)
+    extra = sorted(set(req) - SESSION_CALL_ALLOWED)
+    if extra:
+        raise ToolError(
+            "invalid_input",
+            f"session.call has unknown field(s): {', '.join(extra)}",
+            details={
+                "unknown_fields": extra,
+                "allowed_fields": sorted(SESSION_CALL_ALLOWED),
+                "expected_fields": ["session_id", "tool", "args", "session_dir"],
+                "hint": "Put the target tool request object inside `args`; do not flatten it into the session.call request.",
+                "example": {
+                    "session_id": "demo-1",
+                    "tool": "knowledge.search",
+                    "args": {"kind": "clause", "query": "紫微"},
+                },
+            },
+        )
     root = _session_root(req)
     session_id = _session_id(req)
     tool = _require_str(req, "tool")
@@ -3412,7 +4370,19 @@ def tool_session_call(req: dict[str, Any], version: dict[str, Any]) -> dict[str,
         )
     args = req.get("args", {})
     if not isinstance(args, dict):
-        raise ToolError("invalid_input", "args must be a JSON object")
+        raise ToolError(
+            "invalid_input",
+            "args must be a JSON object containing the target tool request",
+            details={
+                "field": "args",
+                "expected_fields": ["session_id", "tool", "args", "session_dir"],
+                "example": {
+                    "session_id": session_id,
+                    "tool": "knowledge.search",
+                    "args": {"kind": "clause", "query": "紫微"},
+                },
+            },
+        )
     args_hash = sha256_domain("session-args", args)
     # Make sure the session exists before executing the tool.
     session_dir, transcript_path, metadata_path, _lock = _session_paths(root, session_id)
@@ -3549,7 +4519,23 @@ SESSION_RECORD_ALLOWED = {"session_id", "session_dir", "event_type", "payload", 
 
 
 def tool_session_record(req: dict[str, Any], version: dict[str, Any]) -> dict[str, Any]:
-    _check_keys(req, SESSION_RECORD_ALLOWED)
+    extra = sorted(set(req) - SESSION_RECORD_ALLOWED)
+    if extra:
+        raise ToolError(
+            "invalid_input",
+            f"session.record has unknown field(s): {', '.join(extra)}",
+            details={
+                "unknown_fields": extra,
+                "allowed_fields": sorted(SESSION_RECORD_ALLOWED),
+                "expected_fields": ["session_id", "event_type", "payload", "actor"],
+                "hint": "Put the recorded event fields (summary, hypothesis_id, validated_output_ref, etc.) inside `payload`.",
+                "example": {
+                    "session_id": "demo-1",
+                    "event_type": "note",
+                    "payload": {"summary": "external tool call disclosure", "external_tool_calls": {"knowledge.search": 1}},
+                },
+            },
+        )
     root = _session_root(req)
     session_id = _session_id(req)
     event_type = _require_str(req, "event_type").strip().lower()
@@ -3560,7 +4546,19 @@ def tool_session_record(req: dict[str, Any], version: dict[str, Any]) -> dict[st
         )
     payload = req.get("payload")
     if not isinstance(payload, dict):
-        raise ToolError("invalid_input", "payload must be a JSON object")
+        raise ToolError(
+            "invalid_input",
+            "payload must be a JSON object",
+            details={
+                "field": "payload",
+                "expected_fields": ["session_id", "event_type", "payload", "actor"],
+                "example": {
+                    "session_id": session_id,
+                    "event_type": "note",
+                    "payload": {"summary": "external tool call disclosure", "external_tool_calls": {"knowledge.search": 1}},
+                },
+            },
+        )
     actor = req.get("actor", "agent")
     if actor not in {"agent", "owner"}:
         raise ToolError("invalid_input", "actor must be agent or owner")
@@ -3943,11 +4941,11 @@ def _validation_schema_hints(errors: list[str]) -> list[str]:
         ),
         (
             lambda e: any(token in e for token in (
-                "missing review_status", "missing premise/statement/quotation text",
+                "missing review_status", "missing premise/statement/quotation",
             )),
             "source_premises: each premise requires non-empty `review_status` and premise text "
-            "(`premise`/`statement`/`summary`/`quotation`/`quote_or_summary`/`excerpt` or a "
-            "semantic caveat/use note).",
+            "(`premise`/`statement`/`summary`/`quotation`/`quote_or_summary`/`excerpt`/`text`/"
+            "`content` or a semantic caveat/use note).",
         ),
         (
             lambda e: "timing_windows" in e,
@@ -4447,8 +5445,8 @@ def tool_evidence_validate(req: dict[str, Any], version: dict[str, Any]) -> dict
             prov = item.get("provenance")
             if not isinstance(prov, dict) or not prov:
                 errors.append(f"chart_facts[{idx}]: missing provenance object")
-            if not any(isinstance(item.get(k), str) and item.get(k).strip() for k in ("fact", "statement", "summary", "label")):
-                errors.append(f"chart_facts[{idx}]: missing fact/statement")
+            if not any(isinstance(item.get(k), str) and item.get(k).strip() for k in ("fact", "statement", "summary", "label", "text", "description")):
+                errors.append(f"chart_facts[{idx}]: missing fact/statement/text")
     # source_premises
     citation_count = 0
     rejected_source_ids: set[str] = set()
@@ -4476,10 +5474,11 @@ def tool_evidence_validate(req: dict[str, Any], version: dict[str, Any]) -> dict
             isinstance(item.get(k), str) and item.get(k).strip()
             for k in (
                 "premise", "statement", "summary", "quotation", "quote_or_summary",
-                "excerpt", "semantic_caveat", "semantic_caveat_handling", "use",
+                "excerpt", "text", "content", "semantic_caveat",
+                "semantic_caveat_handling", "use",
             )
         ):
-            errors.append(f"source_premises[{idx}]: missing premise/statement/quotation text")
+            errors.append(f"source_premises[{idx}]: missing premise/statement/quotation/text")
         sr = item.get("semantic_review")
         if sr is not None:
             if isinstance(sr, str):
@@ -4582,8 +5581,8 @@ def tool_evidence_validate(req: dict[str, Any], version: dict[str, Any]) -> dict
         _register(item, "inferences", idx)
         if not isinstance(item, dict):
             continue
-        if not any(isinstance(item.get(k), str) and item.get(k).strip() for k in ("statement", "claim", "summary", "label")):
-            errors.append(f"inferences[{idx}]: missing statement/claim")
+        if not any(isinstance(item.get(k), str) and item.get(k).strip() for k in ("statement", "claim", "summary", "label", "text", "description")):
+            errors.append(f"inferences[{idx}]: missing statement/claim/text")
         refs_raw = item.get("premise_ids", item.get("evidence_ids", item.get("references")))
         if not isinstance(refs_raw, list) or not refs_raw:
             errors.append(f"inferences[{idx}]: requires non-empty premise_ids/evidence_ids/references")
@@ -5286,8 +6285,11 @@ def _dispatch(tool: str, req: dict[str, Any], version: dict[str, Any]) -> dict[s
         "chart.cast": tool_chart_cast,
         "chart.state": tool_chart_state,
         "chart.render": tool_chart_render,
+        "chart.render_html": tool_chart_render_html,
         "chart.transform": tool_chart_transform,
         "chart.diff": tool_chart_diff,
+        "chart.timeline": tool_chart_timeline,
+        "chart.check_boundary": tool_chart_check_boundary,
         "knowledge.search": tool_knowledge_search,
         "knowledge.get": tool_knowledge_get,
         "case.search": tool_case_search,
@@ -5325,13 +6327,38 @@ class JsonArgumentParser(argparse.ArgumentParser):
         raise SystemExit(EXIT_CODES["invalid_input"])
 
 
+def _stdin_has_data(timeout: float = 0.05) -> bool:
+    """Return True when stdin has bytes ready or is at EOF, without blocking.
+
+    A TTY is treated as no piped request.  For pipes that remain open without
+    data (common in non-interactive agent harnesses) select() returns empty so
+    optional commands can proceed instead of hanging on sys.stdin.read().
+    """
+    try:
+        if sys.stdin.isatty():
+            return False
+        ready, _, _ = select.select([sys.stdin], [], [], timeout)
+        return bool(ready)
+    except Exception:  # noqa: BLE001
+        return False
+
+
 def _read_request(args: argparse.Namespace, *, optional: bool) -> dict[str, Any]:
     if args.input_json is not None and args.input_file is not None:
         raise ToolError("invalid_input", "provide only one of --input-json or --input-file")
+    if getattr(args, "no_stdin", False) and args.input_json is None and args.input_file is None:
+        if optional:
+            return {}
+        raise ToolError(
+            "invalid_input",
+            "request JSON required via --input-file or --input-json (--no-stdin disables stdin)",
+        )
     if args.input_json is not None:
         raw = args.input_json
     elif args.input_file is not None:
         if args.input_file == "-":
+            if not _stdin_has_data():
+                raise ToolError("invalid_input", "--input-file - requires piped stdin JSON")
             raw = sys.stdin.read()
         else:
             path = Path(args.input_file)
@@ -5339,10 +6366,14 @@ def _read_request(args: argparse.Namespace, *, optional: bool) -> dict[str, Any]
                 raise ToolError("invalid_input", f"input file not found: {args.input_file}")
             raw = path.read_text(encoding="utf-8")
     else:
-        if optional and sys.stdin.isatty():
-            return {}
-        if not optional and sys.stdin.isatty():
-            raise ToolError("invalid_input", "request JSON required via --input-file, --input-json or stdin")
+        if not _stdin_has_data():
+            if optional:
+                return {}
+            raise ToolError(
+                "invalid_input",
+                "request JSON required via --input-file, --input-json or stdin "
+                "(no stdin data available; use --input-json '{}' for an empty request)",
+            )
         raw = sys.stdin.read()
         if optional and not raw.strip():
             return {}
@@ -5366,6 +6397,7 @@ def main(argv: list[str] | None = None) -> int:
         p = sub.add_parser(name)
         p.add_argument("--input-file", default=None, help="Path to JSON request file, or - for stdin")
         p.add_argument("--input-json", default=None, help="Inline JSON request object")
+        p.add_argument("--no-stdin", action="store_true", help="Do not read stdin; use for non-interactive commands")
     args = parser.parse_args(argv)
     tool = args.command
     version = version_metadata()

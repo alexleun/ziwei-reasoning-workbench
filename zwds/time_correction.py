@@ -1,4 +1,17 @@
-"""Normalize birth input and apply traditional Zi Wei Dou Shu time-correction rules."""
+"""Normalize birth input and apply time-correction rules.
+
+Three explicit correction modes are supported:
+
+* ``trad_luoyang`` (default): traditional Ansheng city offset to Luoyang
+  basis from ``time.city_offsets``.  This preserves the historical public
+  ruleset behaviour.
+* ``clock``: use the local civil clock time directly after any DST
+  adjustment; no longitude offset is applied.
+* ``true_solar_time``: modern true-solar-time conversion using the city
+  longitude and standard timezone offset (``time.city_astronomy``), plus a
+  deterministic equation-of-time approximation (NOAA/Spencer).  This mode
+  records ``equation_of_time_applied=true`` in chart metadata.
+"""
 from __future__ import annotations
 
 import math
@@ -14,6 +27,19 @@ BRANCH_MIDPOINT_TIME = {
     "子": "00:30", "丑": "02:00", "寅": "04:00", "卯": "06:00",
     "辰": "08:00", "巳": "10:00", "午": "12:00", "未": "14:00",
     "申": "16:00", "酉": "18:00", "戌": "20:00", "亥": "22:00",
+}
+CORRECTION_MODES = ("trad_luoyang", "clock", "true_solar_time")
+CORRECTION_MODE_ALIASES = {
+    "trad_luoyang": "trad_luoyang",
+    "luoyang": "trad_luoyang",
+    "traditional": "trad_luoyang",
+    "trad": "trad_luoyang",
+    "clock": "clock",
+    "civil": "clock",
+    "standard": "clock",
+    "true_solar_time": "true_solar_time",
+    "true_solar": "true_solar_time",
+    "solar_time": "true_solar_time",
 }
 
 
@@ -56,6 +82,17 @@ def _find_city(ruleset: Ruleset, location: str) -> dict[str, Any]:
     raise InputValidationError(f"Unknown location/city: {location!r}")
 
 
+def _find_city_astronomy(ruleset: Ruleset, city: str) -> dict[str, Any] | None:
+    if "time.city_astronomy" not in ruleset.tables:
+        return None
+    needle = str(city).strip().lower()
+    for row in ruleset.table("time.city_astronomy")["rows"]:
+        names = [row["city"]] + list(row.get("aliases", []))
+        if any(needle == str(n).lower() for n in names):
+            return row
+    return None
+
+
 def _dst_period(ruleset: Ruleset, city: str, date_obj: Date) -> dict[str, Any] | None:
     iso = date_obj.isoformat()
     is_hk = city == "香港"
@@ -96,6 +133,44 @@ def _effective_lunar_month(lunar: dict[str, Any]) -> tuple[int, str]:
     return month, "regular_month"
 
 
+def _normalize_correction_mode(raw: Any) -> str:
+    if raw is None or raw == "":
+        return "trad_luoyang"
+    if not isinstance(raw, str):
+        raise InputValidationError(
+            f"correction_mode must be one of {list(CORRECTION_MODES)}: {raw!r}"
+        )
+    key = raw.strip().lower()
+    mode = CORRECTION_MODE_ALIASES.get(key)
+    if mode is None:
+        raise InputValidationError(
+            f"correction_mode must be one of {list(CORRECTION_MODES)}: {raw!r}"
+        )
+    return mode
+
+
+def _optional_float(data: dict[str, Any], key: str) -> float | None:
+    val = data.get(key)
+    if val is None or val == "":
+        return None
+    if isinstance(val, bool) or not isinstance(val, (int, float)):
+        raise InputValidationError(f"{key} must be a number")
+    return float(val)
+
+
+def _equation_of_time_minutes(date_obj: Date, standard_hour: float) -> float:
+    """Deterministic NOAA/Spencer equation-of-time approximation in minutes."""
+    day_of_year = date_obj.timetuple().tm_yday
+    gamma = 2.0 * math.pi / 365.0 * (day_of_year - 1 + (standard_hour - 12.0) / 24.0)
+    return 229.18 * (
+        0.000075
+        + 0.001868 * math.cos(gamma)
+        - 0.032077 * math.sin(gamma)
+        - 0.014615 * math.cos(2.0 * gamma)
+        - 0.040849 * math.sin(2.0 * gamma)
+    )
+
+
 def normalize_birth(data: dict[str, Any], ruleset: Ruleset | None = None) -> dict[str, Any]:
     ruleset = ruleset or load_ruleset()
     if not isinstance(data, dict):
@@ -116,6 +191,13 @@ def normalize_birth(data: dict[str, Any], ruleset: Ruleset | None = None) -> dic
         gender = "female"
     else:
         raise InputValidationError(f"gender must be male/female: {data['gender']!r}")
+    correction_mode = _normalize_correction_mode(data.get("correction_mode"))
+    custom_longitude = _optional_float(data, "longitude")
+    if custom_longitude is not None and not (-180.0 <= custom_longitude <= 180.0):
+        raise InputValidationError("longitude must be between -180 and 180")
+    custom_tz = _optional_float(data, "timezone_offset_minutes")
+    if custom_tz is not None and not (-720.0 <= custom_tz <= 840.0):
+        raise InputValidationError("timezone_offset_minutes must be between -720 and 840")
     if data.get("time") not in (None, ""):
         raw_time = data["time"]
         if data.get("time_branch") not in (None, ""):
@@ -193,23 +275,84 @@ def normalize_birth(data: dict[str, Any], ruleset: Ruleset | None = None) -> dic
         if dst_period:
             corrections.append(dict(dst_period))
             dst_applied = True
-    offset_minutes = float(city_row["offset_minutes"])
-    corrections.append({
-        "type": "city_offset", "city": city, "minutes": offset_minutes,
-        "source": "time.city_offsets",
-    })
+
     total_raw = raw_h * 60 + raw_m
+    dst_minutes = sum(float(c["minutes"]) for c in corrections)
+    standard_clock_minutes = total_raw + dst_minutes
+    offset_minutes = 0.0
+    longitude_correction: float | None = None
+    equation_of_time: float | None = None
+    equation_of_time_applied = False
+    longitude_used: float | None = None
+    timezone_used: float | None = None
+    standard_meridian: float | None = None
+
+    if correction_mode == "trad_luoyang":
+        offset_minutes = float(city_row["offset_minutes"])
+        corrections.append({
+            "type": "city_offset", "city": city, "minutes": offset_minutes,
+            "source": "time.city_offsets",
+        })
+    elif correction_mode == "clock":
+        corrections.append({
+            "type": "clock_time", "city": city, "minutes": 0.0,
+            "source": "correction_mode",
+            "note": "Use local civil clock time after DST; no longitude offset applied.",
+        })
+    else:  # true_solar_time
+        astro = _find_city_astronomy(ruleset, city)
+        longitude_used = custom_longitude if custom_longitude is not None else (
+            float(astro["longitude"]) if astro is not None else None
+        )
+        timezone_used = custom_tz if custom_tz is not None else (
+            float(astro["utc_offset_minutes"]) if astro is not None else None
+        )
+        if longitude_used is None or timezone_used is None:
+            raise InputValidationError(
+                f"true_solar_time requires city astronomy data or explicit longitude and "
+                f"timezone_offset_minutes for location: {data['location']!r}"
+            )
+        standard_meridian = timezone_used / 4.0
+        longitude_correction = 4.0 * (longitude_used - standard_meridian)
+        standard_hour = (standard_clock_minutes % (24 * 60)) / 60.0
+        equation_of_time = _equation_of_time_minutes(date_obj, standard_hour)
+        equation_of_time_applied = True
+        corrections.append({
+            "type": "true_solar_longitude",
+            "city": city,
+            "minutes": round(longitude_correction, 3),
+            "longitude": longitude_used,
+            "timezone_offset_minutes": timezone_used,
+            "standard_meridian": standard_meridian,
+            "source": "time.city_astronomy" if astro is not None else "manual_coordinates",
+        })
+        corrections.append({
+            "type": "equation_of_time",
+            "minutes": round(equation_of_time, 3),
+            "source": "noaa_spencer_approx",
+            "approximation": True,
+        })
+
     total = total_raw + sum(float(c["minutes"]) for c in corrections)
     date_shift = int(math.floor(total / (24 * 60)))
     remainder = total - date_shift * 24 * 60
-    # Half-minute offsets (Hong Kong -7.5, etc.) are truncated to whole minutes.
-    corrected_minutes = int(remainder)
-    corrected_minutes = max(0, min(24 * 60 - 1, corrected_minutes))
+    if correction_mode == "true_solar_time":
+        corrected_minutes = int(round(remainder))
+        if corrected_minutes >= 24 * 60:
+            corrected_minutes -= 24 * 60
+            date_shift += 1
+        elif corrected_minutes < 0:
+            corrected_minutes += 24 * 60
+            date_shift -= 1
+    else:
+        # Preserve traditional behaviour (half-minute offsets truncated).
+        corrected_minutes = int(remainder)
+        corrected_minutes = max(0, min(24 * 60 - 1, corrected_minutes))
     corrected_h, corrected_m = divmod(corrected_minutes, 60)
     corrected_date = date_obj + timedelta(days=date_shift)
     corrected_iso = corrected_date.isoformat()
 
-    # Recompute the calendar data at the corrected Luoyang local date/time.
+    # Recompute the calendar data at the corrected Luoyang/local date/time.
     try:
         if calendar == "solar":
             cal = solar_to_lunar(corrected_date.year, corrected_date.month, corrected_date.day,
@@ -232,11 +375,17 @@ def normalize_birth(data: dict[str, Any], ruleset: Ruleset | None = None) -> dic
         raise InputValidationError(f"Invalid year_ganzhi: {year_ganzhi!r}")
     chart_month, leap_rule = _effective_lunar_month(cal["lunar"])
     shichen = _shichen(ruleset, corrected_minutes)
+    original: dict[str, Any] = {
+        "calendar": calendar, "date": date_str, "time": raw_time, "gender": data["gender"],
+        "location": data["location"], "leap": leap, "dst": data.get("dst", "auto"),
+        "correction_mode": correction_mode,
+    }
+    if custom_longitude is not None:
+        original["longitude"] = custom_longitude
+    if custom_tz is not None:
+        original["timezone_offset_minutes"] = custom_tz
     return {
-        "original": {
-            "calendar": calendar, "date": date_str, "time": raw_time, "gender": data["gender"],
-            "location": data["location"], "leap": leap, "dst": data.get("dst", "auto"),
-        },
+        "original": original,
         "calendar": calendar,
         "lunar": cal["lunar"],
         "solar": cal.get("solar") or {
@@ -252,6 +401,7 @@ def normalize_birth(data: dict[str, Any], ruleset: Ruleset | None = None) -> dic
         "leap_month_rule": leap_rule,
         "gender": gender,
         "city": city,
+        "correction_mode": correction_mode,
         "corrected": {
             "input_minutes": total_raw,
             "corrected_minutes": corrected_minutes,
@@ -264,5 +414,17 @@ def normalize_birth(data: dict[str, Any], ruleset: Ruleset | None = None) -> dic
             "corrections": corrections,
             "shichen": shichen,
             "hour_branch": shichen["branch"],
+            "correction_mode": correction_mode,
+            "standard_clock_time": _fmt(int(standard_clock_minutes) % (24 * 60)),
+            "longitude_correction_minutes": (
+                round(longitude_correction, 3) if longitude_correction is not None else None
+            ),
+            "equation_of_time_applied": equation_of_time_applied,
+            "equation_of_time_minutes": (
+                round(equation_of_time, 3) if equation_of_time is not None else None
+            ),
+            "longitude": longitude_used,
+            "timezone_offset_minutes": timezone_used,
+            "standard_meridian": standard_meridian,
         },
     }

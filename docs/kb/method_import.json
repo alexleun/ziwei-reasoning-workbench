@@ -6461,6 +6461,15 @@
         "all": [
           {
             "fact": "pan.type",
+            "op": "in",
+            "value": [
+              "heaven",
+              "earth",
+              "human"
+            ]
+          },
+          {
+            "fact": "pan.target_branch",
             "op": "exists",
             "value": null
           },
@@ -6529,6 +6538,15 @@
         "all": [
           {
             "fact": "pan.type",
+            "op": "in",
+            "value": [
+              "heaven",
+              "earth",
+              "human"
+            ]
+          },
+          {
+            "fact": "pan.target_branch",
             "op": "exists",
             "value": null
           },
@@ -6563,6 +6581,15 @@
         "all": [
           {
             "fact": "pan.type",
+            "op": "in",
+            "value": [
+              "heaven",
+              "earth",
+              "human"
+            ]
+          },
+          {
+            "fact": "pan.target_branch",
             "op": "exists",
             "value": null
           },
@@ -7993,6 +8020,15 @@
         "all": [
           {
             "fact": "pan.type",
+            "op": "in",
+            "value": [
+              "heaven",
+              "earth",
+              "human"
+            ]
+          },
+          {
+            "fact": "pan.target_branch",
             "op": "exists",
             "value": null
           },
@@ -8028,6 +8064,15 @@
         "all": [
           {
             "fact": "pan.type",
+            "op": "in",
+            "value": [
+              "heaven",
+              "earth",
+              "human"
+            ]
+          },
+          {
+            "fact": "pan.target_branch",
             "op": "exists",
             "value": null
           },
@@ -8063,6 +8108,15 @@
         "all": [
           {
             "fact": "pan.type",
+            "op": "in",
+            "value": [
+              "heaven",
+              "earth",
+              "human"
+            ]
+          },
+          {
+            "fact": "pan.target_branch",
             "op": "exists",
             "value": null
           },
@@ -8098,6 +8152,15 @@
         "all": [
           {
             "fact": "pan.type",
+            "op": "in",
+            "value": [
+              "heaven",
+              "earth",
+              "human"
+            ]
+          },
+          {
+            "fact": "pan.target_branch",
             "op": "exists",
             "value": null
           },
@@ -8133,6 +8196,15 @@
         "all": [
           {
             "fact": "pan.type",
+            "op": "in",
+            "value": [
+              "heaven",
+              "earth",
+              "human"
+            ]
+          },
+          {
+            "fact": "pan.target_branch",
             "op": "exists",
             "value": null
           },
@@ -8168,6 +8240,15 @@
         "all": [
           {
             "fact": "pan.type",
+            "op": "in",
+            "value": [
+              "heaven",
+              "earth",
+              "human"
+            ]
+          },
+          {
+            "fact": "pan.target_branch",
             "op": "exists",
             "value": null
           },
@@ -8203,6 +8284,15 @@
         "all": [
           {
             "fact": "pan.type",
+            "op": "in",
+            "value": [
+              "heaven",
+              "earth",
+              "human"
+            ]
+          },
+          {
+            "fact": "pan.target_branch",
             "op": "exists",
             "value": null
           },
@@ -8238,6 +8328,15 @@
         "all": [
           {
             "fact": "pan.type",
+            "op": "in",
+            "value": [
+              "heaven",
+              "earth",
+              "human"
+            ]
+          },
+          {
+            "fact": "pan.target_branch",
             "op": "exists",
             "value": null
           },
@@ -8273,6 +8372,15 @@
         "all": [
           {
             "fact": "pan.type",
+            "op": "in",
+            "value": [
+              "heaven",
+              "earth",
+              "human"
+            ]
+          },
+          {
+            "fact": "pan.target_branch",
             "op": "exists",
             "value": null
           },
@@ -8308,6 +8416,15 @@
         "all": [
           {
             "fact": "pan.type",
+            "op": "in",
+            "value": [
+              "heaven",
+              "earth",
+              "human"
+            ]
+          },
+          {
+            "fact": "pan.target_branch",
             "op": "exists",
             "value": null
           },
@@ -8343,6 +8460,15 @@
         "all": [
           {
             "fact": "pan.type",
+            "op": "in",
+            "value": [
+              "heaven",
+              "earth",
+              "human"
+            ]
+          },
+          {
+            "fact": "pan.target_branch",
             "op": "exists",
             "value": null
           },
@@ -8378,6 +8504,15 @@
         "all": [
           {
             "fact": "pan.type",
+            "op": "in",
+            "value": [
+              "heaven",
+              "earth",
+              "human"
+            ]
+          },
+          {
+            "fact": "pan.target_branch",
             "op": "exists",
             "value": null
           },
@@ -8494,7 +8629,7 @@
         ]
       },
       "outcome": {
-        "summary": "紫破組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
+        "summary": "紫破同度方法提示（draft）：觀察制度框架與破舊重整的張力。檢查：是否有吉化（祿權科）、輔佐承接與對宮支持；反證：吉化落空、煞忌交會或後續無承接時，只作動盪或重整風險假設，不讀作必然開創。",
         "tags": [
           "clean_room_method",
           "method_procedure",
@@ -8599,7 +8734,7 @@
         ]
       },
       "outcome": {
-        "summary": "武相組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
+        "summary": "武相同度方法提示（draft）：觀察財務執行與制度協調的互動。天相可緩和武曲剛直；檢查：對宮沖照、四化、文書與三方支持；反證：對宮沖破、化忌或煞曜干擾使制度摩擦升高時，保留執行受阻假設，不作必然穩健或掌權論。",
         "tags": [
           "clean_room_method",
           "method_procedure",
@@ -8634,7 +8769,7 @@
         ]
       },
       "outcome": {
-        "summary": "武殺組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
+        "summary": "武殺同度方法提示（draft）：觀察資源決斷與高壓突破的張力。檢查：遷移宮、事業宮、羊陀火鈴與是否有吉化承接；反證：煞忌集中、對宮沖照或無後續承接時，只作高壓消耗或突破受阻假設，不作必然成功或刑傷論。",
         "tags": [
           "clean_room_method",
           "method_procedure",
@@ -8739,7 +8874,7 @@
         ]
       },
       "outcome": {
-        "summary": "廉府組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
+        "summary": "廉府同度方法提示（draft）：觀察規範原則與保守資源的互動。檢查：廉貞界線感與天府穩定需求能否協調，並看三方四正、四化與空劫；反證：化忌、煞曜或對宮沖照使規範與資源互相牽制時，保留保守停滯或界線衝突假設，不作單一吉凶。",
         "tags": [
           "clean_room_method",
           "method_procedure",
@@ -8914,7 +9049,7 @@
         ]
       },
       "outcome": {
-        "summary": "同梁組合方法提示：只作 draft 結構觀察與反證提醒，不作固定吉凶或傳統原文引述。",
+        "summary": "同梁同度方法提示（draft）：觀察福澤協調與蔭庇原則的配合。天梁可制天同之逸；檢查：廟陷、煞曜、對宮與四化；反證：落陷、羊陀火鈴空劫或化忌干擾時，保留逸樂與原則失衡或助力受阻假設，不作必然福壽論。",
         "tags": [
           "clean_room_method",
           "method_procedure",

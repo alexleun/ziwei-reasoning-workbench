@@ -1,6 +1,6 @@
 {
   "assertion_version": "0.1.0",
-  "content_hash": "a5dc6330fb2eee56f9232d5afafac1548c7ce17d3c65d66a00adcc743648b37f",
+  "content_hash": "649265bca6d92ec7fec4113bb8dc2d0efbb1058027c901ab11d7d0e132284bd8",
   "counts": {
     "assertion_claims": 449,
     "assertions": 449,
@@ -31,12 +31,12 @@
   "schema_version": 4,
   "smaller_than_retired_jsonl": false,
   "source_hashes": {
-    "assertions": "7399bb71b3fab059d237eb6bbf09b5f48c0c04b2bf024a7cc0d9b33d0f91952c",
+    "assertions": "8fc1ec4fca311b3a0a9c26e28d71fa866f679faff30dedf1e239f2b5d34580c6",
     "claims": "043bd3f95bdcac27da4591498a855c8b06bf6ad3967ae84861adfc223f2d0eb0",
     "clauses": "b41b9967dc6cb4e80c1f4c86dbdd85c81e1170ab38625404b7932fd827f4da42",
     "entries": "0d04a7004b9e2dce9ce921cb34e66534ac74e4c9f90b531a97363ff47fd5923c",
     "reviews": "4eef5066b11c2f1b6413c969dcfb72dcd3cee1e9d3a0af4b7b80e008096b517b",
-    "rules": "8d888d76aae1a185e7b372c5c56cbc4db53eb36066413161b3b089f386f5dd5a",
+    "rules": "2b6e565af52e5c2bd60100eccc6b5d8e6382f053b6ff75f0d2c7de25dcaa66b6",
     "section_tree": "4dc1ab4d2fc63f715d8433560c4795b7f2a5127940ca54c75f30e498957743d5"
   },
   "table_counts": {

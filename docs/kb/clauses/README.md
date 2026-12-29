@@ -128,7 +128,7 @@ python3 -m scripts.kb.agent_tools knowledge.get --input-json '{
 }'
 ```
 
-條文檢索支援 `work`、`section_id`、`star`、`palace`、`sihua`、`layer`、`layer_scope`、`modality`、`polarity`、`review_status`、`claim_id`、`assertion_id`、`rule_id`、`clause_id`、文字查詢，以及可選的 `chart` 或 `chart_file` 條件提示。`matched` 僅代表結構條件成立，不代表語意支持。條文引用使用 `[clause_id]`。
+條文檢索支援 `work`、`section_id`、`star`、`palace`、`sihua`、`layer`、`layer_scope`、`modality`、`polarity`、`review_status`、`claim_id`、`assertion_id`、`rule_id`、`clause_id`、文字查詢，以及可選的 `chart` 或 `chart_file` 條件提示。`star` 篩選以條文 `subject.stars` 為主，避免整段父 claim 提及他星時誤配；查詢格名（如 `石中隱玉`）會提供 `pattern_alias` 展開提示與建議查詢種類。`matched` 僅代表結構條件成立，不代表語意支持。條文引用使用 `[clause_id]`。
 
 ## 限制
 
