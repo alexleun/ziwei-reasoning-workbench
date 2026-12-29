@@ -9,6 +9,9 @@
 - **Agent Skill**：定義 Agent 如何立極、觀察全盤、查閱知識庫、建立競爭假設、列舉反證與未知，以及驗證輸出格式。
 - **知識庫**：收錄公有領域《紫微斗數全書》條文、原創方法筆記、命盤結構資料、條文分解與規則層，全部保留來源與審核狀態。
 - **確定性工具**：提供命盤排算與時間校正模式、時間層狀態、批次時間線、邊界掃描、變化比較、知識檢索、互動 HTML 檢視、案例練習、工作階段記錄與輸出驗證。
+- **本機個人／家族筆記本**：提供本機 Studio 儲存、CLI 與 Companion UI，整理人物、盤別情境、問事紀錄、修訂與後續觀察；資料只保存在 gitignored 的 `var/studio/`。
+- **全盤主動評估**：掃描十二宮與十一個生活領域，產生條件性訊號、優先提問、跨流派宮干四化透鏡與非人類／實體盤功能映射。
+- **本機個案統計**：以 SQLite 整理具合法來源與同意狀態的個案事件，提供探索性列聯查詢與時間層核對，不作準確率證明。
 - **合法來源匯入**：使用者可匯入自己擁有權利的公開領域、原創或已授權資料，擴充個人知識庫。
 
 目前知識庫收錄 929 筆條目、2,555 筆來源主張、449 筆斷言、4,066 條規則及 190 條條文；所有內容均為草稿，尚未經人類專家審核。
@@ -37,7 +40,7 @@ python3 -m scripts.kb.agent_tools knowledge.search --input-json '{
 }'
 ```
 
-完整步驟與非互動指令方式請見 [`docs/QUICKSTART.md`](docs/QUICKSTART.md)；可複製的 JSON 速查表見 [`SKILL.md`](.opencode/skills/ziwei-reasoning-workbench/SKILL.md)。
+完整步驟與非互動指令方式請見 [`docs/QUICKSTART.md`](docs/QUICKSTART.md)；個人／家族本機筆記本請見 [`docs/STUDIO.md`](docs/STUDIO.md)；可複製的 JSON 速查表見 [`SKILL.md`](.opencode/skills/ziwei-reasoning-workbench/SKILL.md)。
 
 ## 文件
 
@@ -47,8 +50,10 @@ python3 -m scripts.kb.agent_tools knowledge.search --input-json '{
 - [`docs/TOOL_CONTRACT.md`](docs/TOOL_CONTRACT.md)：工具介面與欄位說明
 - [`docs/SAFETY.md`](docs/SAFETY.md)：安全與使用範圍
 - [`docs/PRIVACY.md`](docs/PRIVACY.md)：個人資料與本機記錄
+- [`docs/STUDIO.md`](docs/STUDIO.md)：本機個人／家族筆記本、全盤主動評估與個案統計
 - [`docs/kb/README.md`](docs/kb/README.md)：知識庫結構與內容說明
 - [`.opencode/skills/ziwei-reasoning-workbench/SKILL.md`](.opencode/skills/ziwei-reasoning-workbench/SKILL.md)：Agent Skill
+- [`.opencode/skills/personal-ziwei-studio/SKILL.md`](.opencode/skills/personal-ziwei-studio/SKILL.md)：個人／家族本機筆記本 Skill
 
 ## 原則與限制
 

@@ -142,6 +142,15 @@ python3 -m scripts.kb.agent_tools knowledge.search --input-file request.json
 - `validate`：檢查版本與來源資訊、索引狀態、隔離排除、工具可用性、知識庫時間層覆蓋、條文覆蓋、規則歧義摘要與規則稽核摘要。
 - `benchmark`：量測代表性工具呼叫的延遲與回應大小；結果只作診斷，不是確定性工具輸出。
 
+## 附屬本機工具（非 agent_tools JSON 契約）
+
+- `scripts.kb.studio`：本機個人／家族筆記本 CLI（人物、情境、Thread、Reading、Observation、Note、搜尋、比較、匯出、備份與設定）。資料只寫入 `var/studio/`；詳見 [`STUDIO.md`](STUDIO.md)。
+- `scripts.kb.studio_ui`：本機 Companion UI 伺服器；預設綁定 `0.0.0.0:8790`，可用 `--host`／`--port`／`--token` 或環境變數覆蓋。
+- `scripts.kb.whole_chart_assessment`：全盤主動假設評估 CLI；接受 `chart.cast` 輸出或命盤 JSON，支援 `--subject-type human|entity`、`--focus-domain` 與 `--max-questions`。
+- `scripts.kb.case_statistics`：本機個案統計 SQLite CLI（`init`、`add-case`、`import`、`summary`、`query`、`temporal`、`export`、`validate`）；僅供探索性列聯統計與時間層核對，不作準確率證明。
+
+這些附件工具不是 `session.call` 可重播清單的一部分；如需在 Agent 工作階段外使用，請依 Skill 指引記錄。
+
 ## 錯誤碼
 
 | 錯誤碼 | 結束碼 | 說明 |

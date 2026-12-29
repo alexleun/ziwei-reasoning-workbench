@@ -100,6 +100,9 @@ description: 紫微斗數推理工作台 Agent Skill。說明這個 Skill 是什
 - `evidence.validate`：結構化輸出驗證。
 - `practice.rubric`、`practice.exercise`、`practice.review`：練習與流程診斷。
 - `validate`、`benchmark`：系統狀態與效能診斷（非互動環境使用 `--input-json '{}'`）。
+- 本機個人／家族筆記本：`scripts.kb.studio`、`scripts.kb.studio_ui`（見 `personal-ziwei-studio` Skill 與 `docs/STUDIO.md`）。
+- 全盤主動評估：`scripts.kb.whole_chart_assessment`（十二宮、十一個生活領域、提問優先與跨流派宮干四化透鏡；支援 entity profile）。
+- 本機個案統計：`scripts.kb.case_statistics`（探索性列聯統計與時間層核對，不作準確率證明）。
 
 ## 必要輸出格式
 
