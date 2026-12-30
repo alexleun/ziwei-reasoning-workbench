@@ -684,6 +684,18 @@ def chart_cast(
     except Exception as exc:  # noqa: BLE001
         raise StudioError(f"chart.cast failed: {exc}") from exc
     chart = result.get("chart")
+    layers_obj = chart.get("layers") if isinstance(chart, dict) and isinstance(chart.get("layers"), dict) else {}
+    layer_hashes = {
+        str(layer_name): prov.sha256_domain(
+            f"chart-layer-{layer_name}",
+            {
+                "scenario_id": sid,
+                "pan_type": result.get("pan_type"),
+                "layer": layer,
+            },
+        )
+        for layer_name, layer in layers_obj.items()
+    }
     return {
         "ok": True,
         "person_id": person_id,
@@ -695,6 +707,7 @@ def chart_cast(
         "input_hash": result.get("input_hash"),
         "evidence_id": result.get("evidence_id"),
         "available_layers": result.get("available_layers") or [],
+        "layer_hashes": layer_hashes,
         "time_correction": _chart_time_correction(chart),
         "chart": chart,
     }
@@ -946,6 +959,17 @@ def _normalize_reading_metadata(payload: dict[str, Any], root: Path, person_id: 
     if "time_correction" in payload and payload["time_correction"] is not None:
         if not isinstance(payload["time_correction"], dict):
             raise StudioError("time_correction must be an object")
+    if "layer_hashes" in payload and payload["layer_hashes"] is not None:
+        if not isinstance(payload["layer_hashes"], dict):
+            raise StudioError("layer_hashes must be an object")
+        norm_layer_hashes = {}
+        for layer_name, digest in payload["layer_hashes"].items():
+            if not isinstance(layer_name, str) or not layer_name.strip():
+                raise StudioError("layer_hashes keys must be non-empty strings")
+            if not isinstance(digest, str) or not digest.strip():
+                raise StudioError("layer_hashes values must be non-empty strings")
+            norm_layer_hashes[layer_name.strip()] = digest.strip()
+        payload["layer_hashes"] = norm_layer_hashes
     if "source_notes" in payload and payload["source_notes"] is not None:
         if not isinstance(payload["source_notes"], (list, str, dict)):
             raise StudioError("source_notes must be a list, string or object")
@@ -1261,6 +1285,7 @@ def context_for(
                 "chart_scenario_id": reading.get("chart_scenario_id"),
                 "chart_hash": reading.get("chart_hash"),
                 "chart_evidence_id": reading.get("chart_evidence_id"),
+                "layer_hashes": copy.deepcopy(reading.get("layer_hashes")),
                 "layers": copy.deepcopy(reading.get("layers")),
                 "pans": copy.deepcopy(reading.get("pans")),
                 "citations": copy.deepcopy(reading.get("citations") or []),
@@ -1268,6 +1293,13 @@ def context_for(
                 "unknowns": copy.deepcopy(reading.get("unknowns") or []),
                 "falsifiers": copy.deepcopy(reading.get("falsifiers") or []),
                 "questions_for_owner": copy.deepcopy(reading.get("questions_for_owner") or []),
+                "time_scope": reading.get("time_scope"),
+                "subject_type": reading.get("subject_type"),
+                "age_basis": reading.get("age_basis"),
+                "hypotheses": copy.deepcopy(reading.get("hypotheses")),
+                "evidence_checks": copy.deepcopy(reading.get("evidence_checks")),
+                "questioner_answers": copy.deepcopy(reading.get("questioner_answers")),
+                "critic_audit": copy.deepcopy(reading.get("critic_audit")),
             })
             for u in reading.get("unknowns") or []:
                 if u not in unknowns:
@@ -1658,8 +1690,16 @@ def _reading_markdown(
         )
     if reading.get("layers") or reading.get("pans"):
         lines.append(f"- Layers/Pans: {reading.get('layers') or []} / {reading.get('pans') or []}")
+    if reading.get("layer_hashes"):
+        lines.append(f"- Layer hashes: {json.dumps(reading.get('layer_hashes'), ensure_ascii=False, sort_keys=True)}")
     if reading.get("time_correction"):
         lines.append(f"- Time correction: {json.dumps(reading.get('time_correction'), ensure_ascii=False, sort_keys=True)}")
+    reasoning_meta = []
+    for key in ("time_scope", "subject_type", "age_basis"):
+        if reading.get(key):
+            reasoning_meta.append(f"{key}={reading.get(key)}")
+    if reasoning_meta:
+        lines.append(f"- Reasoning frame: {'; '.join(reasoning_meta)}")
     lines.append("")
     lines.append("## Reading")
     lines.append("")
@@ -1673,6 +1713,10 @@ def _reading_markdown(
         ("timing_windows", "Timing windows"),
         ("questions_for_owner", "Questions for owner"),
         ("unknowns", "Unknowns"),
+        ("hypotheses", "Hypotheses"),
+        ("evidence_checks", "Evidence checks"),
+        ("questioner_answers", "Questioner answers"),
+        ("critic_audit", "Critic audit"),
         ("citations", "Citations"),
         ("source_notes", "Source notes"),
     ):

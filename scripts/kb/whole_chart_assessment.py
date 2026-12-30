@@ -213,6 +213,52 @@ ENTITY_PROTOCOL_LINE = (
     "requests that metaphor; label the mapping and time-basis/scenario assumptions."
 )
 
+TIME_SCOPES = {
+    "natal", "current", "recent", "timing", "decision", "event",
+    "historical", "life_review", "big_limit", "annual", "monthly",
+}
+TIME_SCOPE_ALIASES = {
+    "whole_life": "life_review",
+    "wholelife": "life_review",
+    "lifereview": "life_review",
+    "life_story": "life_review",
+    "history": "historical",
+    "present": "current",
+    "now": "current",
+    "near_term": "recent",
+}
+
+
+def _normalize_time_scope(value: Any) -> str:
+    if value is None:
+        return "current"
+    raw = str(value).strip().lower().replace("-", "_").replace(" ", "_")
+    normalized = TIME_SCOPE_ALIASES.get(raw, raw)
+    if normalized not in TIME_SCOPES:
+        raise WholeChartAssessmentError(
+            f"unknown time_scope {value!r}; expected one of {sorted(TIME_SCOPES)}"
+        )
+    return normalized
+
+
+def _adapt_scope_wording(text: str, time_scope: str) -> str:
+    if time_scope not in {"historical", "life_review"}:
+        return text
+    replacements = [
+        ("你而家", "你當時／一生中"),
+        ("而家", "當時／整體"),
+        ("最近一兩年", "相關人生階段"),
+        ("近年有冇", "相關時期有冇"),
+        ("近年", "相關時期"),
+        ("目前", "相關時期"),
+        ("最近", "相關時期"),
+        ("近期", "相關時期"),
+    ]
+    out = text
+    for old, new in replacements:
+        out = out.replace(old, new)
+    return out
+
 
 def _normalize_subject_type(value: Any) -> str:
     if value is None:
@@ -786,9 +832,11 @@ def assess_whole_chart(
     focus_domain: Any = None,
     focus_domains: Any = None,
     subject_type: Any = "human",
+    time_scope: Any = "current",
 ) -> dict[str, Any]:
     chart = _extract_chart(chart)
     normalized_subject_type = _normalize_subject_type(subject_type)
+    normalized_time_scope = _normalize_time_scope(time_scope)
     is_entity = normalized_subject_type == "entity"
     focus_domains_list = _normalize_focus_domains(focus_domain, focus_domains)
     sihua_map = chart.get("sihua") if isinstance(chart.get("sihua"), dict) else {}
@@ -851,6 +899,68 @@ def assess_whole_chart(
         for name, snap in snaps.items() if snap["sha_stars"]
     ]
     layers = chart.get("layers") if isinstance(chart.get("layers"), dict) else {}
+    temporal_layers: dict[str, dict[str, Any]] = {}
+    for layer_name, layer in layers.items():
+        if not isinstance(layer, dict):
+            continue
+        layer_palaces: list[dict[str, Any]] = []
+        for palace in layer.get("palaces") or []:
+            if not isinstance(palace, dict):
+                continue
+            star_names = [
+                str(s.get("name") if isinstance(s, dict) else s)
+                for s in (palace.get("stars") or [])
+                if s is not None
+            ]
+            layer_palaces.append({
+                "palace": palace.get("palace"),
+                "branch": palace.get("branch"),
+                "natal_palace": palace.get("natal_palace"),
+                "stars": star_names,
+            })
+        layer_sihua = {
+            str(k): str(v) for k, v in (layer.get("sihua") or {}).items()
+        } if isinstance(layer.get("sihua"), dict) else {}
+        sihua_locs: dict[str, dict[str, Any]] = {}
+        for htype, star in layer_sihua.items():
+            found = next(
+                (p for p in layer_palaces if star in (p.get("stars") or [])), None
+            )
+            sihua_locs[htype] = {
+                "star": star,
+                "layer_palace": found.get("palace") if found else None,
+                "natal_palace": found.get("natal_palace") if found else None,
+                "branch": found.get("branch") if found else None,
+            }
+        summary: dict[str, Any] = {
+            "layer": str(layer_name),
+            "ming_branch": layer.get("ming_branch"),
+            "sihua": layer_sihua,
+            "sihua_locations": sihua_locs,
+            "palaces": layer_palaces,
+        }
+        if layer_name == "big_limit":
+            summary.update({
+                "age": layer.get("age"),
+                "order": layer.get("order"),
+                "age_start": layer.get("age_start"),
+                "age_end": layer.get("age_end"),
+                "branch": layer.get("branch"),
+                "stem": layer.get("stem"),
+            })
+        elif layer_name == "annual":
+            summary.update({
+                "age": layer.get("age"),
+                "year_ganzhi": layer.get("year_ganzhi"),
+            })
+        elif layer_name == "monthly":
+            summary.update({
+                "lunar_month": layer.get("lunar_month"),
+                "leap": layer.get("leap"),
+                "month_ganzhi": layer.get("month_ganzhi"),
+                "solar_date_range": layer.get("solar_date_range"),
+            })
+        temporal_layers[str(layer_name)] = summary
     chart_overview = {
         "ming_palace": next(
             (name for name, snap in snaps.items() if snap["is_ming"]),
@@ -863,9 +973,11 @@ def assess_whole_chart(
             snaps[name] for name in snaps if name not in PALACE_ORDER
         ],
         "sihua_locations": sihua_locations,
+        "sihua_map": {str(k): str(v) for k, v in sihua_map.items()},
         "empty_palaces": empty_palaces,
         "sha_palaces": sha_palaces,
         "layers_available": sorted(str(k) for k in layers),
+        "temporal_layers": temporal_layers,
         "cross_school_features": cross_school_features,
         "subject_type": normalized_subject_type,
         "time_correction": time_correction,
@@ -883,43 +995,97 @@ def assess_whole_chart(
         ds = [snaps[p] for p in palace_names]
         score = float(domain_def.get("base_score") or 3)
         focused = False
-        probes: list[str] = []
-        probes = _feature_probes(did, ds, subject_type=normalized_subject_type)
+        probes: list[str] = _feature_probes(did, ds, subject_type=normalized_subject_type)
+        if normalized_time_scope in {"historical", "life_review"}:
+            probes = [
+                _adapt_scope_wording(probe, normalized_time_scope)
+                for probe in probes
+            ]
+        has_natal_ji = any(
+            any(h.startswith("化忌") for h in snap["sihua"]) for snap in ds
+        )
+        has_self_ji = any(
+            any(h.startswith("化忌") for h in (snap.get("self_sihua") or []))
+            for snap in ds
+        )
+        strict_sha = {
+            name: [s for s in (snap.get("sha_stars") or []) if s in SHA_STARS]
+            for name, snap in snaps.items()
+        }
+        sha_any = any(bool(strict_sha.get(name)) for name in palace_names)
+        primary_snap = snaps.get(domain_palaces[0]) if domain_palaces else None
+        primary_strong = False
+        if primary_snap:
+            primary_name = domain_palaces[0]
+            primary_strong = (
+                any(h.startswith("化忌") for h in primary_snap.get("sihua") or [])
+                or any(
+                    h.startswith("化忌")
+                    for h in (primary_snap.get("self_sihua") or [])
+                )
+                or len(strict_sha.get(primary_name) or []) >= 2
+            )
+        cross_strong = (has_natal_ji or has_self_ji) and sha_any
+        focused = bool(primary_strong or cross_strong)
+        incoming_ji_count = 0
         for snap in ds:
             score += min(len(snap["effective_main_stars"]), 2) * 2.0
             score += len(snap["sihua"]) * 3.0
             score += len(snap["sha_stars"]) * 2.0
             if any(h.startswith("化忌") for h in snap["sihua"]):
                 score += 4.0
-                focused = True
             if len(snap["sha_stars"]) >= 2:
                 score += 2.0
-                focused = True
             if snap["borrowed_from"]:
                 score += 1.0
-            cross_signals = list(snap.get("self_sihua") or []) + list(snap.get("incoming_sihua") or [])
+            self_sihua = list(snap.get("self_sihua") or [])
+            incoming_sihua = list(snap.get("incoming_sihua") or [])
+            cross_signals = self_sihua + incoming_sihua
             if cross_signals:
                 score += len(cross_signals) * 1.5
-                if any("化忌" in x for x in cross_signals):
-                    score += 2.0
-                    focused = True
+            if any("化忌" in x for x in self_sihua):
+                score += 2.0
+            incoming_ji_count += sum(1 for x in incoming_sihua if "化忌" in x)
+            if any("化忌" in x for x in incoming_sihua):
+                score += 2.0
+        if incoming_ji_count >= 2:
+            score += 2.0
         question = str(domain_def["question"])
         if probes:
-            question = " ".join([question, " ".join(probes[:2])])
+            question = " ".join([question, " ".join(probes)])
+        question = _adapt_scope_wording(question, normalized_time_scope)
         if did == "health":
             health_question_items.extend([
                 {
                     "domain_id": "health",
                     "label": domain_label,
-                    "question": p,
+                    "question": _adapt_scope_wording(p, normalized_time_scope),
                     "focused_check": focused,
                     "signal_reasons": list(probes),
+                    "follow_up_probes": list(probes),
                     "basis": [],
                     "priority_score": round(score, 1),
                 }
                 for p in probes[:3]
             ])
         priority = "high" if focused or score >= 35 else ("medium" if score >= 20 else "watch")
+        temporal_evidence: list[dict[str, Any]] = []
+        for layer_name, layer_summary in temporal_layers.items():
+            hits = [
+                {"type": htype, **loc}
+                for htype, loc in (layer_summary.get("sihua_locations") or {}).items()
+                if loc.get("natal_palace") in palace_names
+            ]
+            layer_palaces = [
+                p for p in (layer_summary.get("palaces") or [])
+                if p.get("natal_palace") in palace_names
+            ]
+            if hits or layer_palaces:
+                temporal_evidence.append({
+                    "layer": layer_name,
+                    "palaces": layer_palaces,
+                    "sihua_hits": hits,
+                })
         assessment: dict[str, Any] = {
             "domain_id": did,
             "label": domain_label,
@@ -929,6 +1095,7 @@ def assess_whole_chart(
             "focused_check": focused,
             "question": question,
             "follow_up_probes": probes,
+            "temporal_evidence": temporal_evidence,
             "signals": [
                 {
                     "palace": s["palace"],
@@ -965,6 +1132,7 @@ def assess_whole_chart(
             "question": da["question"],
             "focused_check": da["focused_check"],
             "signal_reasons": da.get("follow_up_probes") or [],
+            "follow_up_probes": list(da.get("follow_up_probes") or []),
             "basis": [
                 {
                     "palace": s["palace"],
@@ -979,23 +1147,52 @@ def assess_whole_chart(
             "priority_score": da["priority_score"],
         }
 
-    # Top questions: focus domains (one or multiple) appear first in the order
-    # provided. When no focus is specified, health focused checks lead; when a
-    # focus list does not include health, health prompts are suppressed. When
-    # health is among focus domains, its focused prompts appear in focus order.
+    # Top questions: focus domains lead in requested order; non-focus filler is
+    # capped when focus is given so focus is not crowded. Health focused prompts
+    # lead only when health is focused/strong or requested.
     candidates: list[dict[str, Any]] = []
 
-    if focus_domains_list:
+    def _append_health_focus() -> None:
+        added = False
+        for item in health_question_items:
+            if item.get("focused_check"):
+                candidates.append(item)
+                added = True
+                break
+        if not added and health_question_items:
+            candidates.append(health_question_items[0])
+
+    health_focused = any(
+        d["domain_id"] == "health" and d["focused_check"]
+        for d in domain_assessments
+    )
+    if not focus_domains_list:
+        if health_focused:
+            _append_health_focus()
+    else:
         for domain_id in focus_domains_list:
-            da = next(d for d in domain_assessments if d["domain_id"] == domain_id)
-            candidates.append(_domain_candidate(da))
+            if domain_id == "health" and health_question_items:
+                _append_health_focus()
+            else:
+                da = next(d for d in domain_assessments if d["domain_id"] == domain_id)
+                candidates.append(_domain_candidate(da))
     domain_sorted = sorted(
         domain_assessments,
         key=lambda d: (0 if d["focused_check"] else 1, -d["priority_score"], d["domain_id"]),
     )
+    filler_count = 0
     for da in domain_sorted:
+        if da["domain_id"] == "health":
+            if focus_domains_list and "health" not in focus_domains_list:
+                continue
+            if "health" in focus_domains_list:
+                continue
         if focus_domains_list and da["domain_id"] in focus_domains_list:
             continue
+        if focus_domains_list:
+            if filler_count >= 2:
+                continue
+            filler_count += 1
         candidates.append(_domain_candidate(da))
     # Deduplicate by question and cap.
     top_questions: list[dict[str, Any]] = []
@@ -1029,6 +1226,7 @@ def assess_whole_chart(
     return {
         "ok": True,
         "subject_type": normalized_subject_type,
+        "time_scope": normalized_time_scope,
         "subject_profile": {
             "subject_type": normalized_subject_type,
             "palace_roles": dict(ENTITY_PALACE_ROLES) if is_entity else {},
@@ -1040,9 +1238,13 @@ def assess_whole_chart(
         "domain_assessments": domain_assessments,
         "top_questions": top_questions,
         "focus_question": (
-            "這個領域你想看哪個時間範圍（本命／大限／流年／流月）？"
-            if focus_domains_list else
-            "目前最想深入哪個領域（事業／財務／感情／家庭／健康／內在／遷移）與時間範圍（本命／大限／流年／流月）？"
+            "這個領域你想看哪個時間範圍（本命／大限／指定年份／流月／一生）？"
+            if normalized_time_scope in {"historical", "life_review"} else
+            (
+                "這個領域你想看哪個時間範圍（本命／大限／流年／流月）？"
+                if focus_domains_list else
+                "目前最想深入哪個領域（事業／財務／感情／家庭／健康／內在／遷移）與時間範圍（本命／大限／流年／流月）？"
+            )
         ),
         "agent_protocol": agent_protocol,
         "cross_school_lens": {
@@ -1073,6 +1275,7 @@ def assess_whole_chart_file(
     focus_domain: Any = None,
     focus_domains: Any = None,
     subject_type: Any = "human",
+    time_scope: Any = "current",
 ) -> dict[str, Any]:
     path = Path(chart_file)
     if not path.exists():
@@ -1088,6 +1291,7 @@ def assess_whole_chart_file(
         focus_domain=focus_domain,
         focus_domains=focus_domains,
         subject_type=subject_type,
+        time_scope=time_scope,
     )
     return {**result, "chart_file": str(path)}
 
@@ -1113,6 +1317,11 @@ def main(argv: list[str] | None = None) -> int:
         "--subject-type", default="human", choices=["human", "entity"],
         help="Use 'entity' for non-human/product/organization charts (functional palace mapping; skips human-specific health prompts)",
     )
+    parser.add_argument(
+        "--time-scope", default="current",
+        choices=["natal", "current", "recent", "timing", "decision", "event", "historical", "life_review", "big_limit", "annual", "monthly"],
+        help="Question time scope; historical/life_review adapts present/recent wording",
+    )
     args = parser.parse_args(argv)
     try:
         result = assess_whole_chart_file(
@@ -1121,6 +1330,7 @@ def main(argv: list[str] | None = None) -> int:
             max_questions=args.max_questions,
             focus_domain=args.focus_domain,
             subject_type=args.subject_type,
+            time_scope=args.time_scope,
         )
     except WholeChartAssessmentError as exc:
         _print_json({"ok": False, "error": str(exc)})

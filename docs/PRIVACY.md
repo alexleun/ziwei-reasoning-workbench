@@ -6,6 +6,7 @@
 
 - 工作階段儲存在本機的 `var/sessions/`，該目錄已列入版本控制忽略清單。
 - 個人／家族筆記本資料儲存在本機的 `var/studio/`；個案統計資料庫儲存在 `var/statistics/`；兩者均已列入版本控制忽略清單。
+- 個案統計預設不匯入 Studio 資料；只有明確傳入 `--consent` 的 `import-studio`／`sync-reading` 才會讀取本機 Studio，並以 `OWNER-ANON-*` 匿名化個案寫入 `var/statistics/`，不儲存 `display_name` 或 `person_id`。未同意時不建立或修改資料庫。
 - `scripts.kb.studio_ui` 預設只應在信任的本機或區網使用；如開啟區網存取，請設定存取 token、限制防火牆來源，不要直接暴露至公開互聯網。
 - 請勿提交真實出生資料、個人事件、健康資料或工作階段記錄。
 - 分享裝置或專案前，請先檢查並刪除本機工作階段、Studio 筆記與統計資料。

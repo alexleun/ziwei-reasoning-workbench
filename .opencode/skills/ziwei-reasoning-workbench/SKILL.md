@@ -35,6 +35,7 @@ description: 紫微斗數推理工作台 Agent Skill。說明這個 Skill 是什
    - `true_solar_time`：現代真太陽時，使用城市經度、標準時區與 NOAA/Spencer 均時差近似式；可選 `longitude`、`timezone_offset_minutes` 覆寫。`chart_metadata.equation_of_time_applied=true` 與 `equation_of_time_minutes` 會明確標示均時差使用情形。
    - 若資料接近時辰、日期或歷史夏令邊界，使用 `chart.check_boundary` 掃描 ±分鐘、校正模式與 DST 敏感度；不可默默選定單一盤。
 3. 以 `chart.state` 取得各時間層狀態；以 `chart.transform` 檢視四化、流曜、借星、關係、對星與互涉；以 `chart.diff` 比較時間層或盤別差異；以 `chart.render` 產生 SVG，或 `format="html"`／`chart.render_html` 產生本機互動 HTML 檢視器；多年度或十二個月批次摘要使用 `chart.timeline`。
+4. 推理前可執行 `python3 -m scripts.kb.reasoning_preflight`（`--chart-file` 或 `--birth-json`、`--time-scope`、`--source-time-branch`、`--age`／`--age-basis`、`--required-layer`、`--claims-file`）檢查時間基準／DST／換日衝突、虛歲與實歲換算、必要時間層，以及結構化星曜／四化／宮位聲稱；`historical`／`life_review` 第一階段不預設強制時間層，作時間結論前仍須排算必要時間層。高嚴重度問題須先解決或列為情境，不可默默忽略。
 4. `chart.cast` 的 `compact=true` 會保留 `chart_summary`、`chart_metadata`、校正摘要與各已排算時間層的 `layer_summaries`（命宮、四化、各宮主星）；`chart.state` 的 `compact=true` 提供精簡宮位摘要。
 5. 缺少指定時間層時，工具會回傳 `layer_unavailable`，不得默默回退至本命層。
 6. 每個時間層（`natal`、`big_limit`、`annual`、`monthly`、`daily`、`hourly`）都須以該層命宮重新立極，並依序檢查全盤、主題宮位、星系、亮度、四化、借星、三方四正與對宮關係。這是本 Skill 的核心方法，不可停在單一星曜、單一宮位或單一句原文。
@@ -69,6 +70,7 @@ description: 紫微斗數推理工作台 Agent Skill。說明這個 Skill 是什
 3. 避免空泛的清單式假設；應寫出具體的宮位、星曜、亮度、四化、時間層、借星或事件條件，說明如何區分此方向與競爭方向，以及可觀察的觸發條件與可證偽條件。
 4. 同一圖表證據識別碼同時用於支持與反證時，須說明兩側對應的不同子特徵（sub-feature）（例如同一宮位證據：主星支持，但亮度、化忌或對宮借星構成反證）。
 5. 事件只作事後說明與可證偽問題，不得作為預測標籤、準確率證據或選盤依據。
+6. 需要獨立審核時，可另以 `.opencode/skills/reasoning-critic/SKILL.md` 的 `reasoning-critic` 角色作單次對抗式審核：即時模式不傳入已知結果，回顧模式須明確標示；critic 最多回傳 5 項分級發現、證據與更銳利提問，不改寫解讀、不產生新預測、不呼叫工具或再開子代理。主要 Agent 只裁決一次並修正高影響事實錯誤，然後停止。
 
 ### 5. 驗證與記錄
 
@@ -101,8 +103,10 @@ description: 紫微斗數推理工作台 Agent Skill。說明這個 Skill 是什
 - `practice.rubric`、`practice.exercise`、`practice.review`：練習與流程診斷。
 - `validate`、`benchmark`：系統狀態與效能診斷（非互動環境使用 `--input-json '{}'`）。
 - 本機個人／家族筆記本：`scripts.kb.studio`、`scripts.kb.studio_ui`（見 `personal-ziwei-studio` Skill 與 `docs/STUDIO.md`）。
-- 全盤主動評估：`scripts.kb.whole_chart_assessment`（十二宮、十一個生活領域、提問優先與跨流派宮干四化透鏡；支援 entity profile）。
-- 本機個案統計：`scripts.kb.case_statistics`（探索性列聯統計與時間層核對，不作準確率證明）。
+- 推理預檢／事實守衛：`scripts.kb.reasoning_preflight`（時間基準、年齡換算、必要時間層與星曜／四化／宮位聲稱檢查）。
+- 全盤主動評估：`scripts.kb.whole_chart_assessment`（十二宮、十一個生活領域、焦點提問優先、完整 probes、時間層證據與跨流派宮干四化透鏡；支援 entity profile 與 `--time-scope`）。
+- 本機個案統計：`scripts.kb.case_statistics`（探索性列聯統計、大限／流年／流月時間層核對、預測回溯、品質報告與描述性校準摘要，不作準確率證明）。
+- 可選獨立審核：`reasoning-critic` Skill（獨立對抗式審核，最多 5 項發現，不改寫／不預測／不呼叫工具）。
 
 ## 必要輸出格式
 

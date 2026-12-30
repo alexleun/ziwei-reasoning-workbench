@@ -6,12 +6,12 @@
 
 ## 主要內容
 
-- **Agent Skill**：定義 Agent 如何立極、觀察全盤、查閱知識庫、建立競爭假設、列舉反證與未知，以及驗證輸出格式。
+- **Agent Skill**：定義 Agent 如何立極、觀察全盤、查閱知識庫、建立競爭假設、列舉反證與未知，以及驗證輸出格式；另提供可選的獨立 `reasoning-critic` 審核角色（即時／回顧模式分離、最多 5 項發現、不改寫、不呼叫工具）。
 - **知識庫**：收錄公有領域《紫微斗數全書》條文、原創方法筆記、命盤結構資料、條文分解與規則層，全部保留來源與審核狀態。
-- **確定性工具**：提供命盤排算與時間校正模式、時間層狀態、批次時間線、邊界掃描、變化比較、知識檢索、互動 HTML 檢視、案例練習、工作階段記錄與輸出驗證。
-- **本機個人／家族筆記本**：提供本機 Studio 儲存、CLI 與 Companion UI，整理人物、盤別情境、問事紀錄、修訂與後續觀察；資料只保存在 gitignored 的 `var/studio/`。
-- **全盤主動評估**：掃描十二宮與十一個生活領域，產生條件性訊號、優先提問、跨流派宮干四化透鏡與非人類／實體盤功能映射。
-- **本機個案統計**：以 SQLite 整理具合法來源與同意狀態的個案事件，提供探索性列聯查詢與時間層核對，不作準確率證明。
+- **確定性工具**：提供命盤排算與時間校正模式、時間層狀態、批次時間線、邊界掃描、變化比較、知識檢索、互動 HTML 檢視、案例練習、工作階段記錄與輸出驗證；`scripts.kb.reasoning_preflight` 另提供時間基準、虛歲／實歲換算、必要時間層與星曜／四化／宮位聲稱的確定性預檢。
+- **本機個人／家族筆記本**：提供本機 Studio 儲存、CLI 與 Companion UI，整理人物、盤別情境、問事紀錄、修訂、提問回覆與後續觀察；支援 `layer_hashes`、假設／反證、提問者回覆與 critic 裁決紀錄，資料只保存在 gitignored 的 `var/studio/`。
+- **全盤主動評估**：掃描十二宮與十一個生活領域，產生條件性訊號、優先提問、跨流派宮干四化透鏡與非人類／實體盤功能映射；支援焦點領域排序、完整 probes、時間層證據與歷史回顧措辭。
+- **本機個案統計**：以 SQLite 整理具合法來源與同意狀態的個案事件與預測紀錄，提供探索性列聯查詢、時間層（大限／流年／流月）核對、預測回溯、品質報告、校準摘要、明確同意的 Studio 匿名匯入與匯出驗證；不作準確率或機率校準證明。
 - **合法來源匯入**：使用者可匯入自己擁有權利的公開領域、原創或已授權資料，擴充個人知識庫。
 
 目前知識庫收錄 929 筆條目、2,555 筆來源主張、449 筆斷言、4,066 條規則及 239 條條文；所有內容均為草稿，尚未經人類專家審核。
@@ -51,9 +51,11 @@ python3 -m scripts.kb.agent_tools knowledge.search --input-json '{
 - [`docs/SAFETY.md`](docs/SAFETY.md)：安全與使用範圍
 - [`docs/PRIVACY.md`](docs/PRIVACY.md)：個人資料與本機記錄
 - [`docs/STUDIO.md`](docs/STUDIO.md)：本機個人／家族筆記本、全盤主動評估與個案統計
+- [`docs/REASONING_PROTOCOL.md`](docs/REASONING_PROTOCOL.md)：推理預檢、提問者迴圈、獨立 critic 與受控案例測試流程
 - [`docs/kb/README.md`](docs/kb/README.md)：知識庫結構與內容說明
 - [`.opencode/skills/ziwei-reasoning-workbench/SKILL.md`](.opencode/skills/ziwei-reasoning-workbench/SKILL.md)：Agent Skill
 - [`.opencode/skills/personal-ziwei-studio/SKILL.md`](.opencode/skills/personal-ziwei-studio/SKILL.md)：個人／家族本機筆記本 Skill
+- [`.opencode/skills/reasoning-critic/SKILL.md`](.opencode/skills/reasoning-critic/SKILL.md)：獨立對抗式推理審核 Skill
 
 ## 原則與限制
 

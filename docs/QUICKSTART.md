@@ -48,6 +48,16 @@ python3 -m scripts.kb.agent_tools chart.check_boundary --input-json '{
 }'
 ```
 
+推理前可用確定性預檢檢查時間基準、年齡換算、必要時間層與星曜／四化／宮位聲稱：
+
+```bash
+python3 -m scripts.kb.reasoning_preflight \
+  --birth-json '{"calendar":"solar","date":"1990-01-01","time":"12:00","gender":"male","location":"香港"}' \
+  --source-time-branch 午 --time-scope timing --age 38 --age-basis nominal
+```
+
+`--time-scope` 接受 `natal`、`current`、`recent`、`timing`、`decision`、`event`、`historical`、`life_review`、`big_limit`、`annual`、`monthly`（別名如 `whole-life`、`history`）；`historical`／`life_review` 第一階段不預設強制時間層，若要下時間結論請加 `--required-layer` 或先排算對應時間層。`--claims-file` 可傳入 `{"claim_id":"...","star":"...","palace":"...","layer":"annual","sihua_type":"化忌"}` 列表作事實核對。
+
 時間層資料：
 
 - 流月層提供 `solar_date_range`，以農曆月為基礎，`basis` 為 `lunar_month`。
@@ -81,6 +91,7 @@ python3 -m scripts.kb.agent_tools knowledge.get --input-json '{
 4. 推理須提出至少兩個可區分的競爭假設，列明支持、反證、可證偽條件、未知與下一步查證方向。
 5. 最後以 `evidence.validate` 檢查結構化輸出；使用工作階段時，先以 `session.call` 執行 `evidence.validate`，再以 `validated_output_ref` 記錄 `final_analysis`，並可用 `session.verify` 與 `session.replay` 檢查完整性與重現性。
 6. 輸出可依情境採「問事短答」或「研究／稽核」模式（見 Skill）；前者精簡呈現焦點、方向、時間窗口與反證，後者保留完整結構化層與稽核紀錄。可複製的 JSON 請求速查表見 `.opencode/skills/ziwei-reasoning-workbench/SKILL.md` 的「JSON 速查表」。
+7. 需要獨立審核時，可另以 `reasoning-critic` Skill 作單次對抗式審核（即時／回顧模式分離、最多 5 項發現、不改寫、不預測）；主要 Agent 裁決一次後停止。流程與測試方法見 [`REASONING_PROTOCOL.md`](REASONING_PROTOCOL.md)。
 
 ## 本機個人／家族筆記本與全盤評估
 
@@ -91,11 +102,14 @@ python3 -m scripts.kb.studio people list
 python3 -m scripts.kb.studio people create --name "本人" --date 1990-01-01 --time 12:00 --gender male --location 香港
 python3 -m scripts.kb.studio thread create --person-id <person_id> --topic career --question "2027 事業方向？"
 python3 -m scripts.kb.studio_ui --host 127.0.0.1 --port 8790
-python3 -m scripts.kb.whole_chart_assessment --chart-file /tmp/chart.json --focus-domain career
+python3 -m scripts.kb.whole_chart_assessment --chart-file /tmp/chart.json --focus-domain career --time-scope historical
 python3 -m scripts.kb.case_statistics --db var/statistics/ziwei_cases.sqlite init
+python3 -m scripts.kb.case_statistics --db var/statistics/ziwei_cases.sqlite analyze --sample-limit 20
+python3 -m scripts.kb.case_statistics --db var/statistics/ziwei_cases.sqlite quality
+python3 -m scripts.kb.case_statistics --db var/statistics/ziwei_cases.sqlite calibration --as-of-year 2026
 ```
 
-完整說明見 [`STUDIO.md`](STUDIO.md) 與 [`personal-ziwei-studio` Skill](../.opencode/skills/personal-ziwei-studio/SKILL.md)。
+完整說明見 [`STUDIO.md`](STUDIO.md) 與 [`personal-ziwei-studio` Skill](../.opencode/skills/personal-ziwei-studio/SKILL.md)；系統化推理預檢、提問者迴圈與 critic 流程見 [`REASONING_PROTOCOL.md`](REASONING_PROTOCOL.md)。
 
 ## 匯入自有合法來源
 

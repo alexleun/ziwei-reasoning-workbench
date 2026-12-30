@@ -146,8 +146,10 @@ python3 -m scripts.kb.agent_tools knowledge.search --input-file request.json
 
 - `scripts.kb.studio`：本機個人／家族筆記本 CLI（人物、情境、Thread、Reading、Observation、Note、搜尋、比較、匯出、備份與設定）。資料只寫入 `var/studio/`；詳見 [`STUDIO.md`](STUDIO.md)。
 - `scripts.kb.studio_ui`：本機 Companion UI 伺服器；預設綁定 `0.0.0.0:8790`，可用 `--host`／`--port`／`--token` 或環境變數覆蓋。
-- `scripts.kb.whole_chart_assessment`：全盤主動假設評估 CLI；接受 `chart.cast` 輸出或命盤 JSON，支援 `--subject-type human|entity`、`--focus-domain` 與 `--max-questions`。
-- `scripts.kb.case_statistics`：本機個案統計 SQLite CLI（`init`、`add-case`、`import`、`summary`、`query`、`temporal`、`export`、`validate`）；僅供探索性列聯統計與時間層核對，不作準確率證明。
+- `scripts.kb.whole_chart_assessment`：全盤主動假設評估 CLI；接受 `chart.cast` 輸出或命盤 JSON，支援 `--subject-type human|entity`、`--focus-domain`（可重複或逗號分隔）、`--time-scope`、`--include-health` 與 `--max-questions`；回傳 `chart_overview.temporal_layers`／`sihua_map`、完整 `follow_up_probes`、每個領域的 `temporal_evidence` 與校準後 `focused_check`。
+- `scripts.kb.reasoning_preflight`：確定性推理預檢與事實守衛 CLI；接受 `--chart-file` 或 `--birth-json`、`--question`、`--time-scope`、`--subject-type`、`--source-time-branch`、`--age`／`--age-basis`、重複 `--required-layer` 與 `--claims-file`；輸出時間校正摘要、年齡換算、可用／必要時間層、問題清單（`issues`）與 `claim_checks`。只檢查結構與事實，不判斷解讀品質。
+- `scripts.kb.case_statistics`：本機個案統計 SQLite CLI（`init`、`add-case`、`import`、`summary`、`query`、`temporal`、`add-prediction`、`predictions`、`backtest`、`analyze`、`quality`、`calibration`、`import-studio`、`sync-reading`、`export`、`validate`）；僅供探索性列聯統計、時間層核對與描述性回溯，不作準確率／機率校準證明。`import-studio` 與 `sync-reading` 必須明確傳 `--consent`，只寫入匿名化的 `OWNER-ANON-*` 個案且不儲存 `display_name`／`person_id`。
+- `.opencode/skills/reasoning-critic/SKILL.md`：可選獨立 critic 角色（非 CLI）；只審核提供的盤面／時間事實與候選內容，最多 5 項發現，不改寫、不預測、不呼叫工具或再開子代理；主要 Agent 裁決一次後停止。
 
 這些附件工具不是 `session.call` 可重播清單的一部分；如需在 Agent 工作階段外使用，請依 Skill 指引記錄。
 
