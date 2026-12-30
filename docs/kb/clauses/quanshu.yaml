@@ -1,6 +1,43 @@
 version: 1
 work_id: QUANSHU
 clauses:
+- clause_id: CL-QUANSHU-V1-001-01
+  work: QUANSHU
+  section_id: V1-001
+  claim_id: QUANSHU-V1-001-0001
+  quote: 希夷公紫微斗數集也。
+  line_start: 1
+  line_end: 1
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+  source_revision: '13706661'
+  subject:
+    stars: []
+    palaces: []
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 序文記述書名由來，非命理條件句。
+  condition_expr: null
+  outcome_text: 記述《紫微斗數全書》書名與傳承序文，只作歷史來源文本。
+  outcome_tags:
+  - classical_quanshu
+  - preface
+  - provenance
+  modality: 原則
+  polarity: neutral
+  caveats: &id001
+  - 公開領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
+  - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
+  - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V1-001-0001 (V1-001); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
 - clause_id: CL-QUANSHU-V1-002-01
   work: QUANSHU
   section_id: V1-002
@@ -236,7 +273,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-002-0026-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-002-07
   work: QUANSHU
@@ -318,7 +356,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-002-0034-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-002-09
   work: QUANSHU
@@ -440,7 +479,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-003-0009-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-003-02
   work: QUANSHU
@@ -479,7 +519,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-003-0022-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-003-03
   work: QUANSHU
@@ -558,7 +599,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-003-0028-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-003-05
   work: QUANSHU
@@ -643,7 +685,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-004-0003-S02
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-004-02
   work: QUANSHU
@@ -687,7 +730,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-004-0006-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-004-03
   work: QUANSHU
@@ -728,7 +772,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-004-0007-S03
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-005-01
   work: QUANSHU
@@ -1004,7 +1049,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-006-0006-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-006-03
   work: QUANSHU
@@ -1084,7 +1130,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-006-0009-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-006-05
   work: QUANSHU
@@ -1285,7 +1332,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-007-0015-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-008-01
   work: QUANSHU
@@ -1444,7 +1492,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-008-0022-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-008-05
   work: QUANSHU
@@ -1532,7 +1581,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-010
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-010-0008-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-010-02
   work: QUANSHU
@@ -1577,7 +1627,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-010-0020-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-010-03
   work: QUANSHU
@@ -1669,7 +1720,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-010-0026-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-011-01
   work: QUANSHU
@@ -1851,7 +1903,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-012
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-012-0005-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-012-02
   work: QUANSHU
@@ -1897,7 +1950,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-012-0006-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-012-03
   work: QUANSHU
@@ -1987,7 +2041,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-013
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-013-0001-S02
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-013-02
   work: QUANSHU
@@ -2031,7 +2086,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-013-0001-S04
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-013-03
   work: QUANSHU
@@ -2080,7 +2136,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-013-0002-S03
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-014-01
   work: QUANSHU
@@ -2126,7 +2183,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-014
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-014-0001-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-014-02
   work: QUANSHU
@@ -2171,7 +2229,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-014-0002-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-015-01
   work: QUANSHU
@@ -2219,7 +2278,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-015
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-015-0001-S06
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-015-02
   work: QUANSHU
@@ -2264,7 +2324,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-015-0001-S14
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-016-01
   work: QUANSHU
@@ -2311,7 +2372,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-016
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-016-0001-S02
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-016-02
   work: QUANSHU
@@ -2401,7 +2463,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-017
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-017-0001-S05
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-017-02
   work: QUANSHU
@@ -2446,7 +2509,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-017-0002-S03
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-018-01
   work: QUANSHU
@@ -2492,7 +2556,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-018
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-018-0001-S14
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-018-02
   work: QUANSHU
@@ -2539,7 +2604,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-018-0002-S02
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-019-01
   work: QUANSHU
@@ -2630,7 +2696,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-019-0002-S06
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-020-01
   work: QUANSHU
@@ -2720,7 +2787,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-020-0004-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-021-01
   work: QUANSHU
@@ -2768,7 +2836,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-021
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-021-0004-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-021-02
   work: QUANSHU
@@ -2814,7 +2883,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-021-0006-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-022-01
   work: QUANSHU
@@ -2859,7 +2929,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-022
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-022-0001-S15
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-022-02
   work: QUANSHU
@@ -2903,7 +2974,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-022-0005-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-023-01
   work: QUANSHU
@@ -2948,7 +3020,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V1-023
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-023-0001-S02
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-023-02
   work: QUANSHU
@@ -3082,7 +3155,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-025-0001-S02
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-026-01
   work: QUANSHU
@@ -3131,7 +3205,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-026-0003-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-027-01
   work: QUANSHU
@@ -3175,7 +3250,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-027-0001-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-028-01
   work: QUANSHU
@@ -3222,7 +3298,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-028-0004-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-029-01
   work: QUANSHU
@@ -3263,7 +3340,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-029-0004-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-030-01
   work: QUANSHU
@@ -3352,7 +3430,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-031-0001-S03
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-032-01
   work: QUANSHU
@@ -3396,7 +3475,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-032-0001-S05
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-033-01
   work: QUANSHU
@@ -3440,7 +3520,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-033-0001-S03
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-034-01
   work: QUANSHU
@@ -3484,7 +3565,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-034-0001-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-035-01
   work: QUANSHU
@@ -3528,7 +3610,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-035-0002-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-035-02
   work: QUANSHU
@@ -3572,7 +3655,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-035-0002-S02
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-036-01
   work: QUANSHU
@@ -3660,7 +3744,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-037-0001-S07
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-038-01
   work: QUANSHU
@@ -3745,7 +3830,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-039-0003-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-040-01
   work: QUANSHU
@@ -3793,7 +3879,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-040-0007-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-041-01
   work: QUANSHU
@@ -3839,7 +3926,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-041-0004-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-042-01
   work: QUANSHU
@@ -3880,7 +3968,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-042-0001-S04
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-043-01
   work: QUANSHU
@@ -3967,7 +4056,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-044-0004-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-045-01
   work: QUANSHU
@@ -4011,7 +4101,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-045-0001-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-046-01
   work: QUANSHU
@@ -4052,7 +4143,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-046-0001-S06
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-047-01
   work: QUANSHU
@@ -4208,7 +4300,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-047-0014-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-047-05
   work: QUANSHU
@@ -4252,7 +4345,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-047-0025-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-047-06
   work: QUANSHU
@@ -4295,7 +4389,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-047-0037-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-047-07
   work: QUANSHU
@@ -4335,7 +4430,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-047-0038-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-047-08
   work: QUANSHU
@@ -4495,7 +4591,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-048-0038-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-048-04
   work: QUANSHU
@@ -4538,7 +4635,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-048-0048-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V1-048-05
   work: QUANSHU
@@ -4571,6 +4669,954 @@ clauses:
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
   notes: 專案草稿條文抽取 (batch4_verse_method); exact quote from QUANSHU-V1-048-0067 (V1-048 女命骨髓赋); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V1-049-01
+  work: QUANSHU
+  section_id: V1-049
+  claim_id: QUANSHU-V1-049-0007
+  quote: 富贵论 如紫微天府天相禄权科太阴太阳文昌文曲左辅右弼天魁天钺守照拱冲主大富贵
+  line_start: 494
+  line_end: 494
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+  source_revision: '13706661'
+  subject:
+    stars:
+    - 紫微
+    - 天府
+    - 天相
+    - 太陰
+    - 太陽
+    - 文昌
+    - 文曲
+    - 左輔
+    - 右弼
+    - 天魁
+    - 天鉞
+    palaces: []
+    sihua:
+    - 化祿
+    - 化權
+    - 化科
+    layer_scope:
+    - natal
+  condition_text: 列舉富貴格局星曜與科權祿守照拱沖；原文為多星並舉，未建立單一必要條件。
+  condition_expr: null
+  outcome_text: 原文以多星守照拱沖與科權祿聚會論大富貴，只作歷史格局提示。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: positive
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V1-049-0007 (V1-049); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-049-0007-S01
+  review_record_id: null
+- clause_id: CL-QUANSHU-V1-049-02
+  work: QUANSHU
+  section_id: V1-049
+  claim_id: QUANSHU-V1-049-0008
+  quote: 贫贱论 如擎羊陀罗廉贞七杀武曲破军天空地劫忌星三方四正守照拱冲诸凶并犯陷地主贫贱
+  line_start: 495
+  line_end: 495
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+  source_revision: '13706661'
+  subject:
+    stars:
+    - 擎羊
+    - 陀羅
+    - 廉貞
+    - 七殺
+    - 武曲
+    - 破軍
+    - 地空
+    - 地劫
+    palaces: []
+    sihua:
+    - 化忌
+    layer_scope:
+    - natal
+  condition_text: 列舉貧賤格局星曜、煞曜與忌星三方四正守照拱沖；原文為多星並舉。
+  condition_expr: null
+  outcome_text: 原文以諸凶並犯與落陷論貧賤，只作歷史格局提示與反例檢查。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: negative
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V1-049-0008 (V1-049); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-049-0008-S01
+  review_record_id: null
+- clause_id: CL-QUANSHU-V1-049-03
+  work: QUANSHU
+  section_id: V1-049
+  claim_id: QUANSHU-V1-049-0002
+  quote: 聪明论 如文昌文曲天相天府武曲破军三台八座左辅右弼三合拱照主人极聪明
+  line_start: 489
+  line_end: 489
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+  source_revision: '13706661'
+  subject:
+    stars:
+    - 文昌
+    - 文曲
+    - 天相
+    - 天府
+    - 武曲
+    - 破軍
+    - 三台
+    - 八座
+    - 左輔
+    - 右弼
+    palaces: []
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 列舉聰明格局星曜三合拱照；原文為多星並舉，未建立單一必要條件。
+  condition_expr: null
+  outcome_text: 原文以文昌文曲等星三合拱照論聰明，只作歷史文本與條件檢索。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: positive
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V1-049-0002 (V1-049); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V1-050-01
+  work: QUANSHU
+  section_id: V1-050
+  claim_id: QUANSHU-V1-050-0003
+  quote: 寅安命 寅宫巨日足丰隆，七杀天梁百事通，申巳庚人皆为吉，男子为官女受封。
+  line_start: 500
+  line_end: 500
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+  source_revision: '13706661'
+  subject:
+    stars:
+    - 巨門
+    - 太陽
+    - 七殺
+    - 天梁
+    palaces:
+    - 命宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 以寅宮安命與星曜組合論吉，並提及生年干；原文為韻文。
+  condition_expr: null
+  outcome_text: 寅宮安命星曜得地之古法韻文提示，須合看全盤與反證。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: positive
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V1-050-0003 (V1-050); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-050-0003-S01
+  review_record_id: null
+- clause_id: CL-QUANSHU-V1-050-02
+  work: QUANSHU
+  section_id: V1-050
+  claim_id: QUANSHU-V1-050-0007
+  quote: 午安命 午宫紫府太阳同，机梁破杀喜相逢，甲丁己癸生人福，一世风光廪禄丰。
+  line_start: 504
+  line_end: 504
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+  source_revision: '13706661'
+  subject:
+    stars:
+    - 紫微
+    - 天府
+    - 太陽
+    - 天機
+    - 天梁
+    - 破軍
+    - 七殺
+    palaces:
+    - 命宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 以午宮安命與星曜組合論福，並提及生年干；原文為韻文。
+  condition_expr: null
+  outcome_text: 午宮安命星曜得地之古法韻文提示，只作條件檢索。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: positive
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V1-050-0007 (V1-050); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-050-0007-S01
+  review_record_id: null
+- clause_id: CL-QUANSHU-V1-050-03
+  work: QUANSHU
+  section_id: V1-050
+  claim_id: QUANSHU-V1-050-0012
+  quote: 亥安命 亥宫最喜太阴逢，若人值此福禄隆，男女逢之皆称意，富贵荣华直到终。
+  line_start: 509
+  line_end: 509
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+  source_revision: '13706661'
+  subject:
+    stars:
+    - 太陰
+    palaces:
+    - 命宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 以亥宮安命見太陰論福祿；原文為韻文。
+  condition_expr: null
+  outcome_text: 亥宮安命太陰得地之古法韻文提示，不作固定富貴承諾。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: positive
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V1-050-0012 (V1-050); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-050-0012-S01
+  review_record_id: null
+- clause_id: CL-QUANSHU-V1-051-01
+  work: QUANSHU
+  section_id: V1-051
+  claim_id: QUANSHU-V1-051-0001
+  quote: 子丑安命 子午天机丑巨铃，此星落陷果为真，纵然化吉更为美，任他富贵不清宁。
+  line_start: 510
+  line_end: 510
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+  source_revision: '13706661'
+  subject:
+    stars:
+    - 天機
+    - 巨門
+    - 鈴星
+    palaces:
+    - 命宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 以子丑安命與天機巨門鈴星落陷論不寧；原文為韻文。
+  condition_expr: null
+  outcome_text: 失陷破格韻文提示，需核對廟陷與全盤條件。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: negative
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V1-051-0001 (V1-051); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-051-0001-S01
+  review_record_id: null
+- clause_id: CL-QUANSHU-V1-051-02
+  work: QUANSHU
+  section_id: V1-051
+  claim_id: QUANSHU-V1-051-0005
+  quote: 午安命 午宫贪巨月昌从，羊刃三合最嫌冲，虽然化吉居仕路，横破横成到老穷。
+  line_start: 514
+  line_end: 514
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+  source_revision: '13706661'
+  subject:
+    stars:
+    - 貪狼
+    - 巨門
+    - 太陰
+    - 文昌
+    - 擎羊
+    palaces:
+    - 命宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 以午宮安命與貪狼巨門太陰文昌擎羊會照論破格；原文為韻文。
+  condition_expr: null
+  outcome_text: 午宮失陷破格韻文提示，只作歷史文本與反證提醒。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: negative
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V1-051-0005 (V1-051); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V1-052-01
+  work: QUANSHU
+  section_id: V1-052
+  claim_id: QUANSHU-V1-052-0002
+  quote: 寅宫最喜逢阳巨，七杀天同梁文清，卯上巨机为贵格，武曲守卯福丰盈，
+  line_start: 520
+  line_end: 520
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+  source_revision: '13706661'
+  subject:
+    stars:
+    - 天機
+    - 巨門
+    - 武曲
+    palaces:
+    - 命宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 以卯宮安命見巨機與武曲論貴格豐盈；原文為韻文。
+  condition_expr: null
+  outcome_text: 得地富貴論之古法韻文提示，須合看全盤與四化。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: positive
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V1-052-0002 (V1-052); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-052-0002-S01
+  review_record_id: null
+- clause_id: CL-QUANSHU-V1-052-02
+  work: QUANSHU
+  section_id: V1-052
+  claim_id: QUANSHU-V1-052-0003
+  quote: 辰戍机梁非小补，戍宫天府累千金，巳亥天机天相贵，午宫紫府梁俱荣，
+  line_start: 521
+  line_end: 521
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+  source_revision: '13706661'
+  subject:
+    stars:
+    - 天機
+    - 天相
+    - 紫微
+    - 天府
+    - 天梁
+    palaces:
+    - 命宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 以巳亥天機天相與午宮紫府天梁論榮貴；原文為韻文。
+  condition_expr: null
+  outcome_text: 星曜得地富貴論之古法韻文提示，不作固定結論。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: positive
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V1-052-0003 (V1-052); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-052-0003-S01
+  review_record_id: null
+- clause_id: CL-QUANSHU-V1-053-01
+  work: QUANSHU
+  section_id: V1-053
+  claim_id: QUANSHU-V1-053-0001
+  quote: 丑未巨机为值福，失陷此月福须轻，卯酉不喜逢羊刃，辰戌紫破朝罗网，
+  line_start: 529
+  line_end: 529
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+  source_revision: '13706661'
+  subject:
+    stars:
+    - 巨門
+    - 天機
+    - 擎羊
+    - 紫微
+    - 破軍
+    palaces:
+    - 命宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 以丑未巨機失陷、卯酉逢羊刃、辰戌紫破朝羅網論貧賤；原文為韻文。
+  condition_expr: null
+  outcome_text: 失陷貧賤論之古法韻文提示，只作歷史文本與反例提醒。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: negative
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V1-053-0001 (V1-053); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-053-0001-S01
+  review_record_id: null
+- clause_id: CL-QUANSHU-V1-053-02
+  work: QUANSHU
+  section_id: V1-053
+  claim_id: QUANSHU-V1-053-0002
+  quote: 辰休戌囚贪贞陷，午宫阴巨不堪称，申宫合武为下格，酉逢机巨日无精，
+  line_start: 530
+  line_end: 530
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+  source_revision: '13706661'
+  subject:
+    stars:
+    - 貪狼
+    - 廉貞
+    - 太陰
+    - 巨門
+    - 武曲
+    - 太陽
+    palaces:
+    - 命宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 列舉多組星曜落陷或下格組合；原文為韻文。
+  condition_expr: null
+  outcome_text: 失陷貧賤論之古法韻文提示，須合看廟陷與全盤。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: negative
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V1-053-0002 (V1-053); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-053-0002-S01
+  review_record_id: null
+- clause_id: CL-QUANSHU-V1-054-01
+  work: QUANSHU
+  section_id: V1-054
+  claim_id: QUANSHU-V1-054-0001
+  quote: 财荫夹印 相守命武梁来夹是也，田宅宫亦然。
+  line_start: 535
+  line_end: 535
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+  source_revision: '13706661'
+  subject:
+    stars:
+    - 天相
+    - 武曲
+    - 天梁
+    palaces:
+    - 命宮
+    - 田宅宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 財蔭夾印：天相守命而武曲天梁來夾；原文註田宅宮亦然。
+  condition_expr: null
+  outcome_text: 古法富局名稱與星曜配置描述，須核對三方四正與夾星。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: positive
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V1-054-0001 (V1-054); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V1-054-02
+  work: QUANSHU
+  section_id: V1-054
+  claim_id: QUANSHU-V1-054-0006
+  quote: 金灿光辉 太阳单守，命在午宫是也。
+  line_start: 540
+  line_end: 540
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+  source_revision: '13706661'
+  subject:
+    stars:
+    - 太陽
+    palaces:
+    - 命宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 金燦光輝：太陽單守命宮於午；原文未建立完整可執行條件。
+  condition_expr: null
+  outcome_text: 古法富局名稱與太陽午位描述，只作條件檢索，不作必然富貴論。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: positive
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V1-054-0006 (V1-054); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V1-054-0006-S01
+  review_record_id: null
+- clause_id: CL-QUANSHU-V1-055-01
+  work: QUANSHU
+  section_id: V1-055
+  claim_id: QUANSHU-V1-055-0002
+  quote: 日出扶桑 日在卯守命是也，守官禄宫亦然。
+  line_start: 542
+  line_end: 542
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+  source_revision: '13706661'
+  subject:
+    stars:
+    - 太陽
+    palaces:
+    - 命宮
+    - 事業宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 日出扶桑：太陽守命於卯，原文註守官祿宮亦然。
+  condition_expr: null
+  outcome_text: 古法貴局名稱與太陽卯位描述，須合看全盤與四化。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: positive
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V1-055-0002 (V1-055); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V1-055-02
+  work: QUANSHU
+  section_id: V1-055
+  claim_id: QUANSHU-V1-055-0003
+  quote: 月落亥宫 月在亥守命是也，又名月朗天门。
+  line_start: 543
+  line_end: 543
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+  source_revision: '13706661'
+  subject:
+    stars:
+    - 太陰
+    palaces:
+    - 命宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 月落亥宮：太陰守命於亥，又名月朗天門。
+  condition_expr: null
+  outcome_text: 古法貴局名稱與太陰亥位描述，只作條件檢索。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: positive
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V1-055-0003 (V1-055); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V1-055-03
+  work: QUANSHU
+  section_id: V1-055
+  claim_id: QUANSHU-V1-055-0006
+  quote: 君臣庆会 紫微左右同守命是也，更会相武阴妙上。
+  line_start: 546
+  line_end: 546
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+  source_revision: '13706661'
+  subject:
+    stars:
+    - 紫微
+    - 左輔
+    - 右弼
+    - 天相
+    - 武曲
+    - 太陰
+    palaces:
+    - 命宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 君臣慶會：紫微與左右同守命，原文更會相武陰為妙。
+  condition_expr: null
+  outcome_text: 古法貴局名稱與紫微左右同守描述，不作固定貴顯論。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: positive
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V1-055-0006 (V1-055); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V1-056-01
+  work: QUANSHU
+  section_id: V1-056
+  claim_id: QUANSHU-V1-056-0001
+  quote: 生不逢时 命坐空亡逢廉贞是也。
+  line_start: 568
+  line_end: 568
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+  source_revision: '13706661'
+  subject:
+    stars:
+    - 廉貞
+    palaces:
+    - 命宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 生不逢時：命坐空亡逢廉貞；原文為局名定義。
+  condition_expr: null
+  outcome_text: 古法貧賤局名稱與條件描述，須核對空亡定義與全盤。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: negative
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V1-056-0001 (V1-056); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V1-056-02
+  work: QUANSHU
+  section_id: V1-056
+  claim_id: QUANSHU-V1-056-0006
+  quote: 一生孤贫 谓破守命星陷地是也。
+  line_start: 573
+  line_end: 573
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+  source_revision: '13706661'
+  subject:
+    stars:
+    - 破軍
+    palaces:
+    - 命宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 一生孤貧：破軍守命而星陷地；原文為局名定義。
+  condition_expr: null
+  outcome_text: 古法貧賤局名稱與星陷描述，只作歷史文本與反證提醒。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: negative
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V1-056-0006 (V1-056); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V1-057-01
+  work: QUANSHU
+  section_id: V1-057
+  claim_id: QUANSHU-V1-057-0001
+  quote: 风云际会 身命虽弱二限逢禄马是也。
+  line_start: 576
+  line_end: 576
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+  source_revision: '13706661'
+  subject:
+    stars:
+    - 祿存
+    - 天馬
+    palaces: []
+    sihua: []
+    layer_scope:
+    - natal
+    - big_limit
+    - annual
+  condition_text: 風雲際會：身命雖弱而二限逢祿馬；原文強調限運條件。
+  condition_expr: null
+  outcome_text: 古法雜局名稱與限運逢祿馬描述，須以時間層狀態核對。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 可能
+  polarity: positive
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V1-057-0001 (V1-057); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V1-057-02
+  work: QUANSHU
+  section_id: V1-057
+  claim_id: QUANSHU-V1-057-0008
+  quote: 枯木逢春 谓命衰限好是也。
+  line_start: 583
+  line_end: 583
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷一
+  source_revision: '13706661'
+  subject:
+    stars: []
+    palaces: []
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 枯木逢春：命衰而限好；原文為局名定義。
+  condition_expr: null
+  outcome_text: 古法雜局名稱與命衰限好描述，須合看本命與大限流年。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 可能
+  polarity: mixed
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V1-057-0008 (V1-057); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V2-058-01
+  work: QUANSHU
+  section_id: V2-058
+  claim_id: QUANSHU-V2-058-0001
+  quote: 大抵人命俱从寅上起正月，顺数至本生月止，又自人生月起子时逆至本生时安命，顺至本生时安身。
+  line_start: 584
+  line_end: 584
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷二
+  source_revision: '1963110'
+  subject:
+    stars: []
+    palaces:
+    - 命宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 記述由生月與生時安命身的傳統排法，非命盤條件句。
+  condition_expr: null
+  outcome_text: 傳統安身命法說明，實際排盤以確定性 chart.cast 為準。
+  outcome_tags:
+  - classical_quanshu
+  - anshing_method
+  - conditional
+  modality: 原則
+  polarity: neutral
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V2-058-0001 (V2-058); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V2-058-02
+  work: QUANSHU
+  section_id: V2-058
+  claim_id: QUANSHU-V2-058-0008
+  quote: 一 命宫、二兄弟、三妻妾、四子女、五财帛、六疾厄、七迁移、八奴仆、九官禄、十田宅、十一福德、十二父母
+  line_start: 591
+  line_end: 591
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷二
+  source_revision: '1963110'
+  subject:
+    stars: []
+    palaces:
+    - 命宮
+    - 兄弟宮
+    - 夫妻宮
+    - 子女宮
+    - 財帛宮
+    - 疾厄宮
+    - 遷移宮
+    - 交友宮
+    - 事業宮
+    - 田宅宮
+    - 福德宮
+    - 父母宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 列出十二宮次序與逆布原則；原文用語妻妾、奴僕、官祿對應現代宮名。
+  condition_expr: null
+  outcome_text: 傳統十二宮次序與逆布說明，只作排盤方法來源文本。
+  outcome_tags:
+  - classical_quanshu
+  - anshing_method
+  - conditional
+  modality: 原則
+  polarity: neutral
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V2-058-0008 (V2-058); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V2-058-03
+  work: QUANSHU
+  section_id: V2-058
+  claim_id: QUANSHU-V2-058-0093
+  quote: 阳男阴女从命前一宫起顺行 是父母宫。阴男阳女从命后一宫起逆行 是兄弟宫
+  line_start: 676
+  line_end: 676
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷二
+  source_revision: '1963110'
+  subject:
+    stars: []
+    palaces: []
+    sihua: []
+    layer_scope:
+    - big_limit
+  condition_text: 陽男陰女從命前一宮順行，陰男陽女從命後一宮逆行之大限起例。
+  condition_expr: null
+  outcome_text: 大限起例說明；實際大限以 chart.state/big_limit 為準。
+  outcome_tags:
+  - classical_quanshu
+  - anshing_method
+  - conditional
+  modality: 原則
+  polarity: neutral
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V2-058-0093 (V2-058); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
@@ -4673,7 +5719,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-060
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-060-0001-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-060-02
   work: QUANSHU
@@ -4721,7 +5768,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-060-0002-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-060-03
   work: QUANSHU
@@ -4769,7 +5817,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-060-0005-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-060-04
   work: QUANSHU
@@ -4816,7 +5865,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-060-0008-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-060-05
   work: QUANSHU
@@ -4864,7 +5914,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-060-0010-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-061-01
   work: QUANSHU
@@ -4914,7 +5965,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-061
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-061-0001-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-061-02
   work: QUANSHU
@@ -4961,7 +6013,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-061-0005-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-061-03
   work: QUANSHU
@@ -5009,7 +6062,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-061-0009-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-061-04
   work: QUANSHU
@@ -5057,7 +6111,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-061-0011-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-061-05
   work: QUANSHU
@@ -5151,7 +6206,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-062
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-062-0009-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-062-02
   work: QUANSHU
@@ -5201,7 +6257,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-062-0012-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-062-03
   work: QUANSHU
@@ -5248,7 +6305,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-062-0017-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-062-04
   work: QUANSHU
@@ -5295,7 +6353,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-062-0020-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-062-05
   work: QUANSHU
@@ -5339,7 +6398,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-062-0028-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-063-01
   work: QUANSHU
@@ -5388,7 +6448,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-063
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-063-0003-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-063-02
   work: QUANSHU
@@ -5436,7 +6497,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-063-0004-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-063-03
   work: QUANSHU
@@ -5483,7 +6545,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-063-0005-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-063-04
   work: QUANSHU
@@ -5532,7 +6595,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-063-0011-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-063-05
   work: QUANSHU
@@ -5579,7 +6643,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-063-0014-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-064-01
   work: QUANSHU
@@ -5628,7 +6693,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-064
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-064-0002-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-064-02
   work: QUANSHU
@@ -5676,7 +6742,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-064-0005-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-064-03
   work: QUANSHU
@@ -5725,7 +6792,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-064-0007-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-064-04
   work: QUANSHU
@@ -5771,7 +6839,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-064-0010-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-064-05
   work: QUANSHU
@@ -5818,7 +6887,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-064-0011-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-065-01
   work: QUANSHU
@@ -5867,7 +6937,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-065
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-065-0002-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-065-02
   work: QUANSHU
@@ -5915,7 +6986,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-065-0004-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-065-03
   work: QUANSHU
@@ -5963,7 +7035,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-065-0006-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-065-04
   work: QUANSHU
@@ -6010,7 +7083,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-065-0009-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-065-05
   work: QUANSHU
@@ -6058,7 +7132,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-065-0013-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-066-01
   work: QUANSHU
@@ -6108,7 +7183,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-066
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-066-0001-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-066-02
   work: QUANSHU
@@ -6156,7 +7232,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-066-0002-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-066-03
   work: QUANSHU
@@ -6206,7 +7283,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-066-0004-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-066-04
   work: QUANSHU
@@ -6254,7 +7332,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-066-0005-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-066-05
   work: QUANSHU
@@ -6302,7 +7381,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-066-0006-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-067-01
   work: QUANSHU
@@ -6351,7 +7431,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-067
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-067-0001-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-067-02
   work: QUANSHU
@@ -6399,7 +7480,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-067-0002-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-067-03
   work: QUANSHU
@@ -6446,7 +7528,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-067-0004-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-067-04
   work: QUANSHU
@@ -6494,7 +7577,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-067-0006-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-067-05
   work: QUANSHU
@@ -6542,7 +7626,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-067-0009-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-068-01
   work: QUANSHU
@@ -6591,7 +7676,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-068
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-068-0002-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-068-02
   work: QUANSHU
@@ -6638,7 +7724,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-068-0003-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-068-03
   work: QUANSHU
@@ -6687,7 +7774,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-068-0005-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-068-04
   work: QUANSHU
@@ -6735,7 +7823,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-068-0009-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-068-05
   work: QUANSHU
@@ -6782,7 +7871,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-068-0014-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-069-01
   work: QUANSHU
@@ -6832,7 +7922,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-069
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-069-0001-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-069-02
   work: QUANSHU
@@ -6880,7 +7971,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-069-0002-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-069-03
   work: QUANSHU
@@ -6928,7 +8020,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-069-0008-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-069-04
   work: QUANSHU
@@ -6976,7 +8069,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-069-0010-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-069-05
   work: QUANSHU
@@ -7024,7 +8118,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-069-0013-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-070-01
   work: QUANSHU
@@ -7073,7 +8168,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V2-070
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-070-0011-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-070-02
   work: QUANSHU
@@ -7122,7 +8218,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-070-0012-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-070-03
   work: QUANSHU
@@ -7170,7 +8267,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-070-0013-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-070-04
   work: QUANSHU
@@ -7218,7 +8316,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-070-0020-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V2-070-05
   work: QUANSHU
@@ -7257,6 +8356,632 @@ clauses:
   - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
   - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
   notes: 專案草稿條文抽取 (batch2_palaces); exact quote from QUANSHU-V2-070-0028 (V2-070 十二父母); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V2-070-0028-S01
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-071-01
+  work: QUANSHU
+  section_id: V3-071
+  claim_id: QUANSHU-V3-071-0001
+  quote: 看身安命禄马不落空亡天空截空最紧，旬空次之。
+  line_start: 1638
+  line_end: 1638
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars:
+    - 祿存
+    - 天馬
+    - 天空
+    - 截空
+    - 旬空
+    palaces:
+    - 命宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 看身安命祿馬不落空亡、天空、截空、旬空；原文列觀察要點。
+  condition_expr: null
+  outcome_text: 談星次序要點，只作檢查提示，不作固定吉凶。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 原則
+  polarity: caveat
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-071-0001 (V3-071); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-071-02
+  work: QUANSHU
+  section_id: V3-071
+  claim_id: QUANSHU-V3-071-0006
+  quote: 身命迁移财官福德六宫名曰八座，俱在成照聚吉化吉，富贵高寿。
+  line_start: 1643
+  line_end: 1643
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars: []
+    palaces:
+    - 命宮
+    - 遷移宮
+    - 財帛宮
+    - 事業宮
+    - 福德宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 述身命、遷移、財官、福德成照聚吉化吉之觀察次序。
+  condition_expr: null
+  outcome_text: 六宮聚吉化吉之古法論述，須合看三方四正與反證。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 可能
+  polarity: positive
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-071-0006 (V3-071); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-071-0006-S01
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-071-03
+  work: QUANSHU
+  section_id: V3-071
+  claim_id: QUANSHU-V3-071-0011
+  quote: 如命宫有正曜吉星，庙旺化吉，三方又有吉星会合，上上之命。
+  line_start: 1648
+  line_end: 1648
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars: []
+    palaces:
+    - 命宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 命宮有正曜吉星廟旺化吉，三方又有吉星會合，原文稱上上之命。
+  condition_expr: null
+  outcome_text: 古法上格條件描述，只作條件性檢查與反證提醒。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 可能
+  polarity: positive
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-071-0011 (V3-071); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-072-01
+  work: QUANSHU
+  section_id: V3-072
+  claim_id: QUANSHU-V3-072-0001
+  quote: 如命入格，庙旺聚吉，科权禄守，上上之命。
+  line_start: 1656
+  line_end: 1656
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars: []
+    palaces:
+    - 命宮
+    sihua:
+    - 化祿
+    - 化權
+    - 化科
+    layer_scope:
+    - natal
+  condition_text: 入格廟旺聚吉而科權祿守命，原文稱上上之命。
+  condition_expr: null
+  outcome_text: 古法入格等級描述，須核對廟陷、聚吉與時空條件。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: positive
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-072-0001 (V3-072); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-072-0001-S01
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-072-02
+  work: QUANSHU
+  section_id: V3-072
+  claim_id: QUANSHU-V3-072-0005
+  quote: 若居陷地又加杀化忌，为下格之命，不以入格而论也。
+  line_start: 1660
+  line_end: 1660
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars: []
+    palaces:
+    - 命宮
+    sihua:
+    - 化忌
+    layer_scope:
+    - natal
+  condition_text: 居陷地又加殺化忌，原文稱下格之命，不以入格論。
+  condition_expr: null
+  outcome_text: 古法下格條件描述，保留反例與不確定性，不作固定斷語。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: negative
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-072-0005 (V3-072); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-072-0005-S01
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-073-01
+  work: QUANSHU
+  section_id: V3-073
+  claim_id: QUANSHU-V3-073-0001
+  quote: 紫府与数相合何如，紫微南北斗中天帝主，天府乃南斗主。
+  line_start: 1662
+  line_end: 1662
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars:
+    - 紫微
+    - 天府
+    palaces: []
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 以紫微天府與星數相合論格；原文兼述二星斗中地位。
+  condition_expr: null
+  outcome_text: 論格星數高下之古法開端，只作歷史文本與條件檢索。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 原則
+  polarity: neutral
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-073-0001 (V3-073); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-073-02
+  work: QUANSHU
+  section_id: V3-073
+  claim_id: QUANSHU-V3-073-0002
+  quote: 又看阴阳相伴者，看阴阳不相伴，又数不相生，为下格。
+  line_start: 1663
+  line_end: 1663
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars:
+    - 太陽
+    - 太陰
+    palaces: []
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 以陰陽相伴、數相生與否論格之高下；原文用語需語意覆核。
+  condition_expr: null
+  outcome_text: 古法格局高下判斷之一例，不作固定貴賤預測。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 原則
+  polarity: mixed
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-073-0002 (V3-073); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-074-01
+  work: QUANSHU
+  section_id: V3-074
+  claim_id: QUANSHU-V3-074-0001
+  quote: 男女命不同，星辰各别。男命先看身命，次看财帛宫禄迁移，俱要庙旺为吉，落陷聚凶为凶。三看福德，权禄劫空庙陷吉忌。又看田宅奴仆疾厄宫吉凶，吉凶已算于后。又看父母妻子三宫，俱有劫空杀忌则僧道之命，否则贫穷孤独。须要仔细参详，方可断人祸福荣辱。
+  line_start: 1679
+  line_end: 1679
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars: []
+    palaces:
+    - 命宮
+    - 財帛宮
+    - 事業宮
+    - 遷移宮
+    - 福德宮
+    - 田宅宮
+    - 交友宮
+    - 疾厄宮
+    - 父母宮
+    - 夫妻宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 古法男命先看身命、財帛官祿遷移，再看福德與六親宮；原文含時代性別語境。
+  condition_expr: null
+  outcome_text: 男命觀察次序之歷史文本，含性別刻板與宿命式用語，只作研究與反證提醒。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 原則
+  polarity: caveat
+  caveats:
+  - 公開領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
+  - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
+  - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
+  - 此條只作來源文本定位與檢索，不建立單一可執行條件或固定預測。
+  - 原文含古代性別角色與宿命式判斷，不得作為現代性別或婚姻結論。
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-074-0001 (V3-074); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-074-0001-S03
+  - QUANSHU-REFINED-RULE-V3-074-0001-S05
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-074-02
+  work: QUANSHU
+  section_id: V3-074
+  claim_id: QUANSHU-V3-074-0002
+  quote: 女命先看身命吉凶，如贪狼七杀擎羊则不美。次看福德宫吉凶，若七杀单居福德必为娼婢。三看夫君，四看子媳财帛田宅。若桃花刑杀要败绝空亡为凶，若诸吉庙旺则佳，虽是艰辛贫困亦不为下溅夭折论。女因夫贵，女命贵格反为无用，以子媳夫君福德为正强。田宅财帛为次强。宫禄迁移七杀为陷。
+  line_start: 1680
+  line_end: 1680
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars:
+    - 貪狼
+    - 七殺
+    - 擎羊
+    palaces:
+    - 命宮
+    - 福德宮
+    - 夫妻宮
+    - 子女宮
+    - 財帛宮
+    - 田宅宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 古法女命先看身命吉凶，次看福德、夫君、子媳、財帛田宅；原文含性別刻板語境。
+  condition_expr: null
+  outcome_text: 女命觀察次序之歷史文本，只作研究與批判性閱讀，不作現代性別或命運判斷。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 原則
+  polarity: caveat
+  caveats:
+  - 公開領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
+  - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
+  - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
+  - 此條只作來源文本定位與檢索，不建立單一可執行條件或固定預測。
+  - 原文含古代性別角色與宿命式判斷，不得作為現代性別或婚姻結論。
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-074-0002 (V3-074); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-074-0002-S01
+  - QUANSHU-REFINED-RULE-V3-074-0002-S02
+  - QUANSHU-REFINED-RULE-V3-074-0002-S04
+  - QUANSHU-REFINED-RULE-V3-074-0002-S07
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-075-01
+  work: QUANSHU
+  section_id: V3-075
+  claim_id: QUANSHU-V3-075-0001
+  quote: 小儿博士力士上短下长，青龙将军腮小头圆。大耗鼻仰唇缩，死符病符声高性雄。官府奏书逢恶曜落地无声，白虎太岁遇七杀幼弱遭伤。须分生克制化之垣，更看时禄衰败之地，后观关杀方知寿夭穷通。
+  line_start: 1681
+  line_end: 1681
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars: []
+    palaces: []
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 古法以小兒形貌、聲音與星曜論體質壽夭；原文為傳統相法雜論。
+  condition_expr: null
+  outcome_text: 小兒形貌相法之歷史文本，不具現代醫學或兒科診斷效力。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 可能
+  polarity: mixed
+  caveats:
+  - 公開領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
+  - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
+  - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
+  - 此條只作來源文本定位與檢索，不建立單一可執行條件或固定預測。
+  - 此段屬古代小兒相法，只作歷史文本研究，不作醫療或兒童發展判斷。
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-075-0001 (V3-075); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-075-0001-S03
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-076-01
+  work: QUANSHU
+  section_id: V3-076
+  claim_id: QUANSHU-V3-076-0001
+  quote: 子午卯酉单顶门，或偏左边二三分，寅申巳亥亦单顶，偏居右去始为真，辰戌丑未是双顶，胞胎受定正时辰。
+  line_start: 1684
+  line_end: 1684
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars: []
+    palaces: []
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 古法以頭頂形態與面向推測出生時辰；原文為傳統產科觀察口訣。
+  condition_expr: null
+  outcome_text: 生時訣之歷史文本，只作文化與文獻研究，不作現代產科或出生證明依據。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 原則
+  polarity: neutral
+  caveats:
+  - 公開領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
+  - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
+  - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
+  - 此條只作來源文本定位與檢索，不建立單一可執行條件或固定預測。
+  - 此段屬古代產科觀察口訣，不具現代醫學證據效力。
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-076-0001 (V3-076); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-077-01
+  work: QUANSHU
+  section_id: V3-077
+  claim_id: QUANSHU-V3-077-0001
+  quote: 凡男女生在寅午戌申子辰六阳时，安命在此六宫者吉。生在巳酉丑亥卯未六阴时，安命在此六宫者吉。反此则少遂。
+  line_start: 1687
+  line_end: 1687
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars: []
+    palaces:
+    - 命宮
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 以六陽時、六陰時與安命宮位論吉凶；原文為傳統時辰安命說。
+  condition_expr: null
+  outcome_text: 生時安命吉凶之古法提示，須核對時辰與全盤條件。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 可能
+  polarity: mixed
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-077-0001 (V3-077); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-078-01
+  work: QUANSHU
+  section_id: V3-078
+  claim_id: QUANSHU-V3-078-0001
+  quote: 如人生子亥二时最难定，准要仔细推祥，如子时有十刻，上午刻属昨夜亥时，下午刻属今日子时，如天气阴雨之际，必须罗经以定真确时候，若差讹则命不准矣。
+  line_start: 1688
+  line_end: 1688
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars: []
+    palaces: []
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 論子亥二時界線最難定，古法以刻數與羅經核對真確時辰。
+  condition_expr: null
+  outcome_text: 古代對出生時辰界線與量測誤差的提醒，只作歷史文本與時間校正警示。
+  outcome_tags:
+  - classical_quanshu
+  - temporal
+  - birth_time_caveat
+  modality: 原則
+  polarity: caveat
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-078-0001 (V3-078); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-079-01
+  work: QUANSHU
+  section_id: V3-079
+  claim_id: QUANSHU-V3-079-0001
+  quote: 如寅午巳酉生人，见辰戍丑未时最毒，子申亥卯生人次之。若寅亥巳生人，见午申酉亥时，主先克父，出十六岁则不妨。若辰巳丑未生人，见子午卯巳亥申酉时生者，主先克母。
+  line_start: 1689
+  line_end: 1689
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars: []
+    palaces: []
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 以生年支與出生時支組合論小兒克親；原文含宿命式與兒童夭折語境。
+  condition_expr: null
+  outcome_text: 小兒克親之古代文本，只作歷史研究，不得作為現代家庭或兒童健康判斷。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 可能
+  polarity: negative
+  caveats:
+  - 公開領域古籍原文轉錄；混合繁簡、異體字及版本差異，須核對版本與上下文。
+  - 原文含古說、性別刻板或宿命式用語；只作歷史文本研究與條件檢索，不當現代事實或固定斷語。
+  - 此項為 project-agent draft clause 拆解；condition/outcome 語義未經人手覆核。
+  - 此條只作來源文本定位與檢索，不建立單一可執行條件或固定預測。
+  - 原文含兒童夭折與宿命式說法，僅作歷史文本研究。
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-079-0001 (V3-079); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-080-01
+  work: QUANSHU
+  section_id: V3-080
+  claim_id: QUANSHU-V3-080-0001
+  quote: 人生于富贵之家，一生快乐享福，财官显达，妻荣子贵，奴仆成行，声名昭著。其间有半途遭伤，人离财散，官非火盗，身丧家亡，此等之命非命也。是限步逢大小二限及太岁相冲照，又加凶杀守临，故此破败，不贫即损寿也。所谓先成后败，先大后小也。
+  line_start: 1690
+  line_end: 1690
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars: []
+    palaces: []
+    sihua: []
+    layer_scope:
+    - natal
+    - big_limit
+    - annual
+  condition_text: 富貴之家因大小二限與太歲沖照、凶殺守臨而中道破敗；原文稱先成後敗。
+  condition_expr: null
+  outcome_text: 先成後敗之古法限運提示，須以時間層狀態與實際事件核對，不作固定結局。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 可能
+  polarity: negative
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-080-0001 (V3-080); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-080-02
+  work: QUANSHU
+  section_id: V3-080
+  claim_id: QUANSHU-V3-080-0002
+  quote: 又有人命出身微贱，营活生计，百工巧艺，九流医术，又为农圃等辈，初历艰辛度日。却仍中末平地升腾，发财惊骇乡邦，因生在中庸之局，后因限步相扶，星辰逢吉曜兼庙旺，以此突然发达进禄。所谓先贫后富，先小后大是也。
+  line_start: 1691
+  line_end: 1691
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars: []
+    palaces: []
+    sihua: []
+    layer_scope:
+    - natal
+    - big_limit
+    - annual
+  condition_text: 出身微賤而限步相扶、星辰逢吉曜廟旺，原文稱先貧後富。
+  condition_expr: null
+  outcome_text: 先貧後富之古法限運提示，只作條件性方向與反證提醒。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 可能
+  polarity: positive
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-080-0002 (V3-080); 保留 Wikisource 公開領域來源標示；語意審核待完成。
   review_status: draft
   semantic_review:
     status: needs_review
@@ -7312,7 +9037,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-081-0001-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V3-081-02
   work: QUANSHU
@@ -7361,7 +9087,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-081-0001-S03
   review_record_id: null
 - clause_id: CL-QUANSHU-V3-081-03
   work: QUANSHU
@@ -7414,7 +9141,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-081-0001-S05
   review_record_id: null
 - clause_id: CL-QUANSHU-V3-081-04
   work: QUANSHU
@@ -7463,7 +9191,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-081-0001-S06
   review_record_id: null
 - clause_id: CL-QUANSHU-V3-081-05
   work: QUANSHU
@@ -7510,7 +9239,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-081-0001-S07
   review_record_id: null
 - clause_id: CL-QUANSHU-V3-081-06
   work: QUANSHU
@@ -8050,7 +9780,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-086-0001-S02
   review_record_id: null
 - clause_id: CL-QUANSHU-V3-087-01
   work: QUANSHU
@@ -8100,7 +9831,8 @@ clauses:
     reviewer_type: agent
   assertion_ids:
   - QUANSHU-AS-V3-087
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-087-0001-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V3-087-02
   work: QUANSHU
@@ -8247,7 +9979,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-088-0002-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V3-088-03
   work: QUANSHU
@@ -8395,7 +10128,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-088-0005-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V3-088-06
   work: QUANSHU
@@ -8445,7 +10179,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-088-0006-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V3-088-07
   work: QUANSHU
@@ -8494,7 +10229,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-088-0007-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V3-088-08
   work: QUANSHU
@@ -8543,7 +10279,8 @@ clauses:
     note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
     reviewer_type: agent
   assertion_ids: []
-  rule_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-088-0008-S01
   review_record_id: null
 - clause_id: CL-QUANSHU-V3-088-09
   work: QUANSHU
@@ -8593,4 +10330,308 @@ clauses:
     reviewer_type: agent
   assertion_ids: []
   rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-089-01
+  work: QUANSHU
+  section_id: V3-089
+  claim_id: QUANSHU-V3-089-0001
+  quote: 金人遇坎命须伤，木命落离有祸殃，水遇艮宫应蹇滞，火来兑上祸难藏，
+  line_start: 1712
+  line_end: 1712
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars: []
+    palaces: []
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 以五行命與九宮生剋論災；原文為韻文，未建立單一可執行條件。
+  condition_expr: null
+  outcome_text: 立命行限宮歌之歷史文本，只作條件檢索，不作固定災禍預測。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - temporal
+  modality: 可能
+  polarity: negative
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-089-0001 (V3-089); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-089-02
+  work: QUANSHU
+  section_id: V3-089
+  claim_id: QUANSHU-V3-089-0003
+  quote: 论太岁小限星辰庙陷遇十二宫中吉凶 依此判断其人行年灾患应如神
+  line_start: 1714
+  line_end: 1714
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars: []
+    palaces: []
+    sihua: []
+    layer_scope:
+    - natal
+    - big_limit
+    - annual
+  condition_text: 論太歲與小限到十二宮時星曜廟陷吉凶；原文為歌訣總說。
+  condition_expr: null
+  outcome_text: 太歲小限吉凶之古法提示，須依時間層與廟陷四化核對。
+  outcome_tags:
+  - classical_quanshu
+  - temporal
+  - conditional
+  modality: 可能
+  polarity: caveat
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-089-0003 (V3-089); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-089-03
+  work: QUANSHU
+  section_id: V3-089
+  claim_id: QUANSHU-V3-089-0005
+  quote: 七杀破军在子宫守岁限癸庚己生人发福，巨门天机乙癸生人发福，天府天相天梁丁己庚人财旺遂心，又天同丙丁生人财官双美。
+  line_start: 1716
+  line_end: 1716
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars:
+    - 七殺
+    - 破軍
+    - 巨門
+    - 天機
+    - 天府
+    - 天相
+    - 天梁
+    - 天同
+    palaces: []
+    sihua: []
+    layer_scope:
+    - big_limit
+    - annual
+  condition_text: 子年太歲與小限到子宮入廟化吉，原文按星曜與生年干分論。
+  condition_expr: null
+  outcome_text: 子年歲限吉凶之古法片段，只作時間層條件檢索，不作必然發福論。
+  outcome_tags:
+  - classical_quanshu
+  - temporal
+  - conditional
+  modality: 可能
+  polarity: positive
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-089-0005 (V3-089); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-089-0005-S01
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-090-01
+  work: QUANSHU
+  section_id: V3-090
+  claim_id: QUANSHU-V3-090-0002
+  quote: 紫微居午无刑忌甲丁己命至公卿 加刑忌平常刑乃擎羊也。
+  line_start: 1788
+  line_end: 1788
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars:
+    - 紫微
+    - 擎羊
+    palaces: []
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 紫微居午宮，原文另區分有無刑忌（擎羊）。
+  condition_expr: null
+  outcome_text: 紫微居午之古法格局描述；加刑忌則平常，只作條件檢索，不作固定貴顯論。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: mixed
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-090-0002 (V3-090); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-090-0002-S01
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-090-02
+  work: QUANSHU
+  section_id: V3-090
+  claim_id: QUANSHU-V3-090-0003
+  quote: 紫微居子午科权禄照最为奇 科权禄三方照是也为仰面朝斗格。
+  line_start: 1789
+  line_end: 1789
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars:
+    - 紫微
+    palaces: []
+    sihua:
+    - 化祿
+    - 化權
+    - 化科
+    layer_scope:
+    - natal
+  condition_text: 紫微居子午，科權祿三方照，原文稱仰面朝斗格。
+  condition_expr: null
+  outcome_text: 紫微居子午逢科權祿之古法格局提示，須合看全盤與反證。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: positive
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-090-0003 (V3-090); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-090-0003-S01
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-090-03
+  work: QUANSHU
+  section_id: V3-090
+  claim_id: QUANSHU-V3-090-0052
+  quote: 天同贪羊陀居午位丙戌镇御边疆 为马头带箭富且贵。
+  line_start: 1838
+  line_end: 1838
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars:
+    - 天同
+    - 貪狼
+    - 擎羊
+    - 陀羅
+    palaces: []
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 天同會貪狼羊陀居午位，原文稱馬頭帶箭富且貴。
+  condition_expr: null
+  outcome_text: 馬頭帶箭之古法格局提示，原文含吉凶張力，須合看全盤與反證。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: mixed
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-090-0052 (V3-090); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-090-0052-S01
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-090-04
+  work: QUANSHU
+  section_id: V3-090
+  claim_id: QUANSHU-V3-090-0078
+  quote: 月朗天门于亥地登云职掌大权 子生人夜时生合局。不贵则大富。
+  line_start: 1864
+  line_end: 1864
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars:
+    - 太陰
+    palaces: []
+    sihua: []
+    layer_scope:
+    - natal
+  condition_text: 太陰居亥，原文稱月朗天門，並註生人夜時合局。
+  condition_expr: null
+  outcome_text: 月朗天門之古法格局提示，須合看生時日夜與全盤，不作固定大貴論。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  modality: 主
+  polarity: positive
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-090-0078 (V3-090); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids: []
+  review_record_id: null
+- clause_id: CL-QUANSHU-V3-090-05
+  work: QUANSHU
+  section_id: V3-090
+  claim_id: QUANSHU-V3-090-0167
+  quote: 巨门子午科权禄石中隐玉福兴隆 富而子贵，辛癸人上格，丁己人次之，丙戊主男。
+  line_start: 1953
+  line_end: 1953
+  source_url: https://zh.wikisource.org/wiki/紫微斗數全書/卷三
+  source_revision: '2268626'
+  subject:
+    stars:
+    - 巨門
+    palaces: []
+    sihua:
+    - 化祿
+    - 化權
+    - 化科
+    layer_scope:
+    - natal
+  condition_text: 巨門居子午並逢科權祿，原文稱石中隱玉格，另按生年干分等級。
+  condition_expr: null
+  outcome_text: 石中隱玉之古法格局提示，須合看三方四正、四化與煞忌，不作固定富貴論。
+  outcome_tags:
+  - classical_quanshu
+  - geju
+  - conditional
+  - shizhongyinyu
+  modality: 主
+  polarity: positive
+  caveats: *id001
+  notes: 專案草稿條文抽取 (public-domain expansion); exact quote from QUANSHU-V3-090-0167 (V3-090); 保留 Wikisource 公開領域來源標示；語意審核待完成。
+  review_status: draft
+  semantic_review:
+    status: needs_review
+    note: 由公開領域古籍抽取的草稿內容；語意結構、語境與現代適用性仍需審核。
+    reviewer_type: agent
+  assertion_ids: []
+  rule_ids:
+  - QUANSHU-REFINED-RULE-V3-090-0167-S01
   review_record_id: null

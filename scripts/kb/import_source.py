@@ -17,12 +17,24 @@ from typing import Any
 import yaml
 
 from scripts.inference.schema import ALLOWED_MODALITIES, ALLOWED_REASONING_MOVES, ALLOWED_REVIEW_STATUSES
+from scripts.kb import clauses as clauses_mod
 from scripts.kb import index as index_mod
 from scripts.kb.entries import ALLOWED_DOMAINS, CANONICAL_PALACES, canonical_star_names
 
 ROOT = Path(__file__).resolve().parents[2]
 WORK_ID_RE = re.compile(r"^[A-Z][A-Z0-9_]{1,15}$")
 ENTRY_ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._:-]{1,127}$")
+URL_RE = re.compile(r"^https?://\S+$")
+PUBLIC_DOMAIN_PROVENANCE_FIELDS = (
+    "source_url", "source_reference", "source_revision", "source_edition",
+    "attribution", "retrieved_at", "public_domain_basis",
+)
+IMPORT_CLAUSE_FIELDS = {
+    "clause_id", "work", "section_id", "claim_id", "quote", "line_start", "line_end",
+    "source_url", "source_revision", "subject", "condition_text", "condition_expr",
+    "outcome_text", "outcome_tags", "modality", "polarity", "caveats", "notes",
+    "review_status", "semantic_review", "assertion_ids", "rule_ids", "review_record_id",
+}
 
 
 class SourceImportError(RuntimeError):
@@ -43,13 +55,238 @@ def _write_yaml(path: Path, data: Any) -> None:
     )
 
 
+def _nonempty_text(value: Any) -> str | None:
+    if isinstance(value, bool):
+        return None
+    if isinstance(value, int):
+        return str(value)
+    if isinstance(value, str) and value.strip():
+        return value.strip()
+    return None
+
+
+def _section_offsets(sections: list[dict[str, Any]]) -> tuple[dict[str, int], dict[str, int]]:
+    offsets: dict[str, int] = {}
+    line_counts: dict[str, int] = {}
+    total = 0
+    for section in sections:
+        if not isinstance(section, dict):
+            continue
+        sid = str(section.get("section_id") or "")
+        lines = section.get("lines") if isinstance(section.get("lines"), list) else []
+        offsets[sid] = total
+        line_counts[sid] = len(lines)
+        total += len(lines)
+    return offsets, line_counts
+
+
+def _normalize_imported_clauses(
+    raw_clauses: Any,
+    *,
+    req: dict[str, Any],
+    root: Path,
+    work_id: str,
+    sections: list[dict[str, Any]],
+) -> tuple[list[dict[str, Any]], list[str]]:
+    errors: list[str] = []
+    if raw_clauses is None:
+        return [], []
+    if not isinstance(raw_clauses, list):
+        return [], ["clauses must be a list when provided"]
+    if not raw_clauses:
+        return [], []
+    source_url = _nonempty_text(req.get("source_url"))
+    source_revision = _nonempty_text(req.get("source_revision"))
+    if not source_url or not URL_RE.match(source_url):
+        errors.append("clauses import requires source_url (http(s) URL)")
+    if not source_revision:
+        errors.append("clauses import requires non-empty source_revision")
+    offsets, line_counts = _section_offsets(sections)
+    section_lines = {
+        str(sec.get("section_id") or ""): list(sec.get("lines") or [])
+        for sec in sections if isinstance(sec, dict)
+    }
+    section_meta = {
+        str(sec.get("section_id") or ""): {
+            "work": work_id,
+            "title": str(sec.get("title") or ""),
+            "line_start": str(offsets.get(str(sec.get("section_id") or ""), 0) + 1),
+            "line_end": str(offsets.get(str(sec.get("section_id") or ""), 0) + max(1, len(sec.get("lines") or []))),
+        }
+        for sec in sections if isinstance(sec, dict)
+    }
+    claims_by_id: dict[str, dict[str, Any]] = {}
+    for sid, lines in section_lines.items():
+        for local_line, text in enumerate(lines, 1):
+            abs_line = offsets.get(sid, 0) + local_line
+            cid = f"{work_id}-{sid}-{local_line:04d}"
+            claims_by_id[cid] = {
+                "claim_id": cid,
+                "work": work_id,
+                "section_id": sid,
+                "raw_text": text,
+                "line_start": abs_line,
+                "line_end": abs_line,
+            }
+    imported_assertion_ids = {
+        str(a.get("assertion_id"))
+        for a in (req.get("assertions") or [])
+        if isinstance(a, dict) and a.get("assertion_id")
+    }
+    needs_existing_ids = any(
+        isinstance(raw, dict) and (raw.get("assertion_ids") or raw.get("rule_ids"))
+        for raw in raw_clauses
+    )
+    if needs_existing_ids:
+        try:
+            existing_assertion_ids, existing_rule_ids = clauses_mod._load_target_ids(root / "docs/kb")
+        except Exception:  # noqa: BLE001
+            existing_assertion_ids, existing_rule_ids = set(), set()
+    else:
+        existing_assertion_ids, existing_rule_ids = set(), set()
+    allowed_assertions = set(existing_assertion_ids) | imported_assertion_ids
+    allowed_rules = set(existing_rule_ids)
+    source_meta = {
+        work_id: {
+            "work_id": work_id,
+            "source_url": source_url,
+            "source_revision": source_revision,
+            "source_pages": [source_url] if source_url else [],
+            "source_revisions": {"import": source_revision} if source_revision else {},
+        }
+    }
+    records: list[dict[str, Any]] = []
+    seen_ids: set[str] = set()
+    for idx, raw in enumerate(raw_clauses):
+        label = f"clauses[{idx}]"
+        if not isinstance(raw, dict):
+            errors.append(f"{label} must be an object")
+            continue
+        extra = sorted(set(raw) - IMPORT_CLAUSE_FIELDS)
+        if extra:
+            errors.append(f"{label} unknown field(s): {extra}")
+        cid = raw.get("clause_id")
+        if not isinstance(cid, str) or not cid.strip():
+            errors.append(f"{label}.clause_id must be a non-empty string")
+            cid = f"CL-{work_id}-INVALID-{idx + 1:02d}"
+        cid = cid.strip()
+        if cid in seen_ids:
+            errors.append(f"{label}: duplicate clause_id: {cid}")
+        seen_ids.add(cid)
+        sid = raw.get("section_id")
+        if not isinstance(sid, str) or sid not in line_counts:
+            errors.append(f"{label}.section_id must reference an imported section")
+            sid = str(sid or "")
+        n_lines = line_counts.get(sid, 0)
+        ls_raw, le_raw = raw.get("line_start"), raw.get("line_end")
+        local_line = None
+        if (
+            isinstance(ls_raw, bool) or isinstance(le_raw, bool)
+            or not isinstance(ls_raw, int) or not isinstance(le_raw, int)
+        ):
+            errors.append(f"{label}.line_start/line_end must be integers")
+        elif ls_raw != le_raw:
+            errors.append(f"{label}: imported batch clauses must reference a single source line (line_start == line_end)")
+        elif n_lines and not (1 <= ls_raw <= n_lines):
+            errors.append(f"{label}.line_start out of range 1..{n_lines} for section {sid}")
+        else:
+            local_line = ls_raw
+        expected_claim_id = f"{work_id}-{sid}-{local_line:04d}" if sid in line_counts and local_line is not None else None
+        abs_line = offsets.get(sid) + local_line if sid in offsets and local_line is not None else None
+        if raw.get("claim_id") is not None and expected_claim_id is not None and str(raw.get("claim_id")) != expected_claim_id:
+            errors.append(f"{label}.claim_id must be {expected_claim_id} when provided")
+        if raw.get("work") is not None and str(raw.get("work")) != work_id:
+            errors.append(f"{label}.work must match imported work_id {work_id}")
+        quote = raw.get("quote")
+        if not isinstance(quote, str) or not quote.strip():
+            errors.append(f"{label}.quote must be a non-empty string")
+            quote = ""
+        subject_raw = raw.get("subject")
+        if subject_raw is None:
+            subject = {"stars": [], "palaces": [], "sihua": [], "layer_scope": ["natal"]}
+        elif isinstance(subject_raw, dict):
+            subject = dict(subject_raw)
+            subject.setdefault("stars", [])
+            subject.setdefault("palaces", [])
+            subject.setdefault("sihua", [])
+            subject.setdefault("layer_scope", ["natal"])
+        else:
+            errors.append(f"{label}.subject must be an object when provided")
+            subject = {"stars": [], "palaces": [], "sihua": [], "layer_scope": ["natal"]}
+        review_status = raw.get("review_status", "draft")
+        if review_status not in {"draft", "needs_review"}:
+            errors.append(f"{label}.review_status must be draft or needs_review for imported clauses")
+        semantic_review_raw = raw.get("semantic_review")
+        if semantic_review_raw is None:
+            semantic_review = {
+                "status": "needs_review",
+                "note": "匯入來源草稿條文；語意審核待完成。",
+                "reviewer_type": "agent",
+            }
+        elif isinstance(semantic_review_raw, dict):
+            semantic_review = dict(semantic_review_raw)
+            if semantic_review.get("status") not in (None, "needs_review"):
+                errors.append(f"{label}.semantic_review.status must be needs_review for imported clauses")
+            semantic_review["status"] = "needs_review"
+            if not isinstance(semantic_review.get("note"), str) or not semantic_review["note"].strip():
+                semantic_review["note"] = "匯入來源草稿條文；語意審核待完成。"
+            semantic_review.setdefault("reviewer_type", "agent")
+        else:
+            errors.append(f"{label}.semantic_review must be an object when provided")
+            semantic_review = {
+                "status": "needs_review",
+                "note": "匯入來源草稿條文；語意審核待完成。",
+                "reviewer_type": "agent",
+            }
+        record = {
+            "clause_id": cid,
+            "work": work_id,
+            "section_id": sid,
+            "claim_id": expected_claim_id or "",
+            "quote": quote,
+            "line_start": abs_line if abs_line is not None else ls_raw,
+            "line_end": abs_line if abs_line is not None else le_raw,
+            "source_url": source_url or "",
+            "source_revision": source_revision or "",
+            "subject": subject,
+            "condition_text": raw.get("condition_text") if isinstance(raw.get("condition_text"), str) and raw.get("condition_text").strip() else quote,
+            "condition_expr": raw.get("condition_expr"),
+            "outcome_text": raw.get("outcome_text") if isinstance(raw.get("outcome_text"), str) and raw.get("outcome_text").strip() else quote,
+            "outcome_tags": raw.get("outcome_tags") if isinstance(raw.get("outcome_tags"), list) else ["imported_source_clause", "conditional", "draft"],
+            "modality": raw.get("modality", "原則"),
+            "polarity": raw.get("polarity", "neutral"),
+            "caveats": raw.get("caveats") if isinstance(raw.get("caveats"), list) else ["匯入來源原文草稿；語意、版本與現代適用性待審核。"],
+            "notes": raw.get("notes") if isinstance(raw.get("notes"), str) and raw.get("notes").strip() else f"Imported draft clause from {expected_claim_id or 'unknown claim'}; semantic review pending.",
+            "review_status": review_status,
+            "semantic_review": semantic_review,
+            "assertion_ids": list(raw.get("assertion_ids") or []) if isinstance(raw.get("assertion_ids"), list) else [],
+            "rule_ids": list(raw.get("rule_ids") or []) if isinstance(raw.get("rule_ids"), list) else [],
+            "review_record_id": raw.get("review_record_id"),
+        }
+        if expected_claim_id and abs_line is not None:
+            errors.extend(
+                f"{label}: {err}" for err in clauses_mod.validate_clause_record(
+                    record,
+                    claims_by_id=claims_by_id,
+                    sections=section_meta,
+                    source_meta=source_meta,
+                    assertion_ids=allowed_assertions,
+                    rule_ids=allowed_rules,
+                    review_records=[],
+                )
+            )
+        records.append(record)
+    return records, errors
+
+
 def validate_import_request(req: Any, *, root: Path = ROOT) -> list[str]:
     errors: list[str] = []
     if not isinstance(req, dict):
         return ["request must be a JSON object"]
     allowed = {
         "rights_confirmed", "license", "work_id", "title", "author", "source_file",
-        "sections", "entries", "assertions", "overwrite",
+        "sections", "entries", "assertions", "overwrite", "public_domain", "clauses",
+        *PUBLIC_DOMAIN_PROVENANCE_FIELDS,
     }
     extra = sorted(set(req) - allowed)
     if extra:
@@ -69,6 +306,24 @@ def validate_import_request(req: Any, *, root: Path = ROOT) -> list[str]:
     for field in ("title", "author"):
         if not isinstance(req.get(field), str) or not req[field].strip():
             errors.append(f"{field} must be a non-empty string")
+    if "public_domain" in req and not isinstance(req.get("public_domain"), bool):
+        errors.append("public_domain must be a boolean when provided")
+    for field in PUBLIC_DOMAIN_PROVENANCE_FIELDS:
+        if field not in req or req.get(field) in (None, ""):
+            continue
+        if field == "source_revision" and isinstance(req.get(field), int) and not isinstance(req.get(field), bool):
+            continue
+        if not isinstance(req.get(field), str) or not req[field].strip():
+            errors.append(f"{field} must be a non-empty string when provided")
+        elif field == "source_url" and not URL_RE.match(req[field].strip()):
+            errors.append("source_url must be a valid http(s) URL")
+    if req.get("public_domain") is True:
+        if not _nonempty_text(req.get("public_domain_basis")):
+            errors.append("public_domain_basis is required when public_domain is true")
+        if not (_nonempty_text(req.get("source_url")) or _nonempty_text(req.get("source_reference"))):
+            errors.append("source_url or source_reference is required when public_domain is true")
+        if not (_nonempty_text(req.get("source_edition")) or _nonempty_text(req.get("source_revision"))):
+            errors.append("source_edition or source_revision is required when public_domain is true")
     sections = req.get("sections")
     if not isinstance(sections, list) or not sections:
         errors.append("sections must be a non-empty list")
@@ -214,6 +469,12 @@ def validate_import_request(req: Any, *, root: Path = ROOT) -> list[str]:
             errors.append(f"{label}.modality invalid")
         if assertion.get("review_status") not in ALLOWED_REVIEW_STATUSES:
             errors.append(f"{label}.review_status invalid")
+    clauses = req.get("clauses")
+    if clauses is not None:
+        _records, clause_errors = _normalize_imported_clauses(
+            clauses, req=req, root=root, work_id=work_id, sections=sections,
+        )
+        errors.extend(clause_errors)
     return errors
 
 
@@ -264,7 +525,7 @@ def import_source(req: dict[str, Any], *, root: Path = ROOT, build: bool = False
         })
     source_path.write_text("\n".join(source_lines) + "\n", encoding="utf-8")
     meta_path = kb / "sources" / f"{work_id}.meta.yaml"
-    _write_yaml(meta_path, {
+    meta_doc: dict[str, Any] = {
         "work_id": work_id,
         "title": title,
         "author": author,
@@ -272,7 +533,13 @@ def import_source(req: dict[str, Any], *, root: Path = ROOT, build: bool = False
         "rights_confirmed": True,
         "source_file": source_rel,
         "notes": "BYO source imported by scripts.kb.import_source; caller confirmed rights/license.",
-    })
+    }
+    if "public_domain" in req:
+        meta_doc["public_domain"] = bool(req["public_domain"])
+    for field in PUBLIC_DOMAIN_PROVENANCE_FIELDS:
+        if req.get(field) not in (None, ""):
+            meta_doc[field] = req[field]
+    _write_yaml(meta_path, meta_doc)
     # section tree
     tree_path = kb / "section_tree.yaml"
     tree = _load_yaml(tree_path)
@@ -353,6 +620,29 @@ def import_source(req: dict[str, Any], *, root: Path = ROOT, build: bool = False
         a_manifest["files"] = a_files
         _write_yaml(a_manifest_path, a_manifest)
         assertion_count = len(assertion_docs)
+    clause_count = 0
+    raw_clauses = req.get("clauses")
+    if raw_clauses:
+        clause_records, clause_errors = _normalize_imported_clauses(
+            raw_clauses, req=req, root=root, work_id=work_id, sections=sections,
+        )
+        if clause_errors:
+            raise SourceImportError("source import validation failed: " + "; ".join(clause_errors[:8]))
+        clauses_dir = kb / "clauses"
+        clauses_dir.mkdir(parents=True, exist_ok=True)
+        clause_rel = f"{work_id.lower()}.yaml"
+        clauses_mod.write_clauses(clauses_dir / clause_rel, clause_records, work_id=work_id)
+        clause_manifest_path = clauses_dir / "manifest.yaml"
+        clause_manifest = _load_yaml(clause_manifest_path)
+        clause_files = list(clause_manifest.get("files") or [])
+        if clause_rel not in clause_files:
+            clause_files.append(clause_rel)
+        clause_manifest.setdefault("version", 1)
+        clause_manifest.setdefault("name", "classical-clauses")
+        clause_manifest.setdefault("schema_version", 1)
+        clause_manifest["files"] = clause_files
+        _write_yaml(clause_manifest_path, clause_manifest)
+        clause_count = len(clause_records)
     built = False
     if build and root.resolve() == ROOT.resolve():
         index_mod.build_index()
@@ -364,6 +654,7 @@ def import_source(req: dict[str, Any], *, root: Path = ROOT, build: bool = False
         "sections": len(sections),
         "entries": len(entry_docs),
         "assertions": assertion_count,
+        "clauses": clause_count,
         "index_built": built,
         "license": str(req["license"]).strip(),
         "rights_confirmed": True,

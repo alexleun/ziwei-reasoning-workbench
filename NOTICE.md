@@ -6,6 +6,7 @@
 
 - `docs/kb/` 內的基礎資料、方法筆記、組合提示、四化提示與流程清單，均由本專案原創編寫，標示為草稿。
 - 公有領域《紫微斗數全書》條文取自 Wikisource，來源網址、修訂版本與授權資料保留於 `docs/kb/sources/QUANSHU.meta.yaml`。
+- 新增公有領域作品時，匯入工具要求並保存 public-domain basis、版本/revision、來源參考、attribution 與 retrieved date 等 provenance metadata；目前公開版僅收錄《紫微斗數全書》一部公有領域古籍，其餘為原創草稿或示例。
 - `docs/kb/rules/anshing/` 為傳統排盤所需之結構化參數，內容為一般化描述，不含第三方原文。
 
 ## 匯入責任

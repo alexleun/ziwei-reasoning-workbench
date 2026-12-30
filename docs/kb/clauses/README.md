@@ -7,7 +7,7 @@
 ## 檔案配置
 
 - `manifest.yaml`：條文檔案清單（目前為 `quanshu.yaml`）。
-- `quanshu.yaml`：190 條草稿條文，來自公開領域《紫微斗數全書》（Wikisource 卷一至卷三）；全部為 `review_status: draft` 與 `semantic_review.status: needs_review`。
+- `quanshu.yaml`：239 條草稿條文，來自公開領域《紫微斗數全書》（Wikisource 卷一至卷三），覆蓋全部 89 章；全部為 `review_status: draft` 與 `semantic_review.status: needs_review`。
 - `coverage.json`：覆蓋統計，包含各章節 claim 與條文數量、條件表達式、連結、孤立連結與未覆蓋章節。
 - `docs/kb/reviews/clause-packet.json` 與 `clause-summary.json`：審核工具輸出，可使用 `python3 -m scripts.kb.clauses packet` 產生。
 - `scripts/kb/clauses.py`：載入、驗證、輸出、覆蓋統計與審核包命令列工具。
@@ -65,6 +65,8 @@ review_record_id: null
 6. **拒絕條文**：`rejected` 條文不得在 `assertion_ids` 或 `rule_ids` 中作為正面支持連結。
 7. **禁止欄位與聲明**：`accuracy`、`hit_rate`、`destiny`、`fixed_destiny`、`exact_prediction`、`prediction_accuracy`、`learned_weights` 及相關聲明會被拒絕。
 8. **公開領域來源標示**：《紫微斗數全書》保留 Wikisource 網址、修訂版本、授權資訊與注意事項；不匯入現代註解或翻譯版本。
+9. **缺口關閉與品質**：條文覆蓋以章節缺口為驅動，不盲目把全部 claim 轉成條文；每個有來源 claim 的公開領域章節至少有一條錨定條文，並保留原文、主體、注意事項與草稿狀態。新增或擴充條文不得虛構引文、行號、條件或規則連結。
+10. **保守條件編寫**：只有原文條件清楚且符合既有 fact schema 時才建立 `condition_expr`；語意模糊、韻文、類比或依賴未追蹤語境者保持 `condition_expr: null`，以 `condition_text` 與 caveats 記錄。條文可連結既有 assertion／rule ID，但不得為降低未連結數量而捏造或錯連；新連結須通過 orphan 檢查。
 
 ## 驗證指令
 
@@ -111,9 +113,18 @@ checks:
 - 第二批（十二宮）：56 條。
 - 第三批（大限、二限、流年、太歲）：27 條。
 - 第四批（星垣論、斗數準繩、發微論、賦文）：50 條。
-- 合計：190 條，分布於 66 個章節；134 條具可執行條件表達式；27 條連結至草稿 assertion；全部維持草稿與待審狀態。
+- 第五批（補齊未覆蓋章節：序文、富貴貧賤格局、十二宮得地失陷、安星法、談星要論、小兒、限運與諸星同垣等）：49 條。
+- 合計：239 條，覆蓋全部 89 個章節（`uncovered_section_count=0`、`section_coverage_ratio=1.0`）；134 條具可執行條件表達式；27 條連結至草稿 assertion、149 條連結至 refined rule（合計 153 條至少有一項有效連結）；全部維持草稿與待審狀態。
 
-134 條可執行條文會編譯為 `docs/kb/rules/inference/classical_rules.yaml`；連同 `assertion_rules.yaml`、`method_rules.yaml`（156）、`quanshu_claim_rules.yaml`（1,768）與 `quanshu_refined_rules.yaml`（1,216），規則集合計 4,066 條草稿規則。覆蓋缺口見 `coverage.json`；未覆蓋章節屬於整理缺口，不代表該章節無關。
+134 條可執行條文會編譯為 `docs/kb/rules/inference/classical_rules.yaml`；連同 `assertion_rules.yaml`、`method_rules.yaml`（156）、`quanshu_claim_rules.yaml`（1,768）與 `quanshu_refined_rules.yaml`（1,216），規則集合計 4,066 條草稿規則。`coverage.json` 另提供 `by_work`／`by_section`、`uncovered_section_count`、`section_coverage_ratio`、condition／link 計數與 orphan 診斷；未覆蓋章節屬於整理缺口，不代表該章節無關。
+
+### 覆蓋缺口檢查流程
+
+1. 執行 `python3 -m scripts.kb.clauses coverage` 查看 `sections_without_clauses` 與各 work 的 `uncovered_sections`。
+2. 只從有來源 claim 的公開領域章節抽取條文；保留精確原文與行號，維持 `draft`／`needs_review`。
+3. 原文條件清楚時才考慮 `condition_expr`；否則以 `condition_text` 與 caveats 保留語意與限制。
+4. 只在同一來源句與語意相符時連結既有 assertion／rule ID；執行 `python3 -m scripts.kb.clauses validate` 確認無 orphan。
+5. 更新 `coverage.json` 與 review packet，重建索引，並執行 `python3 -m scripts.check fast`（或公開版等效檢查）。
 
 ## 檢索與取得
 

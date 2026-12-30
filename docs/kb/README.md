@@ -33,6 +33,10 @@ python3 -m scripts.kb.import_source --input-file docs/kb/import.example.json
 
 匯入工具要求 `rights_confirmed: true` 與非空 `license`，會寫入來源文字、中繼資料、claim、章節樹、條目與可選 assertion，並重建索引。可使用 `--no-build` 略過索引重建。請求格式請參考 `docs/kb/import.example.json`。
 
+公有領域來源可另外聲明 `public_domain: true` 並提供 `source_url`（或 `source_reference`）、`source_edition` 或 `source_revision`、`attribution`、`retrieved_at` 與 `public_domain_basis`；缺少 public-domain basis、版本/revision 或來源參考會在寫入任何檔案前被拒絕。這些欄位會保存在 `docs/kb/sources/<WORK>.meta.yaml`，方便逐部作品保留版本、來源與標示。
+
+匯入請求亦可加入可選 `clauses` 清單，逐條提供 `clause_id`、`section_id`、`quote`、`line_start`/`line_end`（相對於該章節來源行號，必須是單行）、subject 與 condition/outcome 等欄位；引用文字與行號會先對新匯入 claim 驗證，通過後寫入獨立的 `docs/kb/clauses/<work>.yaml` 並登記到 `docs/kb/clauses/manifest.yaml`。匯入條文只允許 `draft`／`needs_review`，不可藉匯入繞過審核紀錄；任何條文錯誤都會使整份匯入在寫入前失敗。
+
 手動新增內容時，請沿用相同結構：來源放置於 `docs/kb/sources/`、claim 放置於 `docs/kb/claims/`、條目放置於 `docs/kb/knowledge/entries/`、assertion 放置於 `docs/kb/knowledge/assertions/entries/`。只有完成實際審核後，才可加入 `docs/kb/reviews/records/`。
 
 不得在未經許可的情況下提交版權書籍、全文轉錄、逐字摘錄或衍生資料集，也不得移除第三方來源的版權聲明與來源標示。審核狀態必須如實標示。
@@ -45,7 +49,7 @@ python3 -m scripts.kb.import_source --input-file docs/kb/import.example.json
 - `SIHUA_HINTS`（`docs/kb/sihua_hints_import.json`）：48 筆四化落宮提示與 assertion。
 - `PLAYBOOK`（`docs/kb/playbook_import.json`）：8 份實用檢查清單與 5 條 assertion。
 - `QUANSHU`（`docs/kb/quanshu_import.json`）：公開領域《紫微斗數全書》卷一至卷三（zh.wikisource.org），包含 89 個章節、2,085 行、459 筆分段條目與 27 條星曜宮位 assertion；來源網址、修訂版本與授權資料保留於 `docs/kb/sources/QUANSHU.meta.yaml`。
-- `clauses`（`docs/kb/clauses/quanshu.yaml`）：190 條草稿條文，分布於 66 個章節；134 條具可執行 `condition_expr`；27 條連結至草稿 assertion；全部為草稿並標示待語意審核。
+- `clauses`（`docs/kb/clauses/quanshu.yaml`）：239 條草稿條文，覆蓋全部 89 個章節；134 條具可執行 `condition_expr`；27 條連結至草稿 assertion、149 條連結至 refined rule（153 條至少有一項有效連結）；全部為草稿並標示待語意審核。
 - `METHOD`（`docs/kb/method_import.json`）：156 筆原創方法筆記、條目與 assertion，包含 18 條易變、氣理、五行、代數統計與星象為型原則，40 條流月、流日、流時高解析度規則與大限流年觸發，以及 25 條原創星曜組合方法。盤別對照 assertion 具備具體 `pan.type`、`pan.changed_palace`／`pan.target_branch` 條件，會被 `validate` 計入 `pan_variant.rules_with_specific_condition`。
 - 規則檔：`classical_rules.yaml`（134）、`method_rules.yaml`（156）、`assertion_rules.yaml`（765）、`quanshu_claim_rules.yaml`（1,768）與 `quanshu_refined_rules.yaml`（1,216），合計 4,066 條草稿規則。
 
@@ -70,7 +74,7 @@ python3 -m scripts.kb.review validate
 
 ## 數量與限制
 
-目前總計：929 筆條目、2,555 筆 claim、449 筆 assertion、4,066 條規則與 190 條 clause。
+目前總計：929 筆條目、2,555 筆 claim、449 筆 assertion、4,066 條規則與 239 條 clause。
 
 所有內容均為草稿，未經人類專家審核。`QUANSHU` 保留公開領域原文與 Wikisource 來源資訊，尚未完成人工語意整理。高歧義的 `QUANSHU` broad 規則標記為 `background_only`，引用時須依 `evidence.validate` 的要求提供語意檢視與具體來源。`audit_report.json` 記錄重複條件群組、語氣張力與 broad 至 refined 的重疊情形，僅供結構稽核。
 

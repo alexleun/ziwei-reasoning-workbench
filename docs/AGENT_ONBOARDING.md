@@ -4,7 +4,7 @@
 
 - 確定性排盤工具、Agent 工具、工作階段記錄與輸出驗證；
 - 原創且標示為草稿的基礎資料（十二宮、十四主星與推理概念）；
-- 公開領域《紫微斗數全書》匯入內容（89 個章節、2,085 條來源主張、190 條草稿條文）；
+- 公開領域《紫微斗數全書》匯入內容（89 個章節、2,085 條來源主張、239 條草稿條文）；
 - 原創方法筆記（156 筆條目與斷言，包含 18 條易理五行底層原則、40 條高解析度時間層規則與 25 條原創星曜組合方法）；
 - 多層草稿規則（條文、精煉、斷言與廣泛規則）；
 - 示例案例、知識庫結構與來源匯入工具。
@@ -28,7 +28,9 @@
 ### 3. 使用來源匯入工具
 
 - 依 `docs/kb/import.example.json` 準備 JSON 請求。
-- 必須包含 `rights_confirmed: true`、非空 `license`、`work_id`、章節、條目與有效行號範圍；可選 assertions。
+- 必須包含 `rights_confirmed: true`、非空 `license`、`work_id`、章節、條目與有效行號範圍；可選 assertions 與 clauses。
+- 若匯入公有領域作品，請加上 `public_domain: true`、`public_domain_basis`、`source_url`（或 `source_reference`）、`source_edition`（或 `source_revision`）、`attribution` 與 `retrieved_at`；匯入工具會在寫入前驗證完整 provenance。
+- 可選 `clauses` 條目須使用章節相對的單行 `line_start`/`line_end`、精確 `quote` 與合法 subject/condition 欄位；匯入後維持 `draft`／`needs_review`，不可藉匯入取得審核狀態。
 - 執行：
 
 ```bash

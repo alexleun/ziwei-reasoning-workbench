@@ -6103,14 +6103,22 @@ def _clause_coverage(ctx: dict[str, Any]) -> dict[str, Any]:
             linked_rules_by_section.setdefault(sid, set()).add(rid)
             if rid not in ctx.get("rules_by_id", {}):
                 orphan_links.append({"clause_id": cid, "kind": "rule", "id": rid})
+    cli_coverage = clauses_mod.build_coverage(clauses=clauses)
     by_work: dict[str, Any] = {}
-    for wid in sorted(set(work_sections) | set(claims_by_work) | set(clauses_by_work)):
+    for wid in sorted(set(work_sections) | set(claims_by_work) | set(clauses_by_work) | set(cli_coverage.get("by_work", {}))):
         sec_ids = work_sections.get(wid, [])
+        cli_work = (cli_coverage.get("by_work") or {}).get(wid) or {}
         by_work[wid] = {
             "claims_total": int(claims_by_work.get(wid, 0)),
             "clauses": int(clauses_by_work.get(wid, 0)),
             "sections_total": len(sec_ids),
             "sections_covered": sum(1 for sid in sec_ids if clauses_by_section.get(sid, 0) > 0),
+            "sections_covered_ratio": cli_work.get("sections_covered_ratio", 0.0),
+            "uncovered_sections": list(cli_work.get("uncovered_sections") or []),
+            "condition_expr_count": int(cli_work.get("condition_expr_count", 0)),
+            "linked_clause_count": int(cli_work.get("linked_clause_count", 0)),
+            "unlinked_clause_count": int(cli_work.get("unlinked_clause_count", 0)),
+            "orphan_link_count": int(cli_work.get("orphan_link_count", 0)),
             "by_review_status": {k: int(v) for k, v in sorted(status_by_work.get(wid, Counter()).items())},
             "linked_assertion_count": len(linked_assertions_by_work.get(wid, set())),
             "linked_rule_count": len(linked_rules_by_work.get(wid, set())),
@@ -6142,7 +6150,9 @@ def _clause_coverage(ctx: dict[str, Any]) -> dict[str, Any]:
         "by_semantic_review_status": {k: int(v) for k, v in sorted(semantic_status.items())},
         "by_work": by_work,
         "sections_covered": sections_covered,
-        "uncovered_section_count": len(all_sections - covered_sections),
+        "uncovered_section_count": int(cli_coverage.get("uncovered_section_count", 0)),
+        "section_coverage_ratio": cli_coverage.get("section_coverage_ratio", 0.0),
+        "sections_without_clauses": list(cli_coverage.get("sections_without_clauses") or []),
         "condition_expr_count": condition_expr_count,
         "linked_clause_count": linked_clause_count,
         "unlinked_clause_count": len(clauses) - linked_clause_count,

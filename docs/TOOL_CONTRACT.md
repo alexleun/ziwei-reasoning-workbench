@@ -139,7 +139,7 @@ python3 -m scripts.kb.agent_tools knowledge.search --input-file request.json
 
 ## 診斷工具
 
-- `validate`：檢查版本與來源資訊、索引狀態、隔離排除、工具可用性、知識庫時間層覆蓋、條文覆蓋、規則歧義摘要與規則稽核摘要。
+- `validate`：檢查版本與來源資訊、索引狀態、隔離排除、工具可用性、知識庫時間層覆蓋、條文覆蓋、規則歧義摘要與規則稽核摘要。`clause_coverage` 與 `python3 -m scripts.kb.clauses coverage` 共用同一組指標：`uncovered_section_count`、`section_coverage_ratio`、`sections_without_clauses`，以及各 work 的 `sections_covered_ratio`、`uncovered_sections`、`condition_expr_count`、`linked_clause_count`、`unlinked_clause_count` 與 `orphan_link_count`；原有欄位保持不變。
 - `benchmark`：量測代表性工具呼叫的延遲與回應大小；結果只作診斷，不是確定性工具輸出。
 
 ## 附屬本機工具（非 agent_tools JSON 契約）

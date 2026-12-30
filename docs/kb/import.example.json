@@ -20,16 +20,83 @@
       "section_id": "MYSRC-001",
       "domain": "star_profile",
       "title": "Example entry",
-      "subjects": {"stars": ["紫微"], "palaces": [], "branches": [], "galaxy_group": null},
+      "subjects": {
+        "stars": [
+          "紫微"
+        ],
+        "palaces": [],
+        "branches": [],
+        "galaxy_group": null
+      },
       "modality": "主",
-      "reasoning_moves": ["立極"],
+      "reasoning_moves": [
+        "立極"
+      ],
       "review_status": "draft",
       "chart_facts": [
-        {"fact": "palace.{palace}.main_stars", "op": "contains", "value": "紫微"}
+        {
+          "fact": "palace.{palace}.main_stars",
+          "op": "contains",
+          "value": "紫微"
+        }
       ],
-      "line_spans": [{"line_start": 1, "line_end": 2}],
+      "line_spans": [
+        {
+          "line_start": 1,
+          "line_end": 2
+        }
+      ],
       "quote": "Example line one from a source you have the right to use."
     }
   ],
-  "assertions": []
+  "assertions": [],
+  "public_domain": true,
+  "source_url": "https://example.org/verified-public-domain-source",
+  "source_reference": "Replace with the verified source reference",
+  "source_revision": "edition-1",
+  "source_edition": "Verified public-domain edition (replace)",
+  "attribution": "Source author and transcriber attribution (replace)",
+  "retrieved_at": "2026-12-30",
+  "public_domain_basis": "Replace with verified public-domain basis (author death/publication date and jurisdiction check).",
+  "clauses": [
+    {
+      "clause_id": "CL-MYSRC-MYSRC-001-01",
+      "section_id": "MYSRC-001",
+      "line_start": 1,
+      "line_end": 1,
+      "quote": "Example line one from a source you have the right to use.",
+      "subject": {
+        "stars": [
+          "紫微"
+        ],
+        "palaces": [],
+        "sihua": [],
+        "layer_scope": [
+          "natal"
+        ]
+      },
+      "condition_text": "Example source condition; replace with context-faithful wording.",
+      "condition_expr": null,
+      "outcome_text": "Example source outcome; replace with context-faithful wording.",
+      "outcome_tags": [
+        "imported_source_clause",
+        "conditional",
+        "draft"
+      ],
+      "modality": "原則",
+      "polarity": "neutral",
+      "caveats": [
+        "Example draft clause from a licensed owner-provided source; verify semantics and edition before use."
+      ],
+      "notes": "Replace with source context and review notes; all imported clauses remain draft/needs_review.",
+      "review_status": "draft",
+      "semantic_review": {
+        "status": "needs_review",
+        "note": "Imported draft clause; semantic review pending.",
+        "reviewer_type": "agent"
+      },
+      "assertion_ids": [],
+      "rule_ids": []
+    }
+  ]
 }

@@ -709,6 +709,9 @@ def build_coverage(
     semantic_status: Counter[str] = Counter()
     condition_expr_count = 0
     linked_clause_count = 0
+    work_condition_counts: Counter[str] = Counter()
+    work_linked_counts: Counter[str] = Counter()
+    work_orphan_counts: Counter[str] = Counter()
     for clause in records:
         if not isinstance(clause, dict):
             continue
@@ -723,34 +726,53 @@ def build_coverage(
         semantic_status[str(sr.get("status") or "unknown")] += 1
         if clause.get("condition_expr") is not None:
             condition_expr_count += 1
+            work_condition_counts[wid] += 1
         linked_a = [str(x) for x in (clause.get("assertion_ids") or [])]
         linked_r = [str(x) for x in (clause.get("rule_ids") or [])]
         if linked_a or linked_r:
             linked_clause_count += 1
+            work_linked_counts[wid] += 1
         for aid in linked_a:
             section_linked_assertions.setdefault(sid, set()).add(aid)
             if aid not in assertion_ids:
                 orphan_links.append({
                     "clause_id": str(clause.get("clause_id")), "kind": "assertion", "id": aid,
                 })
+                work_orphan_counts[wid] += 1
         for rid in linked_r:
             section_linked_rules.setdefault(sid, set()).add(rid)
             if rid not in rule_ids:
                 orphan_links.append({
                     "clause_id": str(clause.get("clause_id")), "kind": "rule", "id": rid,
                 })
+                work_orphan_counts[wid] += 1
 
+    source_meta = _load_source_meta(base)
+    public_domain_works = {
+        wid for wid, meta in source_meta.items()
+        if meta.get("public_domain") is True
+        or "public domain" in str(meta.get("license") or "").lower()
+    }
+    clause_scope_works = set(clauses_by_work) | public_domain_works
     by_work: dict[str, Any] = {}
-    works = sorted({w for w in claims_by_work} | {w for w in clauses_by_work})
+    works = sorted({w for w in claims_by_work} | {w for w in clauses_by_work} | public_domain_works)
     for wid in works:
         sec_ids = sorted(
             sid for sid, meta in sections.items() if meta.get("work") == wid
         )
+        uncovered_ids = [sid for sid in sec_ids if clauses_by_section.get(sid, 0) == 0]
+        covered_count = len(sec_ids) - len(uncovered_ids)
         by_work[wid] = {
             "claims_total": int(claims_by_work.get(wid, 0)),
             "clauses": int(clauses_by_work.get(wid, 0)),
             "sections_total": len(sec_ids),
-            "sections_covered": sum(1 for sid in sec_ids if clauses_by_section.get(sid, 0) > 0),
+            "sections_covered": covered_count,
+            "sections_covered_ratio": round(covered_count / len(sec_ids), 4) if sec_ids else 0.0,
+            "uncovered_sections": uncovered_ids,
+            "condition_expr_count": int(work_condition_counts.get(wid, 0)),
+            "linked_clause_count": int(work_linked_counts.get(wid, 0)),
+            "unlinked_clause_count": int(clauses_by_work.get(wid, 0)) - int(work_linked_counts.get(wid, 0)),
+            "orphan_link_count": int(work_orphan_counts.get(wid, 0)),
             "by_review_status": {k: int(v) for k, v in sorted(status_by_work.get(wid, Counter()).items())},
         }
     by_section: dict[str, Any] = {}
@@ -768,11 +790,16 @@ def build_coverage(
             "linked_rule_ids": sorted(section_linked_rules.get(sid, set())),
         }
         by_section[sid] = entry
-        if count == 0:
+        if count == 0 and meta.get("work") in clause_scope_works:
             sections_without_clauses.append({
                 "work": meta["work"], "section_id": sid, "title": meta["title"],
                 "claims_total": int(claims_by_section.get(sid, 0)),
             })
+    scope_section_ids = [
+        sid for sid, meta in sections.items()
+        if meta.get("work") in clause_scope_works
+    ]
+    covered_scope_sections = sum(1 for sid in scope_section_ids if clauses_by_section.get(sid, 0) > 0)
     return {
         "schema_version": SCHEMA_VERSION,
         "total_clauses": len(records),
@@ -789,6 +816,10 @@ def build_coverage(
         "unlinked_clause_count": len(records) - linked_clause_count,
         "orphan_links": sorted(orphan_links, key=lambda x: (x["clause_id"], x["kind"], x["id"])),
         "sections_without_clauses": sections_without_clauses,
+        "uncovered_section_count": len(sections_without_clauses),
+        "section_coverage_ratio": (
+            round(covered_scope_sections / len(scope_section_ids), 4) if scope_section_ids else 0.0
+        ),
         "policy": (
             "Coverage visibility only; draft clauses are not reviewed evidence or expert truth, "
             "and unlinked/uncovered sections are source gaps rather than absence of classical relevance."
